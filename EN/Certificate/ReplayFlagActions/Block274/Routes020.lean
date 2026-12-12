@@ -1,0 +1,142 @@
+module
+
+public import EN.Certificate.ReplayFlagActions.Block274.RouteCoordinates
+
+@[expose] public section
+
+namespace EN.Certificate.ReplayFlagActions.Block274
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block274 VerifiedFlagAction
+
+def RouteRow020 : Array (Route 2) := #[⟨40, [0]⟩, ⟨52, [0]⟩, ⟨48, [0]⟩, ⟨53, [0]⟩, ⟨51, [0]⟩, ⟨49, [0]⟩, ⟨50, [0]⟩, ⟨52, [0, 1]⟩, ⟨49, [0, 1]⟩, ⟨51, [0, 1]⟩, ⟨48, [0, 1]⟩, ⟨53, [0, 1]⟩, ⟨50, [0, 1]⟩, ⟨61, [0]⟩, ⟨58, [0]⟩, ⟨62, [0]⟩, ⟨60, [0]⟩, ⟨58, [0, 1]⟩, ⟨62, [0, 1]⟩, ⟨59, [0]⟩]
+
+abbrev RouteRow020Check (j : Fin 20) : Prop :=
+  let route := (RouteRow020[j.val]?).getD default
+  pagedRouteOK 40 32 imageTable representativePages fallbackCoordinates route
+    (20, 20 + j.val) = true
+
+theorem RouteRow020Section0 : ∀ j : Fin (indexSliceWidth 20 (0 : Fin ((20 + 15) / 16))),
+    RouteRow020Check (indexFromSlice (0 : Fin ((20 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow020Section1 : ∀ j : Fin (indexSliceWidth 20 (1 : Fin ((20 + 15) / 16))),
+    RouteRow020Check (indexFromSlice (1 : Fin ((20 + 15) / 16)) j) := by decide +kernel
+
+theorem RouteRow020OK : ∀ j : Fin 20, RouteRow020Check j := by
+  apply forallFin_of_slices
+  intro part
+  fin_cases part
+  · exact RouteRow020Section0
+  · exact RouteRow020Section1
+
+theorem RouteRow020Valid (j : Fin 40) (h : 20 ≤ j.val) :
+    let route := (RouteRow020[j.val - 20]?).getD default
+    gluing (present := flagsPresent) (blockIndex 20, j) = some (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
+  have hj : j.val - 20 < 20 := by have := j.isLt; omega
+  let k : Fin 20 := ⟨j.val - 20, hj⟩
+  have he : 20 + (j.val - 20) = j.val := by omega
+  have hk := RouteRow020OK k
+  unfold RouteRow020Check at hk
+  dsimp only [k] at hk
+  rw [he, fallbackCoordinates_eq] at hk
+  exact pagedRoute_sound actions imageTable imageTable_eq 32 representativePages
+    fallbackRepresentative _ (blockIndex 20, j) hk
+
+def RouteRow021 : Array (Route 2) := #[⟨130, [1]⟩, ⟨205, []⟩, ⟨131, [1]⟩, ⟨132, [1]⟩, ⟨133, [1]⟩, ⟨134, [1]⟩, ⟨147, [1]⟩, ⟨146, [1]⟩, ⟨148, [1]⟩, ⟨149, [1]⟩, ⟨151, [1]⟩, ⟨150, [1]⟩, ⟨153, [1]⟩, ⟨152, [1]⟩, ⟨154, [1]⟩, ⟨155, [1]⟩, ⟨156, [1]⟩, ⟨158, [1]⟩, ⟨157, [1]⟩]
+
+abbrev RouteRow021Check (j : Fin 19) : Prop :=
+  let route := (RouteRow021[j.val]?).getD default
+  pagedRouteOK 40 32 imageTable representativePages fallbackCoordinates route
+    (21, 21 + j.val) = true
+
+theorem RouteRow021Section0 : ∀ j : Fin (indexSliceWidth 19 (0 : Fin ((19 + 15) / 16))),
+    RouteRow021Check (indexFromSlice (0 : Fin ((19 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow021Section1 : ∀ j : Fin (indexSliceWidth 19 (1 : Fin ((19 + 15) / 16))),
+    RouteRow021Check (indexFromSlice (1 : Fin ((19 + 15) / 16)) j) := by decide +kernel
+
+theorem RouteRow021OK : ∀ j : Fin 19, RouteRow021Check j := by
+  apply forallFin_of_slices
+  intro part
+  fin_cases part
+  · exact RouteRow021Section0
+  · exact RouteRow021Section1
+
+theorem RouteRow021Valid (j : Fin 40) (h : 21 ≤ j.val) :
+    let route := (RouteRow021[j.val - 21]?).getD default
+    gluing (present := flagsPresent) (blockIndex 21, j) = some (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
+  have hj : j.val - 21 < 19 := by have := j.isLt; omega
+  let k : Fin 19 := ⟨j.val - 21, hj⟩
+  have he : 21 + (j.val - 21) = j.val := by omega
+  have hk := RouteRow021OK k
+  unfold RouteRow021Check at hk
+  dsimp only [k] at hk
+  rw [he, fallbackCoordinates_eq] at hk
+  exact pagedRoute_sound actions imageTable imageTable_eq 32 representativePages
+    fallbackRepresentative _ (blockIndex 21, j) hk
+
+def RouteRow022 : Array (Route 2) := #[⟨111, [0]⟩, ⟨113, [1]⟩, ⟨114, [0]⟩, ⟨112, [0]⟩, ⟨113, [0]⟩, ⟨123, [0]⟩, ⟨119, [0]⟩, ⟨122, [0]⟩, ⟨120, [0]⟩, ⟨124, [0]⟩, ⟨121, [0]⟩, ⟨126, [1]⟩, ⟨125, [0]⟩, ⟨127, [1]⟩, ⟨128, [0]⟩, ⟨126, [0]⟩, ⟨129, [0]⟩, ⟨127, [0]⟩]
+
+abbrev RouteRow022Check (j : Fin 18) : Prop :=
+  let route := (RouteRow022[j.val]?).getD default
+  pagedRouteOK 40 32 imageTable representativePages fallbackCoordinates route
+    (22, 22 + j.val) = true
+
+theorem RouteRow022Section0 : ∀ j : Fin (indexSliceWidth 18 (0 : Fin ((18 + 15) / 16))),
+    RouteRow022Check (indexFromSlice (0 : Fin ((18 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow022Section1 : ∀ j : Fin (indexSliceWidth 18 (1 : Fin ((18 + 15) / 16))),
+    RouteRow022Check (indexFromSlice (1 : Fin ((18 + 15) / 16)) j) := by decide +kernel
+
+theorem RouteRow022OK : ∀ j : Fin 18, RouteRow022Check j := by
+  apply forallFin_of_slices
+  intro part
+  fin_cases part
+  · exact RouteRow022Section0
+  · exact RouteRow022Section1
+
+theorem RouteRow022Valid (j : Fin 40) (h : 22 ≤ j.val) :
+    let route := (RouteRow022[j.val - 22]?).getD default
+    gluing (present := flagsPresent) (blockIndex 22, j) = some (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
+  have hj : j.val - 22 < 18 := by have := j.isLt; omega
+  let k : Fin 18 := ⟨j.val - 22, hj⟩
+  have he : 22 + (j.val - 22) = j.val := by omega
+  have hk := RouteRow022OK k
+  unfold RouteRow022Check at hk
+  dsimp only [k] at hk
+  rw [he, fallbackCoordinates_eq] at hk
+  exact pagedRoute_sound actions imageTable imageTable_eq 32 representativePages
+    fallbackRepresentative _ (blockIndex 22, j) hk
+
+def RouteRow023 : Array (Route 2) := #[⟨159, [1]⟩, ⟨160, [1]⟩, ⟨161, [1]⟩, ⟨162, [1]⟩, ⟨175, [1]⟩, ⟨174, [1]⟩, ⟨176, [1]⟩, ⟨177, [1]⟩, ⟨179, [1]⟩, ⟨178, [1]⟩, ⟨181, [1]⟩, ⟨180, [1]⟩, ⟨182, [1]⟩, ⟨183, [1]⟩, ⟨184, [1]⟩, ⟨186, [1]⟩, ⟨185, [1]⟩]
+
+abbrev RouteRow023Check (j : Fin 17) : Prop :=
+  let route := (RouteRow023[j.val]?).getD default
+  pagedRouteOK 40 32 imageTable representativePages fallbackCoordinates route
+    (23, 23 + j.val) = true
+
+theorem RouteRow023Section0 : ∀ j : Fin (indexSliceWidth 17 (0 : Fin ((17 + 15) / 16))),
+    RouteRow023Check (indexFromSlice (0 : Fin ((17 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow023Section1 : ∀ j : Fin (indexSliceWidth 17 (1 : Fin ((17 + 15) / 16))),
+    RouteRow023Check (indexFromSlice (1 : Fin ((17 + 15) / 16)) j) := by decide +kernel
+
+theorem RouteRow023OK : ∀ j : Fin 17, RouteRow023Check j := by
+  apply forallFin_of_slices
+  intro part
+  fin_cases part
+  · exact RouteRow023Section0
+  · exact RouteRow023Section1
+
+theorem RouteRow023Valid (j : Fin 40) (h : 23 ≤ j.val) :
+    let route := (RouteRow023[j.val - 23]?).getD default
+    gluing (present := flagsPresent) (blockIndex 23, j) = some (pagedRepresentative 32 representativePages fallbackRepresentative route).keys := by
+  have hj : j.val - 23 < 17 := by have := j.isLt; omega
+  let k : Fin 17 := ⟨j.val - 23, hj⟩
+  have he : 23 + (j.val - 23) = j.val := by omega
+  have hk := RouteRow023OK k
+  unfold RouteRow023Check at hk
+  dsimp only [k] at hk
+  rw [he, fallbackCoordinates_eq] at hk
+  exact pagedRoute_sound actions imageTable imageTable_eq 32 representativePages
+    fallbackRepresentative _ (blockIndex 23, j) hk
+
+end EN.Certificate.ReplayFlagActions.Block274

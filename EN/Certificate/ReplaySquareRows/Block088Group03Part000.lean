@@ -1,0 +1,18 @@
+module
+
+public import EN.Certificate.ReplayPackedSquare
+
+@[expose] public section
+
+namespace EN.Certificate.ReplaySquareRows.Block088
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+def vector3_0 : Array (Nat × Int) := #[(5, 94906266), (4, -94906266)]
+
+def vectorPart3_0 : Array (Array (Nat × Int)) := #[vector3_0]
+
+def codePart3_0 : List Int := [356417522025595304889865586521626214205236944134969802454411593219438545240729445674062976285834309456944605760336665872598761315331519688786546819955869294494412559717854876061503964532573176513973849166875891798651581831707245927536474113073366454685672149751488]
+
+end EN.Certificate.ReplaySquareRows.Block088

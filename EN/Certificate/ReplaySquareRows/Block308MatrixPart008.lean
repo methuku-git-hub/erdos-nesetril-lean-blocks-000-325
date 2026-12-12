@@ -1,0 +1,31 @@
+module
+
+public import EN.Certificate.ReplaySquareRows.Block308Input
+public import EN.Certificate.ReplayPackedMatrix
+
+@[expose] public section
+
+namespace EN.Certificate.ReplaySquareRows.Block308
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 20000000
+
+def matrixRow8 : List Int := [-2801080633915, -31700426744551, 55434359010649, -127286131984930, -17557196499232, -27054972029367, 78722701400846, -57993622865960, 137408821203926, -274120976001, -105623327854751, 111068012029023, 5532891148416]
+def matrixRow9 : List Int := [-12471319178529, 782370098211, 11245753026303, -10481007669000, 5297522195348, 1541443507289, -6857699492439, -577208796746, -274120976001, 18427287531732, -8570007863365, 9053735016884, 5891128852249]
+def matrixRow10 : List Int := [-14836892534003, 31508770671304, -62474422328256, 130368865614181, 3462372980868, 32488981330286, -60519617019129, 48985326544867, -105623327854751, -8570007863365, 127790013767126, -115448018506547, -945946856897]
+def matrixRow11 : List Int := [12392627445274, -35456882449343, 57514119739376, -129797347304846, -8309657544972, -32223293288574, 62100112184678, -47904555423340, 111068012029023, 9053735016884, -115448018506547, 122394264208706, 5452254233335]
+def matrixRow12 : List Int := [-10869380870805, 2477269238109, 9606268419548, -6654915425460, -20804540690621, -4294394238798, 992210192612, 599448402962, 5532891148416, 5891128852249, -945946856897, 5452254233335, 27887923564842]
+
+def matrixPart8 : List (List Int) := [matrixRow8, matrixRow9, matrixRow10, matrixRow11, matrixRow12]
+
+theorem matrixPartOK8 : ∀ row ∈ matrixPart8, row.length = 13 ∧
+    ∀ d ∈ row, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+  have h : matrixPart8.all (fun row => decide (row.length = 13) &&
+      row.all (fun d => decide (d.natAbs ≤ 7195972878671990))) = true := by
+    decide +kernel
+  intro row hr
+  obtain ⟨hlen, hbound⟩ := Bool.and_eq_true_iff.mp (List.all_eq_true.mp h row hr)
+  exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
+    of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
+
+end EN.Certificate.ReplaySquareRows.Block308

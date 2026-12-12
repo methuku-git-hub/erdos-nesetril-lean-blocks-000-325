@@ -1,0 +1,301 @@
+module
+
+public import EN.Certificate.ReplayGluingRows.Block105.Flags
+public import EN.Certificate.ReplayGluingRows.Block105.Rows024From000.Targets
+public import EN.Certificate.ReplayGluingMaskMoves
+public import EN.Certificate.ReplayFinSlices
+public import EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000
+
+@[expose] public section
+
+namespace EN.Certificate.ReplayGluingRows.Block105.Rows024From000
+
+open EN.Certificate.ReplayGluingRows.Block105
+
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 25000000
+
+def Row028From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([⟨5, 63, 4, 5, #[0, 0, 0, 0, 1]⟩, ⟨5, 191, 4, 5, #[0, 0, 0, 0, 1]⟩], []),
+  ([⟨5, 223, 2, 6, #[0, 0, 0, 1, 0]⟩, ⟨5, 255, 3, 7, #[0, 0, 0, 0, 1]⟩], []),
+  ([⟨5, 223, 6, 7, #[0, 0, 0, 0, 1]⟩, ⟨5, 255, 3, 7, #[0, 0, 0, 0, 1]⟩], []),
+  ([⟨5, 223, 0, 6, #[0, 0, 0, 1, 0]⟩, ⟨5, 255, 1, 7, #[0, 0, 0, 0, 1]⟩], []),
+  ([⟨5, 223, 0, 7, #[0, 0, 0, 0, 1]⟩, ⟨5, 255, 0, 7, #[0, 0, 0, 0, 1]⟩], []),
+  ([⟨5, 223, 4, 6, #[0, 0, 0, 1, 0]⟩, ⟨5, 255, 1, 7, #[0, 0, 0, 0, 1]⟩], []),
+  ([⟨4, 15, 2, 3, #[0, 0, 0, 1]⟩], []),
+  ([⟨4, 15, 0, 3, #[0, 0, 0, 1]⟩], [])
+]
+
+def Row028From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [(target22, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove13), (target31, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove32)],
+  [(target51, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove15), (target75, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove37)],
+  [(target54, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove16), (target75, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove39)],
+  [(target43, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove15), (target72, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove37)],
+  [(target44, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove16), (target65, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove37)],
+  [(target53, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove15), (target72, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove39)],
+  [(target5, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove2)],
+  [(target3, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove2)]
+]
+
+def Row028From000Column (j : Fin 36) : Fin block.flags.size :=
+  ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
+
+abbrev Row028From000Claim (j : Fin 36) : Prop :=
+    treeMaskGluingCellOK block root (blockIndex 28) (Row028From000Column j)
+      (flagsPresent _) (flagsPresent _)
+      (Row028From000Witnesses[j.val]?.getD []) (Row028From000[j.val]?.getD ([], [])).1 = true
+
+theorem Row028From000Slice0Cell0 : Row028From000Claim (indexAfter (n := 36) 28 (indexFromSlice (0 : Fin ((8 + 15) / 16)) ⟨0, by decide⟩)) := by
+  decide +kernel
+
+theorem Row028From000Slice0Cell1 : Row028From000Claim (indexAfter (n := 36) 28 (indexFromSlice (0 : Fin ((8 + 15) / 16)) ⟨1, by decide⟩)) := by
+  decide +kernel
+
+theorem Row028From000Slice0Cell2 : Row028From000Claim (indexAfter (n := 36) 28 (indexFromSlice (0 : Fin ((8 + 15) / 16)) ⟨2, by decide⟩)) := by
+  decide +kernel
+
+theorem Row028From000Slice0Cell3 : Row028From000Claim (indexAfter (n := 36) 28 (indexFromSlice (0 : Fin ((8 + 15) / 16)) ⟨3, by decide⟩)) := by
+  decide +kernel
+
+theorem Row028From000Slice0Cell4 : Row028From000Claim (indexAfter (n := 36) 28 (indexFromSlice (0 : Fin ((8 + 15) / 16)) ⟨4, by decide⟩)) := by
+  decide +kernel
+
+theorem Row028From000Slice0Cell5 : Row028From000Claim (indexAfter (n := 36) 28 (indexFromSlice (0 : Fin ((8 + 15) / 16)) ⟨5, by decide⟩)) := by
+  decide +kernel
+
+theorem Row028From000Slice0Cell6 : Row028From000Claim (indexAfter (n := 36) 28 (indexFromSlice (0 : Fin ((8 + 15) / 16)) ⟨6, by decide⟩)) := by
+  decide +kernel
+
+theorem Row028From000Slice0Cell7 : Row028From000Claim (indexAfter (n := 36) 28 (indexFromSlice (0 : Fin ((8 + 15) / 16)) ⟨7, by decide⟩)) := by
+  decide +kernel
+
+theorem Row028From000Slice0 : ∀ j : Fin (indexSliceWidth 8 (0 : Fin ((8 + 15) / 16))),
+    Row028From000Claim (indexAfter (n := 36) 28 (indexFromSlice (0 : Fin ((8 + 15) / 16)) j)) := by
+  intro j
+  fin_cases j
+  · exact Row028From000Slice0Cell0
+  · exact Row028From000Slice0Cell1
+  · exact Row028From000Slice0Cell2
+  · exact Row028From000Slice0Cell3
+  · exact Row028From000Slice0Cell4
+  · exact Row028From000Slice0Cell5
+  · exact Row028From000Slice0Cell6
+  · exact Row028From000Slice0Cell7
+
+theorem Row028From000Tail : ∀ j : Fin 8, Row028From000Claim (indexAfter (n := 36) 28 j) := by
+  apply forallFin_of_slices
+  intro part
+  fin_cases part
+  · exact Row028From000Slice0
+
+theorem Row028From000Check : ∀ j : Fin 36, 28 ≤ j.val + 0 → Row028From000Claim j := by
+  intro j hupper
+  have hj := j.isLt
+  exact forallFin_of_offset (start := 28) Row028From000Tail j (by omega)
+
+
+theorem Row028From000OK (j : Fin 36) (hupper : 28 ≤ j.val + 0) :
+    ∃ F G, decodeFlag root block.flags[(blockIndex 28).val] = some F ∧
+      decodeFlag root block.flags[(Row028From000Column j).val] = some G ∧
+      RootedFlag.replayGluing F G = some (Row028From000[j.val]?.getD ([], [])).1 :=
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row028From000Check j hupper)
+
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 25000000
+
+def Row029From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([], []),
+  ([⟨5, 495, 0, 0, #[0, 1, 0, 0, 0]⟩, ⟨5, 511, 2, 2, #[0, 0, 0, 1, 0]⟩], []),
+  ([⟨5, 495, 0, 5, #[0, 1, 0, 0, 0]⟩, ⟨5, 511, 2, 5, #[0, 0, 0, 1, 0]⟩], []),
+  ([⟨5, 495, 0, 1, #[0, 0, 1, 0, 0]⟩, ⟨5, 511, 2, 3, #[0, 0, 0, 0, 1]⟩], []),
+  ([⟨5, 495, 0, 2, #[0, 0, 0, 1, 0]⟩, ⟨5, 511, 0, 2, #[0, 0, 0, 1, 0]⟩], []),
+  ([⟨5, 495, 0, 7, #[0, 1, 0, 0, 0]⟩, ⟨5, 511, 2, 6, #[0, 0, 0, 0, 1]⟩], []),
+  ([⟨4, 31, 1, 1, #[0, 0, 1, 0]⟩], []),
+  ([⟨4, 31, 1, 2, #[0, 0, 0, 1]⟩], [])
+]
+
+def Row029From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [(target77, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove17), (target94, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove40)],
+  [(target82, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove18), (target97, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove41)],
+  [(target78, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove19), (target95, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove43)],
+  [(target80, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove21), (target91, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove41)],
+  [(target86, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove18), (target98, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove45)],
+  [(target9, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove4)],
+  [(target10, EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000.maskMove5)]
+]
+
+def Row029From000Column (j : Fin 36) : Fin block.flags.size :=
+  ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
+
+abbrev Row029From000Claim (j : Fin 36) : Prop :=
+    treeMaskGluingCellOK block root (blockIndex 29) (Row029From000Column j)
+      (flagsPresent _) (flagsPresent _)
+      (Row029From000Witnesses[j.val]?.getD []) (Row029From000[j.val]?.getD ([], [])).1 = true
+
+theorem Row029From000Slice0Cell0 : Row029From000Claim (indexAfter (n := 36) 29 (indexFromSlice (0 : Fin ((7 + 15) / 16)) ⟨0, by decide⟩)) := by
+  decide +kernel
+
+theorem Row029From000Slice0Cell1 : Row029From000Claim (indexAfter (n := 36) 29 (indexFromSlice (0 : Fin ((7 + 15) / 16)) ⟨1, by decide⟩)) := by
+  decide +kernel
+
+theorem Row029From000Slice0Cell2 : Row029From000Claim (indexAfter (n := 36) 29 (indexFromSlice (0 : Fin ((7 + 15) / 16)) ⟨2, by decide⟩)) := by
+  decide +kernel
+
+theorem Row029From000Slice0Cell3 : Row029From000Claim (indexAfter (n := 36) 29 (indexFromSlice (0 : Fin ((7 + 15) / 16)) ⟨3, by decide⟩)) := by
+  decide +kernel
+
+theorem Row029From000Slice0Cell4 : Row029From000Claim (indexAfter (n := 36) 29 (indexFromSlice (0 : Fin ((7 + 15) / 16)) ⟨4, by decide⟩)) := by
+  decide +kernel
+
+theorem Row029From000Slice0Cell5 : Row029From000Claim (indexAfter (n := 36) 29 (indexFromSlice (0 : Fin ((7 + 15) / 16)) ⟨5, by decide⟩)) := by
+  decide +kernel
+
+theorem Row029From000Slice0Cell6 : Row029From000Claim (indexAfter (n := 36) 29 (indexFromSlice (0 : Fin ((7 + 15) / 16)) ⟨6, by decide⟩)) := by
+  decide +kernel
+
+theorem Row029From000Slice0 : ∀ j : Fin (indexSliceWidth 7 (0 : Fin ((7 + 15) / 16))),
+    Row029From000Claim (indexAfter (n := 36) 29 (indexFromSlice (0 : Fin ((7 + 15) / 16)) j)) := by
+  intro j
+  fin_cases j
+  · exact Row029From000Slice0Cell0
+  · exact Row029From000Slice0Cell1
+  · exact Row029From000Slice0Cell2
+  · exact Row029From000Slice0Cell3
+  · exact Row029From000Slice0Cell4
+  · exact Row029From000Slice0Cell5
+  · exact Row029From000Slice0Cell6
+
+theorem Row029From000Tail : ∀ j : Fin 7, Row029From000Claim (indexAfter (n := 36) 29 j) := by
+  apply forallFin_of_slices
+  intro part
+  fin_cases part
+  · exact Row029From000Slice0
+
+theorem Row029From000Check : ∀ j : Fin 36, 29 ≤ j.val + 0 → Row029From000Claim j := by
+  intro j hupper
+  have hj := j.isLt
+  exact forallFin_of_offset (start := 29) Row029From000Tail j (by omega)
+
+
+theorem Row029From000OK (j : Fin 36) (hupper : 29 ≤ j.val + 0) :
+    ∃ F G, decodeFlag root block.flags[(blockIndex 29).val] = some F ∧
+      decodeFlag root block.flags[(Row029From000Column j).val] = some G ∧
+      RootedFlag.replayGluing F G = some (Row029From000[j.val]?.getD ([], [])).1 :=
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row029From000Check j hupper)
+
+end EN.Certificate.ReplayGluingRows.Block105.Rows024From000

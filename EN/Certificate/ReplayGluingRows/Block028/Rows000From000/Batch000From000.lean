@@ -1,0 +1,968 @@
+module
+
+public import EN.Certificate.ReplayGluingRows.Block028.Flags
+public import EN.Certificate.ReplayGluingRows.Block028.Rows000From000.Targets
+public import EN.Certificate.ReplayGluingMaskMoves
+public import EN.Certificate.ReplayFinSlices
+public import EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000
+
+@[expose] public section
+
+namespace EN.Certificate.ReplayGluingRows.Block028.Rows000From000
+
+open EN.Certificate.ReplayGluingRows.Block028
+
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 25000000
+
+def Row000From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
+  ([⟨3, 7, 0, 0, #[0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 0, #[0, 1, 0]⟩], []),
+  ([⟨4, 15, 0, 0, #[0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[1, 0, 0]⟩], []),
+  ([⟨4, 15, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 15, 0, 2, #[0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[0, 0, 1]⟩], []),
+  ([⟨4, 15, 0, 3, #[0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 0, #[0, 1, 0]⟩], []),
+  ([⟨4, 15, 0, 0, #[0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[0, 0, 1]⟩], []),
+  ([⟨4, 15, 0, 3, #[0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[1, 0, 0]⟩], []),
+  ([⟨4, 15, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 15, 0, 2, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 0, 0, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 0, #[0, 0, 1]⟩], []),
+  ([⟨4, 15, 3, 3, #[0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[0, 0, 1]⟩], []),
+  ([⟨4, 15, 0, 3, #[0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[0, 0, 1]⟩], []),
+  ([⟨4, 15, 0, 3, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 15, 2, 3, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 1, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 1, 2, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 1, 3, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 1, 4, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 1, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 1, 3, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 1, 2, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 1, 4, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 63, 0, 0, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 63, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 63, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 63, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 63, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 63, 0, 5, #[0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 0, #[0, 2, 0]⟩], []),
+  ([⟨4, 15, 0, 0, #[1, 0, 0, 0]⟩], []),
+  ([⟨5, 31, 0, 0, #[0, 0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[2, 0, 0]⟩], []),
+  ([⟨4, 15, 0, 1, #[1, 0, 0, 0]⟩], []),
+  ([⟨5, 31, 0, 1, #[0, 0, 0, 0, 0]⟩], []),
+  ([⟨4, 15, 0, 2, #[1, 0, 0, 0]⟩], []),
+  ([⟨5, 31, 0, 2, #[0, 0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[0, 0, 2]⟩], []),
+  ([⟨4, 15, 0, 3, #[1, 0, 0, 0]⟩], []),
+  ([⟨5, 31, 0, 4, #[0, 0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 0, #[1, 1, 0]⟩], []),
+  ([⟨4, 15, 0, 0, #[0, 1, 0, 0]⟩], []),
+  ([⟨4, 15, 0, 0, #[0, 1, 0, 0]⟩], []),
+  ([⟨5, 59, 0, 0, #[0, 0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[1, 0, 1]⟩], []),
+  ([⟨4, 15, 0, 3, #[0, 1, 0, 0]⟩], []),
+  ([⟨4, 15, 0, 1, #[0, 0, 1, 0]⟩], []),
+  ([⟨5, 59, 0, 1, #[0, 0, 0, 0, 0]⟩], []),
+  ([⟨4, 15, 0, 2, #[0, 1, 0, 0]⟩], []),
+  ([⟨5, 59, 0, 3, #[0, 0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[1, 0, 1]⟩], []),
+  ([⟨4, 15, 0, 1, #[0, 0, 1, 0]⟩], []),
+  ([⟨4, 15, 0, 3, #[0, 1, 0, 0]⟩], [])
+]
+
+def Row000From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
+  [(target0, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove0)],
+  [(target10, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove0)],
+  [(target10, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove2)],
+  [(target3, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove2)],
+  [(target22, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove6)],
+  [(target16, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove0)],
+  [(target30, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove6)],
+  [(target36, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove6)],
+  [(target11, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove4)],
+  [(target43, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove6)],
+  [(target3, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove0)],
+  [(target22, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove8)],
+  [(target11, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove1)],
+  [(target43, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove8)],
+  [(target16, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove2)],
+  [(target30, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove8)],
+  [(target36, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove8)],
+  [(target61, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove10)],
+  [(target63, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove10)],
+  [(target63, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove11)],
+  [(target63, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove12)],
+  [(target63, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove13)],
+  [(target1, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove0)],
+  [(target57, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove14)],
+  [(target11, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove0)],
+  [(target43, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove14)],
+  [(target11, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove2)],
+  [(target43, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove15)],
+  [(target52, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove14)],
+  [(target67, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove16)],
+  [(target63, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove16)],
+  [(target70, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove16)],
+  [(target73, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove16)],
+  [(target76, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove16)],
+  [(target67, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove20)],
+  [(target73, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove20)],
+  [(target63, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove20)],
+  [(target70, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove20)],
+  [(target76, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove20)],
+  [(target79, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove24)],
+  [(target81, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove24)],
+  [(target81, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove25)],
+  [(target81, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove29)],
+  [(target81, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove30)],
+  [(target84, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove24)],
+  [(target5, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove2)],
+  [(target26, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove6)],
+  [(target86, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove41)],
+  [(target19, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove0)],
+  [(target33, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove6)],
+  [(target90, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove41)],
+  [(target39, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove6)],
+  [(target93, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove41)],
+  [(target12, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove4)],
+  [(target48, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove6)],
+  [(target97, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove41)],
+  [(target8, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove0)],
+  [(target24, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove8)],
+  [(target24, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove6)],
+  [(target108, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove46)],
+  [(target17, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove1)],
+  [(target46, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove8)],
+  [(target31, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove7)],
+  [(target110, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove45)],
+  [(target38, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove6)],
+  [(target113, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove45)],
+  [(target17, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove4)],
+  [(target31, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove9)],
+  [(target46, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove6)]
+]
+
+def Row000From000Column (j : Fin 69) : Fin block.flags.size :=
+  ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
+
+abbrev Row000From000Claim (j : Fin 69) : Prop :=
+    treeMaskGluingCellOK block root (blockIndex 0) (Row000From000Column j)
+      (flagsPresent _) (flagsPresent _)
+      (Row000From000Witnesses[j.val]?.getD []) (Row000From000[j.val]?.getD ([], [])).1 = true
+
+theorem Row000From000Slice0Cell0 : Row000From000Claim (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice0Cell1 : Row000From000Claim (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice0Cell2 : Row000From000Claim (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice0Cell3 : Row000From000Claim (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice0Cell4 : Row000From000Claim (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice0Cell5 : Row000From000Claim (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨5, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice0Cell6 : Row000From000Claim (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨6, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice0Cell7 : Row000From000Claim (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨7, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice0Cell8 : Row000From000Claim (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨8, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice0Cell9 : Row000From000Claim (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨9, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice0Cell10 : Row000From000Claim (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨10, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice0Cell11 : Row000From000Claim (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨11, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice0Cell12 : Row000From000Claim (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨12, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice0Cell13 : Row000From000Claim (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨13, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice0Cell14 : Row000From000Claim (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨14, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice0Cell15 : Row000From000Claim (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨15, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice0 : ∀ j : Fin (indexSliceWidth 69 (0 : Fin ((69 + 15) / 16))),
+    Row000From000Claim (indexFromSlice (0 : Fin ((69 + 15) / 16)) j) := by
+  intro j
+  fin_cases j
+  · exact Row000From000Slice0Cell0
+  · exact Row000From000Slice0Cell1
+  · exact Row000From000Slice0Cell2
+  · exact Row000From000Slice0Cell3
+  · exact Row000From000Slice0Cell4
+  · exact Row000From000Slice0Cell5
+  · exact Row000From000Slice0Cell6
+  · exact Row000From000Slice0Cell7
+  · exact Row000From000Slice0Cell8
+  · exact Row000From000Slice0Cell9
+  · exact Row000From000Slice0Cell10
+  · exact Row000From000Slice0Cell11
+  · exact Row000From000Slice0Cell12
+  · exact Row000From000Slice0Cell13
+  · exact Row000From000Slice0Cell14
+  · exact Row000From000Slice0Cell15
+
+theorem Row000From000Slice1Cell0 : Row000From000Claim (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice1Cell1 : Row000From000Claim (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice1Cell2 : Row000From000Claim (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice1Cell3 : Row000From000Claim (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice1Cell4 : Row000From000Claim (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice1Cell5 : Row000From000Claim (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨5, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice1Cell6 : Row000From000Claim (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨6, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice1Cell7 : Row000From000Claim (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨7, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice1Cell8 : Row000From000Claim (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨8, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice1Cell9 : Row000From000Claim (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨9, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice1Cell10 : Row000From000Claim (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨10, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice1Cell11 : Row000From000Claim (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨11, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice1Cell12 : Row000From000Claim (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨12, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice1Cell13 : Row000From000Claim (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨13, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice1Cell14 : Row000From000Claim (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨14, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice1Cell15 : Row000From000Claim (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨15, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice1 : ∀ j : Fin (indexSliceWidth 69 (1 : Fin ((69 + 15) / 16))),
+    Row000From000Claim (indexFromSlice (1 : Fin ((69 + 15) / 16)) j) := by
+  intro j
+  fin_cases j
+  · exact Row000From000Slice1Cell0
+  · exact Row000From000Slice1Cell1
+  · exact Row000From000Slice1Cell2
+  · exact Row000From000Slice1Cell3
+  · exact Row000From000Slice1Cell4
+  · exact Row000From000Slice1Cell5
+  · exact Row000From000Slice1Cell6
+  · exact Row000From000Slice1Cell7
+  · exact Row000From000Slice1Cell8
+  · exact Row000From000Slice1Cell9
+  · exact Row000From000Slice1Cell10
+  · exact Row000From000Slice1Cell11
+  · exact Row000From000Slice1Cell12
+  · exact Row000From000Slice1Cell13
+  · exact Row000From000Slice1Cell14
+  · exact Row000From000Slice1Cell15
+
+theorem Row000From000Slice2Cell0 : Row000From000Claim (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice2Cell1 : Row000From000Claim (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice2Cell2 : Row000From000Claim (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice2Cell3 : Row000From000Claim (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice2Cell4 : Row000From000Claim (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice2Cell5 : Row000From000Claim (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨5, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice2Cell6 : Row000From000Claim (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨6, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice2Cell7 : Row000From000Claim (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨7, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice2Cell8 : Row000From000Claim (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨8, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice2Cell9 : Row000From000Claim (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨9, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice2Cell10 : Row000From000Claim (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨10, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice2Cell11 : Row000From000Claim (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨11, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice2Cell12 : Row000From000Claim (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨12, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice2Cell13 : Row000From000Claim (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨13, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice2Cell14 : Row000From000Claim (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨14, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice2Cell15 : Row000From000Claim (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨15, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice2 : ∀ j : Fin (indexSliceWidth 69 (2 : Fin ((69 + 15) / 16))),
+    Row000From000Claim (indexFromSlice (2 : Fin ((69 + 15) / 16)) j) := by
+  intro j
+  fin_cases j
+  · exact Row000From000Slice2Cell0
+  · exact Row000From000Slice2Cell1
+  · exact Row000From000Slice2Cell2
+  · exact Row000From000Slice2Cell3
+  · exact Row000From000Slice2Cell4
+  · exact Row000From000Slice2Cell5
+  · exact Row000From000Slice2Cell6
+  · exact Row000From000Slice2Cell7
+  · exact Row000From000Slice2Cell8
+  · exact Row000From000Slice2Cell9
+  · exact Row000From000Slice2Cell10
+  · exact Row000From000Slice2Cell11
+  · exact Row000From000Slice2Cell12
+  · exact Row000From000Slice2Cell13
+  · exact Row000From000Slice2Cell14
+  · exact Row000From000Slice2Cell15
+
+theorem Row000From000Slice3Cell0 : Row000From000Claim (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice3Cell1 : Row000From000Claim (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice3Cell2 : Row000From000Claim (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice3Cell3 : Row000From000Claim (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice3Cell4 : Row000From000Claim (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice3Cell5 : Row000From000Claim (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨5, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice3Cell6 : Row000From000Claim (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨6, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice3Cell7 : Row000From000Claim (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨7, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice3Cell8 : Row000From000Claim (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨8, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice3Cell9 : Row000From000Claim (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨9, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice3Cell10 : Row000From000Claim (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨10, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice3Cell11 : Row000From000Claim (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨11, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice3Cell12 : Row000From000Claim (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨12, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice3Cell13 : Row000From000Claim (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨13, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice3Cell14 : Row000From000Claim (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨14, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice3Cell15 : Row000From000Claim (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨15, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice3 : ∀ j : Fin (indexSliceWidth 69 (3 : Fin ((69 + 15) / 16))),
+    Row000From000Claim (indexFromSlice (3 : Fin ((69 + 15) / 16)) j) := by
+  intro j
+  fin_cases j
+  · exact Row000From000Slice3Cell0
+  · exact Row000From000Slice3Cell1
+  · exact Row000From000Slice3Cell2
+  · exact Row000From000Slice3Cell3
+  · exact Row000From000Slice3Cell4
+  · exact Row000From000Slice3Cell5
+  · exact Row000From000Slice3Cell6
+  · exact Row000From000Slice3Cell7
+  · exact Row000From000Slice3Cell8
+  · exact Row000From000Slice3Cell9
+  · exact Row000From000Slice3Cell10
+  · exact Row000From000Slice3Cell11
+  · exact Row000From000Slice3Cell12
+  · exact Row000From000Slice3Cell13
+  · exact Row000From000Slice3Cell14
+  · exact Row000From000Slice3Cell15
+
+theorem Row000From000Slice4Cell0 : Row000From000Claim (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice4Cell1 : Row000From000Claim (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice4Cell2 : Row000From000Claim (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice4Cell3 : Row000From000Claim (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice4Cell4 : Row000From000Claim (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩) := by
+  decide +kernel
+
+theorem Row000From000Slice4 : ∀ j : Fin (indexSliceWidth 69 (4 : Fin ((69 + 15) / 16))),
+    Row000From000Claim (indexFromSlice (4 : Fin ((69 + 15) / 16)) j) := by
+  intro j
+  fin_cases j
+  · exact Row000From000Slice4Cell0
+  · exact Row000From000Slice4Cell1
+  · exact Row000From000Slice4Cell2
+  · exact Row000From000Slice4Cell3
+  · exact Row000From000Slice4Cell4
+
+theorem Row000From000Tail : ∀ j : Fin 69, Row000From000Claim j := by
+  apply forallFin_of_slices
+  intro part
+  fin_cases part
+  · exact Row000From000Slice0
+  · exact Row000From000Slice1
+  · exact Row000From000Slice2
+  · exact Row000From000Slice3
+  · exact Row000From000Slice4
+
+theorem Row000From000Check : ∀ j : Fin 69, 0 ≤ j.val + 0 → Row000From000Claim j := by
+  intro j hupper
+  exact Row000From000Tail j
+
+
+theorem Row000From000OK (j : Fin 69) (hupper : 0 ≤ j.val + 0) :
+    ∃ F G, decodeFlag root block.flags[(blockIndex 0).val] = some F ∧
+      decodeFlag root block.flags[(Row000From000Column j).val] = some G ∧
+      RootedFlag.replayGluing F G = some (Row000From000[j.val]?.getD ([], [])).1 :=
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row000From000Check j hupper)
+
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 25000000
+
+def Row001From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
+  ([], []),
+  ([⟨3, 7, 0, 0, #[0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[1, 0, 0]⟩], []),
+  ([⟨4, 15, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 0, #[0, 1, 0]⟩], []),
+  ([⟨4, 15, 0, 0, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 15, 0, 2, #[0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[0, 0, 1]⟩], []),
+  ([⟨4, 15, 0, 3, #[0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[0, 0, 1]⟩], []),
+  ([⟨4, 15, 0, 3, #[0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 0, #[0, 0, 1]⟩], []),
+  ([⟨4, 15, 3, 3, #[0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[0, 0, 1]⟩], []),
+  ([⟨4, 15, 0, 3, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 15, 2, 3, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 1, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 1, 2, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 1, 3, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 1, 4, #[0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[0, 0, 1]⟩], []),
+  ([⟨4, 15, 0, 3, #[0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 0, #[0, 1, 0]⟩], []),
+  ([⟨4, 15, 0, 0, #[0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[1, 0, 0]⟩], []),
+  ([⟨4, 15, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 15, 0, 2, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 0, 0, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 1, 3, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 1, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 1, 4, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 31, 1, 2, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 63, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 63, 0, 0, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 63, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 63, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 63, 0, 5, #[0, 0, 0, 0]⟩], []),
+  ([⟨4, 63, 0, 1, #[0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[2, 0, 0]⟩], []),
+  ([⟨4, 15, 0, 1, #[1, 0, 0, 0]⟩], []),
+  ([⟨5, 31, 0, 1, #[0, 0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 0, #[0, 2, 0]⟩], []),
+  ([⟨4, 15, 0, 0, #[1, 0, 0, 0]⟩], []),
+  ([⟨5, 31, 0, 0, #[0, 0, 0, 0, 0]⟩], []),
+  ([⟨4, 15, 0, 2, #[1, 0, 0, 0]⟩], []),
+  ([⟨5, 31, 0, 2, #[0, 0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[0, 0, 2]⟩], []),
+  ([⟨4, 15, 0, 3, #[1, 0, 0, 0]⟩], []),
+  ([⟨5, 31, 0, 4, #[0, 0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[1, 0, 1]⟩], []),
+  ([⟨4, 15, 0, 3, #[0, 1, 0, 0]⟩], []),
+  ([⟨4, 15, 0, 1, #[0, 0, 1, 0]⟩], []),
+  ([⟨5, 59, 0, 1, #[0, 0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 0, #[0, 1, 1]⟩], []),
+  ([⟨4, 15, 3, 3, #[0, 0, 1, 0]⟩], []),
+  ([⟨4, 15, 0, 0, #[0, 0, 1, 0]⟩], []),
+  ([⟨5, 59, 1, 1, #[0, 0, 0, 0, 0]⟩], []),
+  ([⟨4, 15, 0, 2, #[0, 0, 1, 0]⟩], []),
+  ([⟨5, 59, 1, 3, #[0, 0, 0, 0, 0]⟩], []),
+  ([⟨3, 7, 0, 1, #[0, 1, 1]⟩], []),
+  ([⟨4, 15, 0, 3, #[0, 0, 1, 0]⟩], []),
+  ([⟨4, 15, 0, 3, #[0, 0, 1, 0]⟩], [])
+]
+
+def Row001From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
+  [],
+  [(target0, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove1)],
+  [(target10, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove3)],
+  [(target16, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove0)],
+  [(target30, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove6)],
+  [(target3, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove3)],
+  [(target22, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove7)],
+  [(target36, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove7)],
+  [(target11, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove5)],
+  [(target43, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove7)],
+  [(target11, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove1)],
+  [(target43, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove8)],
+  [(target1, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove1)],
+  [(target57, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove8)],
+  [(target11, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove3)],
+  [(target43, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove9)],
+  [(target52, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove8)],
+  [(target63, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove10)],
+  [(target67, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove10)],
+  [(target70, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove10)],
+  [(target73, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove10)],
+  [(target76, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove10)],
+  [(target11, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove0)],
+  [(target43, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove14)],
+  [(target3, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove1)],
+  [(target22, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove14)],
+  [(target16, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove3)],
+  [(target30, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove14)],
+  [(target36, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove14)],
+  [(target63, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove16)],
+  [(target61, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove16)],
+  [(target63, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove17)],
+  [(target63, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove18)],
+  [(target63, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove19)],
+  [(target73, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove20)],
+  [(target67, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove21)],
+  [(target63, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove21)],
+  [(target76, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove22)],
+  [(target70, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove21)],
+  [(target81, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove24)],
+  [(target79, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove26)],
+  [(target81, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove28)],
+  [(target81, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove31)],
+  [(target84, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove26)],
+  [(target81, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove32)],
+  [(target19, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove0)],
+  [(target33, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove6)],
+  [(target90, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove41)],
+  [(target5, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove3)],
+  [(target26, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove7)],
+  [(target86, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove43)],
+  [(target39, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove7)],
+  [(target93, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove43)],
+  [(target12, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove5)],
+  [(target48, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove7)],
+  [(target97, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove43)],
+  [(target17, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove1)],
+  [(target46, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove8)],
+  [(target31, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove7)],
+  [(target110, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove45)],
+  [(target4, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove3)],
+  [(target58, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove9)],
+  [(target23, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove7)],
+  [(target115, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove45)],
+  [(target37, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove7)],
+  [(target117, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove45)],
+  [(target14, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove3)],
+  [(target44, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove9)],
+  [(target44, EN.Certificate.ReplayGluingRows.Block028.Rows000From000.MaskMoves.Part0000.maskMove7)]
+]
+
+def Row001From000Column (j : Fin 69) : Fin block.flags.size :=
+  ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
+
+abbrev Row001From000Claim (j : Fin 69) : Prop :=
+    treeMaskGluingCellOK block root (blockIndex 1) (Row001From000Column j)
+      (flagsPresent _) (flagsPresent _)
+      (Row001From000Witnesses[j.val]?.getD []) (Row001From000[j.val]?.getD ([], [])).1 = true
+
+theorem Row001From000Slice0Cell0 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice0Cell1 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice0Cell2 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice0Cell3 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice0Cell4 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨4, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice0Cell5 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨5, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice0Cell6 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨6, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice0Cell7 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨7, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice0Cell8 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨8, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice0Cell9 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨9, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice0Cell10 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨10, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice0Cell11 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨11, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice0Cell12 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨12, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice0Cell13 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨13, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice0Cell14 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨14, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice0Cell15 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨15, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice0 : ∀ j : Fin (indexSliceWidth 68 (0 : Fin ((68 + 15) / 16))),
+    Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (0 : Fin ((68 + 15) / 16)) j)) := by
+  intro j
+  fin_cases j
+  · exact Row001From000Slice0Cell0
+  · exact Row001From000Slice0Cell1
+  · exact Row001From000Slice0Cell2
+  · exact Row001From000Slice0Cell3
+  · exact Row001From000Slice0Cell4
+  · exact Row001From000Slice0Cell5
+  · exact Row001From000Slice0Cell6
+  · exact Row001From000Slice0Cell7
+  · exact Row001From000Slice0Cell8
+  · exact Row001From000Slice0Cell9
+  · exact Row001From000Slice0Cell10
+  · exact Row001From000Slice0Cell11
+  · exact Row001From000Slice0Cell12
+  · exact Row001From000Slice0Cell13
+  · exact Row001From000Slice0Cell14
+  · exact Row001From000Slice0Cell15
+
+theorem Row001From000Slice1Cell0 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice1Cell1 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice1Cell2 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice1Cell3 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice1Cell4 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨4, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice1Cell5 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨5, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice1Cell6 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨6, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice1Cell7 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨7, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice1Cell8 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨8, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice1Cell9 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨9, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice1Cell10 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨10, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice1Cell11 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨11, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice1Cell12 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨12, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice1Cell13 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨13, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice1Cell14 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨14, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice1Cell15 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨15, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice1 : ∀ j : Fin (indexSliceWidth 68 (1 : Fin ((68 + 15) / 16))),
+    Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (1 : Fin ((68 + 15) / 16)) j)) := by
+  intro j
+  fin_cases j
+  · exact Row001From000Slice1Cell0
+  · exact Row001From000Slice1Cell1
+  · exact Row001From000Slice1Cell2
+  · exact Row001From000Slice1Cell3
+  · exact Row001From000Slice1Cell4
+  · exact Row001From000Slice1Cell5
+  · exact Row001From000Slice1Cell6
+  · exact Row001From000Slice1Cell7
+  · exact Row001From000Slice1Cell8
+  · exact Row001From000Slice1Cell9
+  · exact Row001From000Slice1Cell10
+  · exact Row001From000Slice1Cell11
+  · exact Row001From000Slice1Cell12
+  · exact Row001From000Slice1Cell13
+  · exact Row001From000Slice1Cell14
+  · exact Row001From000Slice1Cell15
+
+theorem Row001From000Slice2Cell0 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice2Cell1 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice2Cell2 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice2Cell3 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice2Cell4 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨4, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice2Cell5 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨5, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice2Cell6 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨6, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice2Cell7 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨7, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice2Cell8 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨8, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice2Cell9 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨9, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice2Cell10 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨10, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice2Cell11 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨11, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice2Cell12 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨12, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice2Cell13 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨13, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice2Cell14 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨14, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice2Cell15 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨15, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice2 : ∀ j : Fin (indexSliceWidth 68 (2 : Fin ((68 + 15) / 16))),
+    Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (2 : Fin ((68 + 15) / 16)) j)) := by
+  intro j
+  fin_cases j
+  · exact Row001From000Slice2Cell0
+  · exact Row001From000Slice2Cell1
+  · exact Row001From000Slice2Cell2
+  · exact Row001From000Slice2Cell3
+  · exact Row001From000Slice2Cell4
+  · exact Row001From000Slice2Cell5
+  · exact Row001From000Slice2Cell6
+  · exact Row001From000Slice2Cell7
+  · exact Row001From000Slice2Cell8
+  · exact Row001From000Slice2Cell9
+  · exact Row001From000Slice2Cell10
+  · exact Row001From000Slice2Cell11
+  · exact Row001From000Slice2Cell12
+  · exact Row001From000Slice2Cell13
+  · exact Row001From000Slice2Cell14
+  · exact Row001From000Slice2Cell15
+
+theorem Row001From000Slice3Cell0 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice3Cell1 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice3Cell2 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice3Cell3 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice3Cell4 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨4, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice3Cell5 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨5, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice3Cell6 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨6, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice3Cell7 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨7, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice3Cell8 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨8, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice3Cell9 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨9, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice3Cell10 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨10, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice3Cell11 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨11, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice3Cell12 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨12, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice3Cell13 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨13, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice3Cell14 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨14, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice3Cell15 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨15, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice3 : ∀ j : Fin (indexSliceWidth 68 (3 : Fin ((68 + 15) / 16))),
+    Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (3 : Fin ((68 + 15) / 16)) j)) := by
+  intro j
+  fin_cases j
+  · exact Row001From000Slice3Cell0
+  · exact Row001From000Slice3Cell1
+  · exact Row001From000Slice3Cell2
+  · exact Row001From000Slice3Cell3
+  · exact Row001From000Slice3Cell4
+  · exact Row001From000Slice3Cell5
+  · exact Row001From000Slice3Cell6
+  · exact Row001From000Slice3Cell7
+  · exact Row001From000Slice3Cell8
+  · exact Row001From000Slice3Cell9
+  · exact Row001From000Slice3Cell10
+  · exact Row001From000Slice3Cell11
+  · exact Row001From000Slice3Cell12
+  · exact Row001From000Slice3Cell13
+  · exact Row001From000Slice3Cell14
+  · exact Row001From000Slice3Cell15
+
+theorem Row001From000Slice4Cell0 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (4 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice4Cell1 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (4 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice4Cell2 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (4 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice4Cell3 : Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (4 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)) := by
+  decide +kernel
+
+theorem Row001From000Slice4 : ∀ j : Fin (indexSliceWidth 68 (4 : Fin ((68 + 15) / 16))),
+    Row001From000Claim (indexAfter (n := 69) 1 (indexFromSlice (4 : Fin ((68 + 15) / 16)) j)) := by
+  intro j
+  fin_cases j
+  · exact Row001From000Slice4Cell0
+  · exact Row001From000Slice4Cell1
+  · exact Row001From000Slice4Cell2
+  · exact Row001From000Slice4Cell3
+
+theorem Row001From000Tail : ∀ j : Fin 68, Row001From000Claim (indexAfter (n := 69) 1 j) := by
+  apply forallFin_of_slices
+  intro part
+  fin_cases part
+  · exact Row001From000Slice0
+  · exact Row001From000Slice1
+  · exact Row001From000Slice2
+  · exact Row001From000Slice3
+  · exact Row001From000Slice4
+
+theorem Row001From000Check : ∀ j : Fin 69, 1 ≤ j.val + 0 → Row001From000Claim j := by
+  intro j hupper
+  have hj := j.isLt
+  exact forallFin_of_offset (start := 1) Row001From000Tail j (by omega)
+
+
+theorem Row001From000OK (j : Fin 69) (hupper : 1 ≤ j.val + 0) :
+    ∃ F G, decodeFlag root block.flags[(blockIndex 1).val] = some F ∧
+      decodeFlag root block.flags[(Row001From000Column j).val] = some G ∧
+      RootedFlag.replayGluing F G = some (Row001From000[j.val]?.getD ([], [])).1 :=
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row001From000Check j hupper)
+
+end EN.Certificate.ReplayGluingRows.Block028.Rows000From000

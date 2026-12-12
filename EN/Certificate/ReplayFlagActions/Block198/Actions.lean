@@ -1,0 +1,48 @@
+module
+
+public import EN.Certificate.ReplayGluingRows.Block198.Flags
+public import EN.Certificate.ReplayFlagActions
+public import EN.Certificate.ReplayFinSlices
+
+@[expose] public section
+
+namespace EN.Certificate.ReplayFlagActions.Block198
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block198
+
+def action0Witness : ReplayPermutation :=
+  ⟨#[0, 2, 1, 3], #[0, 2, 1, 3]⟩
+
+def action0Perm : Equiv.Perm (Fin root.size) := replayRootPerm _ action0Witness (by decide +kernel)
+
+def action0Images : Array ℕ := #[3, 4, 5, 0, 1, 2, 6, 7, 9, 8]
+
+abbrev action0Check (i : Fin block.flags.size) : Prop :=
+  flagRootMoveOK root action0Perm block.flags[i.val]
+    block.flags[(replayFinImage action0Images i).val] (flagsPresent i)
+    (flagsPresent (replayFinImage action0Images i)) = true
+
+theorem action0Part0 (i : Fin (indexSliceWidth 10 (0 : Fin ((10 + 15) / 16)))) :
+    action0Check (indexFromSlice (0 : Fin ((10 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 10 (0 : Fin ((10 + 15) / 16))),
+      action0Check (indexFromSlice (0 : Fin ((10 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+def action0 : VerifiedFlagAction block root flagsPresent where
+  perm := action0Perm
+  status := by decide +kernel
+  adj := by decide +kernel
+  images := action0Images
+  valid := by
+    change ∀ i : Fin 10, action0Check i
+    apply forallFin_of_slices
+    intro i
+    fin_cases i
+    · exact action0Part0
+
+def actions : Fin 1 → VerifiedFlagAction block root flagsPresent := ![action0]
+
+end EN.Certificate.ReplayFlagActions.Block198

@@ -1,0 +1,919 @@
+module
+
+public import EN.Certificate.ReplayObjectiveWitness
+public import EN.Certificate.ReplayDirectWitness
+public import EN.Certificate.ReplayCompactTargets
+public import EN.Certificate.ReplayMin.Minimum7
+public import EN.Certificate.ReplayFastImages.Mask0120569
+public import EN.Certificate.ReplayFastImages.Mask0120571
+public import EN.Certificate.ReplayFastImages.Mask0120574
+public import EN.Certificate.ReplayFastImages.Mask0120700
+public import EN.Certificate.ReplayFastImages.Mask0120702
+public import EN.Certificate.ReplayFastImages.Mask0122616
+public import EN.Certificate.ReplayFastImages.Mask0122617
+public import EN.Certificate.ReplayFastTargetImages
+public import EN.Certificate.ReplayTargetKeys.Mask0120570
+
+@[expose] public section
+
+namespace EN.Certificate.ReplayGluingRows.Block092.SharedRowsb657caa4c1b7
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 15000000
+
+def targetPart200 : List PatternKey := [⟨7, 120569, 4, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120569, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120569, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120569, 4, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120569, 4, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120569, 4, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120569, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120569, 4, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120569, 6, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120569, 6, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120569, 9, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120569, 9, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120569, 12, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120569, 12, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120569, 14, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120569, 14, 16, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+theorem targetsMatch200 : sevenTargetsWithFastImagesOK (120569 : ActiveMask 5) EN.Certificate.ReplayFastImages.Mask0120569.images targetPart200 = true := by
+  decide +kernel
+
+def certifiedPart200 : {l : List PatternKey // ∀ k ∈ l, ∃ K, serialize K = k} :=
+  ⟨targetPart200, sevenTargetsWithFastImagesOK_sound (120569 : ActiveMask 5)
+    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) EN.Certificate.ReplayFastImages.Mask0120569.images EN.Certificate.ReplayFastImages.Mask0120569.images_eq _ targetsMatch200⟩
+
+def target3150 : VerifiedReplayKey :=
+  ⟨⟨7, 120569, 4, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart200.property _
+    (List.mem_of_getElem? (show targetPart200[0]? = some ⟨7, 120569, 4, 6, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3151 : VerifiedReplayKey :=
+  ⟨⟨7, 120569, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart200.property _
+    (List.mem_of_getElem? (show targetPart200[1]? = some ⟨7, 120569, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3152 : VerifiedReplayKey :=
+  ⟨⟨7, 120569, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart200.property _
+    (List.mem_of_getElem? (show targetPart200[2]? = some ⟨7, 120569, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3153 : VerifiedReplayKey :=
+  ⟨⟨7, 120569, 4, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart200.property _
+    (List.mem_of_getElem? (show targetPart200[3]? = some ⟨7, 120569, 4, 10, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3154 : VerifiedReplayKey :=
+  ⟨⟨7, 120569, 4, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart200.property _
+    (List.mem_of_getElem? (show targetPart200[4]? = some ⟨7, 120569, 4, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3155 : VerifiedReplayKey :=
+  ⟨⟨7, 120569, 4, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart200.property _
+    (List.mem_of_getElem? (show targetPart200[5]? = some ⟨7, 120569, 4, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3156 : VerifiedReplayKey :=
+  ⟨⟨7, 120569, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart200.property _
+    (List.mem_of_getElem? (show targetPart200[6]? = some ⟨7, 120569, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3157 : VerifiedReplayKey :=
+  ⟨⟨7, 120569, 4, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart200.property _
+    (List.mem_of_getElem? (show targetPart200[7]? = some ⟨7, 120569, 4, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3158 : VerifiedReplayKey :=
+  ⟨⟨7, 120569, 6, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart200.property _
+    (List.mem_of_getElem? (show targetPart200[8]? = some ⟨7, 120569, 6, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3159 : VerifiedReplayKey :=
+  ⟨⟨7, 120569, 6, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart200.property _
+    (List.mem_of_getElem? (show targetPart200[9]? = some ⟨7, 120569, 6, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3160 : VerifiedReplayKey :=
+  ⟨⟨7, 120569, 9, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart200.property _
+    (List.mem_of_getElem? (show targetPart200[10]? = some ⟨7, 120569, 9, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3161 : VerifiedReplayKey :=
+  ⟨⟨7, 120569, 9, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart200.property _
+    (List.mem_of_getElem? (show targetPart200[11]? = some ⟨7, 120569, 9, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3162 : VerifiedReplayKey :=
+  ⟨⟨7, 120569, 12, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart200.property _
+    (List.mem_of_getElem? (show targetPart200[12]? = some ⟨7, 120569, 12, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3163 : VerifiedReplayKey :=
+  ⟨⟨7, 120569, 12, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart200.property _
+    (List.mem_of_getElem? (show targetPart200[13]? = some ⟨7, 120569, 12, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3164 : VerifiedReplayKey :=
+  ⟨⟨7, 120569, 14, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart200.property _
+    (List.mem_of_getElem? (show targetPart200[14]? = some ⟨7, 120569, 14, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3165 : VerifiedReplayKey :=
+  ⟨⟨7, 120569, 14, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart200.property _
+    (List.mem_of_getElem? (show targetPart200[15]? = some ⟨7, 120569, 14, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3166 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 1, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[4]? = some ⟨7, 120570, 1, 6, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3167 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 1, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[5]? = some ⟨7, 120570, 1, 7, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3168 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 1, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[6]? = some ⟨7, 120570, 1, 9, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3169 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 1, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[8]? = some ⟨7, 120570, 1, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3170 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 1, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[10]? = some ⟨7, 120570, 1, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3171 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 1, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[11]? = some ⟨7, 120570, 1, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3172 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[17]? = some ⟨7, 120570, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3173 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[19]? = some ⟨7, 120570, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3174 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 4, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[25]? = some ⟨7, 120570, 4, 6, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3175 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[26]? = some ⟨7, 120570, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3176 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[27]? = some ⟨7, 120570, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3177 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 4, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[29]? = some ⟨7, 120570, 4, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3178 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 4, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[30]? = some ⟨7, 120570, 4, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3179 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[31]? = some ⟨7, 120570, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3180 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 4, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[32]? = some ⟨7, 120570, 4, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3181 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 5, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[34]? = some ⟨7, 120570, 5, 6, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3182 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 5, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[35]? = some ⟨7, 120570, 5, 7, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3183 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 5, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[36]? = some ⟨7, 120570, 5, 9, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3184 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[38]? = some ⟨7, 120570, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3185 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 5, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[39]? = some ⟨7, 120570, 5, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3186 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 5, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[40]? = some ⟨7, 120570, 5, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3187 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 5, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[41]? = some ⟨7, 120570, 5, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3188 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 6, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[47]? = some ⟨7, 120570, 6, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3189 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 6, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[49]? = some ⟨7, 120570, 6, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3190 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 7, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[51]? = some ⟨7, 120570, 7, 9, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3191 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[53]? = some ⟨7, 120570, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3192 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 7, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[54]? = some ⟨7, 120570, 7, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3193 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 7, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[55]? = some ⟨7, 120570, 7, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3194 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 7, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[56]? = some ⟨7, 120570, 7, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3195 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 9, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[57]? = some ⟨7, 120570, 9, 9, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3196 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 9, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[59]? = some ⟨7, 120570, 9, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3197 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 9, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[60]? = some ⟨7, 120570, 9, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3198 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 9, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[61]? = some ⟨7, 120570, 9, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3199 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 9, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[62]? = some ⟨7, 120570, 9, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3200 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 10, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[64]? = some ⟨7, 120570, 10, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3201 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 10, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[65]? = some ⟨7, 120570, 10, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3202 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 10, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[66]? = some ⟨7, 120570, 10, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3203 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 10, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[67]? = some ⟨7, 120570, 10, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3204 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 12, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[68]? = some ⟨7, 120570, 12, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3205 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 12, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[69]? = some ⟨7, 120570, 12, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3206 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 12, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[70]? = some ⟨7, 120570, 12, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3207 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 12, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[71]? = some ⟨7, 120570, 12, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3208 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 14, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[73]? = some ⟨7, 120570, 14, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3209 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 14, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[74]? = some ⟨7, 120570, 14, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3210 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 15, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[76]? = some ⟨7, 120570, 15, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3211 : VerifiedReplayKey :=
+  ⟨⟨7, 120570, 16, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570_valid _
+    (List.mem_of_getElem? (show EN.Certificate.ReplayTargetKeys.Mask0120570.keys120570[77]? = some ⟨7, 120570, 16, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def targetPart202 : List PatternKey := [⟨7, 120571, 1, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 1, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 1, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 1, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 1, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 1, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 4, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 4, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 4, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 5, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 5, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 5, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 5, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 5, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 6, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 6, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 7, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 7, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 9, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 9, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 9, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 9, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 12, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 12, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 12, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 12, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 14, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 14, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 15, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120571, 16, 16, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+theorem targetsMatch202 : sevenTargetsWithFastImagesOK (120571 : ActiveMask 5) EN.Certificate.ReplayFastImages.Mask0120571.images targetPart202 = true := by
+  decide +kernel
+
+def certifiedPart202 : {l : List PatternKey // ∀ k ∈ l, ∃ K, serialize K = k} :=
+  ⟨targetPart202, sevenTargetsWithFastImagesOK_sound (120571 : ActiveMask 5)
+    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) EN.Certificate.ReplayFastImages.Mask0120571.images EN.Certificate.ReplayFastImages.Mask0120571.images_eq _ targetsMatch202⟩
+
+def target3212 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 1, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[0]? = some ⟨7, 120571, 1, 6, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3213 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 1, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[1]? = some ⟨7, 120571, 1, 7, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3214 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 1, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[2]? = some ⟨7, 120571, 1, 9, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3215 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 1, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[3]? = some ⟨7, 120571, 1, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3216 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 1, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[4]? = some ⟨7, 120571, 1, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3217 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 1, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[5]? = some ⟨7, 120571, 1, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3218 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[6]? = some ⟨7, 120571, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3219 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[7]? = some ⟨7, 120571, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3220 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 4, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[8]? = some ⟨7, 120571, 4, 6, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3221 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[9]? = some ⟨7, 120571, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3222 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[10]? = some ⟨7, 120571, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3223 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 4, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[11]? = some ⟨7, 120571, 4, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3224 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[12]? = some ⟨7, 120571, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3225 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 4, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[13]? = some ⟨7, 120571, 4, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3226 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 5, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[14]? = some ⟨7, 120571, 5, 6, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3227 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 5, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[15]? = some ⟨7, 120571, 5, 7, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3228 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 5, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[16]? = some ⟨7, 120571, 5, 9, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3229 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[17]? = some ⟨7, 120571, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3230 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 5, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[18]? = some ⟨7, 120571, 5, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3231 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 5, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[19]? = some ⟨7, 120571, 5, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3232 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 6, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[20]? = some ⟨7, 120571, 6, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3233 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 6, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[21]? = some ⟨7, 120571, 6, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3234 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 7, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[22]? = some ⟨7, 120571, 7, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3235 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 7, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[23]? = some ⟨7, 120571, 7, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3236 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 9, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[24]? = some ⟨7, 120571, 9, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3237 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 9, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[25]? = some ⟨7, 120571, 9, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3238 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 9, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[26]? = some ⟨7, 120571, 9, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3239 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 9, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[27]? = some ⟨7, 120571, 9, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3240 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 12, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[28]? = some ⟨7, 120571, 12, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3241 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 12, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[29]? = some ⟨7, 120571, 12, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3242 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 12, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[30]? = some ⟨7, 120571, 12, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3243 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 12, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[31]? = some ⟨7, 120571, 12, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3244 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 14, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[32]? = some ⟨7, 120571, 14, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3245 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 14, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[33]? = some ⟨7, 120571, 14, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3246 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 15, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[34]? = some ⟨7, 120571, 15, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3247 : VerifiedReplayKey :=
+  ⟨⟨7, 120571, 16, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart202.property _
+    (List.mem_of_getElem? (show targetPart202[35]? = some ⟨7, 120571, 16, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def targetPart203 : List PatternKey := [⟨7, 120574, 1, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120574, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120574, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120574, 1, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120574, 1, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120574, 1, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120574, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120574, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120574, 3, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120574, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120574, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120574, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120574, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120574, 4, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120574, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120574, 6, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120574, 6, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120574, 6, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120574, 9, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120574, 9, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120574, 12, 15, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+theorem targetsMatch203 : sevenTargetsWithFastImagesOK (120574 : ActiveMask 5) EN.Certificate.ReplayFastImages.Mask0120574.images targetPart203 = true := by
+  decide +kernel
+
+def certifiedPart203 : {l : List PatternKey // ∀ k ∈ l, ∃ K, serialize K = k} :=
+  ⟨targetPart203, sevenTargetsWithFastImagesOK_sound (120574 : ActiveMask 5)
+    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) EN.Certificate.ReplayFastImages.Mask0120574.images EN.Certificate.ReplayFastImages.Mask0120574.images_eq _ targetsMatch203⟩
+
+def target3248 : VerifiedReplayKey :=
+  ⟨⟨7, 120574, 1, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart203.property _
+    (List.mem_of_getElem? (show targetPart203[0]? = some ⟨7, 120574, 1, 2, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3249 : VerifiedReplayKey :=
+  ⟨⟨7, 120574, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart203.property _
+    (List.mem_of_getElem? (show targetPart203[1]? = some ⟨7, 120574, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3250 : VerifiedReplayKey :=
+  ⟨⟨7, 120574, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart203.property _
+    (List.mem_of_getElem? (show targetPart203[2]? = some ⟨7, 120574, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3251 : VerifiedReplayKey :=
+  ⟨⟨7, 120574, 1, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart203.property _
+    (List.mem_of_getElem? (show targetPart203[3]? = some ⟨7, 120574, 1, 7, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3252 : VerifiedReplayKey :=
+  ⟨⟨7, 120574, 1, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart203.property _
+    (List.mem_of_getElem? (show targetPart203[4]? = some ⟨7, 120574, 1, 10, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3253 : VerifiedReplayKey :=
+  ⟨⟨7, 120574, 1, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart203.property _
+    (List.mem_of_getElem? (show targetPart203[5]? = some ⟨7, 120574, 1, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3254 : VerifiedReplayKey :=
+  ⟨⟨7, 120574, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart203.property _
+    (List.mem_of_getElem? (show targetPart203[6]? = some ⟨7, 120574, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3255 : VerifiedReplayKey :=
+  ⟨⟨7, 120574, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart203.property _
+    (List.mem_of_getElem? (show targetPart203[7]? = some ⟨7, 120574, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3256 : VerifiedReplayKey :=
+  ⟨⟨7, 120574, 3, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart203.property _
+    (List.mem_of_getElem? (show targetPart203[8]? = some ⟨7, 120574, 3, 6, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3257 : VerifiedReplayKey :=
+  ⟨⟨7, 120574, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart203.property _
+    (List.mem_of_getElem? (show targetPart203[9]? = some ⟨7, 120574, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3258 : VerifiedReplayKey :=
+  ⟨⟨7, 120574, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart203.property _
+    (List.mem_of_getElem? (show targetPart203[10]? = some ⟨7, 120574, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3259 : VerifiedReplayKey :=
+  ⟨⟨7, 120574, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart203.property _
+    (List.mem_of_getElem? (show targetPart203[11]? = some ⟨7, 120574, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3260 : VerifiedReplayKey :=
+  ⟨⟨7, 120574, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart203.property _
+    (List.mem_of_getElem? (show targetPart203[12]? = some ⟨7, 120574, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3261 : VerifiedReplayKey :=
+  ⟨⟨7, 120574, 4, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart203.property _
+    (List.mem_of_getElem? (show targetPart203[13]? = some ⟨7, 120574, 4, 10, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3262 : VerifiedReplayKey :=
+  ⟨⟨7, 120574, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart203.property _
+    (List.mem_of_getElem? (show targetPart203[14]? = some ⟨7, 120574, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3263 : VerifiedReplayKey :=
+  ⟨⟨7, 120574, 6, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart203.property _
+    (List.mem_of_getElem? (show targetPart203[15]? = some ⟨7, 120574, 6, 7, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3264 : VerifiedReplayKey :=
+  ⟨⟨7, 120574, 6, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart203.property _
+    (List.mem_of_getElem? (show targetPart203[16]? = some ⟨7, 120574, 6, 10, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3265 : VerifiedReplayKey :=
+  ⟨⟨7, 120574, 6, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart203.property _
+    (List.mem_of_getElem? (show targetPart203[17]? = some ⟨7, 120574, 6, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3266 : VerifiedReplayKey :=
+  ⟨⟨7, 120574, 9, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart203.property _
+    (List.mem_of_getElem? (show targetPart203[18]? = some ⟨7, 120574, 9, 10, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3267 : VerifiedReplayKey :=
+  ⟨⟨7, 120574, 9, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart203.property _
+    (List.mem_of_getElem? (show targetPart203[19]? = some ⟨7, 120574, 9, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3268 : VerifiedReplayKey :=
+  ⟨⟨7, 120574, 12, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart203.property _
+    (List.mem_of_getElem? (show targetPart203[20]? = some ⟨7, 120574, 12, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def targetPart204 : List PatternKey := [⟨7, 120700, 2, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120700, 2, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120700, 2, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120700, 2, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120700, 4, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120700, 4, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120700, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120700, 4, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120700, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120700, 5, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120700, 5, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120700, 5, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120700, 12, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120700, 12, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120700, 14, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120700, 14, 16, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+theorem targetsMatch204 : sevenTargetsWithFastImagesOK (120700 : ActiveMask 5) EN.Certificate.ReplayFastImages.Mask0120700.images targetPart204 = true := by
+  decide +kernel
+
+def certifiedPart204 : {l : List PatternKey // ∀ k ∈ l, ∃ K, serialize K = k} :=
+  ⟨targetPart204, sevenTargetsWithFastImagesOK_sound (120700 : ActiveMask 5)
+    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) EN.Certificate.ReplayFastImages.Mask0120700.images EN.Certificate.ReplayFastImages.Mask0120700.images_eq _ targetsMatch204⟩
+
+def target3269 : VerifiedReplayKey :=
+  ⟨⟨7, 120700, 2, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart204.property _
+    (List.mem_of_getElem? (show targetPart204[0]? = some ⟨7, 120700, 2, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3270 : VerifiedReplayKey :=
+  ⟨⟨7, 120700, 2, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart204.property _
+    (List.mem_of_getElem? (show targetPart204[1]? = some ⟨7, 120700, 2, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3271 : VerifiedReplayKey :=
+  ⟨⟨7, 120700, 2, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart204.property _
+    (List.mem_of_getElem? (show targetPart204[2]? = some ⟨7, 120700, 2, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3272 : VerifiedReplayKey :=
+  ⟨⟨7, 120700, 2, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart204.property _
+    (List.mem_of_getElem? (show targetPart204[3]? = some ⟨7, 120700, 2, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3273 : VerifiedReplayKey :=
+  ⟨⟨7, 120700, 4, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart204.property _
+    (List.mem_of_getElem? (show targetPart204[4]? = some ⟨7, 120700, 4, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3274 : VerifiedReplayKey :=
+  ⟨⟨7, 120700, 4, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart204.property _
+    (List.mem_of_getElem? (show targetPart204[5]? = some ⟨7, 120700, 4, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3275 : VerifiedReplayKey :=
+  ⟨⟨7, 120700, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart204.property _
+    (List.mem_of_getElem? (show targetPart204[6]? = some ⟨7, 120700, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3276 : VerifiedReplayKey :=
+  ⟨⟨7, 120700, 4, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart204.property _
+    (List.mem_of_getElem? (show targetPart204[7]? = some ⟨7, 120700, 4, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3277 : VerifiedReplayKey :=
+  ⟨⟨7, 120700, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart204.property _
+    (List.mem_of_getElem? (show targetPart204[8]? = some ⟨7, 120700, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3278 : VerifiedReplayKey :=
+  ⟨⟨7, 120700, 5, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart204.property _
+    (List.mem_of_getElem? (show targetPart204[9]? = some ⟨7, 120700, 5, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3279 : VerifiedReplayKey :=
+  ⟨⟨7, 120700, 5, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart204.property _
+    (List.mem_of_getElem? (show targetPart204[10]? = some ⟨7, 120700, 5, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3280 : VerifiedReplayKey :=
+  ⟨⟨7, 120700, 5, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart204.property _
+    (List.mem_of_getElem? (show targetPart204[11]? = some ⟨7, 120700, 5, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3281 : VerifiedReplayKey :=
+  ⟨⟨7, 120700, 12, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart204.property _
+    (List.mem_of_getElem? (show targetPart204[12]? = some ⟨7, 120700, 12, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3282 : VerifiedReplayKey :=
+  ⟨⟨7, 120700, 12, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart204.property _
+    (List.mem_of_getElem? (show targetPart204[13]? = some ⟨7, 120700, 12, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3283 : VerifiedReplayKey :=
+  ⟨⟨7, 120700, 14, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart204.property _
+    (List.mem_of_getElem? (show targetPart204[14]? = some ⟨7, 120700, 14, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3284 : VerifiedReplayKey :=
+  ⟨⟨7, 120700, 14, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart204.property _
+    (List.mem_of_getElem? (show targetPart204[15]? = some ⟨7, 120700, 14, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def targetPart205 : List PatternKey := [⟨7, 120702, 1, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 1, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 1, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 2, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 2, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 2, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 2, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 2, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 2, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 2, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 2, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 2, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 2, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 3, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 3, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 4, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 4, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 4, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 4, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 4, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 5, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 5, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 5, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 5, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 5, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 6, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 6, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 6, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 8, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 8, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 9, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 9, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 9, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 9, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 9, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 10, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 10, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 10, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 10, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 12, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 14, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 15, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 16, 16, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+theorem targetsMatch205 : sevenTargetsWithFastImagesOK (120702 : ActiveMask 5) EN.Certificate.ReplayFastImages.Mask0120702.images targetPart205 = true := by
+  decide +kernel
+
+def certifiedPart205 : {l : List PatternKey // ∀ k ∈ l, ∃ K, serialize K = k} :=
+  ⟨targetPart205, sevenTargetsWithFastImagesOK_sound (120702 : ActiveMask 5)
+    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) EN.Certificate.ReplayFastImages.Mask0120702.images EN.Certificate.ReplayFastImages.Mask0120702.images_eq _ targetsMatch205⟩
+
+def target3285 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 1, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[0]? = some ⟨7, 120702, 1, 2, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3286 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[1]? = some ⟨7, 120702, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3287 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[2]? = some ⟨7, 120702, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3288 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[3]? = some ⟨7, 120702, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3289 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 1, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[4]? = some ⟨7, 120702, 1, 10, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3290 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 1, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[5]? = some ⟨7, 120702, 1, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3291 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[6]? = some ⟨7, 120702, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3292 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 2, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[7]? = some ⟨7, 120702, 2, 3, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3293 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 2, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[8]? = some ⟨7, 120702, 2, 4, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3294 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 2, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[9]? = some ⟨7, 120702, 2, 5, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3295 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 2, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[10]? = some ⟨7, 120702, 2, 6, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3296 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[11]? = some ⟨7, 120702, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3297 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 2, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[12]? = some ⟨7, 120702, 2, 9, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3298 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 2, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[13]? = some ⟨7, 120702, 2, 10, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3299 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 2, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[14]? = some ⟨7, 120702, 2, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3300 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 2, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[15]? = some ⟨7, 120702, 2, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3301 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 2, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[16]? = some ⟨7, 120702, 2, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3302 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 2, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[17]? = some ⟨7, 120702, 2, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3303 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[18]? = some ⟨7, 120702, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3304 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 3, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[19]? = some ⟨7, 120702, 3, 6, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3305 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[20]? = some ⟨7, 120702, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3306 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 3, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[21]? = some ⟨7, 120702, 3, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3307 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[22]? = some ⟨7, 120702, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3308 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 4, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[23]? = some ⟨7, 120702, 4, 8, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3309 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 4, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[24]? = some ⟨7, 120702, 4, 10, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3310 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 4, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[25]? = some ⟨7, 120702, 4, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3311 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 4, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[26]? = some ⟨7, 120702, 4, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3312 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[27]? = some ⟨7, 120702, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3313 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 4, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[28]? = some ⟨7, 120702, 4, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3314 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 5, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[29]? = some ⟨7, 120702, 5, 6, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3315 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 5, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[30]? = some ⟨7, 120702, 5, 9, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3316 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[31]? = some ⟨7, 120702, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3317 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 5, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[32]? = some ⟨7, 120702, 5, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3318 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 5, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[33]? = some ⟨7, 120702, 5, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3319 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 5, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[34]? = some ⟨7, 120702, 5, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3320 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 6, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[35]? = some ⟨7, 120702, 6, 8, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3321 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 6, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[36]? = some ⟨7, 120702, 6, 10, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3322 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 6, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[37]? = some ⟨7, 120702, 6, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3323 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 8, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[38]? = some ⟨7, 120702, 8, 9, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3324 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 8, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[39]? = some ⟨7, 120702, 8, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3325 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 9, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[40]? = some ⟨7, 120702, 9, 10, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3326 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 9, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[41]? = some ⟨7, 120702, 9, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3327 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 9, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[42]? = some ⟨7, 120702, 9, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3328 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 9, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[43]? = some ⟨7, 120702, 9, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3329 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 9, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[44]? = some ⟨7, 120702, 9, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3330 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 10, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[45]? = some ⟨7, 120702, 10, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3331 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 10, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[46]? = some ⟨7, 120702, 10, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3332 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 10, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[47]? = some ⟨7, 120702, 10, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3333 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 10, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[48]? = some ⟨7, 120702, 10, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3334 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 12, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[49]? = some ⟨7, 120702, 12, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3335 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 14, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[50]? = some ⟨7, 120702, 14, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3336 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 15, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[51]? = some ⟨7, 120702, 15, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3337 : VerifiedReplayKey :=
+  ⟨⟨7, 120702, 16, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart205.property _
+    (List.mem_of_getElem? (show targetPart205[52]? = some ⟨7, 120702, 16, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def targetPart206 : List PatternKey := [⟨7, 122616, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122616, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122616, 6, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122616, 6, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122616, 9, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122616, 9, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122616, 9, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122616, 9, 16, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+theorem targetsMatch206 : sevenTargetsWithFastImagesOK (122616 : ActiveMask 5) EN.Certificate.ReplayFastImages.Mask0122616.images targetPart206 = true := by
+  decide +kernel
+
+def certifiedPart206 : {l : List PatternKey // ∀ k ∈ l, ∃ K, serialize K = k} :=
+  ⟨targetPart206, sevenTargetsWithFastImagesOK_sound (122616 : ActiveMask 5)
+    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) EN.Certificate.ReplayFastImages.Mask0122616.images EN.Certificate.ReplayFastImages.Mask0122616.images_eq _ targetsMatch206⟩
+
+def target3338 : VerifiedReplayKey :=
+  ⟨⟨7, 122616, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart206.property _
+    (List.mem_of_getElem? (show targetPart206[0]? = some ⟨7, 122616, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3339 : VerifiedReplayKey :=
+  ⟨⟨7, 122616, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart206.property _
+    (List.mem_of_getElem? (show targetPart206[1]? = some ⟨7, 122616, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3340 : VerifiedReplayKey :=
+  ⟨⟨7, 122616, 6, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart206.property _
+    (List.mem_of_getElem? (show targetPart206[2]? = some ⟨7, 122616, 6, 10, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3341 : VerifiedReplayKey :=
+  ⟨⟨7, 122616, 6, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart206.property _
+    (List.mem_of_getElem? (show targetPart206[3]? = some ⟨7, 122616, 6, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3342 : VerifiedReplayKey :=
+  ⟨⟨7, 122616, 9, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart206.property _
+    (List.mem_of_getElem? (show targetPart206[4]? = some ⟨7, 122616, 9, 9, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3343 : VerifiedReplayKey :=
+  ⟨⟨7, 122616, 9, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart206.property _
+    (List.mem_of_getElem? (show targetPart206[5]? = some ⟨7, 122616, 9, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3344 : VerifiedReplayKey :=
+  ⟨⟨7, 122616, 9, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart206.property _
+    (List.mem_of_getElem? (show targetPart206[6]? = some ⟨7, 122616, 9, 14, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3345 : VerifiedReplayKey :=
+  ⟨⟨7, 122616, 9, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart206.property _
+    (List.mem_of_getElem? (show targetPart206[7]? = some ⟨7, 122616, 9, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def targetPart207 : List PatternKey := [⟨7, 122617, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122617, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122617, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122617, 4, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122617, 9, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122617, 9, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122617, 9, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122617, 9, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122617, 11, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122617, 12, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122617, 12, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122617, 12, 16, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+theorem targetsMatch207 : sevenTargetsWithFastImagesOK (122617 : ActiveMask 5) EN.Certificate.ReplayFastImages.Mask0122617.images targetPart207 = true := by
+  decide +kernel
+
+def certifiedPart207 : {l : List PatternKey // ∀ k ∈ l, ∃ K, serialize K = k} :=
+  ⟨targetPart207, sevenTargetsWithFastImagesOK_sound (122617 : ActiveMask 5)
+    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) EN.Certificate.ReplayFastImages.Mask0122617.images EN.Certificate.ReplayFastImages.Mask0122617.images_eq _ targetsMatch207⟩
+
+def target3346 : VerifiedReplayKey :=
+  ⟨⟨7, 122617, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart207.property _
+    (List.mem_of_getElem? (show targetPart207[0]? = some ⟨7, 122617, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3347 : VerifiedReplayKey :=
+  ⟨⟨7, 122617, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart207.property _
+    (List.mem_of_getElem? (show targetPart207[1]? = some ⟨7, 122617, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3348 : VerifiedReplayKey :=
+  ⟨⟨7, 122617, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart207.property _
+    (List.mem_of_getElem? (show targetPart207[2]? = some ⟨7, 122617, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3349 : VerifiedReplayKey :=
+  ⟨⟨7, 122617, 4, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart207.property _
+    (List.mem_of_getElem? (show targetPart207[3]? = some ⟨7, 122617, 4, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3350 : VerifiedReplayKey :=
+  ⟨⟨7, 122617, 9, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart207.property _
+    (List.mem_of_getElem? (show targetPart207[4]? = some ⟨7, 122617, 9, 11, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3351 : VerifiedReplayKey :=
+  ⟨⟨7, 122617, 9, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart207.property _
+    (List.mem_of_getElem? (show targetPart207[5]? = some ⟨7, 122617, 9, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3352 : VerifiedReplayKey :=
+  ⟨⟨7, 122617, 9, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart207.property _
+    (List.mem_of_getElem? (show targetPart207[6]? = some ⟨7, 122617, 9, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3353 : VerifiedReplayKey :=
+  ⟨⟨7, 122617, 9, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart207.property _
+    (List.mem_of_getElem? (show targetPart207[7]? = some ⟨7, 122617, 9, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3354 : VerifiedReplayKey :=
+  ⟨⟨7, 122617, 11, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart207.property _
+    (List.mem_of_getElem? (show targetPart207[8]? = some ⟨7, 122617, 11, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3355 : VerifiedReplayKey :=
+  ⟨⟨7, 122617, 12, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart207.property _
+    (List.mem_of_getElem? (show targetPart207[9]? = some ⟨7, 122617, 12, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3356 : VerifiedReplayKey :=
+  ⟨⟨7, 122617, 12, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart207.property _
+    (List.mem_of_getElem? (show targetPart207[10]? = some ⟨7, 122617, 12, 15, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+def target3357 : VerifiedReplayKey :=
+  ⟨⟨7, 122617, 12, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, certifiedPart207.property _
+    (List.mem_of_getElem? (show targetPart207[11]? = some ⟨7, 122617, 12, 16, #[0, 0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+
+end EN.Certificate.ReplayGluingRows.Block092.SharedRowsb657caa4c1b7

@@ -1,0 +1,20 @@
+module
+
+public import EN.Certificate.ReplayFlagActions.Block198.Representatives0000.Proofs
+public import EN.Certificate.ReplayFlagActions.Block198.Representatives0032.Proofs
+
+@[expose] public section
+
+namespace EN.Certificate.ReplayFlagActions.Block198
+
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block198 VerifiedFlagAction
+
+def representatives : Array (Representative block root flagsPresent) := #[Representatives0000.representative0, Representatives0000.representative1, Representatives0000.representative2, Representatives0000.representative3, Representatives0000.representative4, Representatives0000.representative5, Representatives0000.representative6, Representatives0000.representative7, Representatives0000.representative8, Representatives0000.representative9, Representatives0000.representative10, Representatives0000.representative11, Representatives0000.representative12, Representatives0000.representative13, Representatives0000.representative14, Representatives0000.representative15, Representatives0000.representative16, Representatives0000.representative17, Representatives0000.representative18, Representatives0000.representative19, Representatives0000.representative20, Representatives0000.representative21, Representatives0000.representative22, Representatives0000.representative23, Representatives0000.representative24, Representatives0000.representative25, Representatives0000.representative26, Representatives0000.representative27, Representatives0000.representative28, Representatives0000.representative29, Representatives0000.representative30, Representatives0000.representative31, Representatives0032.representative32, Representatives0032.representative33]
+
+def fallbackRepresentative : Representative block root flagsPresent := Representatives0000.representative0
+
+end EN.Certificate.ReplayFlagActions.Block198

@@ -1,0 +1,34 @@
+module
+
+public import EN.Certificate.ReplaySquareRows.Block270Input
+public import EN.Certificate.ReplayPackedMatrix
+
+@[expose] public section
+
+namespace EN.Certificate.ReplaySquareRows.Block270
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 20000000
+
+def matrixRow0 : List Int := [5978544908066, -968052912338, -4745488500103, -2234479341143, -426042087087, 2270275561231, -1665802069731, -905129383765, 7028219298264, -1443564001193]
+def matrixRow1 : List Int := [-968052912338, 4953665556722, -3220051446712, 1517158860084, -3176681340900, -1226886385909, -2122889781927, 4079611275416, -3540788787113, 4927015266953]
+def matrixRow2 : List Int := [-4745488500103, -3220051446712, 8606841321812, 922424045132, 3432350794832, -1175952039897, 3722959056183, -2884332713814, -4018204257342, -3249677708089]
+def matrixRow3 : List Int := [-2234479341143, 1517158860084, 922424045132, 9773480939984, -8590493456579, -2904200745997, -881620322513, 10921144121959, -9155888166576, 2573336496288]
+def matrixRow4 : List Int := [-426042087087, -3176681340900, 3432350794832, -8590493456579, 13753018180295, -846981669462, 3227105175356, -13339891535534, 6785919242622, -4055406787992]
+def matrixRow5 : List Int := [2270275561231, -1226886385909, -1175952039897, -2904200745997, -846981669462, 5551716723684, -1006096936929, -3329030508920, 3826040155287, -3352214175775]
+def matrixRow6 : List Int := [-1665802069731, -2122889781927, 3722959056183, -881620322513, 3227105175356, -1006096936929, 11741779828348, -3921338617465, 4553187065093, -1149360464410]
+def matrixRow7 : List Int := [-905129383765, 4079611275416, -2884332713814, 10921144121959, -13339891535534, -3329030508920, -3921338617465, 33056758235533, -17346235797438, 4893413107745]
+
+def matrixPart0 : List (List Int) := [matrixRow0, matrixRow1, matrixRow2, matrixRow3, matrixRow4, matrixRow5, matrixRow6, matrixRow7]
+
+theorem matrixPartOK0 : ∀ row ∈ matrixPart0, row.length = 10 ∧
+    ∀ d ∈ row, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+  have h : matrixPart0.all (fun row => decide (row.length = 10) &&
+      row.all (fun d => decide (d.natAbs ≤ 899386524140754))) = true := by
+    decide +kernel
+  intro row hr
+  obtain ⟨hlen, hbound⟩ := Bool.and_eq_true_iff.mp (List.all_eq_true.mp h row hr)
+  exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
+    of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
+
+end EN.Certificate.ReplaySquareRows.Block270

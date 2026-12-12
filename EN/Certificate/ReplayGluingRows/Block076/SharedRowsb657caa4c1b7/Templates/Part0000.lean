@@ -1,0 +1,271 @@
+module
+
+public import EN.Certificate.ReplayGluingRows.Block076.Flags
+public import EN.Certificate.ReplayGluingTemplate
+
+@[expose] public section
+
+namespace EN.Certificate.ReplayGluingRows.Block076.SharedRowsb657caa4c1b7.Templates.Part0000
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 25000000
+
+open EN.Certificate.ReplayGluingRows.Block076
+
+def template0 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 0).val]
+  right := block.flags[(blockIndex 0).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨3, [110, 622], #[0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template1 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 0).val]
+  right := block.flags[(blockIndex 3).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨3, [358, 870], #[0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template2 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 0).val]
+  right := block.flags[(blockIndex 6).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨3, [366, 878], #[0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template3 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 0).val]
+  right := block.flags[(blockIndex 10).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨4, [17734, 21830, 25926, 30022], #[0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template4 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 0).val]
+  right := block.flags[(blockIndex 14).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨4, [17742, 21838, 25934, 30030], #[0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template5 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 0).val]
+  right := block.flags[(blockIndex 19).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨4, [17750, 21846, 25942, 30038], #[0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template6 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 0).val]
+  right := block.flags[(blockIndex 24).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨4, [17862, 21958, 26054, 30150], #[0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template7 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 0).val]
+  right := block.flags[(blockIndex 29).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨4, [17878, 21974, 26070, 30166], #[0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template8 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 3).val]
+  right := block.flags[(blockIndex 3).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨3, [482, 994], #[0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template9 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 3).val]
+  right := block.flags[(blockIndex 6).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨3, [490, 1002], #[0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template10 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 3).val]
+  right := block.flags[(blockIndex 10).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨4, [18242, 22338, 26434, 30530], #[0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template11 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 3).val]
+  right := block.flags[(blockIndex 14).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨4, [18250, 22346, 26442, 30538], #[0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template12 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 3).val]
+  right := block.flags[(blockIndex 19).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨4, [18258, 22354, 26450, 30546], #[0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template13 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 3).val]
+  right := block.flags[(blockIndex 24).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨4, [18370, 22466, 26562, 30658], #[0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template14 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 3).val]
+  right := block.flags[(blockIndex 29).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨4, [18386, 22482, 26578, 30674], #[0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template15 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 6).val]
+  right := block.flags[(blockIndex 6).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨3, [494, 1006], #[0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template16 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 6).val]
+  right := block.flags[(blockIndex 10).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨4, [18246, 22342, 26438, 30534], #[0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template17 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 6).val]
+  right := block.flags[(blockIndex 14).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨4, [18254, 22350, 26446, 30542], #[0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template18 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 6).val]
+  right := block.flags[(blockIndex 19).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨4, [18262, 22358, 26454, 30550], #[0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template19 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 6).val]
+  right := block.flags[(blockIndex 24).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨4, [18374, 22470, 26566, 30662], #[0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template20 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 6).val]
+  right := block.flags[(blockIndex 29).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨4, [18390, 22486, 26582, 30678], #[0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template21 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 10).val]
+  right := block.flags[(blockIndex 10).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨5, [1092866, 1158402, 1223938, 1289474, 1355010, 1420546, 1486082, 1551618, 1617154, 1682690, 1748226, 1813762, 1879298, 1944834, 2010370, 2075906], #[0, 0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template22 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 10).val]
+  right := block.flags[(blockIndex 14).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨5, [1092882, 1158418, 1223954, 1289490, 1355026, 1420562, 1486098, 1551634, 1617170, 1682706, 1748242, 1813778, 1879314, 1944850, 2010386, 2075922], #[0, 0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template23 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 10).val]
+  right := block.flags[(blockIndex 19).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨5, [1092898, 1158434, 1223970, 1289506, 1355042, 1420578, 1486114, 1551650, 1617186, 1682722, 1748258, 1813794, 1879330, 1944866, 2010402, 2075938], #[0, 0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template24 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 10).val]
+  right := block.flags[(blockIndex 24).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨5, [1093378, 1158914, 1224450, 1289986, 1355522, 1421058, 1486594, 1552130, 1617666, 1683202, 1748738, 1814274, 1879810, 1945346, 2010882, 2076418], #[0, 0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template25 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 10).val]
+  right := block.flags[(blockIndex 29).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨5, [1093410, 1158946, 1224482, 1290018, 1355554, 1421090, 1486626, 1552162, 1617698, 1683234, 1748770, 1814306, 1879842, 1945378, 2010914, 2076450], #[0, 0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template26 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 14).val]
+  right := block.flags[(blockIndex 14).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨5, [1092886, 1158422, 1223958, 1289494, 1355030, 1420566, 1486102, 1551638, 1617174, 1682710, 1748246, 1813782, 1879318, 1944854, 2010390, 2075926], #[0, 0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template27 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 14).val]
+  right := block.flags[(blockIndex 19).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨5, [1092902, 1158438, 1223974, 1289510, 1355046, 1420582, 1486118, 1551654, 1617190, 1682726, 1748262, 1813798, 1879334, 1944870, 2010406, 2075942], #[0, 0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template28 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 14).val]
+  right := block.flags[(blockIndex 24).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨5, [1093382, 1158918, 1224454, 1289990, 1355526, 1421062, 1486598, 1552134, 1617670, 1683206, 1748742, 1814278, 1879814, 1945350, 2010886, 2076422], #[0, 0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template29 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 14).val]
+  right := block.flags[(blockIndex 29).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨5, [1093414, 1158950, 1224486, 1290022, 1355558, 1421094, 1486630, 1552166, 1617702, 1683238, 1748774, 1814310, 1879846, 1945382, 2010918, 2076454], #[0, 0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template30 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 19).val]
+  right := block.flags[(blockIndex 19).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨5, [1092906, 1158442, 1223978, 1289514, 1355050, 1420586, 1486122, 1551658, 1617194, 1682730, 1748266, 1813802, 1879338, 1944874, 2010410, 2075946], #[0, 0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+def template31 : CheckedGluingTemplate root where
+  left := block.flags[(blockIndex 19).val]
+  right := block.flags[(blockIndex 24).val]
+  leftPresent := flagsPresent _
+  rightPresent := flagsPresent _
+  data := ⟨5, [1093386, 1158922, 1224458, 1289994, 1355530, 1421066, 1486602, 1552138, 1617674, 1683210, 1748746, 1814282, 1879818, 1945354, 2010890, 2076426], #[0, 0, 0, 0, 0, 0, 0]⟩
+  checked := by decide +kernel
+
+end EN.Certificate.ReplayGluingRows.Block076.SharedRowsb657caa4c1b7.Templates.Part0000

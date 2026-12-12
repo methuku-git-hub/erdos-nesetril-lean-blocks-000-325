@@ -1,0 +1,34 @@
+module
+
+public import EN.Certificate.ReplayPackedSquare
+
+@[expose] public section
+
+namespace EN.Certificate.ReplaySquareRows.Block003
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+def vector1_0 : Array (Nat × Int) := #[(0, 1)]
+
+def vector1_1 : Array (Nat × Int) := #[(1, 1)]
+
+def vector1_2 : Array (Nat × Int) := #[(2, 1)]
+
+def vector1_3 : Array (Nat × Int) := #[(3, 1)]
+
+def vector1_4 : Array (Nat × Int) := #[(4, 1)]
+
+def vector1_5 : Array (Nat × Int) := #[(5, 1)]
+
+def vector1_6 : Array (Nat × Int) := #[(6, 1)]
+
+def vector1_7 : Array (Nat × Int) := #[(7, 1)]
+
+def vector1_8 : Array (Nat × Int) := #[(8, 1)]
+
+def vectorPart1_0 : Array (Array (Nat × Int)) := #[vector1_0, vector1_1, vector1_2, vector1_3, vector1_4, vector1_5, vector1_6, vector1_7, vector1_8]
+
+def codePart1_0 : List Int := [(1) * (77393871165799843 : Int)^0, (1) * (77393871165799843 : Int)^1, (1) * (77393871165799843 : Int)^2, (1) * (77393871165799843 : Int)^3, (1) * (77393871165799843 : Int)^4, (1) * (77393871165799843 : Int)^5, (1) * (77393871165799843 : Int)^6, (1) * (77393871165799843 : Int)^7, (1) * (77393871165799843 : Int)^8]
+
+end EN.Certificate.ReplaySquareRows.Block003
