@@ -1,9 +1,8 @@
 module
 public import EN.Certificate.ReplayGluingRows.Block029.Flags
-public import EN.Certificate.ReplayGluingRows.Block029.Rows000From000.Targets
+public import EN.Certificate.ReplayGluingRows.Block029.Rows000From000.MaskMoves.Part0000
 public import EN.Certificate.ReplayGluingMaskMoves
 public import EN.Certificate.ReplayFinSlices
-public import EN.Certificate.ReplayGluingRows.Block029.Rows000From000.MaskMoves.Part0000
 public import ENReplay.Keys.P001
 public import ENReplay.Keys.P002
 public import ENReplay.Keys.P003

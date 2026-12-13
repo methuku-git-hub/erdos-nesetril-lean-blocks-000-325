@@ -13,7 +13,6 @@ public import ENReplay.Keys.P023
 public import ENReplay.Keys.P024
 public import ENReplay.Keys.P026
 public import ENReplay.Keys.P027
-public import EN.Certificate.ReplayGluingRows.Block027.Rows016From000.Targets
 public import EN.Certificate.ReplayGluingRows.Block027.Rows016From000.MaskMoves.Part0000
 public import ENReplay.Keys.P001
 public import ENReplay.Keys.P003

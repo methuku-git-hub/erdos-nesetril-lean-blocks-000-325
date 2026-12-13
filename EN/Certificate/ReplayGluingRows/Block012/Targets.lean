@@ -1,9 +1,6 @@
 module
 
 public import EN.Certificate.ReplayGluingRows.Block012.Targets00
-public import EN.Certificate.ReplayGluingRows.Block012.Targets01
-public import EN.Certificate.ReplayGluingRows.Block012.Targets02
-public import EN.Certificate.ReplayGluingRows.Block012.Targets03
 
 @[expose] public section
 

@@ -1,9 +1,36 @@
 module
-
 public import EN.Certificate.ReplayMaskMoves
+public import EN.Certificate.ReplayObjectiveWitness
+public import EN.Certificate.ReplayDirectWitness
+public import EN.Certificate.ReplayCompactTargets
+public import EN.Certificate.ReplayMin.Minimum3
+public import EN.Certificate.ReplayMin.Minimum4
+public import EN.Certificate.ReplayMin.Minimum5
+public import EN.Certificate.ReplayCatalogueKeys.Size4Part000
+public import EN.Certificate.ReplayCatalogueKeys.Size4Part001
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part001
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part002
+public import EN.Certificate.ReplayCompact.Counts3Part000
+public import EN.Certificate.ReplayPreparedTargets
+public import EN.Certificate.ReplayMin.Minimum6
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part003
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part004
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part006
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part007
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part008
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part009
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part010
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part011
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part012
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part013
+public import EN.Certificate.ReplayCompact.Counts6Part015
+public import EN.Certificate.ReplayCompact.Counts6Part016
+public import EN.Certificate.ReplayCompact.Counts6Part017
+public import EN.Certificate.ReplayCompact.Counts6Part018
 
 @[expose] public section
 
+section
 namespace EN.Certificate.ReplayGluingRows.Block033.Rows024From000.MaskMoves.Part0000
 
 set_option maxRecDepth 30000
@@ -1033,3 +1060,83 @@ def maskMove127 : CheckedMaskMove where
   mask_eq := by decide +kernel
 
 end EN.Certificate.ReplayGluingRows.Block033.Rows024From000.MaskMoves.Part0000
+end
+
+section
+namespace EN.Certificate.ReplayGluingRows.Block033.Rows024From000.MaskMoves.Part0001
+
+set_option maxRecDepth 30000
+
+def maskMove128 : CheckedMaskMove where
+  level := 4
+  source := 30259
+  destination := 5949
+  witness := ⟨#[1, 5, 0, 3, 4, 2], #[2, 0, 5, 3, 4, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+def maskMove129 : CheckedMaskMove where
+  level := 4
+  source := 30259
+  destination := 5949
+  witness := ⟨#[1, 5, 0, 4, 3, 2], #[2, 0, 5, 4, 3, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+def maskMove130 : CheckedMaskMove where
+  level := 4
+  source := 30263
+  destination := 6011
+  witness := ⟨#[0, 5, 1, 2, 3, 4], #[0, 2, 3, 4, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+def maskMove131 : CheckedMaskMove where
+  level := 4
+  source := 30263
+  destination := 6011
+  witness := ⟨#[1, 5, 0, 2, 4, 3], #[2, 0, 3, 5, 4, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+def maskMove132 : CheckedMaskMove where
+  level := 4
+  source := 30499
+  destination := 5949
+  witness := ⟨#[5, 1, 0, 3, 4, 2], #[2, 1, 5, 3, 4, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+def maskMove133 : CheckedMaskMove where
+  level := 4
+  source := 30499
+  destination := 5949
+  witness := ⟨#[5, 1, 0, 4, 3, 2], #[2, 1, 5, 4, 3, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+def maskMove134 : CheckedMaskMove where
+  level := 4
+  source := 30503
+  destination := 7101
+  witness := ⟨#[4, 3, 0, 1, 5, 2], #[2, 3, 5, 1, 0, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+def maskMove135 : CheckedMaskMove where
+  level := 4
+  source := 30503
+  destination := 7101
+  witness := ⟨#[5, 2, 1, 0, 4, 3], #[3, 2, 1, 5, 4, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+end EN.Certificate.ReplayGluingRows.Block033.Rows024From000.MaskMoves.Part0001
+end
+
+section
+namespace EN.Certificate.ReplayGluingRows.Block033.Rows024From000
+
+
+end EN.Certificate.ReplayGluingRows.Block033.Rows024From000
+end

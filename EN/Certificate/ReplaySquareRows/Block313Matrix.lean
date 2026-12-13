@@ -2,15 +2,10 @@ module
 public import EN.Certificate.ReplaySquareRows.Block313Input
 public import EN.Certificate.ReplayMatrixTiles
 public import ENReplay.Matrix.Block313.B000
-public import ENReplay.Matrix.Block313.B001
 public import ENReplay.Matrix.Block313.B002
-public import ENReplay.Matrix.Block313.B003
 public import ENReplay.Matrix.Block313.B004
-public import ENReplay.Matrix.Block313.B005
 public import ENReplay.Matrix.Block313.B006
-public import ENReplay.Matrix.Block313.B007
 public import ENReplay.Matrix.Block313.B008
-public import ENReplay.Matrix.Block313.B009
 
 @[expose] public section
 

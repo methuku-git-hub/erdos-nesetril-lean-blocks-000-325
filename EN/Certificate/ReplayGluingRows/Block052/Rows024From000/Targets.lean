@@ -11,10 +11,20 @@ public import EN.Certificate.ReplayCatalogueKeys.Size6Part011
 public import EN.Certificate.ReplayMin.Minimum7
 public import EN.Certificate.ReplayCatalogueKeys.Size6Part012
 public import EN.Certificate.ReplayCatalogueKeys.Size6Part013
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part002
 
 @[expose] public section
 
+section
 namespace EN.Certificate.ReplayGluingRows.Block052.Rows024From000
 
 
 end EN.Certificate.ReplayGluingRows.Block052.Rows024From000
+end
+
+section
+namespace EN.Certificate.ReplayGluingRows.Block052.Rows032From000
+
+
+end EN.Certificate.ReplayGluingRows.Block052.Rows032From000
+end

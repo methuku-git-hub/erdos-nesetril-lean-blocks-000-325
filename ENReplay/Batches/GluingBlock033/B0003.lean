@@ -20,14 +20,12 @@ public import ENReplay.Keys.P005
 public import ENReplay.Keys.P008
 public import ENReplay.Keys.P022
 public import ENReplay.Keys.P024
-public import EN.Certificate.ReplayGluingRows.Block033.Rows040From000.Targets
 public import EN.Certificate.ReplayGluingRows.Block033.Rows040From000.MaskMoves.Part0000
 public import ENReplay.Keys.P003
 public import ENReplay.Keys.P010
 public import ENReplay.Keys.P011
 public import ENReplay.Keys.P012
 public import ENReplay.Keys.P018
-public import EN.Certificate.ReplayGluingRows.Block033.Rows040From000.MaskMoves.Part0001
 public import ENReplay.Keys.P037
 public import ENReplay.Keys.P038
 public import ENReplay.Keys.P040

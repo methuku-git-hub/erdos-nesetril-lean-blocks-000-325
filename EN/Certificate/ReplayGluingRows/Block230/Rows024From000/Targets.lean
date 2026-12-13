@@ -10,7 +10,16 @@ public import EN.Certificate.ReplayPreparedTargets
 
 @[expose] public section
 
+section
 namespace EN.Certificate.ReplayGluingRows.Block230.Rows024From000
 
 
 end EN.Certificate.ReplayGluingRows.Block230.Rows024From000
+end
+
+section
+namespace EN.Certificate.ReplayGluingRows.Block230.Rows032From000
+
+
+end EN.Certificate.ReplayGluingRows.Block230.Rows032From000
+end

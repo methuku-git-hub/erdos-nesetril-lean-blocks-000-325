@@ -10,7 +10,16 @@ public import EN.Certificate.ReplayCatalogueKeys.Size4Part001
 
 @[expose] public section
 
+section
 namespace EN.Certificate.ReplayGluingRows.Block102.Rows000From000
 
 
 end EN.Certificate.ReplayGluingRows.Block102.Rows000From000
+end
+
+section
+namespace EN.Certificate.ReplayGluingRows.Block102.Rows008From000
+
+
+end EN.Certificate.ReplayGluingRows.Block102.Rows008From000
+end

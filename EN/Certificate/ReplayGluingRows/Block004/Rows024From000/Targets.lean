@@ -29,10 +29,22 @@ public import EN.Certificate.ReplayCompact.Counts6Part015
 public import EN.Certificate.ReplayCompact.Counts6Part016
 public import EN.Certificate.ReplayCompact.Counts6Part017
 public import EN.Certificate.ReplayCompact.Counts6Part018
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part000
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part001
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part006
 
 @[expose] public section
 
+section
 namespace EN.Certificate.ReplayGluingRows.Block004.Rows024From000
 
 
 end EN.Certificate.ReplayGluingRows.Block004.Rows024From000
+end
+
+section
+namespace EN.Certificate.ReplayGluingRows.Block004.Rows032From000
+
+
+end EN.Certificate.ReplayGluingRows.Block004.Rows032From000
+end

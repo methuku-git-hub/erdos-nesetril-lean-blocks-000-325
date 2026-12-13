@@ -1,9 +1,28 @@
 module
-
 public import EN.Certificate.ReplayMaskMoves
+public import EN.Certificate.ReplayObjectiveWitness
+public import EN.Certificate.ReplayDirectWitness
+public import EN.Certificate.ReplayCompactTargets
+public import EN.Certificate.ReplayMin.Minimum4
+public import EN.Certificate.ReplayMin.Minimum5
+public import EN.Certificate.ReplayCatalogueKeys.Size4Part000
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part001
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part002
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part003
+public import EN.Certificate.ReplayMin.Minimum6
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part001
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part002
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part003
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part005
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part006
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part007
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part008
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part009
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part010
 
 @[expose] public section
 
+section
 namespace EN.Certificate.ReplayGluingRows.Block310.Rows000From000.MaskMoves.Part0000
 
 set_option maxRecDepth 30000
@@ -897,3 +916,11 @@ def maskMove110 : CheckedMaskMove where
   mask_eq := by decide +kernel
 
 end EN.Certificate.ReplayGluingRows.Block310.Rows000From000.MaskMoves.Part0000
+end
+
+section
+namespace EN.Certificate.ReplayGluingRows.Block310.Rows000From000
+
+
+end EN.Certificate.ReplayGluingRows.Block310.Rows000From000
+end

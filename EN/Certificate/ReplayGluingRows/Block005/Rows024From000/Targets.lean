@@ -29,7 +29,16 @@ public import EN.Certificate.ReplayCompact.Counts6Part017
 
 @[expose] public section
 
+section
 namespace EN.Certificate.ReplayGluingRows.Block005.Rows024From000
 
 
 end EN.Certificate.ReplayGluingRows.Block005.Rows024From000
+end
+
+section
+namespace EN.Certificate.ReplayGluingRows.Block005.Rows032From000
+
+
+end EN.Certificate.ReplayGluingRows.Block005.Rows032From000
+end

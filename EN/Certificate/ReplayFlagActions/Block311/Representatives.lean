@@ -8,7 +8,6 @@ public import ENReplay.Batches.ProofsBlock311.B0000
 
 
 
-public import ENReplay.Batches.ProofsBlock311.B0001
 
 
 

@@ -1,15 +1,7 @@
 module
 
 public import EN.Certificate.ReplayGluingRows.Block014.Targets00
-public import EN.Certificate.ReplayGluingRows.Block014.Targets01
-public import EN.Certificate.ReplayGluingRows.Block014.Targets02
-public import EN.Certificate.ReplayGluingRows.Block014.Targets03
-public import EN.Certificate.ReplayGluingRows.Block014.Targets04
-public import EN.Certificate.ReplayGluingRows.Block014.Targets05
 public import EN.Certificate.ReplayGluingRows.Block014.Targets06
-public import EN.Certificate.ReplayGluingRows.Block014.Targets07
-public import EN.Certificate.ReplayGluingRows.Block014.Targets08
-public import EN.Certificate.ReplayGluingRows.Block014.Targets09
 
 @[expose] public section
 

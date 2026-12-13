@@ -18,7 +18,16 @@ public import EN.Certificate.ReplayMin.Minimum7
 
 @[expose] public section
 
+section
 namespace EN.Certificate.ReplayGluingRows.Block053.Rows024From000
 
 
 end EN.Certificate.ReplayGluingRows.Block053.Rows024From000
+end
+
+section
+namespace EN.Certificate.ReplayGluingRows.Block053.Rows032From000
+
+
+end EN.Certificate.ReplayGluingRows.Block053.Rows032From000
+end

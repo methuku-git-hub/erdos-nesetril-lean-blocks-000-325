@@ -1,9 +1,33 @@
 module
-
 public import EN.Certificate.ReplayMaskMoves
+public import EN.Certificate.ReplayObjectiveWitness
+public import EN.Certificate.ReplayDirectWitness
+public import EN.Certificate.ReplayCompactTargets
+public import EN.Certificate.ReplayMin.Minimum3
+public import EN.Certificate.ReplayMin.Minimum4
+public import EN.Certificate.ReplayMin.Minimum5
+public import EN.Certificate.ReplayCatalogueKeys.Size4Part000
+public import EN.Certificate.ReplayCatalogueKeys.Size4Part001
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part001
+public import EN.Certificate.ReplayCompact.Counts3Part000
+public import EN.Certificate.ReplayPreparedTargets
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part002
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part003
+public import EN.Certificate.ReplayMin.Minimum6
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part003
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part005
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part006
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part007
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part008
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part009
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part010
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part011
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part012
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part013
 
 @[expose] public section
 
+section
 namespace EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000
 
 set_option maxRecDepth 30000
@@ -1033,3 +1057,35 @@ def maskMove127 : CheckedMaskMove where
   mask_eq := by decide +kernel
 
 end EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000
+end
+
+section
+namespace EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001
+
+set_option maxRecDepth 30000
+
+def maskMove128 : CheckedMaskMove where
+  level := 4
+  source := 13195
+  destination := 1916
+  witness := ⟨#[2, 1, 4, 0, 3, 5], #[3, 1, 0, 4, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+def maskMove129 : CheckedMaskMove where
+  level := 4
+  source := 13199
+  destination := 1917
+  witness := ⟨#[1, 2, 5, 0, 3, 4], #[3, 0, 1, 4, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+end EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001
+end
+
+section
+namespace EN.Certificate.ReplayGluingRows.Block017.Rows016From000
+
+
+end EN.Certificate.ReplayGluingRows.Block017.Rows016From000
+end

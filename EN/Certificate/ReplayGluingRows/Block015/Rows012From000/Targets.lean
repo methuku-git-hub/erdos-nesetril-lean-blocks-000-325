@@ -22,7 +22,23 @@ public import EN.Certificate.ReplayCatalogueKeys.Size6Part013
 
 @[expose] public section
 
+section
 namespace EN.Certificate.ReplayGluingRows.Block015.Rows012From000
 
 
 end EN.Certificate.ReplayGluingRows.Block015.Rows012From000
+end
+
+section
+namespace EN.Certificate.ReplayGluingRows.Block015.Rows016From000
+
+
+end EN.Certificate.ReplayGluingRows.Block015.Rows016From000
+end
+
+section
+namespace EN.Certificate.ReplayGluingRows.Block015.Rows020From000
+
+
+end EN.Certificate.ReplayGluingRows.Block015.Rows020From000
+end

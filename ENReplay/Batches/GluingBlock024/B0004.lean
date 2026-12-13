@@ -1,9 +1,8 @@
 module
 public import EN.Certificate.ReplayGluingRows.Block024.Flags
-public import EN.Certificate.ReplayGluingRows.Block024.Rows048From000.Targets
+public import EN.Certificate.ReplayGluingRows.Block024.Rows048From000.MaskMoves.Part0000
 public import EN.Certificate.ReplayGluingMaskMoves
 public import EN.Certificate.ReplayFinSlices
-public import EN.Certificate.ReplayGluingRows.Block024.Rows048From000.MaskMoves.Part0000
 public import ENReplay.Keys.P004
 public import ENReplay.Keys.P005
 public import ENReplay.Keys.P011
@@ -23,7 +22,6 @@ public import ENReplay.Keys.P044
 public import ENReplay.Keys.P045
 public import ENReplay.Keys.P050
 public import ENReplay.Keys.P051
-public import EN.Certificate.ReplayGluingRows.Block024.Rows056From000.Targets
 public import EN.Certificate.ReplayGluingConnected
 
 @[expose] public section

@@ -1,15 +1,13 @@
 module
 public import EN.Certificate.ReplayGluingRows.Block105.Flags
-public import EN.Certificate.ReplayGluingRows.Block105.Rows024From000.Targets
+public import EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000
 public import EN.Certificate.ReplayGluingMaskMoves
 public import EN.Certificate.ReplayFinSlices
-public import EN.Certificate.ReplayGluingRows.Block105.Rows024From000.MaskMoves.Part0000
 public import ENReplay.Keys.P002
 public import ENReplay.Keys.P004
 public import ENReplay.Keys.P005
 public import ENReplay.Keys.P006
 public import ENReplay.Keys.P007
-public import EN.Certificate.ReplayGluingRows.Block105.Rows032From000.Targets
 public import EN.Certificate.ReplayGluingConnected
 public import ENReplay.Keys.P001
 

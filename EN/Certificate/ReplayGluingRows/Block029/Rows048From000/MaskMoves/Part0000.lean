@@ -1,9 +1,44 @@
 module
-
 public import EN.Certificate.ReplayMaskMoves
+public import EN.Certificate.ReplayObjectiveWitness
+public import EN.Certificate.ReplayDirectWitness
+public import EN.Certificate.ReplayCompactTargets
+public import EN.Certificate.ReplayMin.Minimum3
+public import EN.Certificate.ReplayMin.Minimum4
+public import EN.Certificate.ReplayMin.Minimum5
+public import EN.Certificate.ReplayMin.Minimum6
+public import EN.Certificate.ReplayCatalogueKeys.Size4Part000
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part001
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part003
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part001
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part003
+public import EN.Certificate.ReplayCompact.Counts3Part000
+public import EN.Certificate.ReplayPreparedTargets
+public import EN.Certificate.ReplayMin.Minimum7
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part006
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part007
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part009
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part010
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part011
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part013
+public import EN.Certificate.ReplayCompact.Counts7Part002
+public import EN.Certificate.ReplayCompact.Counts7Part010
+public import EN.Certificate.ReplayCompact.Counts7Part012
+public import EN.Certificate.ReplayCompact.Counts7Part018
+public import EN.Certificate.ReplayCompact.Counts7Part028
+public import EN.Certificate.ReplayCompact.Counts7Part037
+public import EN.Certificate.ReplayCompact.Counts7Part061
+public import EN.Certificate.ReplayCompact.Counts7Part062
+public import EN.Certificate.ReplayCompact.Counts7Part066
+public import EN.Certificate.ReplayCompact.Counts7Part073
+public import EN.Certificate.ReplayFastImages.Mask0044858
+public import EN.Certificate.ReplayFastImages.Mask0058943
+public import EN.Certificate.ReplayFastImages.Mask0061244
+public import EN.Certificate.ReplayFastTargetImages
 
 @[expose] public section
 
+section
 namespace EN.Certificate.ReplayGluingRows.Block029.Rows048From000.MaskMoves.Part0000
 
 set_option maxRecDepth 30000
@@ -1033,3 +1068,107 @@ def maskMove127 : CheckedMaskMove where
   mask_eq := by decide +kernel
 
 end EN.Certificate.ReplayGluingRows.Block029.Rows048From000.MaskMoves.Part0000
+end
+
+section
+namespace EN.Certificate.ReplayGluingRows.Block029.Rows048From000.MaskMoves.Part0001
+
+set_option maxRecDepth 30000
+
+def maskMove128 : CheckedMaskMove where
+  level := 5
+  source := 853955
+  destination := 42111
+  witness := ⟨#[4, 0, 3, 6, 2, 1, 5], #[1, 5, 4, 2, 0, 6, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+def maskMove129 : CheckedMaskMove where
+  level := 5
+  source := 860643
+  destination := 44858
+  witness := ⟨#[2, 0, 5, 6, 4, 1, 3], #[1, 5, 0, 6, 4, 2, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+def maskMove130 : CheckedMaskMove where
+  level := 5
+  source := 919491
+  destination := 42111
+  witness := ⟨#[3, 0, 4, 5, 1, 6, 2], #[1, 4, 6, 0, 2, 3, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+def maskMove131 : CheckedMaskMove where
+  level := 5
+  source := 919491
+  destination := 42111
+  witness := ⟨#[3, 0, 4, 6, 2, 5, 1], #[1, 6, 4, 0, 2, 5, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+def maskMove132 : CheckedMaskMove where
+  level := 5
+  source := 919491
+  destination := 42111
+  witness := ⟨#[4, 0, 3, 5, 1, 6, 2], #[1, 4, 6, 2, 0, 3, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+def maskMove133 : CheckedMaskMove where
+  level := 5
+  source := 926179
+  destination := 44858
+  witness := ⟨#[5, 0, 2, 6, 4, 3, 1], #[1, 6, 2, 5, 4, 0, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+def maskMove134 : CheckedMaskMove where
+  level := 5
+  source := 985027
+  destination := 58943
+  witness := ⟨#[3, 0, 4, 1, 2, 5, 6], #[1, 3, 4, 0, 2, 5, 6]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+def maskMove135 : CheckedMaskMove where
+  level := 5
+  source := 985027
+  destination := 58943
+  witness := ⟨#[3, 0, 4, 5, 6, 1, 2], #[1, 5, 6, 0, 2, 3, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+def maskMove136 : CheckedMaskMove where
+  level := 5
+  source := 985027
+  destination := 58943
+  witness := ⟨#[4, 0, 3, 1, 2, 5, 6], #[1, 3, 4, 2, 0, 5, 6]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+def maskMove137 : CheckedMaskMove where
+  level := 5
+  source := 991715
+  destination := 61244
+  witness := ⟨#[3, 0, 4, 5, 6, 1, 2], #[1, 5, 6, 0, 2, 3, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+def maskMove138 : CheckedMaskMove where
+  level := 5
+  source := 991715
+  destination := 61244
+  witness := ⟨#[4, 0, 3, 5, 6, 2, 1], #[1, 6, 5, 2, 0, 3, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+end EN.Certificate.ReplayGluingRows.Block029.Rows048From000.MaskMoves.Part0001
+end
+
+section
+namespace EN.Certificate.ReplayGluingRows.Block029.Rows048From000
+
+
+end EN.Certificate.ReplayGluingRows.Block029.Rows048From000
+end
