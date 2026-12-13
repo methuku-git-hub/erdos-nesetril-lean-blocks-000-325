@@ -1,4 +1,5 @@
 module
+meta import ENReplay.KernelRfl
 public import EN.Certificate.ReplayPackedRoutes
 
 public import EN.Certificate.ReplayFlagActions.Block194.Representatives
@@ -25,34 +26,53 @@ theorem imageTable_eq (g : Fin 2) : imageTable g = (actions g).images := by
 def fallbackCoordinates : ℕ × ℕ := (0, 0)
 
 
+theorem coordinatesOfList (r : Array (Representative block root flagsPresent))
+    (p : Array (ℕ × ℕ)) (h : p.toList = r.toList.map Representative.coordinates) :
+    p = r.map Representative.coordinates := by
+  exact Array.toList_inj.mp (by rw [Array.toList_map]; exact h)
+
 def page0000 : RepresentativePage block root flagsPresent where
   representatives := Representatives0000.representativesPart
   coordinates := #[(0, 0), (0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (0, 6), (0, 7), (0, 8), (0, 9), (0, 10), (0, 11), (0, 12), (0, 13), (0, 14), (0, 15), (0, 16), (0, 17), (0, 18), (0, 19), (0, 20), (0, 21), (0, 22), (0, 23), (0, 24), (0, 25), (0, 26), (0, 27), (0, 28), (0, 29), (0, 30), (0, 31)]
-  checked := by decide +kernel
+  checked := by
+    apply coordinatesOfList
+    checked_rfl
 def page0032 : RepresentativePage block root flagsPresent where
   representatives := Representatives0032.representativesPart
   coordinates := #[(0, 32), (0, 33), (0, 34), (0, 35), (0, 36), (0, 37), (0, 38), (0, 39), (2, 2), (2, 3), (2, 4), (2, 5), (2, 6), (2, 7), (2, 8), (2, 9), (2, 10), (2, 11), (2, 12), (2, 13), (2, 14), (2, 15), (2, 27), (2, 29), (2, 30), (2, 32), (2, 33), (2, 35), (2, 36), (2, 37), (2, 39), (3, 3)]
-  checked := by decide +kernel
+  checked := by
+    apply coordinatesOfList
+    checked_rfl
 def page0064 : RepresentativePage block root flagsPresent where
   representatives := Representatives0064.representativesPart
   coordinates := #[(3, 4), (3, 5), (3, 6), (3, 7), (3, 8), (3, 9), (3, 10), (3, 11), (3, 12), (3, 13), (3, 14), (3, 15), (3, 27), (3, 29), (3, 30), (3, 32), (3, 33), (3, 35), (3, 36), (3, 37), (3, 39), (4, 4), (4, 5), (4, 6), (4, 7), (4, 8), (4, 9), (4, 10), (4, 11), (4, 12), (4, 13), (4, 14)]
-  checked := by decide +kernel
+  checked := by
+    apply coordinatesOfList
+    checked_rfl
 def page0096 : RepresentativePage block root flagsPresent where
   representatives := Representatives0096.representativesPart
   coordinates := #[(4, 15), (4, 27), (4, 29), (4, 30), (4, 32), (4, 33), (4, 35), (4, 36), (4, 37), (4, 39), (6, 7), (6, 8), (10, 10), (10, 11), (10, 12), (10, 15), (10, 16), (10, 17), (10, 19), (10, 20), (10, 21), (10, 22), (10, 23), (10, 24), (10, 25), (10, 26), (10, 33), (10, 34), (10, 35), (10, 38), (10, 39), (11, 11)]
-  checked := by decide +kernel
+  checked := by
+    apply coordinatesOfList
+    checked_rfl
 def page0128 : RepresentativePage block root flagsPresent where
   representatives := Representatives0128.representativesPart
   coordinates := #[(11, 12), (11, 13), (11, 14), (11, 15), (11, 16), (11, 17), (11, 18), (11, 19), (11, 20), (11, 21), (11, 22), (11, 23), (11, 24), (11, 25), (11, 26), (11, 27), (11, 28), (11, 29), (11, 30), (11, 31), (11, 32), (11, 33), (11, 34), (11, 35), (11, 36), (11, 37), (11, 38), (11, 39), (12, 12), (12, 13), (12, 14), (12, 15)]
-  checked := by decide +kernel
+  checked := by
+    apply coordinatesOfList
+    checked_rfl
 def page0160 : RepresentativePage block root flagsPresent where
   representatives := Representatives0160.representativesPart
   coordinates := #[(12, 16), (12, 17), (12, 18), (12, 19), (12, 20), (12, 21), (12, 22), (12, 23), (12, 24), (12, 25), (12, 26), (12, 27), (12, 28), (12, 29), (12, 30), (12, 31), (12, 32), (12, 33), (12, 34), (12, 35), (12, 36), (12, 37), (12, 38), (12, 39), (15, 15), (15, 16), (15, 17), (15, 19), (15, 20), (15, 21), (15, 22), (15, 23)]
-  checked := by decide +kernel
+  checked := by
+    apply coordinatesOfList
+    checked_rfl
 def page0192 : RepresentativePage block root flagsPresent where
   representatives := Representatives0192.representativesPart
   coordinates := #[(15, 24), (15, 25), (15, 26), (15, 33), (15, 34), (15, 35), (15, 38), (15, 39), (21, 22), (33, 33), (33, 34), (33, 35), (33, 38), (33, 39), (35, 35), (35, 36), (35, 37), (35, 39), (39, 39)]
-  checked := by decide +kernel
+  checked := by
+    apply coordinatesOfList
+    checked_rfl
 
 def representativePages : Array (RepresentativePage block root flagsPresent) :=
   #[page0000, page0032, page0064, page0096, page0128, page0160, page0192]
