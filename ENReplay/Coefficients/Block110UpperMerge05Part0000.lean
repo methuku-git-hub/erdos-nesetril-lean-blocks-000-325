@@ -100,17 +100,14 @@ private theorem leftWindow :
   simpa only [EN.Certificate.ReplayResidualRows.Block110UpperMerge04Part0000.rows, List.append_assoc, List.nil_append, List.append_nil, Nat.reduceAdd] using
     replayTakeDrop_from_window (EN.Certificate.ReplayResidualRows.Block110UpperMerge04Part0000Slice000.rows) (EN.Certificate.ReplayResidualRows.Block110UpperMerge04Part0000Slice001.rows) ([]) 512 298 82 hbefore hpage
 
-private theorem rightWindowLength0 : EN.Certificate.ReplayResidualRows.Block110UpperMerge04Part0001Slice000.rows.length = 512 := by decide +kernel
-private theorem rightWindowLength1 : EN.Certificate.ReplayResidualRows.Block110UpperMerge04Part0001Slice001.rows.length = 512 := by decide +kernel
-private theorem rightWindowLength2 : EN.Certificate.ReplayResidualRows.Block110UpperMerge04Part0001Slice002.rows.length = 42 := by decide +kernel
 
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block110UpperMerge04Part0001.rows.drop 1051).take 15) =
       ((EN.Certificate.ReplayResidualRows.Block110UpperMerge04Part0001Slice002.rows).drop 27).take 15 := by
   have hbefore : (EN.Certificate.ReplayResidualRows.Block110UpperMerge04Part0001Slice000.rows ++ EN.Certificate.ReplayResidualRows.Block110UpperMerge04Part0001Slice001.rows).length = 1024 := by
-    simp only [List.length_append, Nat.reduceAdd, rightWindowLength0, rightWindowLength1]
+    simp only [List.length_append, Nat.reduceAdd, EN.Certificate.ReplayResidualRows.Block110UpperMerge05Part0000Slice002.rightWindowLength0, EN.Certificate.ReplayResidualRows.Block110UpperMerge05Part0000Slice002.rightWindowLength1]
   have hpage : 27 + 15 ≤ (EN.Certificate.ReplayResidualRows.Block110UpperMerge04Part0001Slice002.rows).length := by
-    simp only [List.length_append, Nat.reduceAdd, rightWindowLength2] <;> decide
+    simp only [List.length_append, Nat.reduceAdd, EN.Certificate.ReplayResidualRows.Block110UpperMerge05Part0000Slice002.rightWindowLength2] <;> decide
   simpa only [EN.Certificate.ReplayResidualRows.Block110UpperMerge04Part0001.rows, List.append_assoc, List.nil_append, List.append_nil, Nat.reduceAdd] using
     replayTakeDrop_from_window (EN.Certificate.ReplayResidualRows.Block110UpperMerge04Part0001Slice000.rows ++ EN.Certificate.ReplayResidualRows.Block110UpperMerge04Part0001Slice001.rows) (EN.Certificate.ReplayResidualRows.Block110UpperMerge04Part0001Slice002.rows) ([]) 1024 27 15 hbefore hpage
 
