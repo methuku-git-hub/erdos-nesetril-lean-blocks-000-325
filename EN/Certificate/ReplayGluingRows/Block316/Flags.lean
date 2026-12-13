@@ -1,22 +1,22 @@
 module
 
-public import EN.Certificate.ReplayGluingRows.Block316.FlagPresent000
-public import EN.Certificate.ReplayGluingRows.Block316.FlagPresent001
-public import EN.Certificate.ReplayGluingRows.Block316.FlagPresent002
-public import EN.Certificate.ReplayGluingRows.Block316.FlagPresent003
-public import EN.Certificate.ReplayGluingRows.Block316.FlagPresent004
-public import EN.Certificate.ReplayGluingRows.Block316.FlagPresent005
-public import EN.Certificate.ReplayGluingRows.Block316.FlagPresent006
-public import EN.Certificate.ReplayGluingRows.Block316.FlagPresent007
-public import EN.Certificate.ReplayGluingRows.Block316.FlagPresent008
-public import EN.Certificate.ReplayGluingRows.Block316.FlagPresent009
-public import EN.Certificate.ReplayGluingRows.Block316.FlagPresent010
-public import EN.Certificate.ReplayGluingRows.Block316.FlagPresent011
-public import EN.Certificate.ReplayGluingRows.Block316.FlagPresent012
-public import EN.Certificate.ReplayGluingRows.Block316.FlagPresent013
-public import EN.Certificate.ReplayGluingRows.Block316.FlagPresent014
-public import EN.Certificate.ReplayGluingRows.Block316.FlagPresent015
-public import EN.Certificate.ReplayGluingRows.Block316.FlagPresent016
+public import ENReplay.Batches.PresentBlock316.B0000
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 @[expose] public section
 

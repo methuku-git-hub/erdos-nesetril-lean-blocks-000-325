@@ -1,8 +1,15 @@
 module
-
-public import EN.Certificate.ReplayGluingRows.Block015.Rows000From000.Targets00
-public import EN.Certificate.ReplayGluingRows.Block015.Rows000From000.Targets01
-public import EN.Certificate.ReplayGluingRows.Block015.Rows000From000.Targets02
+public import EN.Certificate.ReplayObjectiveWitness
+public import EN.Certificate.ReplayDirectWitness
+public import EN.Certificate.ReplayMin.Minimum2
+public import EN.Certificate.ReplayMin.Minimum3
+public import EN.Certificate.ReplayMin.Minimum4
+public import EN.Certificate.ReplayCatalogueKeys.Size4Part000
+public import EN.Certificate.ReplayCatalogueKeys.Size4Part001
+public import EN.Certificate.ReplayMin.Minimum5
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part001
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part002
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part003
 
 @[expose] public section
 

@@ -4,6 +4,7 @@ public import EN.Certificate.ReplayOrbitCoefficients.Generated.Block315
 public import EN.Certificate.ReplayOrbitCoefficients.Upper
 
 @[expose] public section
+noncomputable section
 
 namespace EN.Certificate.ReplayOrbitCoefficients.Generated.UpperBlock315
 

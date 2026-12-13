@@ -13,6 +13,7 @@ public import EN.Certificate.ReplayFlagActions.Block254.Routes036
 public import EN.Certificate.ReplayFlagActions.Block254.Routes040
 
 @[expose] public section
+noncomputable section
 
 namespace EN.Certificate.ReplayFlagActions.Block254
 

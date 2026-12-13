@@ -3,6 +3,7 @@ module
 public import EN.Certificate.ReplayFlagActions.Block111.PackedCoordinates
 
 @[expose] public section
+noncomputable section
 
 namespace EN.Certificate.ReplayFlagActions.Block111
 

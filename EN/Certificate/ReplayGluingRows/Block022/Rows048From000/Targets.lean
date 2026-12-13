@@ -1,10 +1,28 @@
 module
-
-public import EN.Certificate.ReplayGluingRows.Block022.Rows048From000.Targets00
-public import EN.Certificate.ReplayGluingRows.Block022.Rows048From000.Targets01
-public import EN.Certificate.ReplayGluingRows.Block022.Rows048From000.Targets02
-public import EN.Certificate.ReplayGluingRows.Block022.Rows048From000.Targets03
-public import EN.Certificate.ReplayGluingRows.Block022.Rows048From000.Targets04
+public import EN.Certificate.ReplayObjectiveWitness
+public import EN.Certificate.ReplayDirectWitness
+public import EN.Certificate.ReplayCompactTargets
+public import EN.Certificate.ReplayMin.Minimum3
+public import EN.Certificate.ReplayMin.Minimum4
+public import EN.Certificate.ReplayMin.Minimum5
+public import EN.Certificate.ReplayMin.Minimum6
+public import EN.Certificate.ReplayCatalogueKeys.Size4Part000
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part000
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part001
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part001
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part003
+public import EN.Certificate.ReplayCompact.Counts3Part000
+public import EN.Certificate.ReplayPreparedTargets
+public import EN.Certificate.ReplayMin.Minimum7
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part005
+public import EN.Certificate.ReplayCompact.Counts7Part010
+public import EN.Certificate.ReplayCompact.Counts7Part012
+public import EN.Certificate.ReplayCompact.Counts7Part014
+public import EN.Certificate.ReplayCompact.Counts7Part015
+public import EN.Certificate.ReplayCompact.Counts7Part024
+public import EN.Certificate.ReplayCompact.Counts7Part026
+public import EN.Certificate.ReplayCompact.Counts7Part045
+public import EN.Certificate.ReplayCompact.Counts7Part046
 
 @[expose] public section
 

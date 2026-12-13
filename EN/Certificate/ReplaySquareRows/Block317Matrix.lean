@@ -1,19 +1,42 @@
 module
-
+meta import ENReplay.MatrixLiteral
 public import EN.Certificate.ReplaySquareRows.Block317Input
 public import EN.Certificate.ReplayPackedMatrix
-public import EN.Certificate.ReplaySquareRows.Block317MatrixPart000
 
 @[expose] public section
 
+section
+namespace EN.Certificate.ReplaySquareRows.Block317
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 20000000
+
+noncomputable def matrixRow0 : List Int := integerRow% "549784898337"
+
+noncomputable def matrixPart0 : List (List Int) := [matrixRow0]
+
+theorem matrixPartOK0 : ∀ row ∈ matrixPart0, row.length = 1 ∧
+    ∀ d ∈ row, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+  have h : matrixPart0.all (fun row => decide (row.length = 1) &&
+      row.all (fun d => decide (d.natAbs ≤ 549784898337))) = true := by
+    decide +kernel
+  intro row hr
+  obtain ⟨hlen, hbound⟩ := Bool.and_eq_true_iff.mp (List.all_eq_true.mp h row hr)
+  exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
+    of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
+
+end EN.Certificate.ReplaySquareRows.Block317
+end
+
+section
 namespace EN.Certificate.ReplaySquareRows.Block317
 
 set_option maxRecDepth 500000
 set_option maxHeartbeats 120000000
 
-def matrixParts : List (List (List Int)) := [matrixPart0]
+noncomputable def matrixParts : List (List (List Int)) := [matrixPart0]
 
-def matrixRows : List (List Int) := matrixParts.flatten
+noncomputable def matrixRows : List (List Int) := matrixParts.flatten
 
 theorem matrixCheck :
     packRow (1099569796675 ^ 1) (matrixRows.map (packRow 1099569796675)) =
@@ -35,7 +58,7 @@ theorem checkedNumerators : matrixRows = List.ofFn (fun i : Fin 1 =>
   · rw [baseOK]
     exact matrixCheck
 
-def matrixQ (i j : Fin 1) : ℚ :=
+noncomputable def matrixQ (i j : Fin 1) : ℚ :=
   (((matrixRows[i.val]?.getD [])[j.val]?.getD 0 : Int) : ℚ) / 4503599627370496
 
 theorem matrixQ_eq (i j : Fin 1) : matrixQ i j = replaySquareCoefficient block i.val j.val := by
@@ -46,3 +69,4 @@ theorem matrixQ_eq (i j : Fin 1) : matrixQ i j = replaySquareCoefficient block i
 
 
 end EN.Certificate.ReplaySquareRows.Block317
+end

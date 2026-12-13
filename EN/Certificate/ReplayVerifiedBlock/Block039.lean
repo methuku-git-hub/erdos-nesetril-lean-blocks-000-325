@@ -2,35 +2,36 @@ module
 
 public import EN.Certificate.ReplayBlockSlices
 public import EN.Certificate.ReplaySquareRows.Block039Matrix
-public import EN.Certificate.ReplayGluingRows.Block039.Row000From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row001From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row002From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row003From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row004From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row005From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row006From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row007From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row008From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row009From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row010From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row011From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row012From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row013From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row014From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row015From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row016From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row017From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row018From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row019From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row020From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row021From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row022From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row023From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row024From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row025From000
-public import EN.Certificate.ReplayGluingRows.Block039.Row026From000
+public import ENReplay.Batches.GluingBlock039.B0000
+
+
+
+
+
+public import ENReplay.Batches.GluingBlock039.B0001
+
+
+
+
+
+public import ENReplay.Batches.GluingBlock039.B0002
+
+
+
+
+
+public import ENReplay.Batches.GluingBlock039.B0003
+
+
+
+
+
+public import ENReplay.Batches.GluingBlock039.B0004
+
+
 
 @[expose] public section
+noncomputable section
 
 namespace EN.Certificate.ReplayVerifiedBlock.Block039
 

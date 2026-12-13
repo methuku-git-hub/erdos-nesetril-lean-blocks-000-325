@@ -2,25 +2,26 @@ module
 
 public import EN.Certificate.ReplayBlockSlices
 public import EN.Certificate.ReplaySquareRows.Block192Matrix
-public import EN.Certificate.ReplayGluingRows.Block192.Rows000From000.Batch000From000
-public import EN.Certificate.ReplayGluingRows.Block192.Rows000From000.Batch002From000
-public import EN.Certificate.ReplayGluingRows.Block192.Rows000From000.Batch004From000
-public import EN.Certificate.ReplayGluingRows.Block192.Rows000From000.Batch006From000
-public import EN.Certificate.ReplayGluingRows.Block192.Rows008From000.Batch008From000
-public import EN.Certificate.ReplayGluingRows.Block192.Rows008From000.Batch010From000
-public import EN.Certificate.ReplayGluingRows.Block192.Rows008From000.Batch012From000
-public import EN.Certificate.ReplayGluingRows.Block192.Rows008From000.Batch014From000
-public import EN.Certificate.ReplayGluingRows.Block192.Rows016From000.Batch016From000
-public import EN.Certificate.ReplayGluingRows.Block192.Rows016From000.Batch018From000
-public import EN.Certificate.ReplayGluingRows.Block192.Rows016From000.Batch020From000
-public import EN.Certificate.ReplayGluingRows.Block192.Rows016From000.Batch022From000
-public import EN.Certificate.ReplayGluingRows.Block192.Rows024From000.Batch024From000
-public import EN.Certificate.ReplayGluingRows.Block192.Rows024From000.Batch026From000
-public import EN.Certificate.ReplayGluingRows.Block192.Rows024From000.Batch028From000
-public import EN.Certificate.ReplayGluingRows.Block192.Rows024From000.Batch030From000
-public import EN.Certificate.ReplayGluingRows.Block192.Rows032From000.Batch032From000
+public import ENReplay.Batches.GluingBlock192.B0000
+
+
+
+
+
+public import ENReplay.Batches.GluingBlock192.B0001
+
+
+
+
+
+public import ENReplay.Batches.GluingBlock192.B0002
+
+
+
+
 
 @[expose] public section
+noncomputable section
 
 namespace EN.Certificate.ReplayVerifiedBlock.Block192
 

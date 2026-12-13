@@ -1,12 +1,13 @@
 module
-
 public import EN.Certificate.ReplayGluingRows.Block323.Flags
 public import EN.Certificate.ReplayGluingRows.Block323.Rows032From000.Targets
 public import EN.Certificate.ReplayGluingMaskMoves
 public import EN.Certificate.ReplayFinSlices
 public import EN.Certificate.ReplayGluingRows.Block323.Rows032From000.MaskMoves.Part0000
+public import ENReplay.Keys.P001
 
 @[expose] public section
+noncomputable section
 
 namespace EN.Certificate.ReplayGluingRows.Block323.Rows032From000
 
@@ -16,7 +17,7 @@ open EN.Certificate.ReplayGluingRows.Block323
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-def Row036From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
+noncomputable def Row036From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
   ([], []),
   ([], []),
   ([], []),
@@ -57,7 +58,7 @@ def Row036From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) :
   ([⟨3, 3, 0, 1, #[0, 0, 1]⟩], [])
 ]
 
-def Row036From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
+noncomputable def Row036From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
   [],
   [],
   [],
@@ -94,11 +95,11 @@ def Row036From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove))
   [],
   [],
   [],
-  [(target1, EN.Certificate.ReplayGluingRows.Block323.Rows032From000.MaskMoves.Part0000.maskMove0)],
-  [(target2, EN.Certificate.ReplayGluingRows.Block323.Rows032From000.MaskMoves.Part0000.maskMove1)]
+  [(EN.Certificate.SharedKeys.v00017, EN.Certificate.ReplayGluingRows.Block323.Rows032From000.MaskMoves.Part0000.maskMove0)],
+  [(EN.Certificate.SharedKeys.v00048, EN.Certificate.ReplayGluingRows.Block323.Rows032From000.MaskMoves.Part0000.maskMove1)]
 ]
 
-def Row036From000Column (j : Fin 38) : Fin block.flags.size :=
+noncomputable def Row036From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 abbrev Row036From000Claim (j : Fin 38) : Prop :=
@@ -141,7 +142,7 @@ theorem Row036From000OK (j : Fin 38) (hupper : 36 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-def Row037From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
+noncomputable def Row037From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
   ([], []),
   ([], []),
   ([], []),
@@ -182,7 +183,7 @@ def Row037From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) :
   ([⟨3, 3, 0, 0, #[0, 0, 1]⟩], [])
 ]
 
-def Row037From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
+noncomputable def Row037From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
   [],
   [],
   [],
@@ -220,10 +221,10 @@ def Row037From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove))
   [],
   [],
   [],
-  [(target0, EN.Certificate.ReplayGluingRows.Block323.Rows032From000.MaskMoves.Part0000.maskMove1)]
+  [(EN.Certificate.SharedKeys.v00013, EN.Certificate.ReplayGluingRows.Block323.Rows032From000.MaskMoves.Part0000.maskMove1)]
 ]
 
-def Row037From000Column (j : Fin 38) : Fin block.flags.size :=
+noncomputable def Row037From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 abbrev Row037From000Claim (j : Fin 38) : Prop :=

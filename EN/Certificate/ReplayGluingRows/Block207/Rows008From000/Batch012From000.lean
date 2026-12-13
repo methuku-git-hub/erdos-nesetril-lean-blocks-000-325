@@ -1,11 +1,13 @@
 module
-
 public import EN.Certificate.ReplayGluingRows.Block207.Flags
 public import EN.Certificate.ReplayGluingRows.Block207.Rows008From000.Targets
 public import EN.Certificate.ReplayGluingConnected
 public import EN.Certificate.ReplayFinSlices
+public import ENReplay.Keys.P015
+public import ENReplay.Keys.P016
 
 @[expose] public section
+noncomputable section
 
 namespace EN.Certificate.ReplayGluingRows.Block207.Rows008From000
 
@@ -13,7 +15,7 @@ namespace EN.Certificate.ReplayGluingRows.Block207.Rows008From000
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-def Row012From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
+noncomputable def Row012From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
   ([], []),
   ([], []),
   ([], []),
@@ -29,7 +31,7 @@ def Row012From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) :
   ([⟨6, 1022, 1, 5, #[0, 0, 0, 0, 0, 0]⟩, ⟨6, 1023, 1, 5, #[0, 0, 0, 0, 0, 0]⟩], [])
 ]
 
-def Row012From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := #[
+noncomputable def Row012From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := #[
   [],
   [],
   [],
@@ -42,10 +44,10 @@ def Row012From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation
   [],
   [],
   [],
-  [(target0, ⟨#[4, 3, 5, 2, 0, 1], #[4, 5, 3, 1, 0, 2]⟩), (target8, ⟨#[4, 3, 5, 2, 0, 1], #[4, 5, 3, 1, 0, 2]⟩)]
+  [(EN.Certificate.SharedKeys.v08085, ⟨#[4, 3, 5, 2, 0, 1], #[4, 5, 3, 1, 0, 2]⟩), (EN.Certificate.SharedKeys.v08175, ⟨#[4, 3, 5, 2, 0, 1], #[4, 5, 3, 1, 0, 2]⟩)]
 ]
 
-def Row012From000Column (j : Fin 13) : Fin block.flags.size :=
+noncomputable def Row012From000Column (j : Fin 13) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 abbrev Row012From000Claim (j : Fin 13) : Prop :=

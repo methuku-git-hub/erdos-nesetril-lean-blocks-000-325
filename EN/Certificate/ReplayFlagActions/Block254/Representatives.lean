@@ -1,13 +1,14 @@
 module
 
-public import EN.Certificate.ReplayFlagActions.Block254.Representatives0000.Proofs
-public import EN.Certificate.ReplayFlagActions.Block254.Representatives0032.Proofs
-public import EN.Certificate.ReplayFlagActions.Block254.Representatives0064.Proofs
-public import EN.Certificate.ReplayFlagActions.Block254.Representatives0096.Proofs
-public import EN.Certificate.ReplayFlagActions.Block254.Representatives0128.Proofs
-public import EN.Certificate.ReplayFlagActions.Block254.Representatives0160.Proofs
+public import ENReplay.Batches.ProofsBlock254.B0000
+
+
+
+
+
 
 @[expose] public section
+noncomputable section
 
 namespace EN.Certificate.ReplayFlagActions.Block254
 

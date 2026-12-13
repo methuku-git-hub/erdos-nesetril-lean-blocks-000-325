@@ -1,20 +1,21 @@
 module
 
-public import EN.Certificate.ReplayFlagActions.Block099.Representatives0000.Proofs
-public import EN.Certificate.ReplayFlagActions.Block099.Representatives0032.Proofs
-public import EN.Certificate.ReplayFlagActions.Block099.Representatives0064.Proofs
-public import EN.Certificate.ReplayFlagActions.Block099.Representatives0096.Proofs
-public import EN.Certificate.ReplayFlagActions.Block099.Representatives0128.Proofs
-public import EN.Certificate.ReplayFlagActions.Block099.Representatives0160.Proofs
-public import EN.Certificate.ReplayFlagActions.Block099.Representatives0192.Proofs
-public import EN.Certificate.ReplayFlagActions.Block099.Representatives0224.Proofs
-public import EN.Certificate.ReplayFlagActions.Block099.Representatives0256.Proofs
-public import EN.Certificate.ReplayFlagActions.Block099.Representatives0288.Proofs
-public import EN.Certificate.ReplayFlagActions.Block099.Representatives0320.Proofs
-public import EN.Certificate.ReplayFlagActions.Block099.Representatives0352.Proofs
-public import EN.Certificate.ReplayFlagActions.Block099.Representatives0384.Proofs
+public import ENReplay.Batches.ProofsBlock099.B0000
+
+
+
+
+
+
+
+public import ENReplay.Batches.ProofsBlock099.B0001
+
+
+
+
 
 @[expose] public section
+noncomputable section
 
 namespace EN.Certificate.ReplayFlagActions.Block099
 

@@ -1,19 +1,43 @@
 module
-
+meta import ENReplay.MatrixLiteral
 public import EN.Certificate.ReplaySquareRows.Block137Input
 public import EN.Certificate.ReplayPackedMatrix
-public import EN.Certificate.ReplaySquareRows.Block137MatrixPart000
 
 @[expose] public section
 
+section
+namespace EN.Certificate.ReplaySquareRows.Block137
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 20000000
+
+noncomputable def matrixRow0 : List Int := integerRow% "2713613522442 -2156666851732"
+noncomputable def matrixRow1 : List Int := integerRow% "-2156666851732 2699256285394"
+
+noncomputable def matrixPart0 : List (List Int) := [matrixRow0, matrixRow1]
+
+theorem matrixPartOK0 : ∀ row ∈ matrixPart0, row.length = 2 ∧
+    ∀ d ∈ row, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+  have h : matrixPart0.all (fun row => decide (row.length = 2) &&
+      row.all (fun d => decide (d.natAbs ≤ 9726203511300))) = true := by
+    decide +kernel
+  intro row hr
+  obtain ⟨hlen, hbound⟩ := Bool.and_eq_true_iff.mp (List.all_eq_true.mp h row hr)
+  exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
+    of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
+
+end EN.Certificate.ReplaySquareRows.Block137
+end
+
+section
 namespace EN.Certificate.ReplaySquareRows.Block137
 
 set_option maxRecDepth 500000
 set_option maxHeartbeats 120000000
 
-def matrixParts : List (List (List Int)) := [matrixPart0]
+noncomputable def matrixParts : List (List (List Int)) := [matrixPart0]
 
-def matrixRows : List (List Int) := matrixParts.flatten
+noncomputable def matrixRows : List (List Int) := matrixParts.flatten
 
 theorem matrixCheck :
     packRow (19452407022601 ^ 2) (matrixRows.map (packRow 19452407022601)) =
@@ -35,7 +59,7 @@ theorem checkedNumerators : matrixRows = List.ofFn (fun i : Fin 2 =>
   · rw [baseOK]
     exact matrixCheck
 
-def matrixQ (i j : Fin 2) : ℚ :=
+noncomputable def matrixQ (i j : Fin 2) : ℚ :=
   (((matrixRows[i.val]?.getD [])[j.val]?.getD 0 : Int) : ℚ) / 4503599627370496
 
 theorem matrixQ_eq (i j : Fin 2) : matrixQ i j = replaySquareCoefficient block i.val j.val := by
@@ -46,3 +70,4 @@ theorem matrixQ_eq (i j : Fin 2) : matrixQ i j = replaySquareCoefficient block i
 
 
 end EN.Certificate.ReplaySquareRows.Block137
+end

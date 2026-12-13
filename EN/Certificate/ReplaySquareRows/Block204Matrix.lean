@@ -1,19 +1,44 @@
 module
-
+meta import ENReplay.MatrixLiteral
 public import EN.Certificate.ReplaySquareRows.Block204Input
 public import EN.Certificate.ReplayPackedMatrix
-public import EN.Certificate.ReplaySquareRows.Block204MatrixPart000
 
 @[expose] public section
 
+section
+namespace EN.Certificate.ReplaySquareRows.Block204
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 20000000
+
+noncomputable def matrixRow0 : List Int := integerRow% "5254658296093 816875206751 -5440297554804"
+noncomputable def matrixRow1 : List Int := integerRow% "816875206751 5491648637598 -5786339235057"
+noncomputable def matrixRow2 : List Int := integerRow% "-5440297554804 -5786339235057 11724326356638"
+
+noncomputable def matrixPart0 : List (List Int) := [matrixRow0, matrixRow1, matrixRow2]
+
+theorem matrixPartOK0 : ∀ row ∈ matrixPart0, row.length = 3 ∧
+    ∀ d ∈ row, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+  have h : matrixPart0.all (fun row => decide (row.length = 3) &&
+      row.all (fun d => decide (d.natAbs ≤ 50493822410117))) = true := by
+    decide +kernel
+  intro row hr
+  obtain ⟨hlen, hbound⟩ := Bool.and_eq_true_iff.mp (List.all_eq_true.mp h row hr)
+  exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
+    of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
+
+end EN.Certificate.ReplaySquareRows.Block204
+end
+
+section
 namespace EN.Certificate.ReplaySquareRows.Block204
 
 set_option maxRecDepth 500000
 set_option maxHeartbeats 120000000
 
-def matrixParts : List (List (List Int)) := [matrixPart0]
+noncomputable def matrixParts : List (List (List Int)) := [matrixPart0]
 
-def matrixRows : List (List Int) := matrixParts.flatten
+noncomputable def matrixRows : List (List Int) := matrixParts.flatten
 
 theorem matrixCheck :
     packRow (100987644820235 ^ 3) (matrixRows.map (packRow 100987644820235)) =
@@ -35,7 +60,7 @@ theorem checkedNumerators : matrixRows = List.ofFn (fun i : Fin 3 =>
   · rw [baseOK]
     exact matrixCheck
 
-def matrixQ (i j : Fin 3) : ℚ :=
+noncomputable def matrixQ (i j : Fin 3) : ℚ :=
   (((matrixRows[i.val]?.getD [])[j.val]?.getD 0 : Int) : ℚ) / 4503599627370496
 
 theorem matrixQ_eq (i j : Fin 3) : matrixQ i j = replaySquareCoefficient block i.val j.val := by
@@ -46,3 +71,4 @@ theorem matrixQ_eq (i j : Fin 3) : matrixQ i j = replaySquareCoefficient block i
 
 
 end EN.Certificate.ReplaySquareRows.Block204
+end

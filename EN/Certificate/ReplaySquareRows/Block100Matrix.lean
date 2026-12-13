@@ -1,34 +1,24 @@
 module
-
 public import EN.Certificate.ReplaySquareRows.Block100Input
 public import EN.Certificate.ReplayMatrixTiles
-public import EN.Certificate.ReplaySquareRows.Block100MatrixPart000
-public import EN.Certificate.ReplaySquareRows.Block100MatrixPart008
-public import EN.Certificate.ReplaySquareRows.Block100MatrixPart016
-public import EN.Certificate.ReplaySquareRows.Block100MatrixPart024
-public import EN.Certificate.ReplaySquareRows.Block100MatrixPart032
-public import EN.Certificate.ReplaySquareRows.Block100MatrixPart040
-public import EN.Certificate.ReplaySquareRows.Block100MatrixPart048
-public import EN.Certificate.ReplaySquareRows.Block100MatrixPart056
-public import EN.Certificate.ReplaySquareRows.Block100MatrixPart064
-public import EN.Certificate.ReplaySquareRows.Block100MatrixPart072
-public import EN.Certificate.ReplaySquareRows.Block100MatrixPart080
-public import EN.Certificate.ReplaySquareRows.Block100MatrixPart088
+public import ENReplay.Matrix.Block100.B000
+public import ENReplay.Matrix.Block100.B001
 
 @[expose] public section
 
+section
 namespace EN.Certificate.ReplaySquareRows.Block100
 
 set_option maxRecDepth 500000
 set_option maxHeartbeats 120000000
 
-def matrixParts : List (List (List Int)) := [matrixPart0, matrixPart8, matrixPart16, matrixPart24, matrixPart32, matrixPart40, matrixPart48, matrixPart56, matrixPart64, matrixPart72, matrixPart80, matrixPart88]
+noncomputable def matrixParts : List (List (List Int)) := [matrixPart0, matrixPart8, matrixPart16, matrixPart24, matrixPart32, matrixPart40, matrixPart48, matrixPart56, matrixPart64, matrixPart72, matrixPart80, matrixPart88]
 
-def matrixRows : List (List Int) := matrixParts.flatten
+noncomputable def matrixRows : List (List Int) := matrixParts.flatten
 
-def tileWidth (tile : Fin 12) : ℕ := min 8 (92 - 8 * tile.val)
+noncomputable def tileWidth (tile : Fin 12) : ℕ := min 8 (92 - 8 * tile.val)
 
-def tileRows (tile : Fin 12) : List (List Int) := #[matrixPart0, matrixPart8, matrixPart16, matrixPart24, matrixPart32, matrixPart40, matrixPart48, matrixPart56, matrixPart64, matrixPart72, matrixPart80, matrixPart88][tile.val]!
+noncomputable def tileRows (tile : Fin 12) : List (List Int) := #[matrixPart0, matrixPart8, matrixPart16, matrixPart24, matrixPart32, matrixPart40, matrixPart48, matrixPart56, matrixPart64, matrixPart72, matrixPart80, matrixPart88][tile.val]!
 
 theorem tileRows_eq (tile : Fin 12) : tileRows tile =
     squareRowsFrom block 92 20282409603651670423947251286016 (8 * tile.val) (tileWidth tile) := by
@@ -46,9 +36,9 @@ theorem tileRows_eq (tile : Fin 12) : tileRows tile =
   · exact matrixPartChecked80
   · exact matrixPartChecked88
 
-def tileFor (i : Fin 92) : Fin 12 := ⟨i.val / 8, by have := i.isLt; omega⟩
+noncomputable def tileFor (i : Fin 92) : Fin 12 := ⟨i.val / 8, by have := i.isLt; omega⟩
 
-def matrixRow (i : Fin 92) : List Int := ((tileRows (tileFor i))[i.val % 8]?).getD []
+noncomputable def matrixRow (i : Fin 92) : List Int := ((tileRows (tileFor i))[i.val % 8]?).getD []
 
 theorem matrixRow_eq (i : Fin 92) : matrixRow i = List.ofFn (fun j : Fin 92 =>
     replaySquareNumerator block 20282409603651670423947251286016 i.val j.val) := by
@@ -62,10 +52,11 @@ theorem matrixRow_eq (i : Fin 92) : matrixRow i = List.ofFn (fun j : Fin 92 =>
   rw [matrixRow, tileRows_eq, squareRowsFrom, List.getElem?_ofFn, dite_eq_left hlt, Option.getD_some]
   simp only [hi]
 
-def matrixQ (i j : Fin 92) : ℚ := (((matrixRow i)[j.val]?.getD 0 : Int) : ℚ) / 20282409603651670423947251286016
+noncomputable def matrixQ (i j : Fin 92) : ℚ := (((matrixRow i)[j.val]?.getD 0 : Int) : ℚ) / 20282409603651670423947251286016
 
 theorem matrixQ_eq (i j : Fin 92) : matrixQ i j = replaySquareCoefficient block i.val j.val :=
   replaySquareCoefficient_of_row block 92 20282409603651670423947251286016 i.val _ (matrixRow_eq i) denOK (by decide) j
 
 
 end EN.Certificate.ReplaySquareRows.Block100
+end

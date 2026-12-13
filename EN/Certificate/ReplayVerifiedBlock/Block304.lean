@@ -5,6 +5,7 @@ public import EN.Certificate.ReplaySquareRows.Block304Matrix
 public import EN.Certificate.ReplayGluingRows.Block304.Row000From000
 
 @[expose] public section
+noncomputable section
 
 namespace EN.Certificate.ReplayVerifiedBlock.Block304
 

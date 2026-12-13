@@ -1,17 +1,17 @@
 module
-
-public import EN.Certificate.ReplayResidualRows.Block111UpperMerge07Part0000
+public import ENReplay.Coefficients.Block111UpperMerge07Part0000
 
 @[expose] public section
 
+section
 namespace EN.Certificate.ReplayResidualRows.BlockSource111Upper
 
 set_option maxRecDepth 150000
 set_option maxHeartbeats 80000000
 
 
-def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block111.terms
-def rows : ReplayTerms := EN.Certificate.ReplayResidualRows.Block111UpperMerge07Part0000.rows
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block111.terms
+noncomputable def rows : ReplayTerms := EN.Certificate.ReplayResidualRows.Block111UpperMerge07Part0000.rows
 
 theorem partition : EN.Certificate.ReplayOrbitCoefficients.Generated.UpperBlock111.terms = EN.Certificate.ReplayOrbitCoefficients.Generated.UpperBlock111.termSlice 0 1 (by decide) ++
     (EN.Certificate.ReplayOrbitCoefficients.Generated.UpperBlock111.termSlice 1 1 (by decide) ++
@@ -637,3 +637,4 @@ theorem keysMatch : ReplaySameKeys source rows := by
   exact EN.Certificate.ReplayResidualRows.Block111UpperMerge07Part0000.keysMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource111Upper
+end

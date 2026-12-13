@@ -1,10 +1,8 @@
 module
-
-public import EN.Certificate.ReplayGluingRows.Block037.Rows024From000.Targets00
-public import EN.Certificate.ReplayGluingRows.Block037.Rows024From000.Targets01
-public import EN.Certificate.ReplayGluingRows.Block037.Rows024From000.Targets02
-public import EN.Certificate.ReplayGluingRows.Block037.Rows024From000.Targets03
-public import EN.Certificate.ReplayGluingRows.Block037.Rows024From000.Targets04
+public import EN.Certificate.ReplayObjectiveWitness
+public import EN.Certificate.ReplayDirectWitness
+public import EN.Certificate.ReplayCompactTargets
+public import EN.Certificate.ReplayMin.Minimum7
 
 @[expose] public section
 

@@ -14,6 +14,7 @@ public import EN.Certificate.ReplayFlagActions.Block107.Routes040
 public import EN.Certificate.ReplayFlagActions.Block107.Routes044
 
 @[expose] public section
+noncomputable section
 
 namespace EN.Certificate.ReplayFlagActions.Block107
 

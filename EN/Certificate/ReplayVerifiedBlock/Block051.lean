@@ -2,40 +2,41 @@ module
 
 public import EN.Certificate.ReplayBlockSlices
 public import EN.Certificate.ReplaySquareRows.Block051Matrix
-public import EN.Certificate.ReplayGluingRows.Block051.Row000From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row001From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row002From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row003From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row004From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row005From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row006From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row007From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row008From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row009From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row010From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row011From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row012From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row013From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row014From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row015From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row016From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row017From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row018From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row019From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row020From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row021From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row022From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row023From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row024From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row025From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row026From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row027From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row028From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row029From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row030From000
-public import EN.Certificate.ReplayGluingRows.Block051.Row031From000
+public import ENReplay.Batches.GluingBlock051.B0000
+
+
+
+
+
+public import ENReplay.Batches.GluingBlock051.B0001
+
+
+
+
+
+public import ENReplay.Batches.GluingBlock051.B0002
+
+
+
+
+
+public import ENReplay.Batches.GluingBlock051.B0003
+
+
+
+
+
+public import ENReplay.Batches.GluingBlock051.B0004
+
+
+
+
+
+public import ENReplay.Batches.GluingBlock051.B0005
+
 
 @[expose] public section
+noncomputable section
 
 namespace EN.Certificate.ReplayVerifiedBlock.Block051
 

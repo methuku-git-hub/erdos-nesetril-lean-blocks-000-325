@@ -1,17 +1,53 @@
 module
-
 public import EN.Certificate.ReplayPackedSquare
-public import EN.Certificate.ReplaySquareRows.Block130Group00Part000
-public import EN.Certificate.ReplaySquareRows.Block130Group01Part000
 
 @[expose] public section
 
+section
+namespace EN.Certificate.ReplaySquareRows.Block130
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector0_0 : Array (Nat × Int) := #[(0, 451471), (1, -377778), (2, -41791)]
+
+noncomputable def vector0_1 : Array (Nat × Int) := #[(0, -310883), (1, 935551), (2, -624382)]
+
+noncomputable def vector0_2 : Array (Nat × Int) := #[(0, -1318298), (1, -213071), (2, 1576336)]
+
+noncomputable def vectorPart0_0 : Array (Array (Nat × Int)) := #[vector0_0, vector0_1, vector0_2]
+
+noncomputable def codePart0_0 : List Int := [-40502652908119376823861751265598, -605133340385940330154303917173684, 1527740180291317503697379292538857]
+
+end EN.Certificate.ReplaySquareRows.Block130
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block130
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector1_0 : Array (Nat × Int) := #[(0, 1)]
+
+noncomputable def vector1_1 : Array (Nat × Int) := #[(1, 1)]
+
+noncomputable def vector1_2 : Array (Nat × Int) := #[(2, 1)]
+
+noncomputable def vectorPart1_0 : Array (Array (Nat × Int)) := #[vector1_0, vector1_1, vector1_2]
+
+noncomputable def codePart1_0 : List Int := [(1) * (31131521992291 : Int)^0, (1) * (31131521992291 : Int)^1, (1) * (31131521992291 : Int)^2]
+
+end EN.Certificate.ReplaySquareRows.Block130
+end
+
+section
 namespace EN.Certificate.ReplaySquareRows.Block130
 
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-def block : CertificateBlock := ⟨4, #[
+noncomputable def block : CertificateBlock := ⟨4, #[
   ⟨1, 586, 27, 3⟩,
   ⟨1, 586, 27, 6⟩,
   ⟨1, 586, 27, 9⟩
@@ -20,7 +56,7 @@ def block : CertificateBlock := ⟨4, #[
   ⟨mkRat (1) 8192, vectorPart1_0⟩
 ]⟩
 
-def encodings : List (List Int) :=
+noncomputable def encodings : List (List Int) :=
   [
   codePart0_0,
   codePart1_0
@@ -49,3 +85,4 @@ theorem packedOK :
   exact proposedPackedVectors_eq block 31131521992291 3 4503599627370496 encodings encodingsOK
 
 end EN.Certificate.ReplaySquareRows.Block130
+end

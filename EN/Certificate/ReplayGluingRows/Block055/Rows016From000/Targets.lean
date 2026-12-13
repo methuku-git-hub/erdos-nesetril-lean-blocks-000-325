@@ -1,16 +1,19 @@
 module
-
-public import EN.Certificate.ReplayGluingRows.Block055.Rows016From000.Targets00
-public import EN.Certificate.ReplayGluingRows.Block055.Rows016From000.Targets01
-public import EN.Certificate.ReplayGluingRows.Block055.Rows016From000.Targets02
-public import EN.Certificate.ReplayGluingRows.Block055.Rows016From000.Targets03
-public import EN.Certificate.ReplayGluingRows.Block055.Rows016From000.Targets04
-public import EN.Certificate.ReplayGluingRows.Block055.Rows016From000.Targets05
-public import EN.Certificate.ReplayGluingRows.Block055.Rows016From000.Targets06
-public import EN.Certificate.ReplayGluingRows.Block055.Rows016From000.Targets07
-public import EN.Certificate.ReplayGluingRows.Block055.Rows016From000.Targets08
-public import EN.Certificate.ReplayGluingRows.Block055.Rows016From000.Targets09
-public import EN.Certificate.ReplayGluingRows.Block055.Rows016From000.Targets10
+public import EN.Certificate.ReplayObjectiveWitness
+public import EN.Certificate.ReplayDirectWitness
+public import EN.Certificate.ReplayCompactTargets
+public import EN.Certificate.ReplayMin.Minimum5
+public import EN.Certificate.ReplayMin.Minimum6
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part003
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part010
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part011
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part013
+public import EN.Certificate.ReplayCompact.Counts6Part015
+public import EN.Certificate.ReplayCompact.Counts6Part016
+public import EN.Certificate.ReplayCompact.Counts6Part017
+public import EN.Certificate.ReplayCompact.Counts6Part018
+public import EN.Certificate.ReplayPreparedTargets
+public import EN.Certificate.ReplayMin.Minimum7
 
 @[expose] public section
 

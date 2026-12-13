@@ -1,6 +1,9 @@
 module
-
-public import EN.Certificate.ReplayGluingRows.Block270.Rows008From000.Targets00
+public import EN.Certificate.ReplayObjectiveWitness
+public import EN.Certificate.ReplayDirectWitness
+public import EN.Certificate.ReplayCompactTargets
+public import EN.Certificate.ReplayMin.Minimum5
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part003
 
 @[expose] public section
 

@@ -4,6 +4,7 @@ public import EN.Certificate.ReplayFlagActions.Block199.RouteCoordinates
 public import EN.Certificate.ReplayPackedRoutes
 
 @[expose] public section
+noncomputable section
 
 namespace EN.Certificate.ReplayFlagActions.Block199
 

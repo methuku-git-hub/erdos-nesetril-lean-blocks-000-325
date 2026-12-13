@@ -7,6 +7,7 @@ public import EN.Certificate.ReplayFlagActions.Block111.Routes072
 public import EN.Certificate.ReplayOrbitRows
 
 @[expose] public section
+noncomputable section
 
 namespace EN.Certificate.ReplayFlagActions.Block111
 

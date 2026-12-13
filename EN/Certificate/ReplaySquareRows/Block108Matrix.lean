@@ -1,36 +1,24 @@
 module
-
 public import EN.Certificate.ReplaySquareRows.Block108Input
 public import EN.Certificate.ReplayMatrixTiles
-public import EN.Certificate.ReplaySquareRows.Block108MatrixPart000
-public import EN.Certificate.ReplaySquareRows.Block108MatrixPart008
-public import EN.Certificate.ReplaySquareRows.Block108MatrixPart016
-public import EN.Certificate.ReplaySquareRows.Block108MatrixPart024
-public import EN.Certificate.ReplaySquareRows.Block108MatrixPart032
-public import EN.Certificate.ReplaySquareRows.Block108MatrixPart040
-public import EN.Certificate.ReplaySquareRows.Block108MatrixPart048
-public import EN.Certificate.ReplaySquareRows.Block108MatrixPart056
-public import EN.Certificate.ReplaySquareRows.Block108MatrixPart064
-public import EN.Certificate.ReplaySquareRows.Block108MatrixPart072
-public import EN.Certificate.ReplaySquareRows.Block108MatrixPart080
-public import EN.Certificate.ReplaySquareRows.Block108MatrixPart088
-public import EN.Certificate.ReplaySquareRows.Block108MatrixPart096
-public import EN.Certificate.ReplaySquareRows.Block108MatrixPart104
+public import ENReplay.Matrix.Block108.B000
+public import ENReplay.Matrix.Block108.B001
 
 @[expose] public section
 
+section
 namespace EN.Certificate.ReplaySquareRows.Block108
 
 set_option maxRecDepth 500000
 set_option maxHeartbeats 120000000
 
-def matrixParts : List (List (List Int)) := [matrixPart0, matrixPart8, matrixPart16, matrixPart24, matrixPart32, matrixPart40, matrixPart48, matrixPart56, matrixPart64, matrixPart72, matrixPart80, matrixPart88, matrixPart96, matrixPart104]
+noncomputable def matrixParts : List (List (List Int)) := [matrixPart0, matrixPart8, matrixPart16, matrixPart24, matrixPart32, matrixPart40, matrixPart48, matrixPart56, matrixPart64, matrixPart72, matrixPart80, matrixPart88, matrixPart96, matrixPart104]
 
-def matrixRows : List (List Int) := matrixParts.flatten
+noncomputable def matrixRows : List (List Int) := matrixParts.flatten
 
-def tileWidth (tile : Fin 14) : ℕ := min 8 (112 - 8 * tile.val)
+noncomputable def tileWidth (tile : Fin 14) : ℕ := min 8 (112 - 8 * tile.val)
 
-def tileRows (tile : Fin 14) : List (List Int) := #[matrixPart0, matrixPart8, matrixPart16, matrixPart24, matrixPart32, matrixPart40, matrixPart48, matrixPart56, matrixPart64, matrixPart72, matrixPart80, matrixPart88, matrixPart96, matrixPart104][tile.val]!
+noncomputable def tileRows (tile : Fin 14) : List (List Int) := #[matrixPart0, matrixPart8, matrixPart16, matrixPart24, matrixPart32, matrixPart40, matrixPart48, matrixPart56, matrixPart64, matrixPart72, matrixPart80, matrixPart88, matrixPart96, matrixPart104][tile.val]!
 
 theorem tileRows_eq (tile : Fin 14) : tileRows tile =
     squareRowsFrom block 112 4503599627370496 (8 * tile.val) (tileWidth tile) := by
@@ -50,9 +38,9 @@ theorem tileRows_eq (tile : Fin 14) : tileRows tile =
   · exact matrixPartChecked96
   · exact matrixPartChecked104
 
-def tileFor (i : Fin 112) : Fin 14 := ⟨i.val / 8, by have := i.isLt; omega⟩
+noncomputable def tileFor (i : Fin 112) : Fin 14 := ⟨i.val / 8, by have := i.isLt; omega⟩
 
-def matrixRow (i : Fin 112) : List Int := ((tileRows (tileFor i))[i.val % 8]?).getD []
+noncomputable def matrixRow (i : Fin 112) : List Int := ((tileRows (tileFor i))[i.val % 8]?).getD []
 
 theorem matrixRow_eq (i : Fin 112) : matrixRow i = List.ofFn (fun j : Fin 112 =>
     replaySquareNumerator block 4503599627370496 i.val j.val) := by
@@ -66,10 +54,11 @@ theorem matrixRow_eq (i : Fin 112) : matrixRow i = List.ofFn (fun j : Fin 112 =>
   rw [matrixRow, tileRows_eq, squareRowsFrom, List.getElem?_ofFn, dite_eq_left hlt, Option.getD_some]
   simp only [hi]
 
-def matrixQ (i j : Fin 112) : ℚ := (((matrixRow i)[j.val]?.getD 0 : Int) : ℚ) / 4503599627370496
+noncomputable def matrixQ (i j : Fin 112) : ℚ := (((matrixRow i)[j.val]?.getD 0 : Int) : ℚ) / 4503599627370496
 
 theorem matrixQ_eq (i j : Fin 112) : matrixQ i j = replaySquareCoefficient block i.val j.val :=
   replaySquareCoefficient_of_row block 112 4503599627370496 i.val _ (matrixRow_eq i) denOK (by decide) j
 
 
 end EN.Certificate.ReplaySquareRows.Block108
+end

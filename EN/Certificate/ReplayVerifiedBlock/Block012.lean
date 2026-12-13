@@ -2,18 +2,19 @@ module
 
 public import EN.Certificate.ReplayBlockSlices
 public import EN.Certificate.ReplaySquareRows.Block012Matrix
-public import EN.Certificate.ReplayGluingRows.Block012.Row000From000
-public import EN.Certificate.ReplayGluingRows.Block012.Row001From000
-public import EN.Certificate.ReplayGluingRows.Block012.Row002From000
-public import EN.Certificate.ReplayGluingRows.Block012.Row003From000
-public import EN.Certificate.ReplayGluingRows.Block012.Row004From000
-public import EN.Certificate.ReplayGluingRows.Block012.Row005From000
-public import EN.Certificate.ReplayGluingRows.Block012.Row006From000
-public import EN.Certificate.ReplayGluingRows.Block012.Row007From000
-public import EN.Certificate.ReplayGluingRows.Block012.Row008From000
-public import EN.Certificate.ReplayGluingRows.Block012.Row009From000
+public import ENReplay.Batches.GluingBlock012.B0000
+
+
+
+
+
+public import ENReplay.Batches.GluingBlock012.B0001
+
+
+
 
 @[expose] public section
+noncomputable section
 
 namespace EN.Certificate.ReplayVerifiedBlock.Block012
 

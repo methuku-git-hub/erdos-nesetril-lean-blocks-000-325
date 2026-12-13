@@ -1,17 +1,49 @@
 module
-
 public import EN.Certificate.ReplayPackedSquare
-public import EN.Certificate.ReplaySquareRows.Block286Group00Part000
-public import EN.Certificate.ReplaySquareRows.Block286Group01Part000
 
 @[expose] public section
 
+section
+namespace EN.Certificate.ReplaySquareRows.Block286
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector0_0 : Array (Nat × Int) := #[(0, -635694), (1, 627139)]
+
+noncomputable def vector0_1 : Array (Nat × Int) := #[(0, -47329), (1, 42750)]
+
+noncomputable def vectorPart0_0 : Array (Array (Nat × Int)) := #[vector0_0, vector0_1]
+
+noncomputable def codePart0_0 : List Int := [3389527051747209313, 231052894911958421]
+
+end EN.Certificate.ReplaySquareRows.Block286
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block286
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector1_0 : Array (Nat × Int) := #[(0, 1)]
+
+noncomputable def vector1_1 : Array (Nat × Int) := #[(1, 1)]
+
+noncomputable def vectorPart1_0 : Array (Array (Nat × Int)) := #[vector1_0, vector1_1]
+
+noncomputable def codePart1_0 : List Int := [(1) * (5404746079813 : Int)^0, (1) * (5404746079813 : Int)^1]
+
+end EN.Certificate.ReplaySquareRows.Block286
+end
+
+section
 namespace EN.Certificate.ReplaySquareRows.Block286
 
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-def block : CertificateBlock := ⟨4, #[
+noncomputable def block : CertificateBlock := ⟨4, #[
   ⟨1, 232, 19, 3⟩,
   ⟨1, 232, 19, 6⟩
 ], #[
@@ -19,7 +51,7 @@ def block : CertificateBlock := ⟨4, #[
   ⟨mkRat (1) 8192, vectorPart1_0⟩
 ]⟩
 
-def encodings : List (List Int) :=
+noncomputable def encodings : List (List Int) :=
   [
   codePart0_0,
   codePart1_0
@@ -48,3 +80,4 @@ theorem packedOK :
   exact proposedPackedVectors_eq block 5404746079813 2 4503599627370496 encodings encodingsOK
 
 end EN.Certificate.ReplaySquareRows.Block286
+end

@@ -2,10 +2,11 @@ module
 
 public import EN.Certificate.ReplayBlockSlices
 public import EN.Certificate.ReplaySquareRows.Block137Matrix
-public import EN.Certificate.ReplayGluingRows.Block137.Row000From000
-public import EN.Certificate.ReplayGluingRows.Block137.Row001From000
+public import ENReplay.Batches.GluingBlock137.B0000
+
 
 @[expose] public section
+noncomputable section
 
 namespace EN.Certificate.ReplayVerifiedBlock.Block137
 

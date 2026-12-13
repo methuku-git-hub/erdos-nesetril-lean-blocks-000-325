@@ -32,6 +32,7 @@ public import EN.Certificate.ReplayFlagActions.Block316.RouteCoordinates
 public import EN.Certificate.ReplayOrbitRows
 
 @[expose] public section
+noncomputable section
 
 namespace EN.Certificate.ReplayFlagActions.Block316
 

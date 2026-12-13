@@ -1,17 +1,81 @@
 module
-
 public import EN.Certificate.ReplayPackedSquare
-public import EN.Certificate.ReplaySquareRows.Block198Group00Part000
-public import EN.Certificate.ReplaySquareRows.Block198Group01Part000
 
 @[expose] public section
 
+section
+namespace EN.Certificate.ReplaySquareRows.Block198
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector0_0 : Array (Nat × Int) := #[(0, 664114), (1, -253981), (2, 1354176), (3, -1211764), (4, -306053), (5, -334170), (6, -68709), (7, -1453734), (8, 169089), (9, 1720880)]
+
+noncomputable def vector0_1 : Array (Nat × Int) := #[(0, 293124), (1, 1678968), (2, -323532), (3, 236576), (4, 1166696), (5, -2865380), (6, -1543839), (7, 1408246), (8, 1219081), (9, -1015887)]
+
+noncomputable def vector0_2 : Array (Nat × Int) := #[(0, -2905524), (1, 331225), (2, -3110284), (3, 2371980), (4, 502774), (5, 2858128), (6, -311417), (7, -1064424), (8, -402374), (9, 234663)]
+
+noncomputable def vector0_3 : Array (Nat × Int) := #[(0, -1078116), (1, -4812585), (2, 1730014), (3, 1097644), (4, 285956), (5, 2465323), (6, -1151226), (7, 369430), (8, -632057), (9, 1111568)]
+
+noncomputable def vector0_4 : Array (Nat × Int) := #[(0, -3005866), (1, -2950789), (2, -3110726), (3, 1805723), (4, 2738131), (5, 4468903), (6, -730099), (7, 1355475), (8, -796085), (9, -1808268)]
+
+noncomputable def vector0_5 : Array (Nat × Int) := #[(0, 138883), (1, -1723499), (2, -1466417), (3, 291894), (4, 2339865), (5, 468176), (6, 1293054), (7, -398989), (8, 963315), (9, -1653548)]
+
+noncomputable def vector0_6 : Array (Nat × Int) := #[(0, 6886538), (1, 1787439), (2, 8881973), (3, -4431414), (4, -4780201), (5, -8488309), (6, -2103727), (7, 1330451), (8, 3300365), (9, -1100110)]
+
+noncomputable def vector0_7 : Array (Nat × Int) := #[(0, 4084387), (1, 2450061), (2, 2517624), (3, 895947), (4, -4446139), (5, -5511352), (6, -224977), (7, -996752), (8, -942887), (9, 1816853)]
+
+noncomputable def vector0_8 : Array (Nat × Int) := #[(0, -1621609), (1, 462029), (2, -2634380), (3, 1714724), (4, 1571346), (5, 623500), (6, 2101514), (7, 1882884), (8, 615515), (9, -560513)]
+
+noncomputable def vector0_9 : Array (Nat × Int) := #[(0, 646983), (1, 2769106), (2, 932873), (3, -905842), (4, -818539), (5, -2490744), (6, -1364730), (7, 568642), (8, 302380), (9, -32921)]
+
+noncomputable def vectorPart0_0 : Array (Array (Nat × Int)) := #[vector0_0, vector0_1, vector0_2, vector0_3, vector0_4, vector0_5, vector0_6, vector0_7, vector0_8, vector0_9]
+
+noncomputable def codePart0_0 : List Int := [223141918335066413088761158616085241805732818695637119287941507042710193336156458004761511863816774012213490149782984008804733714839658749278128523844, -131727356928812919125408797452330725024789512814430234180877407883859329466623346264438608540569122575561293936991608518642007942644975601988128223791, 30428125134966806391287260835826271556163129577030711465131369926068399595545804960487040383522290446979344682787143972239421772407632380703965089251, 144134056924290526886604890223829906186311358230070857790151900235422430343729689903427722929011847743360949146344809237954044126627104930642319902159, -234473287146061253532236140751828855383642515122805676167458776446199231906632599893127195807435237511581307723659705433938257155982425593525007258121, -214411157535163617281976385595014039714923763914289997426492223308481934611850030973711092010783358879243645631201236190250267288342438177745278589722, -142648328633948803093055183314230659885930116928524833354660556601861167132231849793521966968480403570346753667866384650208473818368605233390402113407, 235586481191495273592792981177740271260726274052397242736362457399175850744264496588833179464922556605244164108529700999138153480609521194567016379257, -72680225275291165928607887885295661063999838926725645816004787781749966851530080717448682584506091460933887991127528609550483169955719702874249373454, -4268778237592808811847281286688050851712447811070468557722481119727221576133589899138750959320981979573277597509151966134416672794601066023068568772]
+
+end EN.Certificate.ReplaySquareRows.Block198
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block198
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector1_0 : Array (Nat × Int) := #[(0, 1)]
+
+noncomputable def vector1_1 : Array (Nat × Int) := #[(1, 1)]
+
+noncomputable def vector1_2 : Array (Nat × Int) := #[(2, 1)]
+
+noncomputable def vector1_3 : Array (Nat × Int) := #[(3, 1)]
+
+noncomputable def vector1_4 : Array (Nat × Int) := #[(4, 1)]
+
+noncomputable def vector1_5 : Array (Nat × Int) := #[(5, 1)]
+
+noncomputable def vector1_6 : Array (Nat × Int) := #[(6, 1)]
+
+noncomputable def vector1_7 : Array (Nat × Int) := #[(7, 1)]
+
+noncomputable def vector1_8 : Array (Nat × Int) := #[(8, 1)]
+
+noncomputable def vector1_9 : Array (Nat × Int) := #[(9, 1)]
+
+noncomputable def vectorPart1_0 : Array (Array (Nat × Int)) := #[vector1_0, vector1_1, vector1_2, vector1_3, vector1_4, vector1_5, vector1_6, vector1_7, vector1_8, vector1_9]
+
+noncomputable def codePart1_0 : List Int := [(1) * (7969399889546445 : Int)^0, (1) * (7969399889546445 : Int)^1, (1) * (7969399889546445 : Int)^2, (1) * (7969399889546445 : Int)^3, (1) * (7969399889546445 : Int)^4, (1) * (7969399889546445 : Int)^5, (1) * (7969399889546445 : Int)^6, (1) * (7969399889546445 : Int)^7, (1) * (7969399889546445 : Int)^8, (1) * (7969399889546445 : Int)^9]
+
+end EN.Certificate.ReplaySquareRows.Block198
+end
+
+section
 namespace EN.Certificate.ReplaySquareRows.Block198
 
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-def block : CertificateBlock := ⟨4, #[
+noncomputable def block : CertificateBlock := ⟨4, #[
   ⟨1, 92, 23, 3⟩,
   ⟨1, 92, 23, 4⟩,
   ⟨1, 92, 23, 6⟩,
@@ -27,7 +91,7 @@ def block : CertificateBlock := ⟨4, #[
   ⟨mkRat (1) 8192, vectorPart1_0⟩
 ]⟩
 
-def encodings : List (List Int) :=
+noncomputable def encodings : List (List Int) :=
   [
   codePart0_0,
   codePart1_0
@@ -56,3 +120,4 @@ theorem packedOK :
   exact proposedPackedVectors_eq block 7969399889546445 10 4503599627370496 encodings encodingsOK
 
 end EN.Certificate.ReplaySquareRows.Block198
+end
