@@ -72,8 +72,6 @@ noncomputable def source : ReplayTerms := EN.Certificate.ReplayOrbitCoefficients
 
 noncomputable def routedRows : List (ℕ × ℚ) := indexRows% "76147458339835 4503599627370496 2643;5928504433895 1125899906842624 2644;-1045333581825 281474976710656 2645;-18934599659911 2251799813685248 2646;11603241671153 2251799813685248 2647;12230897247445 1125899906842624 2648"
 
-noncomputable def groupedRows : List (ℕ × ℚ) := indexRows% "12230897247445 1125899906842624 2648;11603241671153 2251799813685248 2647;-18934599659911 2251799813685248 2646;-1045333581825 281474976710656 2645;5928504433895 1125899906842624 2644;76147458339835 4503599627370496 2643"
-
 noncomputable def rows : ReplayTerms := patternRows% "-18934599659911 2251799813685248 6 4095 2 7 0 0 0 0 1 0;12230897247445 1125899906842624 6 4095 2 7 0 0 0 0 0 1;11603241671153 2251799813685248 6 4095 2 6 0 0 0 0 0 1;5928504433895 1125899906842624 6 4095 2 3 0 0 0 0 0 1;76147458339835 4503599627370496 6 4095 2 2 0 0 0 0 0 1;-1045333581825 281474976710656 6 4095 0 2 0 0 0 0 0 1;-18934599659911 2251799813685248 6 4063 2 7 0 0 0 0 1 0;12230897247445 1125899906842624 6 4063 2 7 0 0 0 0 0 1;11603241671153 2251799813685248 6 4063 2 6 0 0 0 0 0 1;5928504433895 1125899906842624 6 4063 2 3 0 0 0 0 0 1;76147458339835 4503599627370496 6 4063 2 2 0 0 0 0 0 1;-1045333581825 281474976710656 6 4063 0 2 0 0 0 0 0 1"
 
 noncomputable def routed : List (ℕ × ℚ) := routedSlice 89 1 (by decide)
@@ -83,29 +81,21 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block312.matrixQ orbit (89 : Fin 95) (ReplaySquareRows.Block312.matrixRow (89 : Fin 95)) 4503599627370496 true 89 6 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem grouped : replayCollect (fun i j => decide (i ≤ j)) routed = groupedRows := by
-  rw [routedMatch]
-  checked_eq
-
 theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
-    (expandOrbitTerms orbitKeys groupedRows) = rows := by
+    (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 89 1 (by decide)
-  rw [← hsource]
-  have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
-  rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  rw [← hsource, routedMatch]
+  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 89 1 (by decide)
-  rw [← hsource]
-  have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
-  rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  rw [← hsource, routedMatch]
+  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource312UpperRows089Count001
 end
@@ -151,8 +141,6 @@ noncomputable def source : ReplayTerms := EN.Certificate.ReplayOrbitCoefficients
 
 noncomputable def routedRows : List (ℕ × ℚ) := indexRows% "30424333588331 2251799813685248 2643;-6919977376703 1125899906842624 2645;453411236237 70368744177664 2646;-5034737593051 2251799813685248 2648;-115165120927 70368744177664 2647"
 
-noncomputable def groupedRows : List (ℕ × ℚ) := indexRows% "-5034737593051 2251799813685248 2648;-115165120927 70368744177664 2647;453411236237 70368744177664 2646;-6919977376703 1125899906842624 2645;30424333588331 2251799813685248 2643"
-
 noncomputable def rows : ReplayTerms := patternRows% "453411236237 70368744177664 6 4095 2 7 0 0 0 0 1 0;-5034737593051 2251799813685248 6 4095 2 7 0 0 0 0 0 1;-115165120927 70368744177664 6 4095 2 6 0 0 0 0 0 1;30424333588331 2251799813685248 6 4095 2 2 0 0 0 0 0 1;-6919977376703 1125899906842624 6 4095 0 2 0 0 0 0 0 1;453411236237 70368744177664 6 4063 2 7 0 0 0 0 1 0;-5034737593051 2251799813685248 6 4063 2 7 0 0 0 0 0 1;-115165120927 70368744177664 6 4063 2 6 0 0 0 0 0 1;30424333588331 2251799813685248 6 4063 2 2 0 0 0 0 0 1;-6919977376703 1125899906842624 6 4063 0 2 0 0 0 0 0 1"
 
 noncomputable def routed : List (ℕ × ℚ) := routedSlice 90 1 (by decide)
@@ -162,29 +150,21 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block312.matrixQ orbit (90 : Fin 95) (ReplaySquareRows.Block312.matrixRow (90 : Fin 95)) 4503599627370496 true 90 5 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem grouped : replayCollect (fun i j => decide (i ≤ j)) routed = groupedRows := by
-  rw [routedMatch]
-  checked_eq
-
 theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
-    (expandOrbitTerms orbitKeys groupedRows) = rows := by
+    (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 90 1 (by decide)
-  rw [← hsource]
-  have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
-  rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  rw [← hsource, routedMatch]
+  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 90 1 (by decide)
-  rw [← hsource]
-  have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
-  rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  rw [← hsource, routedMatch]
+  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource312UpperRows090Count001
 end
@@ -360,8 +340,6 @@ noncomputable def source : ReplayTerms := EN.Certificate.ReplayOrbitCoefficients
 
 noncomputable def routedRows : List (ℕ × ℚ) := indexRows% "48977760395243 4503599627370496 2654;9724134812547 2251799813685248 2655"
 
-noncomputable def groupedRows : List (ℕ × ℚ) := indexRows% "9724134812547 2251799813685248 2655;48977760395243 4503599627370496 2654"
-
 noncomputable def rows : ReplayTerms := patternRows% "9724134812547 2251799813685248 6 4095 2 7 0 0 0 0 0 1;48977760395243 4503599627370496 6 4095 2 6 0 0 0 0 0 1;9724134812547 2251799813685248 6 4063 6 10 0 0 0 0 0 1;48977760395243 4503599627370496 6 4063 6 9 0 0 0 0 0 1"
 
 noncomputable def routed : List (ℕ × ℚ) := routedSlice 93 1 (by decide)
@@ -371,29 +349,21 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block312.matrixQ orbit (93 : Fin 95) (ReplaySquareRows.Block312.matrixRow (93 : Fin 95)) 4503599627370496 true 93 2 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem grouped : replayCollect (fun i j => decide (i ≤ j)) routed = groupedRows := by
-  rw [routedMatch]
-  checked_eq
-
 theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
-    (expandOrbitTerms orbitKeys groupedRows) = rows := by
+    (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 93 1 (by decide)
-  rw [← hsource]
-  have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
-  rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  rw [← hsource, routedMatch]
+  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 93 1 (by decide)
-  rw [← hsource]
-  have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
-  rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  rw [← hsource, routedMatch]
+  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource312UpperRows093Count001
 end
@@ -439,8 +409,6 @@ noncomputable def source : ReplayTerms := EN.Certificate.ReplayOrbitCoefficients
 
 noncomputable def routedRows : List (ℕ × ℚ) := indexRows% "14427397158585 2251799813685248 2654"
 
-noncomputable def groupedRows : List (ℕ × ℚ) := indexRows% "14427397158585 2251799813685248 2654"
-
 noncomputable def rows : ReplayTerms := patternRows% "14427397158585 2251799813685248 6 4095 2 6 0 0 0 0 0 1;14427397158585 2251799813685248 6 4063 6 9 0 0 0 0 0 1"
 
 noncomputable def routed : List (ℕ × ℚ) := routedSlice 94 1 (by decide)
@@ -450,29 +418,21 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block312.matrixQ orbit (94 : Fin 95) (ReplaySquareRows.Block312.matrixRow (94 : Fin 95)) 4503599627370496 true 94 1 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem grouped : replayCollect (fun i j => decide (i ≤ j)) routed = groupedRows := by
-  rw [routedMatch]
-  checked_eq
-
 theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
-    (expandOrbitTerms orbitKeys groupedRows) = rows := by
+    (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 94 1 (by decide)
-  rw [← hsource]
-  have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
-  rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  rw [← hsource, routedMatch]
+  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 94 1 (by decide)
-  rw [← hsource]
-  have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
-  rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  rw [← hsource, routedMatch]
+  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource312UpperRows094Count001
 end
