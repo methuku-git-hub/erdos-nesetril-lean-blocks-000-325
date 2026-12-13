@@ -1,4 +1,5 @@
 module
+public import EN.Certificate.ReplayPackedRoutes
 
 public import EN.Certificate.ReplayFlagActions.Block254.Representatives
 public import EN.Certificate.ReplayFlagActions.Block254.Actions
@@ -53,5 +54,10 @@ def representativePages : Array (RepresentativePage block root flagsPresent) :=
   #[page0000, page0032, page0064, page0096, page0128, page0160]
 
 theorem fallbackCoordinates_eq : fallbackCoordinates = fallbackRepresentative.coordinates := rfl
+
+def packedImages : Fin 2 → ℕ := ![4252045848799191284744215634214654254124909112245842172346964730982847234502, 4596662532793860269442937827044132202310028363663357933609950323223830786957]
+
+theorem packedImages_eq : ∀ (g : Fin 2) (i : Fin 42),
+    packedImage 6 (packedImages g) i.val = (imageTable g)[i.val]! := by decide +kernel
 
 end EN.Certificate.ReplayFlagActions.Block254

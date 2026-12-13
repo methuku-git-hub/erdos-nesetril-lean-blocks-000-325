@@ -1,4 +1,5 @@
 module
+public import EN.Certificate.ReplayPackedRoutes
 
 public import EN.Certificate.ReplayFlagActions.Block108.Representatives
 public import EN.Certificate.ReplayFlagActions.Block108.Actions
@@ -477,5 +478,10 @@ def representativePages : Array (RepresentativePage block root flagsPresent) :=
   #[page0000, page0032, page0064, page0096, page0128, page0160, page0192, page0224, page0256, page0288, page0320, page0352, page0384, page0416, page0448, page0480, page0512, page0544, page0576, page0608, page0640, page0672, page0704, page0736, page0768, page0800, page0832, page0864, page0896, page0928, page0960, page0992, page1024, page1056, page1088, page1120, page1152, page1184, page1216, page1248, page1280, page1312, page1344, page1376, page1408, page1440, page1472, page1504, page1536, page1568, page1600, page1632, page1664, page1696, page1728, page1760, page1792, page1824, page1856, page1888, page1920, page1952, page1984, page2016, page2048, page2080, page2112, page2144, page2176, page2208, page2240, page2272, page2304, page2336, page2368, page2400, page2432, page2464, page2496, page2528, page2560, page2592, page2624, page2656, page2688, page2720, page2752, page2784, page2816, page2848, page2880, page2912, page2944, page2976, page3008, page3040, page3072, page3104, page3136, page3168, page3200, page3232, page3264, page3296, page3328, page3360, page3392, page3424, page3456, page3488, page3520, page3552]
 
 theorem fallbackCoordinates_eq : fallbackCoordinates = fallbackRepresentative.coordinates := rfl
+
+def packedImages : Fin 1 → ℕ := ![88914984145673782933895143590805010859173285811873222743543566968394041451772124081073282718513855673772245784013059718919656103812959918840120190610911356101319783390132750839042534541283587515040494075338847190422980494839979853250561]
+
+theorem packedImages_eq : ∀ (g : Fin 1) (i : Fin 112),
+    packedImage 7 (packedImages g) i.val = (imageTable g)[i.val]! := by decide +kernel
 
 end EN.Certificate.ReplayFlagActions.Block108

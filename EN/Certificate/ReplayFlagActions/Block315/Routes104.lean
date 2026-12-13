@@ -1,4 +1,5 @@
 module
+public import ENReplay.RouteScan000_325
 
 public import EN.Certificate.ReplayFlagActions.Block315.RouteCoordinates
 
@@ -16,17 +17,14 @@ def RouteRow104 : Array (Route 1) := #[⟨3788, []⟩, ⟨3789, []⟩, ⟨3790, 
 
 abbrev RouteRow104Check (j : Fin 12) : Prop :=
   let route := (RouteRow104[j.val]?).getD default
-  pagedRouteOK 116 32 imageTable representativePages fallbackCoordinates route
+  packedRouteOK 116 7 32 packedImages representativePages fallbackCoordinates route
     (104, 104 + j.val) = true
 
-theorem RouteRow104Section0 : ∀ j : Fin (indexSliceWidth 12 (0 : Fin ((12 + 15) / 16))),
-    RouteRow104Check (indexFromSlice (0 : Fin ((12 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow104OK : ∀ j : Fin 12, RouteRow104Check j :=
+  Scan000_325.checkRow (w := 12) RouteRow104 (fun j route =>
+    packedRouteOK 116 7 32 packedImages representativePages fallbackCoordinates route
+    (104, 104 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow104OK : ∀ j : Fin 12, RouteRow104Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow104Section0
 
 theorem RouteRow104Valid (j : Fin 116) (h : 104 ≤ j.val) :
     let route := (RouteRow104[j.val - 104]?).getD default
@@ -38,24 +36,21 @@ theorem RouteRow104Valid (j : Fin 116) (h : 104 ≤ j.val) :
   unfold RouteRow104Check at hk
   dsimp only [k] at hk
   rw [he, fallbackCoordinates_eq] at hk
-  exact pagedRoute_sound actions imageTable imageTable_eq 32 representativePages
+  exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 104, j) hk
 
 def RouteRow105 : Array (Route 1) := #[⟨3788, [0]⟩, ⟨3790, [0]⟩, ⟨3791, [0]⟩, ⟨3792, [0]⟩, ⟨3794, [0]⟩, ⟨3793, [0]⟩, ⟨3795, [0]⟩, ⟨3797, [0]⟩, ⟨3796, [0]⟩, ⟨3798, [0]⟩, ⟨3799, [0]⟩]
 
 abbrev RouteRow105Check (j : Fin 11) : Prop :=
   let route := (RouteRow105[j.val]?).getD default
-  pagedRouteOK 116 32 imageTable representativePages fallbackCoordinates route
+  packedRouteOK 116 7 32 packedImages representativePages fallbackCoordinates route
     (105, 105 + j.val) = true
 
-theorem RouteRow105Section0 : ∀ j : Fin (indexSliceWidth 11 (0 : Fin ((11 + 15) / 16))),
-    RouteRow105Check (indexFromSlice (0 : Fin ((11 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow105OK : ∀ j : Fin 11, RouteRow105Check j :=
+  Scan000_325.checkRow (w := 11) RouteRow105 (fun j route =>
+    packedRouteOK 116 7 32 packedImages representativePages fallbackCoordinates route
+    (105, 105 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow105OK : ∀ j : Fin 11, RouteRow105Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow105Section0
 
 theorem RouteRow105Valid (j : Fin 116) (h : 105 ≤ j.val) :
     let route := (RouteRow105[j.val - 105]?).getD default
@@ -67,24 +62,21 @@ theorem RouteRow105Valid (j : Fin 116) (h : 105 ≤ j.val) :
   unfold RouteRow105Check at hk
   dsimp only [k] at hk
   rw [he, fallbackCoordinates_eq] at hk
-  exact pagedRoute_sound actions imageTable imageTable_eq 32 representativePages
+  exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 105, j) hk
 
 def RouteRow106 : Array (Route 1) := #[⟨3800, []⟩, ⟨3801, []⟩, ⟨3802, []⟩, ⟨3803, []⟩, ⟨3803, [0]⟩, ⟨3804, []⟩, ⟨3805, []⟩, ⟨3805, [0]⟩, ⟨3806, []⟩, ⟨3807, []⟩]
 
 abbrev RouteRow106Check (j : Fin 10) : Prop :=
   let route := (RouteRow106[j.val]?).getD default
-  pagedRouteOK 116 32 imageTable representativePages fallbackCoordinates route
+  packedRouteOK 116 7 32 packedImages representativePages fallbackCoordinates route
     (106, 106 + j.val) = true
 
-theorem RouteRow106Section0 : ∀ j : Fin (indexSliceWidth 10 (0 : Fin ((10 + 15) / 16))),
-    RouteRow106Check (indexFromSlice (0 : Fin ((10 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow106OK : ∀ j : Fin 10, RouteRow106Check j :=
+  Scan000_325.checkRow (w := 10) RouteRow106 (fun j route =>
+    packedRouteOK 116 7 32 packedImages representativePages fallbackCoordinates route
+    (106, 106 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow106OK : ∀ j : Fin 10, RouteRow106Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow106Section0
 
 theorem RouteRow106Valid (j : Fin 116) (h : 106 ≤ j.val) :
     let route := (RouteRow106[j.val - 106]?).getD default
@@ -96,24 +88,21 @@ theorem RouteRow106Valid (j : Fin 116) (h : 106 ≤ j.val) :
   unfold RouteRow106Check at hk
   dsimp only [k] at hk
   rw [he, fallbackCoordinates_eq] at hk
-  exact pagedRoute_sound actions imageTable imageTable_eq 32 representativePages
+  exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 106, j) hk
 
 def RouteRow107 : Array (Route 1) := #[⟨3808, []⟩, ⟨3809, []⟩, ⟨3810, []⟩, ⟨3810, [0]⟩, ⟨3811, []⟩, ⟨3812, []⟩, ⟨3812, [0]⟩, ⟨3813, []⟩, ⟨3814, []⟩]
 
 abbrev RouteRow107Check (j : Fin 9) : Prop :=
   let route := (RouteRow107[j.val]?).getD default
-  pagedRouteOK 116 32 imageTable representativePages fallbackCoordinates route
+  packedRouteOK 116 7 32 packedImages representativePages fallbackCoordinates route
     (107, 107 + j.val) = true
 
-theorem RouteRow107Section0 : ∀ j : Fin (indexSliceWidth 9 (0 : Fin ((9 + 15) / 16))),
-    RouteRow107Check (indexFromSlice (0 : Fin ((9 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow107OK : ∀ j : Fin 9, RouteRow107Check j :=
+  Scan000_325.checkRow (w := 9) RouteRow107 (fun j route =>
+    packedRouteOK 116 7 32 packedImages representativePages fallbackCoordinates route
+    (107, 107 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow107OK : ∀ j : Fin 9, RouteRow107Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow107Section0
 
 theorem RouteRow107Valid (j : Fin 116) (h : 107 ≤ j.val) :
     let route := (RouteRow107[j.val - 107]?).getD default
@@ -125,7 +114,7 @@ theorem RouteRow107Valid (j : Fin 116) (h : 107 ≤ j.val) :
   unfold RouteRow107Check at hk
   dsimp only [k] at hk
   rw [he, fallbackCoordinates_eq] at hk
-  exact pagedRoute_sound actions imageTable imageTable_eq 32 representativePages
+  exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 107, j) hk
 
 end EN.Certificate.ReplayFlagActions.Block315

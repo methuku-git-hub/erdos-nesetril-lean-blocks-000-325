@@ -1,4 +1,5 @@
 module
+public import ENReplay.RouteScan000_325
 
 public import EN.Certificate.ReplayFlagActions.Block312.RouteCoordinates
 
@@ -16,17 +17,14 @@ def RouteRow092 : Array (Route 1) := #[⟨2652, []⟩, ⟨2653, []⟩, ⟨2653, 
 
 abbrev RouteRow092Check (j : Fin 3) : Prop :=
   let route := (RouteRow092[j.val]?).getD default
-  pagedRouteOK 95 32 imageTable representativePages fallbackCoordinates route
+  packedRouteOK 95 7 32 packedImages representativePages fallbackCoordinates route
     (92, 92 + j.val) = true
 
-theorem RouteRow092Section0 : ∀ j : Fin (indexSliceWidth 3 (0 : Fin ((3 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (0 : Fin ((3 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow092OK : ∀ j : Fin 3, RouteRow092Check j :=
+  Scan000_325.checkRow (w := 3) RouteRow092 (fun j route =>
+    packedRouteOK 95 7 32 packedImages representativePages fallbackCoordinates route
+    (92, 92 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow092OK : ∀ j : Fin 3, RouteRow092Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow092Section0
 
 theorem RouteRow092Valid (j : Fin 95) (h : 92 ≤ j.val) :
     let route := (RouteRow092[j.val - 92]?).getD default
@@ -38,24 +36,21 @@ theorem RouteRow092Valid (j : Fin 95) (h : 92 ≤ j.val) :
   unfold RouteRow092Check at hk
   dsimp only [k] at hk
   rw [he, fallbackCoordinates_eq] at hk
-  exact pagedRoute_sound actions imageTable imageTable_eq 32 representativePages
+  exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 92, j) hk
 
 def RouteRow093 : Array (Route 1) := #[⟨2654, []⟩, ⟨2655, []⟩]
 
 abbrev RouteRow093Check (j : Fin 2) : Prop :=
   let route := (RouteRow093[j.val]?).getD default
-  pagedRouteOK 95 32 imageTable representativePages fallbackCoordinates route
+  packedRouteOK 95 7 32 packedImages representativePages fallbackCoordinates route
     (93, 93 + j.val) = true
 
-theorem RouteRow093Section0 : ∀ j : Fin (indexSliceWidth 2 (0 : Fin ((2 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (0 : Fin ((2 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow093OK : ∀ j : Fin 2, RouteRow093Check j :=
+  Scan000_325.checkRow (w := 2) RouteRow093 (fun j route =>
+    packedRouteOK 95 7 32 packedImages representativePages fallbackCoordinates route
+    (93, 93 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow093OK : ∀ j : Fin 2, RouteRow093Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow093Section0
 
 theorem RouteRow093Valid (j : Fin 95) (h : 93 ≤ j.val) :
     let route := (RouteRow093[j.val - 93]?).getD default
@@ -67,24 +62,21 @@ theorem RouteRow093Valid (j : Fin 95) (h : 93 ≤ j.val) :
   unfold RouteRow093Check at hk
   dsimp only [k] at hk
   rw [he, fallbackCoordinates_eq] at hk
-  exact pagedRoute_sound actions imageTable imageTable_eq 32 representativePages
+  exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 93, j) hk
 
 def RouteRow094 : Array (Route 1) := #[⟨2654, [0]⟩]
 
 abbrev RouteRow094Check (j : Fin 1) : Prop :=
   let route := (RouteRow094[j.val]?).getD default
-  pagedRouteOK 95 32 imageTable representativePages fallbackCoordinates route
+  packedRouteOK 95 7 32 packedImages representativePages fallbackCoordinates route
     (94, 94 + j.val) = true
 
-theorem RouteRow094Section0 : ∀ j : Fin (indexSliceWidth 1 (0 : Fin ((1 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (0 : Fin ((1 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow094OK : ∀ j : Fin 1, RouteRow094Check j :=
+  Scan000_325.checkRow (w := 1) RouteRow094 (fun j route =>
+    packedRouteOK 95 7 32 packedImages representativePages fallbackCoordinates route
+    (94, 94 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow094OK : ∀ j : Fin 1, RouteRow094Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow094Section0
 
 theorem RouteRow094Valid (j : Fin 95) (h : 94 ≤ j.val) :
     let route := (RouteRow094[j.val - 94]?).getD default
@@ -96,7 +88,7 @@ theorem RouteRow094Valid (j : Fin 95) (h : 94 ≤ j.val) :
   unfold RouteRow094Check at hk
   dsimp only [k] at hk
   rw [he, fallbackCoordinates_eq] at hk
-  exact pagedRoute_sound actions imageTable imageTable_eq 32 representativePages
+  exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 94, j) hk
 
 end EN.Certificate.ReplayFlagActions.Block312

@@ -1,4 +1,5 @@
 module
+public import ENReplay.RouteScan000_325
 
 public import EN.Certificate.ReplayFlagActions.Block100.RouteCoordinates
 
@@ -16,26 +17,14 @@ def RouteRow028 : Array (Route 2) := #[⟨436, [0, 0]⟩, ⟨438, [1, 0]⟩, ⟨
 
 abbrev RouteRow028Check (j : Fin 64) : Prop :=
   let route := (RouteRow028[j.val]?).getD default
-  pagedRouteOK 92 32 imageTable representativePages fallbackCoordinates route
+  packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
     (28, 28 + j.val) = true
 
-theorem RouteRow028Section0 : ∀ j : Fin (indexSliceWidth 64 (0 : Fin ((64 + 15) / 16))),
-    RouteRow028Check (indexFromSlice (0 : Fin ((64 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow028Section1 : ∀ j : Fin (indexSliceWidth 64 (1 : Fin ((64 + 15) / 16))),
-    RouteRow028Check (indexFromSlice (1 : Fin ((64 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow028Section2 : ∀ j : Fin (indexSliceWidth 64 (2 : Fin ((64 + 15) / 16))),
-    RouteRow028Check (indexFromSlice (2 : Fin ((64 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow028Section3 : ∀ j : Fin (indexSliceWidth 64 (3 : Fin ((64 + 15) / 16))),
-    RouteRow028Check (indexFromSlice (3 : Fin ((64 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow028OK : ∀ j : Fin 64, RouteRow028Check j :=
+  Scan000_325.checkRow (w := 64) RouteRow028 (fun j route =>
+    packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
+    (28, 28 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow028OK : ∀ j : Fin 64, RouteRow028Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow028Section0
-  · exact RouteRow028Section1
-  · exact RouteRow028Section2
-  · exact RouteRow028Section3
 
 theorem RouteRow028Valid (j : Fin 92) (h : 28 ≤ j.val) :
     let route := (RouteRow028[j.val - 28]?).getD default
@@ -47,33 +36,21 @@ theorem RouteRow028Valid (j : Fin 92) (h : 28 ≤ j.val) :
   unfold RouteRow028Check at hk
   dsimp only [k] at hk
   rw [he, fallbackCoordinates_eq] at hk
-  exact pagedRoute_sound actions imageTable imageTable_eq 32 representativePages
+  exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 28, j) hk
 
 def RouteRow029 : Array (Route 2) := #[⟨523, [1, 0]⟩, ⟨682, []⟩, ⟨524, [1, 0]⟩, ⟨525, [1, 0]⟩, ⟨526, [1, 0]⟩, ⟨540, [1, 0]⟩, ⟨539, [1, 0]⟩, ⟨541, [1, 0]⟩, ⟨543, [1, 0]⟩, ⟨542, [1, 0]⟩, ⟨545, [1, 0]⟩, ⟨544, [1, 0]⟩, ⟨546, [1, 0]⟩, ⟨547, [1, 0]⟩, ⟨549, [1, 0]⟩, ⟨548, [1, 0]⟩, ⟨552, [1, 0]⟩, ⟨553, [1, 0]⟩, ⟨550, [1, 0]⟩, ⟨551, [1, 0]⟩, ⟨554, [1, 0]⟩, ⟨555, [1, 0]⟩, ⟨556, [1, 0]⟩, ⟨558, [1, 0]⟩, ⟨557, [1, 0]⟩, ⟨559, [1, 0]⟩, ⟨560, [1, 0]⟩, ⟨561, [1, 0]⟩, ⟨574, [1, 0]⟩, ⟨573, [1, 0]⟩, ⟨575, [1, 0]⟩, ⟨576, [1, 0]⟩, ⟨577, [1, 0]⟩, ⟨579, [1, 0]⟩, ⟨578, [1, 0]⟩, ⟨580, [1, 0]⟩, ⟨581, [1, 0]⟩, ⟨582, [1, 0]⟩, ⟨583, [1, 0]⟩, ⟨563, [1, 0]⟩, ⟨562, [1, 0]⟩, ⟨564, [1, 0]⟩, ⟨565, [1, 0]⟩, ⟨566, [1, 0]⟩, ⟨568, [1, 0]⟩, ⟨567, [1, 0]⟩, ⟨569, [1, 0]⟩, ⟨570, [1, 0]⟩, ⟨571, [1, 0]⟩, ⟨572, [1, 0]⟩, ⟨585, [1, 0]⟩, ⟨584, [1, 0]⟩, ⟨586, [1, 0]⟩, ⟨588, [1, 0]⟩, ⟨587, [1, 0]⟩, ⟨589, [1, 0]⟩, ⟨591, [1, 0]⟩, ⟨590, [1, 0]⟩, ⟨592, [1, 0]⟩, ⟨593, [1, 0]⟩, ⟨595, [1, 0]⟩, ⟨594, [1, 0]⟩, ⟨596, [1, 0]⟩]
 
 abbrev RouteRow029Check (j : Fin 63) : Prop :=
   let route := (RouteRow029[j.val]?).getD default
-  pagedRouteOK 92 32 imageTable representativePages fallbackCoordinates route
+  packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
     (29, 29 + j.val) = true
 
-theorem RouteRow029Section0 : ∀ j : Fin (indexSliceWidth 63 (0 : Fin ((63 + 15) / 16))),
-    RouteRow029Check (indexFromSlice (0 : Fin ((63 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow029Section1 : ∀ j : Fin (indexSliceWidth 63 (1 : Fin ((63 + 15) / 16))),
-    RouteRow029Check (indexFromSlice (1 : Fin ((63 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow029Section2 : ∀ j : Fin (indexSliceWidth 63 (2 : Fin ((63 + 15) / 16))),
-    RouteRow029Check (indexFromSlice (2 : Fin ((63 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow029Section3 : ∀ j : Fin (indexSliceWidth 63 (3 : Fin ((63 + 15) / 16))),
-    RouteRow029Check (indexFromSlice (3 : Fin ((63 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow029OK : ∀ j : Fin 63, RouteRow029Check j :=
+  Scan000_325.checkRow (w := 63) RouteRow029 (fun j route =>
+    packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
+    (29, 29 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow029OK : ∀ j : Fin 63, RouteRow029Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow029Section0
-  · exact RouteRow029Section1
-  · exact RouteRow029Section2
-  · exact RouteRow029Section3
 
 theorem RouteRow029Valid (j : Fin 92) (h : 29 ≤ j.val) :
     let route := (RouteRow029[j.val - 29]?).getD default
@@ -85,33 +62,21 @@ theorem RouteRow029Valid (j : Fin 92) (h : 29 ≤ j.val) :
   unfold RouteRow029Check at hk
   dsimp only [k] at hk
   rw [he, fallbackCoordinates_eq] at hk
-  exact pagedRoute_sound actions imageTable imageTable_eq 32 representativePages
+  exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 29, j) hk
 
 def RouteRow030 : Array (Route 2) := #[⟨480, [0, 0]⟩, ⟨481, [0, 0]⟩, ⟨482, [0, 0]⟩, ⟨483, [0, 0]⟩, ⟨497, [1, 0]⟩, ⟨496, [1, 0]⟩, ⟨498, [1, 0]⟩, ⟨500, [1, 0]⟩, ⟨499, [1, 0]⟩, ⟨502, [1, 0]⟩, ⟨501, [1, 0]⟩, ⟨503, [1, 0]⟩, ⟨504, [1, 0]⟩, ⟨506, [1, 0]⟩, ⟨505, [1, 0]⟩, ⟨488, [0, 0]⟩, ⟨489, [0, 0]⟩, ⟨484, [0, 0]⟩, ⟨485, [0, 0]⟩, ⟨486, [0, 0]⟩, ⟨487, [0, 0]⟩, ⟨490, [0, 0]⟩, ⟨493, [0, 0]⟩, ⟨491, [0, 0]⟩, ⟨492, [0, 0]⟩, ⟨494, [0, 0]⟩, ⟨495, [0, 0]⟩, ⟨508, [1, 0]⟩, ⟨507, [0, 0]⟩, ⟨508, [0, 0]⟩, ⟨509, [1, 0]⟩, ⟨509, [0, 0]⟩, ⟨511, [1, 0]⟩, ⟨510, [0, 0]⟩, ⟨511, [0, 0]⟩, ⟨512, [0, 0]⟩, ⟨513, [1, 0]⟩, ⟨513, [0, 0]⟩, ⟨498, [0, 0]⟩, ⟨496, [0, 0]⟩, ⟨497, [0, 0]⟩, ⟨499, [0, 0]⟩, ⟨500, [0, 0]⟩, ⟨503, [0, 0]⟩, ⟨501, [0, 0]⟩, ⟨502, [0, 0]⟩, ⟨504, [0, 0]⟩, ⟨505, [0, 0]⟩, ⟨506, [0, 0]⟩, ⟨515, [1, 0]⟩, ⟨514, [0, 0]⟩, ⟨515, [0, 0]⟩, ⟨517, [1, 0]⟩, ⟨516, [0, 0]⟩, ⟨517, [0, 0]⟩, ⟨519, [1, 0]⟩, ⟨518, [0, 0]⟩, ⟨519, [0, 0]⟩, ⟨520, [0, 0]⟩, ⟨522, [1, 0]⟩, ⟨521, [0, 0]⟩, ⟨522, [0, 0]⟩]
 
 abbrev RouteRow030Check (j : Fin 62) : Prop :=
   let route := (RouteRow030[j.val]?).getD default
-  pagedRouteOK 92 32 imageTable representativePages fallbackCoordinates route
+  packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
     (30, 30 + j.val) = true
 
-theorem RouteRow030Section0 : ∀ j : Fin (indexSliceWidth 62 (0 : Fin ((62 + 15) / 16))),
-    RouteRow030Check (indexFromSlice (0 : Fin ((62 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow030Section1 : ∀ j : Fin (indexSliceWidth 62 (1 : Fin ((62 + 15) / 16))),
-    RouteRow030Check (indexFromSlice (1 : Fin ((62 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow030Section2 : ∀ j : Fin (indexSliceWidth 62 (2 : Fin ((62 + 15) / 16))),
-    RouteRow030Check (indexFromSlice (2 : Fin ((62 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow030Section3 : ∀ j : Fin (indexSliceWidth 62 (3 : Fin ((62 + 15) / 16))),
-    RouteRow030Check (indexFromSlice (3 : Fin ((62 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow030OK : ∀ j : Fin 62, RouteRow030Check j :=
+  Scan000_325.checkRow (w := 62) RouteRow030 (fun j route =>
+    packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
+    (30, 30 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow030OK : ∀ j : Fin 62, RouteRow030Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow030Section0
-  · exact RouteRow030Section1
-  · exact RouteRow030Section2
-  · exact RouteRow030Section3
 
 theorem RouteRow030Valid (j : Fin 92) (h : 30 ≤ j.val) :
     let route := (RouteRow030[j.val - 30]?).getD default
@@ -123,33 +88,21 @@ theorem RouteRow030Valid (j : Fin 92) (h : 30 ≤ j.val) :
   unfold RouteRow030Check at hk
   dsimp only [k] at hk
   rw [he, fallbackCoordinates_eq] at hk
-  exact pagedRoute_sound actions imageTable imageTable_eq 32 representativePages
+  exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 30, j) hk
 
 def RouteRow031 : Array (Route 2) := #[⟨523, [0, 0]⟩, ⟨525, [0, 0]⟩, ⟨526, [0, 0]⟩, ⟨564, [0, 0]⟩, ⟨562, [0, 0]⟩, ⟨563, [0, 0]⟩, ⟨566, [0, 0]⟩, ⟨565, [0, 0]⟩, ⟨569, [0, 0]⟩, ⟨567, [0, 0]⟩, ⟨568, [0, 0]⟩, ⟨570, [0, 0]⟩, ⟨572, [0, 0]⟩, ⟨571, [0, 0]⟩, ⟨531, [0, 0]⟩, ⟨532, [0, 0]⟩, ⟨527, [0, 0]⟩, ⟨528, [0, 0]⟩, ⟨529, [0, 0]⟩, ⟨530, [0, 0]⟩, ⟨533, [0, 0]⟩, ⟨536, [0, 0]⟩, ⟨534, [0, 0]⟩, ⟨535, [0, 0]⟩, ⟨537, [0, 0]⟩, ⟨538, [0, 0]⟩, ⟨575, [0, 0]⟩, ⟨573, [0, 0]⟩, ⟨574, [0, 0]⟩, ⟨577, [0, 0]⟩, ⟨576, [0, 0]⟩, ⟨580, [0, 0]⟩, ⟨578, [0, 0]⟩, ⟨579, [0, 0]⟩, ⟨581, [0, 0]⟩, ⟨583, [0, 0]⟩, ⟨582, [0, 0]⟩, ⟨541, [0, 0]⟩, ⟨539, [0, 0]⟩, ⟨540, [0, 0]⟩, ⟨542, [0, 0]⟩, ⟨543, [0, 0]⟩, ⟨546, [0, 0]⟩, ⟨544, [0, 0]⟩, ⟨545, [0, 0]⟩, ⟨547, [0, 0]⟩, ⟨548, [0, 0]⟩, ⟨549, [0, 0]⟩, ⟨586, [0, 0]⟩, ⟨584, [0, 0]⟩, ⟨585, [0, 0]⟩, ⟨589, [0, 0]⟩, ⟨587, [0, 0]⟩, ⟨588, [0, 0]⟩, ⟨592, [0, 0]⟩, ⟨590, [0, 0]⟩, ⟨591, [0, 0]⟩, ⟨593, [0, 0]⟩, ⟨596, [0, 0]⟩, ⟨594, [0, 0]⟩, ⟨595, [0, 0]⟩]
 
 abbrev RouteRow031Check (j : Fin 61) : Prop :=
   let route := (RouteRow031[j.val]?).getD default
-  pagedRouteOK 92 32 imageTable representativePages fallbackCoordinates route
+  packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
     (31, 31 + j.val) = true
 
-theorem RouteRow031Section0 : ∀ j : Fin (indexSliceWidth 61 (0 : Fin ((61 + 15) / 16))),
-    RouteRow031Check (indexFromSlice (0 : Fin ((61 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow031Section1 : ∀ j : Fin (indexSliceWidth 61 (1 : Fin ((61 + 15) / 16))),
-    RouteRow031Check (indexFromSlice (1 : Fin ((61 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow031Section2 : ∀ j : Fin (indexSliceWidth 61 (2 : Fin ((61 + 15) / 16))),
-    RouteRow031Check (indexFromSlice (2 : Fin ((61 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow031Section3 : ∀ j : Fin (indexSliceWidth 61 (3 : Fin ((61 + 15) / 16))),
-    RouteRow031Check (indexFromSlice (3 : Fin ((61 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow031OK : ∀ j : Fin 61, RouteRow031Check j :=
+  Scan000_325.checkRow (w := 61) RouteRow031 (fun j route =>
+    packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
+    (31, 31 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow031OK : ∀ j : Fin 61, RouteRow031Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow031Section0
-  · exact RouteRow031Section1
-  · exact RouteRow031Section2
-  · exact RouteRow031Section3
 
 theorem RouteRow031Valid (j : Fin 92) (h : 31 ≤ j.val) :
     let route := (RouteRow031[j.val - 31]?).getD default
@@ -161,7 +114,7 @@ theorem RouteRow031Valid (j : Fin 92) (h : 31 ≤ j.val) :
   unfold RouteRow031Check at hk
   dsimp only [k] at hk
   rw [he, fallbackCoordinates_eq] at hk
-  exact pagedRoute_sound actions imageTable imageTable_eq 32 representativePages
+  exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 31, j) hk
 
 end EN.Certificate.ReplayFlagActions.Block100
