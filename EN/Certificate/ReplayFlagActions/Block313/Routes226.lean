@@ -24,7 +24,9 @@ abbrev RouteRow226Check (j : Fin 2) : Prop :=
 theorem RouteRow226OK : ∀ j : Fin 2, RouteRow226Check j :=
   Scan000_325.checkRow (w := 2) RouteRow226 (fun j route =>
     numericPackedEitherRouteOK 228 8 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow226Reversals j == 1)
-    (226, 226 + j)) (by decide +kernel) (by decide +kernel)
+    (226, 226 + j)) (by decide +kernel) (by
+      simp only [numericPackedEitherRouteOK, numericPackedRouteOK, coordinateLookup_eq]
+      decide +kernel)
 
 
 
