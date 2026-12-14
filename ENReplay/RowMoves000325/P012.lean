@@ -1,0 +1,3209 @@
+module
+public import EN.Certificate.ReplayMaskMoves
+
+@[expose] public section
+namespace EN.Certificate.RowMoves000325
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+noncomputable def m4800 : CheckedMaskMove where
+  level := 5
+  source := 1550359
+  destination := 7927
+  witness := ⟨#[2, 4, 3, 1, 6, 0, 5], #[5, 3, 0, 2, 1, 6, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4801 : CheckedMaskMove where
+  level := 5
+  source := 1550375
+  destination := 15341
+  witness := ⟨#[0, 6, 3, 1, 5, 2, 4], #[0, 3, 5, 2, 6, 4, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4802 : CheckedMaskMove where
+  level := 5
+  source := 1615895
+  destination := 43821
+  witness := ⟨#[0, 6, 4, 1, 5, 3, 2], #[0, 3, 6, 5, 2, 4, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4803 : CheckedMaskMove where
+  level := 5
+  source := 1615895
+  destination := 43821
+  witness := ⟨#[0, 6, 4, 3, 2, 1, 5], #[0, 5, 4, 3, 2, 6, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4804 : CheckedMaskMove where
+  level := 5
+  source := 1615911
+  destination := 43815
+  witness := ⟨#[0, 6, 2, 3, 4, 5, 1], #[0, 6, 2, 3, 4, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4805 : CheckedMaskMove where
+  level := 5
+  source := 1615911
+  destination := 43815
+  witness := ⟨#[0, 6, 3, 2, 5, 4, 1], #[0, 6, 3, 2, 5, 4, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4806 : CheckedMaskMove where
+  level := 5
+  source := 1681431
+  destination := 43891
+  witness := ⟨#[0, 6, 5, 1, 4, 2, 3], #[0, 3, 5, 6, 4, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4807 : CheckedMaskMove where
+  level := 5
+  source := 1681431
+  destination := 43891
+  witness := ⟨#[0, 6, 5, 2, 3, 1, 4], #[0, 5, 3, 4, 6, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4808 : CheckedMaskMove where
+  level := 5
+  source := 1681447
+  destination := 43893
+  witness := ⟨#[0, 6, 5, 1, 4, 2, 3], #[0, 3, 5, 6, 4, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4809 : CheckedMaskMove where
+  level := 5
+  source := 1746967
+  destination := 43885
+  witness := ⟨#[0, 6, 4, 1, 5, 3, 2], #[0, 3, 6, 5, 2, 4, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4810 : CheckedMaskMove where
+  level := 5
+  source := 1746983
+  destination := 43879
+  witness := ⟨#[0, 6, 3, 2, 5, 4, 1], #[0, 6, 3, 2, 5, 4, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4811 : CheckedMaskMove where
+  level := 5
+  source := 1812503
+  destination := 44013
+  witness := ⟨#[0, 6, 4, 1, 5, 3, 2], #[0, 3, 6, 5, 2, 4, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4812 : CheckedMaskMove where
+  level := 5
+  source := 1812519
+  destination := 44011
+  witness := ⟨#[0, 6, 4, 1, 5, 3, 2], #[0, 3, 6, 5, 2, 4, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4813 : CheckedMaskMove where
+  level := 5
+  source := 1878039
+  destination := 43885
+  witness := ⟨#[0, 6, 4, 3, 2, 1, 5], #[0, 5, 4, 3, 2, 6, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4814 : CheckedMaskMove where
+  level := 5
+  source := 1878055
+  destination := 43900
+  witness := ⟨#[0, 6, 3, 4, 1, 2, 5], #[0, 4, 5, 2, 3, 6, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4815 : CheckedMaskMove where
+  level := 5
+  source := 1878055
+  destination := 43900
+  witness := ⟨#[0, 6, 4, 3, 2, 1, 5], #[0, 5, 4, 3, 2, 6, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4816 : CheckedMaskMove where
+  level := 5
+  source := 1943575
+  destination := 44013
+  witness := ⟨#[0, 6, 4, 3, 2, 1, 5], #[0, 5, 4, 3, 2, 6, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4817 : CheckedMaskMove where
+  level := 5
+  source := 1943591
+  destination := 44026
+  witness := ⟨#[0, 6, 5, 2, 3, 1, 4], #[0, 5, 3, 4, 6, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4818 : CheckedMaskMove where
+  level := 5
+  source := 2009111
+  destination := 48051
+  witness := ⟨#[0, 6, 5, 1, 3, 2, 4], #[0, 3, 5, 4, 6, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4819 : CheckedMaskMove where
+  level := 5
+  source := 2009111
+  destination := 48051
+  witness := ⟨#[0, 6, 5, 1, 4, 2, 3], #[0, 3, 5, 6, 4, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4820 : CheckedMaskMove where
+  level := 5
+  source := 2009111
+  destination := 48051
+  witness := ⟨#[0, 6, 5, 2, 3, 1, 4], #[0, 5, 3, 4, 6, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4821 : CheckedMaskMove where
+  level := 5
+  source := 2009111
+  destination := 48051
+  witness := ⟨#[0, 6, 5, 2, 4, 1, 3], #[0, 5, 3, 6, 4, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4822 : CheckedMaskMove where
+  level := 5
+  source := 2009127
+  destination := 48053
+  witness := ⟨#[0, 6, 5, 1, 4, 2, 3], #[0, 3, 5, 6, 4, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4823 : CheckedMaskMove where
+  level := 5
+  source := 2074647
+  destination := 48115
+  witness := ⟨#[0, 6, 5, 1, 3, 2, 4], #[0, 3, 5, 4, 6, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4824 : CheckedMaskMove where
+  level := 5
+  source := 2074647
+  destination := 48115
+  witness := ⟨#[0, 6, 5, 1, 4, 2, 3], #[0, 3, 5, 6, 4, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4825 : CheckedMaskMove where
+  level := 5
+  source := 2074647
+  destination := 48115
+  witness := ⟨#[0, 6, 5, 2, 3, 1, 4], #[0, 5, 3, 4, 6, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4826 : CheckedMaskMove where
+  level := 5
+  source := 2074647
+  destination := 48115
+  witness := ⟨#[0, 6, 5, 2, 4, 1, 3], #[0, 5, 3, 6, 4, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4827 : CheckedMaskMove where
+  level := 5
+  source := 2074663
+  destination := 48117
+  witness := ⟨#[0, 6, 5, 1, 4, 2, 3], #[0, 3, 5, 6, 4, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4828 : CheckedMaskMove where
+  level := 3
+  source := 675
+  destination := 62
+  witness := ⟨#[1, 2, 3, 0, 4], #[3, 0, 1, 2, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4829 : CheckedMaskMove where
+  level := 3
+  source := 675
+  destination := 62
+  witness := ⟨#[1, 3, 2, 0, 4], #[3, 0, 2, 1, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4830 : CheckedMaskMove where
+  level := 3
+  source := 683
+  destination := 126
+  witness := ⟨#[1, 3, 4, 0, 2], #[3, 0, 4, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4831 : CheckedMaskMove where
+  level := 3
+  source := 683
+  destination := 126
+  witness := ⟨#[1, 4, 3, 0, 2], #[3, 0, 4, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4832 : CheckedMaskMove where
+  level := 3
+  source := 707
+  destination := 220
+  witness := ⟨#[1, 2, 4, 0, 3], #[3, 0, 1, 4, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4833 : CheckedMaskMove where
+  level := 3
+  source := 707
+  destination := 220
+  witness := ⟨#[1, 4, 2, 3, 0], #[4, 0, 2, 3, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4834 : CheckedMaskMove where
+  level := 4
+  source := 17431
+  destination := 126
+  witness := ⟨#[0, 4, 3, 5, 1, 2], #[0, 4, 5, 2, 1, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4835 : CheckedMaskMove where
+  level := 4
+  source := 17431
+  destination := 126
+  witness := ⟨#[0, 5, 2, 4, 1, 3], #[0, 4, 2, 5, 3, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4836 : CheckedMaskMove where
+  level := 4
+  source := 17431
+  destination := 126
+  witness := ⟨#[0, 5, 3, 4, 1, 2], #[0, 4, 5, 2, 3, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4837 : CheckedMaskMove where
+  level := 4
+  source := 17543
+  destination := 246
+  witness := ⟨#[0, 2, 3, 5, 1, 4], #[0, 4, 1, 2, 5, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4838 : CheckedMaskMove where
+  level := 4
+  source := 17543
+  destination := 246
+  witness := ⟨#[0, 3, 2, 5, 1, 4], #[0, 4, 2, 1, 5, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4839 : CheckedMaskMove where
+  level := 4
+  source := 17543
+  destination := 246
+  witness := ⟨#[1, 2, 3, 4, 0, 5], #[4, 0, 1, 2, 3, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4840 : CheckedMaskMove where
+  level := 4
+  source := 17543
+  destination := 246
+  witness := ⟨#[1, 3, 2, 4, 0, 5], #[4, 0, 2, 1, 3, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4841 : CheckedMaskMove where
+  level := 4
+  source := 17559
+  destination := 254
+  witness := ⟨#[0, 2, 3, 5, 1, 4], #[0, 4, 1, 2, 5, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4842 : CheckedMaskMove where
+  level := 4
+  source := 17559
+  destination := 254
+  witness := ⟨#[0, 2, 4, 5, 1, 3], #[0, 4, 1, 5, 2, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4843 : CheckedMaskMove where
+  level := 4
+  source := 17559
+  destination := 254
+  witness := ⟨#[0, 3, 2, 5, 1, 4], #[0, 4, 2, 1, 5, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4844 : CheckedMaskMove where
+  level := 4
+  source := 17559
+  destination := 254
+  witness := ⟨#[0, 3, 4, 5, 1, 2], #[0, 4, 5, 1, 2, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4845 : CheckedMaskMove where
+  level := 4
+  source := 17559
+  destination := 254
+  witness := ⟨#[0, 4, 2, 5, 1, 3], #[0, 4, 2, 5, 1, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4846 : CheckedMaskMove where
+  level := 4
+  source := 17559
+  destination := 254
+  witness := ⟨#[0, 4, 3, 5, 1, 2], #[0, 4, 5, 2, 1, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4847 : CheckedMaskMove where
+  level := 4
+  source := 17671
+  destination := 700
+  witness := ⟨#[0, 3, 4, 5, 1, 2], #[0, 4, 5, 1, 2, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4848 : CheckedMaskMove where
+  level := 4
+  source := 17671
+  destination := 700
+  witness := ⟨#[0, 4, 3, 5, 2, 1], #[0, 5, 4, 2, 1, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4849 : CheckedMaskMove where
+  level := 4
+  source := 21527
+  destination := 254
+  witness := ⟨#[0, 5, 2, 4, 1, 3], #[0, 4, 2, 5, 3, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4850 : CheckedMaskMove where
+  level := 4
+  source := 21527
+  destination := 254
+  witness := ⟨#[0, 5, 3, 4, 1, 2], #[0, 4, 5, 2, 3, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4851 : CheckedMaskMove where
+  level := 4
+  source := 21527
+  destination := 254
+  witness := ⟨#[0, 5, 4, 2, 1, 3], #[0, 4, 3, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4852 : CheckedMaskMove where
+  level := 4
+  source := 21527
+  destination := 254
+  witness := ⟨#[0, 5, 4, 3, 1, 2], #[0, 4, 5, 3, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4853 : CheckedMaskMove where
+  level := 4
+  source := 21639
+  destination := 254
+  witness := ⟨#[1, 2, 3, 4, 0, 5], #[4, 0, 1, 2, 3, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4854 : CheckedMaskMove where
+  level := 4
+  source := 21639
+  destination := 254
+  witness := ⟨#[1, 2, 4, 3, 0, 5], #[4, 0, 1, 3, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4855 : CheckedMaskMove where
+  level := 4
+  source := 21639
+  destination := 254
+  witness := ⟨#[1, 3, 2, 4, 0, 5], #[4, 0, 2, 1, 3, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4856 : CheckedMaskMove where
+  level := 4
+  source := 21639
+  destination := 254
+  witness := ⟨#[1, 3, 4, 2, 0, 5], #[4, 0, 3, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4857 : CheckedMaskMove where
+  level := 4
+  source := 21639
+  destination := 254
+  witness := ⟨#[1, 4, 2, 3, 0, 5], #[4, 0, 2, 3, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4858 : CheckedMaskMove where
+  level := 4
+  source := 21639
+  destination := 254
+  witness := ⟨#[1, 4, 3, 2, 0, 5], #[4, 0, 3, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4859 : CheckedMaskMove where
+  level := 4
+  source := 21655
+  destination := 510
+  witness := ⟨#[0, 2, 3, 4, 1, 5], #[0, 4, 1, 2, 3, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4860 : CheckedMaskMove where
+  level := 4
+  source := 21655
+  destination := 510
+  witness := ⟨#[0, 2, 4, 3, 1, 5], #[0, 4, 1, 3, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4861 : CheckedMaskMove where
+  level := 4
+  source := 21655
+  destination := 510
+  witness := ⟨#[0, 2, 4, 5, 1, 3], #[0, 4, 1, 5, 2, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4862 : CheckedMaskMove where
+  level := 4
+  source := 21655
+  destination := 510
+  witness := ⟨#[0, 3, 2, 4, 1, 5], #[0, 4, 2, 1, 3, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4863 : CheckedMaskMove where
+  level := 4
+  source := 21655
+  destination := 510
+  witness := ⟨#[0, 3, 4, 2, 1, 5], #[0, 4, 3, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4864 : CheckedMaskMove where
+  level := 4
+  source := 21655
+  destination := 510
+  witness := ⟨#[0, 4, 2, 5, 1, 3], #[0, 4, 2, 5, 1, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4865 : CheckedMaskMove where
+  level := 4
+  source := 21655
+  destination := 510
+  witness := ⟨#[0, 4, 3, 2, 1, 5], #[0, 4, 3, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4866 : CheckedMaskMove where
+  level := 4
+  source := 21655
+  destination := 510
+  witness := ⟨#[0, 4, 3, 5, 1, 2], #[0, 4, 5, 2, 1, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4867 : CheckedMaskMove where
+  level := 4
+  source := 21655
+  destination := 510
+  witness := ⟨#[0, 4, 5, 2, 1, 3], #[0, 4, 3, 5, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4868 : CheckedMaskMove where
+  level := 4
+  source := 21767
+  destination := 956
+  witness := ⟨#[0, 3, 4, 5, 1, 2], #[0, 4, 5, 1, 2, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4869 : CheckedMaskMove where
+  level := 4
+  source := 21767
+  destination := 956
+  witness := ⟨#[0, 3, 5, 4, 1, 2], #[0, 4, 5, 1, 3, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4870 : CheckedMaskMove where
+  level := 4
+  source := 21767
+  destination := 956
+  witness := ⟨#[1, 2, 4, 5, 0, 3], #[4, 0, 1, 5, 2, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4871 : CheckedMaskMove where
+  level := 4
+  source := 21767
+  destination := 956
+  witness := ⟨#[1, 2, 5, 4, 0, 3], #[4, 0, 1, 5, 3, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4872 : CheckedMaskMove where
+  level := 4
+  source := 25735
+  destination := 956
+  witness := ⟨#[0, 4, 5, 3, 1, 2], #[0, 4, 5, 3, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4873 : CheckedMaskMove where
+  level := 4
+  source := 25735
+  destination := 956
+  witness := ⟨#[0, 5, 4, 3, 1, 2], #[0, 4, 5, 3, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4874 : CheckedMaskMove where
+  level := 4
+  source := 25735
+  destination := 956
+  witness := ⟨#[1, 4, 5, 2, 0, 3], #[4, 0, 3, 5, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4875 : CheckedMaskMove where
+  level := 4
+  source := 25735
+  destination := 956
+  witness := ⟨#[1, 5, 4, 2, 0, 3], #[4, 0, 3, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4876 : CheckedMaskMove where
+  level := 4
+  source := 25751
+  destination := 958
+  witness := ⟨#[0, 4, 5, 3, 1, 2], #[0, 4, 5, 3, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4877 : CheckedMaskMove where
+  level := 4
+  source := 25751
+  destination := 958
+  witness := ⟨#[0, 5, 4, 3, 1, 2], #[0, 4, 5, 3, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4878 : CheckedMaskMove where
+  level := 4
+  source := 25863
+  destination := 956
+  witness := ⟨#[0, 4, 3, 5, 2, 1], #[0, 5, 4, 2, 1, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4879 : CheckedMaskMove where
+  level := 4
+  source := 25863
+  destination := 956
+  witness := ⟨#[0, 5, 3, 4, 2, 1], #[0, 5, 4, 2, 3, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4880 : CheckedMaskMove where
+  level := 4
+  source := 25863
+  destination := 956
+  witness := ⟨#[1, 4, 2, 5, 3, 0], #[5, 0, 2, 4, 1, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4881 : CheckedMaskMove where
+  level := 4
+  source := 25863
+  destination := 956
+  witness := ⟨#[1, 5, 2, 4, 3, 0], #[5, 0, 2, 4, 3, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4882 : CheckedMaskMove where
+  level := 4
+  source := 29719
+  destination := 766
+  witness := ⟨#[0, 5, 4, 3, 1, 2], #[0, 4, 5, 3, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4883 : CheckedMaskMove where
+  level := 4
+  source := 29831
+  destination := 958
+  witness := ⟨#[1, 4, 5, 2, 0, 3], #[4, 0, 3, 5, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4884 : CheckedMaskMove where
+  level := 4
+  source := 29831
+  destination := 958
+  witness := ⟨#[1, 5, 4, 2, 0, 3], #[4, 0, 3, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4885 : CheckedMaskMove where
+  level := 4
+  source := 29847
+  destination := 1022
+  witness := ⟨#[0, 4, 5, 2, 1, 3], #[0, 4, 3, 5, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4886 : CheckedMaskMove where
+  level := 4
+  source := 29847
+  destination := 1022
+  witness := ⟨#[0, 4, 5, 3, 1, 2], #[0, 4, 5, 3, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4887 : CheckedMaskMove where
+  level := 4
+  source := 29847
+  destination := 1022
+  witness := ⟨#[0, 5, 4, 2, 1, 3], #[0, 4, 3, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4888 : CheckedMaskMove where
+  level := 4
+  source := 29847
+  destination := 1022
+  witness := ⟨#[0, 5, 4, 3, 1, 2], #[0, 4, 5, 3, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4889 : CheckedMaskMove where
+  level := 4
+  source := 29847
+  destination := 1022
+  witness := ⟨#[1, 4, 5, 3, 0, 2], #[4, 0, 5, 3, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4890 : CheckedMaskMove where
+  level := 4
+  source := 29847
+  destination := 1022
+  witness := ⟨#[1, 5, 4, 3, 0, 2], #[4, 0, 5, 3, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4891 : CheckedMaskMove where
+  level := 4
+  source := 29959
+  destination := 1916
+  witness := ⟨#[0, 4, 5, 3, 1, 2], #[0, 4, 5, 3, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4892 : CheckedMaskMove where
+  level := 4
+  source := 29959
+  destination := 1916
+  witness := ⟨#[0, 5, 4, 3, 2, 1], #[0, 5, 4, 3, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4893 : CheckedMaskMove where
+  level := 4
+  source := 17491
+  destination := 922
+  witness := ⟨#[0, 2, 5, 3, 1, 4], #[0, 4, 1, 3, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4894 : CheckedMaskMove where
+  level := 4
+  source := 17495
+  destination := 926
+  witness := ⟨#[0, 2, 5, 3, 1, 4], #[0, 4, 1, 3, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4895 : CheckedMaskMove where
+  level := 4
+  source := 17495
+  destination := 926
+  witness := ⟨#[0, 3, 4, 2, 1, 5], #[0, 4, 3, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4896 : CheckedMaskMove where
+  level := 4
+  source := 17495
+  destination := 926
+  witness := ⟨#[0, 3, 5, 2, 1, 4], #[0, 4, 3, 1, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4897 : CheckedMaskMove where
+  level := 4
+  source := 17603
+  destination := 693
+  witness := ⟨#[2, 1, 3, 4, 0, 5], #[4, 1, 0, 2, 3, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4898 : CheckedMaskMove where
+  level := 4
+  source := 17603
+  destination := 693
+  witness := ⟨#[3, 0, 2, 5, 1, 4], #[1, 4, 2, 0, 5, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4899 : CheckedMaskMove where
+  level := 4
+  source := 17607
+  destination := 762
+  witness := ⟨#[1, 2, 4, 3, 0, 5], #[4, 0, 1, 3, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4900 : CheckedMaskMove where
+  level := 4
+  source := 17619
+  destination := 954
+  witness := ⟨#[0, 2, 4, 3, 1, 5], #[0, 4, 1, 3, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4901 : CheckedMaskMove where
+  level := 4
+  source := 17619
+  destination := 954
+  witness := ⟨#[0, 2, 5, 3, 1, 4], #[0, 4, 1, 3, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4902 : CheckedMaskMove where
+  level := 4
+  source := 17619
+  destination := 954
+  witness := ⟨#[1, 2, 4, 3, 0, 5], #[4, 0, 1, 3, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4903 : CheckedMaskMove where
+  level := 4
+  source := 17619
+  destination := 954
+  witness := ⟨#[1, 2, 5, 3, 0, 4], #[4, 0, 1, 3, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4904 : CheckedMaskMove where
+  level := 4
+  source := 17623
+  destination := 958
+  witness := ⟨#[0, 2, 4, 3, 1, 5], #[0, 4, 1, 3, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4905 : CheckedMaskMove where
+  level := 4
+  source := 17623
+  destination := 958
+  witness := ⟨#[0, 2, 5, 3, 1, 4], #[0, 4, 1, 3, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4906 : CheckedMaskMove where
+  level := 4
+  source := 17731
+  destination := 700
+  witness := ⟨#[3, 0, 2, 5, 1, 4], #[1, 4, 2, 0, 5, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4907 : CheckedMaskMove where
+  level := 4
+  source := 17731
+  destination := 700
+  witness := ⟨#[4, 0, 1, 5, 2, 3], #[1, 2, 4, 5, 0, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4908 : CheckedMaskMove where
+  level := 4
+  source := 17735
+  destination := 1881
+  witness := ⟨#[0, 1, 4, 5, 2, 3], #[0, 1, 4, 5, 2, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4909 : CheckedMaskMove where
+  level := 4
+  source := 17735
+  destination := 1881
+  witness := ⟨#[1, 0, 3, 5, 2, 4], #[1, 0, 4, 2, 5, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4910 : CheckedMaskMove where
+  level := 4
+  source := 21587
+  destination := 956
+  witness := ⟨#[0, 3, 5, 2, 1, 4], #[0, 4, 3, 1, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4911 : CheckedMaskMove where
+  level := 4
+  source := 21587
+  destination := 956
+  witness := ⟨#[1, 2, 4, 3, 0, 5], #[4, 0, 1, 3, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4912 : CheckedMaskMove where
+  level := 4
+  source := 21587
+  destination := 956
+  witness := ⟨#[1, 2, 5, 3, 0, 4], #[4, 0, 1, 3, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4913 : CheckedMaskMove where
+  level := 4
+  source := 21591
+  destination := 958
+  witness := ⟨#[0, 3, 5, 2, 1, 4], #[0, 4, 3, 1, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4914 : CheckedMaskMove where
+  level := 4
+  source := 21699
+  destination := 701
+  witness := ⟨#[2, 1, 3, 4, 0, 5], #[4, 1, 0, 2, 3, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4915 : CheckedMaskMove where
+  level := 4
+  source := 21703
+  destination := 766
+  witness := ⟨#[1, 2, 4, 3, 0, 5], #[4, 0, 1, 3, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4916 : CheckedMaskMove where
+  level := 4
+  source := 21703
+  destination := 766
+  witness := ⟨#[1, 3, 4, 2, 0, 5], #[4, 0, 3, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4917 : CheckedMaskMove where
+  level := 4
+  source := 21715
+  destination := 958
+  witness := ⟨#[1, 2, 4, 3, 0, 5], #[4, 0, 1, 3, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4918 : CheckedMaskMove where
+  level := 4
+  source := 21715
+  destination := 958
+  witness := ⟨#[1, 2, 5, 3, 0, 4], #[4, 0, 1, 3, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4919 : CheckedMaskMove where
+  level := 4
+  source := 21719
+  destination := 1022
+  witness := ⟨#[0, 2, 4, 3, 1, 5], #[0, 4, 1, 3, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4920 : CheckedMaskMove where
+  level := 4
+  source := 21719
+  destination := 1022
+  witness := ⟨#[0, 2, 5, 3, 1, 4], #[0, 4, 1, 3, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4921 : CheckedMaskMove where
+  level := 4
+  source := 21719
+  destination := 1022
+  witness := ⟨#[0, 3, 4, 2, 1, 5], #[0, 4, 3, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4922 : CheckedMaskMove where
+  level := 4
+  source := 21719
+  destination := 1022
+  witness := ⟨#[0, 3, 5, 2, 1, 4], #[0, 4, 3, 1, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4923 : CheckedMaskMove where
+  level := 4
+  source := 21719
+  destination := 1022
+  witness := ⟨#[1, 2, 4, 3, 0, 5], #[4, 0, 1, 3, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4924 : CheckedMaskMove where
+  level := 4
+  source := 21719
+  destination := 1022
+  witness := ⟨#[1, 2, 5, 3, 0, 4], #[4, 0, 1, 3, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4925 : CheckedMaskMove where
+  level := 4
+  source := 21827
+  destination := 956
+  witness := ⟨#[2, 1, 3, 4, 0, 5], #[4, 1, 0, 2, 3, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4926 : CheckedMaskMove where
+  level := 4
+  source := 21827
+  destination := 956
+  witness := ⟨#[2, 1, 3, 5, 0, 4], #[4, 1, 0, 2, 5, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4927 : CheckedMaskMove where
+  level := 4
+  source := 21827
+  destination := 956
+  witness := ⟨#[3, 0, 2, 4, 1, 5], #[1, 4, 2, 0, 3, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4928 : CheckedMaskMove where
+  level := 4
+  source := 21827
+  destination := 956
+  witness := ⟨#[3, 0, 2, 5, 1, 4], #[1, 4, 2, 0, 5, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4929 : CheckedMaskMove where
+  level := 4
+  source := 21831
+  destination := 1916
+  witness := ⟨#[1, 2, 5, 3, 0, 4], #[4, 0, 1, 3, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4930 : CheckedMaskMove where
+  level := 4
+  source := 21831
+  destination := 1916
+  witness := ⟨#[2, 1, 4, 3, 0, 5], #[4, 1, 0, 3, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4931 : CheckedMaskMove where
+  level := 4
+  source := 25683
+  destination := 1884
+  witness := ⟨#[0, 5, 4, 1, 2, 3], #[0, 3, 4, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4932 : CheckedMaskMove where
+  level := 4
+  source := 25683
+  destination := 1884
+  witness := ⟨#[3, 1, 2, 5, 4, 0], #[5, 1, 2, 0, 4, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4933 : CheckedMaskMove where
+  level := 4
+  source := 25795
+  destination := 1884
+  witness := ⟨#[1, 3, 5, 2, 0, 4], #[4, 0, 3, 1, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4934 : CheckedMaskMove where
+  level := 4
+  source := 25795
+  destination := 1884
+  witness := ⟨#[2, 3, 4, 1, 0, 5], #[4, 3, 0, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4935 : CheckedMaskMove where
+  level := 4
+  source := 25795
+  destination := 1884
+  witness := ⟨#[4, 0, 2, 5, 3, 1], #[1, 5, 2, 4, 0, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4936 : CheckedMaskMove where
+  level := 4
+  source := 25795
+  destination := 1884
+  witness := ⟨#[5, 0, 1, 4, 3, 2], #[1, 2, 5, 4, 3, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4937 : CheckedMaskMove where
+  level := 4
+  source := 25799
+  destination := 1916
+  witness := ⟨#[1, 3, 5, 2, 0, 4], #[4, 0, 3, 1, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4938 : CheckedMaskMove where
+  level := 4
+  source := 25799
+  destination := 1916
+  witness := ⟨#[2, 3, 4, 1, 0, 5], #[4, 3, 0, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4939 : CheckedMaskMove where
+  level := 4
+  source := 25811
+  destination := 2012
+  witness := ⟨#[0, 3, 5, 2, 1, 4], #[0, 4, 3, 1, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4940 : CheckedMaskMove where
+  level := 4
+  source := 25811
+  destination := 2012
+  witness := ⟨#[0, 4, 5, 2, 1, 3], #[0, 4, 3, 5, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4941 : CheckedMaskMove where
+  level := 4
+  source := 25811
+  destination := 2012
+  witness := ⟨#[1, 3, 5, 2, 0, 4], #[4, 0, 3, 1, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4942 : CheckedMaskMove where
+  level := 4
+  source := 25811
+  destination := 2012
+  witness := ⟨#[1, 4, 5, 2, 0, 3], #[4, 0, 3, 5, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4943 : CheckedMaskMove where
+  level := 4
+  source := 25811
+  destination := 2012
+  witness := ⟨#[3, 0, 2, 5, 4, 1], #[1, 5, 2, 0, 4, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4944 : CheckedMaskMove where
+  level := 4
+  source := 25811
+  destination := 2012
+  witness := ⟨#[3, 1, 2, 5, 4, 0], #[5, 1, 2, 0, 4, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4945 : CheckedMaskMove where
+  level := 4
+  source := 25811
+  destination := 2012
+  witness := ⟨#[4, 0, 2, 5, 3, 1], #[1, 5, 2, 4, 0, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4946 : CheckedMaskMove where
+  level := 4
+  source := 25811
+  destination := 2012
+  witness := ⟨#[4, 1, 2, 5, 3, 0], #[5, 1, 2, 4, 0, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4947 : CheckedMaskMove where
+  level := 4
+  source := 25815
+  destination := 2014
+  witness := ⟨#[0, 3, 5, 2, 1, 4], #[0, 4, 3, 1, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4948 : CheckedMaskMove where
+  level := 4
+  source := 25815
+  destination := 2014
+  witness := ⟨#[0, 4, 5, 2, 1, 3], #[0, 4, 3, 5, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4949 : CheckedMaskMove where
+  level := 4
+  source := 25923
+  destination := 1881
+  witness := ⟨#[3, 1, 2, 5, 4, 0], #[5, 1, 2, 0, 4, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4950 : CheckedMaskMove where
+  level := 4
+  source := 25923
+  destination := 1881
+  witness := ⟨#[4, 0, 2, 5, 3, 1], #[1, 5, 2, 4, 0, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4951 : CheckedMaskMove where
+  level := 4
+  source := 25927
+  destination := 5948
+  witness := ⟨#[0, 3, 5, 4, 1, 2], #[0, 4, 5, 1, 3, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4952 : CheckedMaskMove where
+  level := 4
+  source := 25927
+  destination := 5948
+  witness := ⟨#[0, 4, 5, 3, 1, 2], #[0, 4, 5, 3, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4953 : CheckedMaskMove where
+  level := 4
+  source := 25927
+  destination := 5948
+  witness := ⟨#[2, 3, 1, 4, 5, 0], #[5, 2, 0, 1, 3, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4954 : CheckedMaskMove where
+  level := 4
+  source := 29891
+  destination := 1885
+  witness := ⟨#[2, 3, 4, 1, 0, 5], #[4, 3, 0, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4955 : CheckedMaskMove where
+  level := 4
+  source := 29895
+  destination := 1917
+  witness := ⟨#[2, 3, 4, 1, 0, 5], #[4, 3, 0, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4956 : CheckedMaskMove where
+  level := 4
+  source := 29907
+  destination := 2014
+  witness := ⟨#[1, 3, 5, 2, 0, 4], #[4, 0, 3, 1, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4957 : CheckedMaskMove where
+  level := 4
+  source := 29907
+  destination := 2014
+  witness := ⟨#[1, 4, 5, 2, 0, 3], #[4, 0, 3, 5, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4958 : CheckedMaskMove where
+  level := 4
+  source := 29911
+  destination := 2046
+  witness := ⟨#[0, 3, 5, 2, 1, 4], #[0, 4, 3, 1, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4959 : CheckedMaskMove where
+  level := 4
+  source := 29911
+  destination := 2046
+  witness := ⟨#[0, 4, 5, 2, 1, 3], #[0, 4, 3, 5, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4960 : CheckedMaskMove where
+  level := 4
+  source := 29911
+  destination := 2046
+  witness := ⟨#[1, 3, 5, 2, 0, 4], #[4, 0, 3, 1, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4961 : CheckedMaskMove where
+  level := 4
+  source := 29911
+  destination := 2046
+  witness := ⟨#[1, 4, 5, 2, 0, 3], #[4, 0, 3, 5, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4962 : CheckedMaskMove where
+  level := 4
+  source := 30019
+  destination := 5948
+  witness := ⟨#[1, 2, 5, 3, 0, 4], #[4, 0, 1, 3, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4963 : CheckedMaskMove where
+  level := 4
+  source := 30019
+  destination := 5948
+  witness := ⟨#[1, 2, 5, 4, 0, 3], #[4, 0, 1, 5, 3, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4964 : CheckedMaskMove where
+  level := 4
+  source := 30019
+  destination := 5948
+  witness := ⟨#[5, 0, 1, 3, 2, 4], #[1, 2, 4, 3, 5, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4965 : CheckedMaskMove where
+  level := 4
+  source := 30019
+  destination := 5948
+  witness := ⟨#[5, 0, 1, 4, 2, 3], #[1, 2, 4, 5, 3, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4966 : CheckedMaskMove where
+  level := 4
+  source := 30023
+  destination := 6010
+  witness := ⟨#[0, 4, 5, 2, 1, 3], #[0, 4, 3, 5, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4967 : CheckedMaskMove where
+  level := 4
+  source := 30023
+  destination := 6010
+  witness := ⟨#[1, 3, 5, 2, 0, 4], #[4, 0, 3, 1, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4968 : CheckedMaskMove where
+  level := 4
+  source := 18051
+  destination := 693
+  witness := ⟨#[2, 3, 1, 4, 0, 5], #[4, 2, 0, 1, 3, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4969 : CheckedMaskMove where
+  level := 4
+  source := 18051
+  destination := 693
+  witness := ⟨#[3, 2, 0, 5, 1, 4], #[2, 4, 1, 0, 5, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4970 : CheckedMaskMove where
+  level := 4
+  source := 18055
+  destination := 762
+  witness := ⟨#[1, 4, 2, 3, 0, 5], #[4, 0, 2, 3, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4971 : CheckedMaskMove where
+  level := 4
+  source := 18067
+  destination := 954
+  witness := ⟨#[0, 4, 2, 3, 1, 5], #[0, 4, 2, 3, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4972 : CheckedMaskMove where
+  level := 4
+  source := 18067
+  destination := 954
+  witness := ⟨#[0, 5, 2, 3, 1, 4], #[0, 4, 2, 3, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4973 : CheckedMaskMove where
+  level := 4
+  source := 18067
+  destination := 954
+  witness := ⟨#[1, 4, 2, 3, 0, 5], #[4, 0, 2, 3, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4974 : CheckedMaskMove where
+  level := 4
+  source := 18067
+  destination := 954
+  witness := ⟨#[1, 5, 2, 3, 0, 4], #[4, 0, 2, 3, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4975 : CheckedMaskMove where
+  level := 4
+  source := 18071
+  destination := 958
+  witness := ⟨#[0, 4, 2, 3, 1, 5], #[0, 4, 2, 3, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4976 : CheckedMaskMove where
+  level := 4
+  source := 18071
+  destination := 958
+  witness := ⟨#[0, 5, 2, 3, 1, 4], #[0, 4, 2, 3, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4977 : CheckedMaskMove where
+  level := 4
+  source := 18179
+  destination := 700
+  witness := ⟨#[3, 2, 0, 5, 4, 1], #[2, 5, 1, 0, 4, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4978 : CheckedMaskMove where
+  level := 4
+  source := 18179
+  destination := 700
+  witness := ⟨#[4, 1, 0, 5, 3, 2], #[2, 1, 5, 4, 0, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4979 : CheckedMaskMove where
+  level := 4
+  source := 18183
+  destination := 1881
+  witness := ⟨#[0, 4, 1, 5, 3, 2], #[0, 2, 5, 4, 1, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4980 : CheckedMaskMove where
+  level := 4
+  source := 18183
+  destination := 1881
+  witness := ⟨#[1, 3, 0, 5, 4, 2], #[2, 0, 5, 1, 4, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4981 : CheckedMaskMove where
+  level := 4
+  source := 22147
+  destination := 701
+  witness := ⟨#[2, 3, 1, 4, 0, 5], #[4, 2, 0, 1, 3, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4982 : CheckedMaskMove where
+  level := 4
+  source := 22151
+  destination := 766
+  witness := ⟨#[1, 4, 2, 3, 0, 5], #[4, 0, 2, 3, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4983 : CheckedMaskMove where
+  level := 4
+  source := 22151
+  destination := 766
+  witness := ⟨#[1, 4, 3, 2, 0, 5], #[4, 0, 3, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4984 : CheckedMaskMove where
+  level := 4
+  source := 22163
+  destination := 958
+  witness := ⟨#[1, 4, 2, 3, 0, 5], #[4, 0, 2, 3, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4985 : CheckedMaskMove where
+  level := 4
+  source := 22163
+  destination := 958
+  witness := ⟨#[1, 5, 2, 3, 0, 4], #[4, 0, 2, 3, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4986 : CheckedMaskMove where
+  level := 4
+  source := 22167
+  destination := 1022
+  witness := ⟨#[0, 4, 2, 3, 1, 5], #[0, 4, 2, 3, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4987 : CheckedMaskMove where
+  level := 4
+  source := 22167
+  destination := 1022
+  witness := ⟨#[0, 4, 3, 2, 1, 5], #[0, 4, 3, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4988 : CheckedMaskMove where
+  level := 4
+  source := 22167
+  destination := 1022
+  witness := ⟨#[0, 5, 2, 3, 1, 4], #[0, 4, 2, 3, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4989 : CheckedMaskMove where
+  level := 4
+  source := 22167
+  destination := 1022
+  witness := ⟨#[0, 5, 3, 2, 1, 4], #[0, 4, 3, 2, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4990 : CheckedMaskMove where
+  level := 4
+  source := 22167
+  destination := 1022
+  witness := ⟨#[1, 4, 2, 3, 0, 5], #[4, 0, 2, 3, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4991 : CheckedMaskMove where
+  level := 4
+  source := 22275
+  destination := 1881
+  witness := ⟨#[3, 2, 1, 5, 0, 4], #[4, 2, 1, 0, 5, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4992 : CheckedMaskMove where
+  level := 4
+  source := 22275
+  destination := 1881
+  witness := ⟨#[4, 2, 0, 5, 1, 3], #[2, 4, 1, 5, 0, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4993 : CheckedMaskMove where
+  level := 4
+  source := 22279
+  destination := 5948
+  witness := ⟨#[0, 5, 3, 4, 2, 1], #[0, 5, 4, 2, 3, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4994 : CheckedMaskMove where
+  level := 4
+  source := 22279
+  destination := 5948
+  witness := ⟨#[0, 5, 4, 3, 2, 1], #[0, 5, 4, 3, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4995 : CheckedMaskMove where
+  level := 4
+  source := 22279
+  destination := 5948
+  witness := ⟨#[2, 1, 3, 4, 0, 5], #[4, 1, 0, 2, 3, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4996 : CheckedMaskMove where
+  level := 4
+  source := 26131
+  destination := 954
+  witness := ⟨#[2, 3, 1, 4, 5, 0], #[5, 2, 0, 1, 3, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4997 : CheckedMaskMove where
+  level := 4
+  source := 26131
+  destination := 954
+  witness := ⟨#[2, 3, 1, 5, 4, 0], #[5, 2, 0, 1, 4, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4998 : CheckedMaskMove where
+  level := 4
+  source := 26135
+  destination := 1751
+  witness := ⟨#[0, 5, 2, 3, 4, 1], #[0, 5, 2, 3, 4, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m4999 : CheckedMaskMove where
+  level := 4
+  source := 26243
+  destination := 1884
+  witness := ⟨#[1, 5, 3, 2, 0, 4], #[4, 0, 3, 2, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5000 : CheckedMaskMove where
+  level := 4
+  source := 26243
+  destination := 1884
+  witness := ⟨#[2, 4, 3, 1, 0, 5], #[4, 3, 0, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5001 : CheckedMaskMove where
+  level := 4
+  source := 26243
+  destination := 1884
+  witness := ⟨#[4, 2, 0, 5, 3, 1], #[2, 5, 1, 4, 0, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5002 : CheckedMaskMove where
+  level := 4
+  source := 26243
+  destination := 1884
+  witness := ⟨#[5, 1, 0, 4, 3, 2], #[2, 1, 5, 4, 3, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5003 : CheckedMaskMove where
+  level := 4
+  source := 26247
+  destination := 1916
+  witness := ⟨#[1, 5, 3, 2, 0, 4], #[4, 0, 3, 2, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5004 : CheckedMaskMove where
+  level := 4
+  source := 26247
+  destination := 1916
+  witness := ⟨#[2, 4, 3, 1, 0, 5], #[4, 3, 0, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5005 : CheckedMaskMove where
+  level := 4
+  source := 26259
+  destination := 2012
+  witness := ⟨#[0, 5, 3, 2, 1, 4], #[0, 4, 3, 2, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5006 : CheckedMaskMove where
+  level := 4
+  source := 26259
+  destination := 2012
+  witness := ⟨#[0, 5, 4, 2, 1, 3], #[0, 4, 3, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5007 : CheckedMaskMove where
+  level := 4
+  source := 26259
+  destination := 2012
+  witness := ⟨#[1, 5, 3, 2, 0, 4], #[4, 0, 3, 2, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5008 : CheckedMaskMove where
+  level := 4
+  source := 26259
+  destination := 2012
+  witness := ⟨#[1, 5, 4, 2, 0, 3], #[4, 0, 3, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5009 : CheckedMaskMove where
+  level := 4
+  source := 26259
+  destination := 2012
+  witness := ⟨#[3, 2, 0, 5, 4, 1], #[2, 5, 1, 0, 4, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5010 : CheckedMaskMove where
+  level := 4
+  source := 26259
+  destination := 2012
+  witness := ⟨#[3, 2, 1, 5, 4, 0], #[5, 2, 1, 0, 4, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5011 : CheckedMaskMove where
+  level := 4
+  source := 26259
+  destination := 2012
+  witness := ⟨#[4, 2, 0, 5, 3, 1], #[2, 5, 1, 4, 0, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5012 : CheckedMaskMove where
+  level := 4
+  source := 26259
+  destination := 2012
+  witness := ⟨#[4, 2, 1, 5, 3, 0], #[5, 2, 1, 4, 0, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5013 : CheckedMaskMove where
+  level := 4
+  source := 26263
+  destination := 2014
+  witness := ⟨#[0, 5, 3, 2, 1, 4], #[0, 4, 3, 2, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5014 : CheckedMaskMove where
+  level := 4
+  source := 26263
+  destination := 2014
+  witness := ⟨#[0, 5, 4, 2, 1, 3], #[0, 4, 3, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5015 : CheckedMaskMove where
+  level := 4
+  source := 26371
+  destination := 956
+  witness := ⟨#[2, 3, 1, 4, 5, 0], #[5, 2, 0, 1, 3, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5016 : CheckedMaskMove where
+  level := 4
+  source := 26371
+  destination := 956
+  witness := ⟨#[2, 3, 1, 5, 4, 0], #[5, 2, 0, 1, 4, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5017 : CheckedMaskMove where
+  level := 4
+  source := 26371
+  destination := 956
+  witness := ⟨#[3, 2, 0, 4, 5, 1], #[2, 5, 1, 0, 3, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5018 : CheckedMaskMove where
+  level := 4
+  source := 26371
+  destination := 956
+  witness := ⟨#[3, 2, 0, 5, 4, 1], #[2, 5, 1, 0, 4, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5019 : CheckedMaskMove where
+  level := 4
+  source := 26375
+  destination := 1916
+  witness := ⟨#[1, 5, 2, 3, 4, 0], #[5, 0, 2, 3, 4, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5020 : CheckedMaskMove where
+  level := 4
+  source := 26375
+  destination := 1916
+  witness := ⟨#[2, 4, 1, 3, 5, 0], #[5, 2, 0, 3, 1, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5021 : CheckedMaskMove where
+  level := 4
+  source := 30227
+  destination := 1788
+  witness := ⟨#[0, 5, 4, 1, 2, 3], #[0, 3, 4, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5022 : CheckedMaskMove where
+  level := 4
+  source := 30227
+  destination := 1788
+  witness := ⟨#[0, 5, 4, 2, 1, 3], #[0, 4, 3, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5023 : CheckedMaskMove where
+  level := 4
+  source := 30231
+  destination := 1789
+  witness := ⟨#[0, 5, 4, 1, 2, 3], #[0, 3, 4, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5024 : CheckedMaskMove where
+  level := 4
+  source := 30339
+  destination := 1885
+  witness := ⟨#[2, 4, 3, 1, 0, 5], #[4, 3, 0, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5025 : CheckedMaskMove where
+  level := 4
+  source := 30343
+  destination := 1917
+  witness := ⟨#[2, 4, 3, 1, 0, 5], #[4, 3, 0, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5026 : CheckedMaskMove where
+  level := 4
+  source := 30355
+  destination := 2014
+  witness := ⟨#[1, 5, 3, 2, 0, 4], #[4, 0, 3, 2, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5027 : CheckedMaskMove where
+  level := 4
+  source := 30355
+  destination := 2014
+  witness := ⟨#[1, 5, 4, 2, 0, 3], #[4, 0, 3, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5028 : CheckedMaskMove where
+  level := 4
+  source := 30359
+  destination := 2046
+  witness := ⟨#[0, 5, 3, 2, 1, 4], #[0, 4, 3, 2, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5029 : CheckedMaskMove where
+  level := 4
+  source := 30359
+  destination := 2046
+  witness := ⟨#[0, 5, 4, 2, 1, 3], #[0, 4, 3, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5030 : CheckedMaskMove where
+  level := 4
+  source := 30359
+  destination := 2046
+  witness := ⟨#[1, 5, 3, 2, 0, 4], #[4, 0, 3, 2, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5031 : CheckedMaskMove where
+  level := 4
+  source := 30359
+  destination := 2046
+  witness := ⟨#[1, 5, 4, 2, 0, 3], #[4, 0, 3, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5032 : CheckedMaskMove where
+  level := 4
+  source := 30467
+  destination := 5948
+  witness := ⟨#[1, 5, 2, 3, 4, 0], #[5, 0, 2, 3, 4, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5033 : CheckedMaskMove where
+  level := 4
+  source := 30467
+  destination := 5948
+  witness := ⟨#[1, 5, 2, 4, 3, 0], #[5, 0, 2, 4, 3, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5034 : CheckedMaskMove where
+  level := 4
+  source := 30467
+  destination := 5948
+  witness := ⟨#[5, 1, 0, 3, 4, 2], #[2, 1, 5, 3, 4, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5035 : CheckedMaskMove where
+  level := 4
+  source := 30467
+  destination := 5948
+  witness := ⟨#[5, 1, 0, 4, 3, 2], #[2, 1, 5, 4, 3, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5036 : CheckedMaskMove where
+  level := 4
+  source := 30471
+  destination := 6010
+  witness := ⟨#[0, 5, 4, 2, 3, 1], #[0, 5, 3, 4, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5037 : CheckedMaskMove where
+  level := 4
+  source := 30471
+  destination := 6010
+  witness := ⟨#[1, 5, 3, 2, 4, 0], #[5, 0, 3, 2, 4, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5038 : CheckedMaskMove where
+  level := 4
+  source := 18115
+  destination := 954
+  witness := ⟨#[4, 0, 1, 5, 2, 3], #[1, 2, 4, 5, 0, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5039 : CheckedMaskMove where
+  level := 4
+  source := 18115
+  destination := 954
+  witness := ⟨#[4, 1, 0, 5, 2, 3], #[2, 1, 4, 5, 0, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5040 : CheckedMaskMove where
+  level := 4
+  source := 18115
+  destination := 954
+  witness := ⟨#[5, 0, 1, 4, 2, 3], #[1, 2, 4, 5, 3, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5041 : CheckedMaskMove where
+  level := 4
+  source := 18115
+  destination := 954
+  witness := ⟨#[5, 1, 0, 4, 2, 3], #[2, 1, 4, 5, 3, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5042 : CheckedMaskMove where
+  level := 4
+  source := 18119
+  destination := 1788
+  witness := ⟨#[1, 3, 4, 2, 0, 5], #[4, 0, 3, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5043 : CheckedMaskMove where
+  level := 4
+  source := 18119
+  destination := 1788
+  witness := ⟨#[1, 4, 3, 2, 0, 5], #[4, 0, 3, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5044 : CheckedMaskMove where
+  level := 4
+  source := 18131
+  destination := 2012
+  witness := ⟨#[4, 0, 1, 5, 3, 2], #[1, 2, 5, 4, 0, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5045 : CheckedMaskMove where
+  level := 4
+  source := 18131
+  destination := 2012
+  witness := ⟨#[4, 1, 0, 5, 3, 2], #[2, 1, 5, 4, 0, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5046 : CheckedMaskMove where
+  level := 4
+  source := 18135
+  destination := 2014
+  witness := ⟨#[0, 3, 4, 2, 1, 5], #[0, 4, 3, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5047 : CheckedMaskMove where
+  level := 4
+  source := 18135
+  destination := 2014
+  witness := ⟨#[0, 4, 3, 2, 1, 5], #[0, 4, 3, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5048 : CheckedMaskMove where
+  level := 4
+  source := 18243
+  destination := 956
+  witness := ⟨#[4, 0, 1, 5, 2, 3], #[1, 2, 4, 5, 0, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5049 : CheckedMaskMove where
+  level := 4
+  source := 18243
+  destination := 956
+  witness := ⟨#[4, 1, 0, 5, 3, 2], #[2, 1, 5, 4, 0, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5050 : CheckedMaskMove where
+  level := 4
+  source := 18243
+  destination := 956
+  witness := ⟨#[5, 0, 1, 4, 2, 3], #[1, 2, 4, 5, 3, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5051 : CheckedMaskMove where
+  level := 4
+  source := 18243
+  destination := 956
+  witness := ⟨#[5, 1, 0, 4, 3, 2], #[2, 1, 5, 4, 3, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5052 : CheckedMaskMove where
+  level := 4
+  source := 18247
+  destination := 5948
+  witness := ⟨#[3, 0, 2, 4, 1, 5], #[1, 4, 2, 0, 3, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5053 : CheckedMaskMove where
+  level := 4
+  source := 18247
+  destination := 5948
+  witness := ⟨#[3, 2, 0, 4, 5, 1], #[2, 5, 1, 0, 3, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5054 : CheckedMaskMove where
+  level := 4
+  source := 22099
+  destination := 1916
+  witness := ⟨#[0, 5, 3, 1, 2, 4], #[0, 3, 4, 2, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5055 : CheckedMaskMove where
+  level := 4
+  source := 22167
+  destination := 1022
+  witness := ⟨#[1, 5, 2, 3, 0, 4], #[4, 0, 2, 3, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5056 : CheckedMaskMove where
+  level := 4
+  source := 22211
+  destination := 1751
+  witness := ⟨#[4, 1, 2, 3, 0, 5], #[4, 1, 2, 3, 0, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5057 : CheckedMaskMove where
+  level := 4
+  source := 22211
+  destination := 1751
+  witness := ⟨#[4, 2, 1, 3, 0, 5], #[4, 2, 1, 3, 0, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5058 : CheckedMaskMove where
+  level := 4
+  source := 22215
+  destination := 1789
+  witness := ⟨#[2, 3, 4, 1, 0, 5], #[4, 3, 0, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5059 : CheckedMaskMove where
+  level := 4
+  source := 22215
+  destination := 1789
+  witness := ⟨#[2, 4, 3, 1, 0, 5], #[4, 3, 0, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5060 : CheckedMaskMove where
+  level := 4
+  source := 22227
+  destination := 2014
+  witness := ⟨#[1, 3, 4, 2, 0, 5], #[4, 0, 3, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5061 : CheckedMaskMove where
+  level := 4
+  source := 22227
+  destination := 2014
+  witness := ⟨#[1, 4, 3, 2, 0, 5], #[4, 0, 3, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5062 : CheckedMaskMove where
+  level := 4
+  source := 22231
+  destination := 2046
+  witness := ⟨#[0, 3, 4, 2, 1, 5], #[0, 4, 3, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5063 : CheckedMaskMove where
+  level := 4
+  source := 22231
+  destination := 2046
+  witness := ⟨#[0, 4, 3, 2, 1, 5], #[0, 4, 3, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5064 : CheckedMaskMove where
+  level := 4
+  source := 22339
+  destination := 1916
+  witness := ⟨#[4, 0, 2, 3, 1, 5], #[1, 4, 2, 3, 0, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5065 : CheckedMaskMove where
+  level := 4
+  source := 22339
+  destination := 1916
+  witness := ⟨#[5, 0, 1, 3, 2, 4], #[1, 2, 4, 3, 5, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5066 : CheckedMaskMove where
+  level := 4
+  source := 22343
+  destination := 6010
+  witness := ⟨#[3, 1, 4, 2, 0, 5], #[4, 1, 3, 0, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5067 : CheckedMaskMove where
+  level := 4
+  source := 22343
+  destination := 6010
+  witness := ⟨#[4, 0, 3, 2, 1, 5], #[1, 4, 3, 2, 0, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5068 : CheckedMaskMove where
+  level := 4
+  source := 26195
+  destination := 2012
+  witness := ⟨#[0, 5, 4, 1, 2, 3], #[0, 3, 4, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5069 : CheckedMaskMove where
+  level := 4
+  source := 26195
+  destination := 2012
+  witness := ⟨#[1, 5, 4, 0, 2, 3], #[3, 0, 4, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5070 : CheckedMaskMove where
+  level := 4
+  source := 26195
+  destination := 2012
+  witness := ⟨#[4, 2, 0, 3, 5, 1], #[2, 5, 1, 3, 0, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5071 : CheckedMaskMove where
+  level := 4
+  source := 26199
+  destination := 2013
+  witness := ⟨#[0, 5, 4, 1, 2, 3], #[0, 3, 4, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5072 : CheckedMaskMove where
+  level := 4
+  source := 26307
+  destination := 2012
+  witness := ⟨#[2, 3, 4, 0, 1, 5], #[3, 4, 0, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5073 : CheckedMaskMove where
+  level := 4
+  source := 26307
+  destination := 2012
+  witness := ⟨#[2, 4, 3, 0, 1, 5], #[3, 4, 0, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5074 : CheckedMaskMove where
+  level := 4
+  source := 26307
+  destination := 2012
+  witness := ⟨#[5, 0, 1, 3, 4, 2], #[1, 2, 5, 3, 4, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5075 : CheckedMaskMove where
+  level := 4
+  source := 26307
+  destination := 2012
+  witness := ⟨#[5, 0, 1, 4, 3, 2], #[1, 2, 5, 4, 3, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5076 : CheckedMaskMove where
+  level := 4
+  source := 26307
+  destination := 2012
+  witness := ⟨#[5, 1, 0, 3, 4, 2], #[2, 1, 5, 3, 4, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5077 : CheckedMaskMove where
+  level := 4
+  source := 26307
+  destination := 2012
+  witness := ⟨#[5, 1, 0, 4, 3, 2], #[2, 1, 5, 4, 3, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5078 : CheckedMaskMove where
+  level := 4
+  source := 26311
+  destination := 2014
+  witness := ⟨#[2, 3, 4, 0, 1, 5], #[3, 4, 0, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5079 : CheckedMaskMove where
+  level := 4
+  source := 26311
+  destination := 2014
+  witness := ⟨#[2, 4, 3, 0, 1, 5], #[3, 4, 0, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5080 : CheckedMaskMove where
+  level := 4
+  source := 26323
+  destination := 4060
+  witness := ⟨#[0, 3, 4, 2, 1, 5], #[0, 4, 3, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5081 : CheckedMaskMove where
+  level := 4
+  source := 26323
+  destination := 4060
+  witness := ⟨#[0, 3, 5, 2, 1, 4], #[0, 4, 3, 1, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5082 : CheckedMaskMove where
+  level := 4
+  source := 26323
+  destination := 4060
+  witness := ⟨#[0, 4, 3, 2, 1, 5], #[0, 4, 3, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5083 : CheckedMaskMove where
+  level := 4
+  source := 26323
+  destination := 4060
+  witness := ⟨#[0, 4, 5, 1, 2, 3], #[0, 3, 4, 5, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5084 : CheckedMaskMove where
+  level := 4
+  source := 26323
+  destination := 4060
+  witness := ⟨#[0, 5, 3, 2, 1, 4], #[0, 4, 3, 2, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5085 : CheckedMaskMove where
+  level := 4
+  source := 26323
+  destination := 4060
+  witness := ⟨#[0, 5, 4, 1, 2, 3], #[0, 3, 4, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5086 : CheckedMaskMove where
+  level := 4
+  source := 26323
+  destination := 4060
+  witness := ⟨#[2, 3, 4, 1, 0, 5], #[4, 3, 0, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5087 : CheckedMaskMove where
+  level := 4
+  source := 26323
+  destination := 4060
+  witness := ⟨#[2, 4, 3, 1, 0, 5], #[4, 3, 0, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5088 : CheckedMaskMove where
+  level := 4
+  source := 26323
+  destination := 4060
+  witness := ⟨#[2, 4, 5, 1, 0, 3], #[4, 3, 0, 5, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5089 : CheckedMaskMove where
+  level := 4
+  source := 26323
+  destination := 4060
+  witness := ⟨#[2, 5, 4, 1, 0, 3], #[4, 3, 0, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5090 : CheckedMaskMove where
+  level := 4
+  source := 26323
+  destination := 4060
+  witness := ⟨#[3, 0, 2, 5, 4, 1], #[1, 5, 2, 0, 4, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5091 : CheckedMaskMove where
+  level := 4
+  source := 26323
+  destination := 4060
+  witness := ⟨#[3, 2, 0, 5, 4, 1], #[2, 5, 1, 0, 4, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5092 : CheckedMaskMove where
+  level := 4
+  source := 26323
+  destination := 4060
+  witness := ⟨#[5, 0, 2, 3, 4, 1], #[1, 5, 2, 3, 4, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5093 : CheckedMaskMove where
+  level := 4
+  source := 26323
+  destination := 4060
+  witness := ⟨#[5, 1, 0, 3, 4, 2], #[2, 1, 5, 3, 4, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5094 : CheckedMaskMove where
+  level := 4
+  source := 26327
+  destination := 4061
+  witness := ⟨#[0, 3, 4, 1, 2, 5], #[0, 3, 4, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5095 : CheckedMaskMove where
+  level := 4
+  source := 26327
+  destination := 4061
+  witness := ⟨#[0, 3, 5, 1, 2, 4], #[0, 3, 4, 1, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5096 : CheckedMaskMove where
+  level := 4
+  source := 26327
+  destination := 4061
+  witness := ⟨#[0, 4, 3, 1, 2, 5], #[0, 3, 4, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5097 : CheckedMaskMove where
+  level := 4
+  source := 26327
+  destination := 4061
+  witness := ⟨#[0, 4, 5, 1, 2, 3], #[0, 3, 4, 5, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5098 : CheckedMaskMove where
+  level := 4
+  source := 26327
+  destination := 4061
+  witness := ⟨#[0, 5, 3, 1, 2, 4], #[0, 3, 4, 2, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5099 : CheckedMaskMove where
+  level := 4
+  source := 26327
+  destination := 4061
+  witness := ⟨#[0, 5, 4, 1, 2, 3], #[0, 3, 4, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5100 : CheckedMaskMove where
+  level := 4
+  source := 26435
+  destination := 1916
+  witness := ⟨#[4, 2, 0, 3, 5, 1], #[2, 5, 1, 3, 0, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5101 : CheckedMaskMove where
+  level := 4
+  source := 26435
+  destination := 1916
+  witness := ⟨#[5, 1, 0, 3, 4, 2], #[2, 1, 5, 3, 4, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5102 : CheckedMaskMove where
+  level := 4
+  source := 26439
+  destination := 6010
+  witness := ⟨#[3, 4, 1, 2, 5, 0], #[5, 2, 3, 0, 1, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5103 : CheckedMaskMove where
+  level := 4
+  source := 26439
+  destination := 6010
+  witness := ⟨#[4, 3, 0, 2, 5, 1], #[2, 5, 3, 1, 0, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5104 : CheckedMaskMove where
+  level := 4
+  source := 30291
+  destination := 2014
+  witness := ⟨#[1, 5, 4, 0, 2, 3], #[3, 0, 4, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5105 : CheckedMaskMove where
+  level := 4
+  source := 30295
+  destination := 2015
+  witness := ⟨#[1, 5, 4, 0, 2, 3], #[3, 0, 4, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5106 : CheckedMaskMove where
+  level := 4
+  source := 30403
+  destination := 2013
+  witness := ⟨#[2, 3, 4, 0, 1, 5], #[3, 4, 0, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5107 : CheckedMaskMove where
+  level := 4
+  source := 30403
+  destination := 2013
+  witness := ⟨#[2, 3, 4, 1, 0, 5], #[4, 3, 0, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5108 : CheckedMaskMove where
+  level := 4
+  source := 30403
+  destination := 2013
+  witness := ⟨#[2, 4, 3, 0, 1, 5], #[3, 4, 0, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5109 : CheckedMaskMove where
+  level := 4
+  source := 30403
+  destination := 2013
+  witness := ⟨#[2, 4, 3, 1, 0, 5], #[4, 3, 0, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5110 : CheckedMaskMove where
+  level := 4
+  source := 30407
+  destination := 2015
+  witness := ⟨#[2, 3, 4, 0, 1, 5], #[3, 4, 0, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5111 : CheckedMaskMove where
+  level := 4
+  source := 30407
+  destination := 2015
+  witness := ⟨#[2, 4, 3, 0, 1, 5], #[3, 4, 0, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5112 : CheckedMaskMove where
+  level := 4
+  source := 30419
+  destination := 4061
+  witness := ⟨#[2, 3, 4, 0, 1, 5], #[3, 4, 0, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5113 : CheckedMaskMove where
+  level := 4
+  source := 30419
+  destination := 4061
+  witness := ⟨#[2, 3, 4, 1, 0, 5], #[4, 3, 0, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5114 : CheckedMaskMove where
+  level := 4
+  source := 30419
+  destination := 4061
+  witness := ⟨#[2, 3, 5, 0, 1, 4], #[3, 4, 0, 1, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5115 : CheckedMaskMove where
+  level := 4
+  source := 30419
+  destination := 4061
+  witness := ⟨#[2, 4, 3, 0, 1, 5], #[3, 4, 0, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5116 : CheckedMaskMove where
+  level := 4
+  source := 30419
+  destination := 4061
+  witness := ⟨#[2, 4, 3, 1, 0, 5], #[4, 3, 0, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5117 : CheckedMaskMove where
+  level := 4
+  source := 30419
+  destination := 4061
+  witness := ⟨#[2, 4, 5, 1, 0, 3], #[4, 3, 0, 5, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5118 : CheckedMaskMove where
+  level := 4
+  source := 30419
+  destination := 4061
+  witness := ⟨#[2, 5, 3, 0, 1, 4], #[3, 4, 0, 2, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5119 : CheckedMaskMove where
+  level := 4
+  source := 30419
+  destination := 4061
+  witness := ⟨#[2, 5, 4, 0, 1, 3], #[3, 4, 0, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5120 : CheckedMaskMove where
+  level := 4
+  source := 30419
+  destination := 4061
+  witness := ⟨#[2, 5, 4, 1, 0, 3], #[4, 3, 0, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5121 : CheckedMaskMove where
+  level := 4
+  source := 30423
+  destination := 4063
+  witness := ⟨#[1, 3, 4, 0, 2, 5], #[3, 0, 4, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5122 : CheckedMaskMove where
+  level := 4
+  source := 30423
+  destination := 4063
+  witness := ⟨#[1, 3, 5, 0, 2, 4], #[3, 0, 4, 1, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5123 : CheckedMaskMove where
+  level := 4
+  source := 30423
+  destination := 4063
+  witness := ⟨#[1, 4, 3, 0, 2, 5], #[3, 0, 4, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5124 : CheckedMaskMove where
+  level := 4
+  source := 30423
+  destination := 4063
+  witness := ⟨#[1, 4, 5, 0, 2, 3], #[3, 0, 4, 5, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5125 : CheckedMaskMove where
+  level := 4
+  source := 30423
+  destination := 4063
+  witness := ⟨#[1, 5, 3, 0, 2, 4], #[3, 0, 4, 2, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5126 : CheckedMaskMove where
+  level := 4
+  source := 30423
+  destination := 4063
+  witness := ⟨#[1, 5, 4, 0, 2, 3], #[3, 0, 4, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5127 : CheckedMaskMove where
+  level := 4
+  source := 30531
+  destination := 6010
+  witness := ⟨#[5, 0, 1, 2, 3, 4], #[1, 2, 3, 4, 5, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5128 : CheckedMaskMove where
+  level := 4
+  source := 30531
+  destination := 6010
+  witness := ⟨#[5, 1, 0, 2, 4, 3], #[2, 1, 3, 5, 4, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5129 : CheckedMaskMove where
+  level := 4
+  source := 30535
+  destination := 7071
+  witness := ⟨#[1, 4, 5, 0, 2, 3], #[3, 0, 4, 5, 1, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5130 : CheckedMaskMove where
+  level := 4
+  source := 30535
+  destination := 7071
+  witness := ⟨#[1, 5, 4, 0, 3, 2], #[3, 0, 5, 4, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5131 : CheckedMaskMove where
+  level := 4
+  source := 30535
+  destination := 7071
+  witness := ⟨#[2, 3, 5, 0, 1, 4], #[3, 4, 0, 1, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5132 : CheckedMaskMove where
+  level := 4
+  source := 30535
+  destination := 7071
+  witness := ⟨#[3, 2, 4, 0, 1, 5], #[3, 4, 1, 0, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5133 : CheckedMaskMove where
+  level := 4
+  source := 30535
+  destination := 7071
+  witness := ⟨#[4, 1, 3, 0, 2, 5], #[3, 1, 4, 2, 0, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5134 : CheckedMaskMove where
+  level := 4
+  source := 30535
+  destination := 7071
+  witness := ⟨#[4, 3, 1, 0, 5, 2], #[3, 2, 5, 1, 0, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5135 : CheckedMaskMove where
+  level := 4
+  source := 30535
+  destination := 7071
+  witness := ⟨#[5, 2, 1, 0, 4, 3], #[3, 2, 1, 5, 4, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5136 : CheckedMaskMove where
+  level := 4
+  source := 6923
+  destination := 1884
+  witness := ⟨#[0, 4, 3, 1, 5, 2], #[0, 3, 5, 2, 1, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5137 : CheckedMaskMove where
+  level := 4
+  source := 6923
+  destination := 1884
+  witness := ⟨#[0, 5, 3, 2, 4, 1], #[0, 5, 3, 2, 4, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5138 : CheckedMaskMove where
+  level := 4
+  source := 6923
+  destination := 1884
+  witness := ⟨#[3, 1, 0, 4, 2, 5], #[2, 1, 4, 0, 3, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5139 : CheckedMaskMove where
+  level := 4
+  source := 6923
+  destination := 1884
+  witness := ⟨#[3, 2, 0, 5, 1, 4], #[2, 4, 1, 0, 5, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5140 : CheckedMaskMove where
+  level := 4
+  source := 6979
+  destination := 954
+  witness := ⟨#[4, 0, 1, 2, 3, 5], #[1, 2, 3, 4, 0, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5141 : CheckedMaskMove where
+  level := 4
+  source := 15115
+  destination := 1916
+  witness := ⟨#[0, 4, 3, 1, 5, 2], #[0, 3, 5, 2, 1, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5142 : CheckedMaskMove where
+  level := 4
+  source := 15115
+  destination := 1916
+  witness := ⟨#[0, 5, 3, 2, 4, 1], #[0, 5, 3, 2, 4, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5143 : CheckedMaskMove where
+  level := 4
+  source := 15171
+  destination := 1751
+  witness := ⟨#[4, 1, 2, 0, 5, 3], #[3, 1, 2, 5, 0, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5144 : CheckedMaskMove where
+  level := 4
+  source := 15171
+  destination := 1751
+  witness := ⟨#[4, 2, 1, 0, 5, 3], #[3, 2, 1, 5, 0, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5145 : CheckedMaskMove where
+  level := 4
+  source := 18119
+  destination := 1788
+  witness := ⟨#[2, 3, 4, 1, 0, 5], #[4, 3, 0, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5146 : CheckedMaskMove where
+  level := 4
+  source := 18119
+  destination := 1788
+  witness := ⟨#[2, 4, 3, 1, 0, 5], #[4, 3, 0, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5147 : CheckedMaskMove where
+  level := 4
+  source := 18247
+  destination := 5948
+  witness := ⟨#[4, 0, 2, 3, 1, 5], #[1, 4, 2, 3, 0, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5148 : CheckedMaskMove where
+  level := 4
+  source := 18247
+  destination := 5948
+  witness := ⟨#[4, 2, 0, 3, 5, 1], #[2, 5, 1, 3, 0, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5149 : CheckedMaskMove where
+  level := 4
+  source := 22231
+  destination := 2046
+  witness := ⟨#[1, 3, 4, 2, 0, 5], #[4, 0, 3, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5150 : CheckedMaskMove where
+  level := 4
+  source := 22231
+  destination := 2046
+  witness := ⟨#[1, 4, 3, 2, 0, 5], #[4, 0, 3, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5151 : CheckedMaskMove where
+  level := 4
+  source := 23307
+  destination := 2012
+  witness := ⟨#[0, 5, 3, 2, 4, 1], #[0, 5, 3, 2, 4, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5152 : CheckedMaskMove where
+  level := 4
+  source := 23307
+  destination := 2012
+  witness := ⟨#[0, 5, 4, 2, 3, 1], #[0, 5, 3, 4, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5153 : CheckedMaskMove where
+  level := 4
+  source := 23307
+  destination := 2012
+  witness := ⟨#[3, 2, 0, 5, 1, 4], #[2, 4, 1, 0, 5, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5154 : CheckedMaskMove where
+  level := 4
+  source := 23307
+  destination := 2012
+  witness := ⟨#[3, 2, 1, 5, 0, 4], #[4, 2, 1, 0, 5, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5155 : CheckedMaskMove where
+  level := 4
+  source := 23307
+  destination := 2012
+  witness := ⟨#[4, 2, 0, 5, 1, 3], #[2, 4, 1, 5, 0, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5156 : CheckedMaskMove where
+  level := 4
+  source := 23307
+  destination := 2012
+  witness := ⟨#[4, 2, 1, 5, 0, 3], #[4, 2, 1, 5, 0, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5157 : CheckedMaskMove where
+  level := 4
+  source := 23363
+  destination := 2012
+  witness := ⟨#[5, 0, 1, 3, 2, 4], #[1, 2, 4, 3, 5, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5158 : CheckedMaskMove where
+  level := 4
+  source := 23363
+  destination := 2012
+  witness := ⟨#[5, 0, 1, 4, 2, 3], #[1, 2, 4, 5, 3, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5159 : CheckedMaskMove where
+  level := 4
+  source := 23363
+  destination := 2012
+  witness := ⟨#[5, 1, 0, 4, 2, 3], #[2, 1, 4, 5, 3, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5160 : CheckedMaskMove where
+  level := 4
+  source := 26199
+  destination := 2013
+  witness := ⟨#[1, 5, 4, 0, 2, 3], #[3, 0, 4, 5, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5161 : CheckedMaskMove where
+  level := 4
+  source := 26323
+  destination := 4060
+  witness := ⟨#[3, 0, 1, 5, 4, 2], #[1, 2, 5, 0, 4, 3]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5162 : CheckedMaskMove where
+  level := 4
+  source := 26327
+  destination := 4061
+  witness := ⟨#[1, 3, 4, 0, 2, 5], #[3, 0, 4, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5163 : CheckedMaskMove where
+  level := 4
+  source := 26327
+  destination := 4061
+  witness := ⟨#[1, 3, 5, 0, 2, 4], #[3, 0, 4, 1, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5164 : CheckedMaskMove where
+  level := 4
+  source := 26327
+  destination := 4061
+  witness := ⟨#[1, 4, 3, 0, 2, 5], #[3, 0, 4, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5165 : CheckedMaskMove where
+  level := 4
+  source := 26327
+  destination := 4061
+  witness := ⟨#[1, 5, 3, 0, 2, 4], #[3, 0, 4, 2, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5166 : CheckedMaskMove where
+  level := 4
+  source := 30419
+  destination := 4061
+  witness := ⟨#[2, 3, 5, 1, 0, 4], #[4, 3, 0, 1, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5167 : CheckedMaskMove where
+  level := 4
+  source := 30423
+  destination := 4063
+  witness := ⟨#[2, 3, 4, 0, 1, 5], #[3, 4, 0, 1, 2, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5168 : CheckedMaskMove where
+  level := 4
+  source := 30423
+  destination := 4063
+  witness := ⟨#[2, 3, 5, 0, 1, 4], #[3, 4, 0, 1, 5, 2]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5169 : CheckedMaskMove where
+  level := 4
+  source := 30423
+  destination := 4063
+  witness := ⟨#[2, 4, 3, 0, 1, 5], #[3, 4, 0, 2, 1, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5170 : CheckedMaskMove where
+  level := 4
+  source := 30423
+  destination := 4063
+  witness := ⟨#[2, 5, 3, 0, 1, 4], #[3, 4, 0, 2, 5, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5171 : CheckedMaskMove where
+  level := 4
+  source := 30535
+  destination := 7071
+  witness := ⟨#[5, 1, 2, 0, 3, 4], #[3, 1, 2, 4, 5, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5172 : CheckedMaskMove where
+  level := 4
+  source := 31499
+  destination := 2014
+  witness := ⟨#[1, 5, 3, 2, 4, 0], #[5, 0, 3, 2, 4, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5173 : CheckedMaskMove where
+  level := 4
+  source := 31499
+  destination := 2014
+  witness := ⟨#[1, 5, 4, 2, 3, 0], #[5, 0, 3, 4, 2, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5174 : CheckedMaskMove where
+  level := 4
+  source := 31555
+  destination := 2013
+  witness := ⟨#[2, 3, 4, 0, 5, 1], #[3, 5, 0, 1, 2, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5175 : CheckedMaskMove where
+  level := 4
+  source := 31555
+  destination := 2013
+  witness := ⟨#[2, 3, 4, 1, 5, 0], #[5, 3, 0, 1, 2, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5176 : CheckedMaskMove where
+  level := 4
+  source := 31555
+  destination := 2013
+  witness := ⟨#[2, 4, 3, 1, 5, 0], #[5, 3, 0, 2, 1, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5177 : CheckedMaskMove where
+  level := 5
+  source := 1091627
+  destination := 6844
+  witness := ⟨#[0, 6, 3, 1, 5, 2, 4], #[0, 3, 5, 2, 6, 4, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5178 : CheckedMaskMove where
+  level := 5
+  source := 1091627
+  destination := 6844
+  witness := ⟨#[0, 6, 3, 2, 4, 1, 5], #[0, 5, 3, 2, 4, 6, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5179 : CheckedMaskMove where
+  level := 5
+  source := 1092107
+  destination := 7092
+  witness := ⟨#[1, 5, 3, 2, 4, 0, 6], #[5, 0, 3, 2, 4, 1, 6]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5180 : CheckedMaskMove where
+  level := 5
+  source := 1092139
+  destination := 7868
+  witness := ⟨#[0, 5, 3, 2, 4, 1, 6], #[0, 5, 3, 2, 4, 1, 6]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5181 : CheckedMaskMove where
+  level := 5
+  source := 1092139
+  destination := 7868
+  witness := ⟨#[0, 6, 3, 2, 4, 1, 5], #[0, 5, 3, 2, 4, 6, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5182 : CheckedMaskMove where
+  level := 5
+  source := 1092227
+  destination := 7084
+  witness := ⟨#[2, 3, 4, 0, 6, 1, 5], #[3, 5, 0, 1, 2, 6, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5183 : CheckedMaskMove where
+  level := 5
+  source := 1092227
+  destination := 7084
+  witness := ⟨#[2, 3, 4, 1, 5, 0, 6], #[5, 3, 0, 1, 2, 4, 6]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5184 : CheckedMaskMove where
+  level := 5
+  source := 1092227
+  destination := 7084
+  witness := ⟨#[2, 4, 3, 1, 5, 0, 6], #[5, 3, 0, 2, 1, 4, 6]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5185 : CheckedMaskMove where
+  level := 5
+  source := 1092259
+  destination := 15276
+  witness := ⟨#[1, 3, 4, 0, 6, 2, 5], #[3, 0, 5, 1, 2, 6, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5186 : CheckedMaskMove where
+  level := 5
+  source := 1092619
+  destination := 44340
+  witness := ⟨#[0, 6, 3, 2, 5, 4, 1], #[0, 6, 3, 2, 5, 4, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5187 : CheckedMaskMove where
+  level := 5
+  source := 1092619
+  destination := 44340
+  witness := ⟨#[3, 4, 0, 5, 2, 6, 1], #[2, 6, 4, 0, 1, 3, 5]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5188 : CheckedMaskMove where
+  level := 5
+  source := 1092739
+  destination := 42218
+  witness := ⟨#[6, 0, 1, 2, 5, 3, 4], #[1, 2, 3, 5, 6, 4, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5189 : CheckedMaskMove where
+  level := 5
+  source := 1092739
+  destination := 42218
+  witness := ⟨#[6, 1, 0, 2, 5, 4, 3], #[2, 1, 3, 6, 5, 4, 0]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5190 : CheckedMaskMove where
+  level := 5
+  source := 1157163
+  destination := 6908
+  witness := ⟨#[0, 6, 3, 1, 5, 2, 4], #[0, 3, 5, 2, 6, 4, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5191 : CheckedMaskMove where
+  level := 5
+  source := 1157163
+  destination := 6908
+  witness := ⟨#[0, 6, 3, 2, 4, 1, 5], #[0, 5, 3, 2, 4, 6, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5192 : CheckedMaskMove where
+  level := 5
+  source := 1157643
+  destination := 7094
+  witness := ⟨#[1, 5, 3, 2, 4, 0, 6], #[5, 0, 3, 2, 4, 1, 6]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5193 : CheckedMaskMove where
+  level := 5
+  source := 1157675
+  destination := 7932
+  witness := ⟨#[0, 5, 3, 2, 4, 1, 6], #[0, 5, 3, 2, 4, 1, 6]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5194 : CheckedMaskMove where
+  level := 5
+  source := 1157675
+  destination := 7932
+  witness := ⟨#[0, 6, 3, 2, 4, 1, 5], #[0, 5, 3, 2, 4, 6, 1]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5195 : CheckedMaskMove where
+  level := 5
+  source := 1157763
+  destination := 7085
+  witness := ⟨#[2, 3, 4, 0, 6, 1, 5], #[3, 5, 0, 1, 2, 6, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5196 : CheckedMaskMove where
+  level := 5
+  source := 1157763
+  destination := 7085
+  witness := ⟨#[2, 3, 4, 1, 5, 0, 6], #[5, 3, 0, 1, 2, 4, 6]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5197 : CheckedMaskMove where
+  level := 5
+  source := 1157763
+  destination := 7085
+  witness := ⟨#[2, 4, 3, 1, 5, 0, 6], #[5, 3, 0, 2, 1, 4, 6]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5198 : CheckedMaskMove where
+  level := 5
+  source := 1157795
+  destination := 15277
+  witness := ⟨#[2, 3, 4, 0, 6, 1, 5], #[3, 5, 0, 1, 2, 6, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+noncomputable def m5199 : CheckedMaskMove where
+  level := 5
+  source := 1157795
+  destination := 15277
+  witness := ⟨#[2, 4, 3, 0, 6, 1, 5], #[3, 5, 0, 2, 1, 6, 4]⟩
+  valid := by decide +kernel
+  mask_eq := by decide +kernel
+
+end EN.Certificate.RowMoves000325

@@ -1,9 +1,22 @@
 module
+public import EN.Certificate.ReplayCatalogueKeys.Size4Part001
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part003
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part004
+public import EN.Certificate.ReplayCompact.Counts3Part000
+public import EN.Certificate.ReplayCompactTargets
+public import EN.Certificate.ReplayDirectWitness
+public import EN.Certificate.ReplayMaskMoves
+public import EN.Certificate.ReplayMin.Minimum3
+public import EN.Certificate.ReplayMin.Minimum4
+public import EN.Certificate.ReplayMin.Minimum5
+public import EN.Certificate.ReplayObjectiveWitness
+public import EN.Certificate.ReplayPreparedTargets
+public import ENReplay.RowMoves000325.P000
+public import ENReplay.RowCheck000325
+meta import ENReplay.KernelRfl
 public import EN.Certificate.ReplayGluingRows.Block309.Flags
-public import EN.Certificate.ReplayGluingRows.Block309.Rows032From000.Targets
 public import EN.Certificate.ReplayGluingMaskMoves
 public import EN.Certificate.ReplayFinSlices
-public import EN.Certificate.ReplayGluingRows.Block309.Rows032From000.MaskMoves.Part0000
 public import ENReplay.Keys.P001
 
 @[expose] public section
@@ -95,36 +108,22 @@ noncomputable def Row036From000Witnesses : Array (List (VerifiedReplayKey × Che
   [],
   [],
   [],
-  [(EN.Certificate.SharedKeys.v00031, EN.Certificate.ReplayGluingRows.Block309.Rows032From000.MaskMoves.Part0000.maskMove0)],
-  [(EN.Certificate.SharedKeys.v00057, EN.Certificate.ReplayGluingRows.Block309.Rows032From000.MaskMoves.Part0000.maskMove1)]
+  [(EN.Certificate.SharedKeys.v00031, EN.Certificate.RowMoves000325.m0)],
+  [(EN.Certificate.SharedKeys.v00057, EN.Certificate.RowMoves000325.m1)]
 ]
 
 noncomputable def Row036From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row036From000Claim (j : Fin 38) : Prop :=
+def Row036From000Test (j : Fin 38) : Bool :=
     treeMaskGluingCellOK block root (blockIndex 36) (Row036From000Column j)
       (flagsPresent _) (flagsPresent _)
-      (Row036From000Witnesses[j.val]?.getD []) (Row036From000[j.val]?.getD ([], [])).1 = true
+      (Row036From000Witnesses[j.val]?.getD []) (Row036From000[j.val]?.getD ([], [])).1
 
-theorem Row036From000Slice0Cell0 : Row036From000Claim (indexAfter (n := 38) 36 (indexFromSlice (0 : Fin ((2 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row036From000Slice0Cell1 : Row036From000Claim (indexAfter (n := 38) 36 (indexFromSlice (0 : Fin ((2 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row036From000Slice0 : ∀ j : Fin (indexSliceWidth 2 (0 : Fin ((2 + 15) / 16))),
-    Row036From000Claim (indexAfter (n := 38) 36 (indexFromSlice (0 : Fin ((2 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row036From000Slice0Cell0
-  · exact Row036From000Slice0Cell1
+abbrev Row036From000Claim (j : Fin 38) : Prop := Row036From000Test j = true
 
 theorem Row036From000Tail : ∀ j : Fin 2, Row036From000Claim (indexAfter (n := 38) 36 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row036From000Slice0
+  exact RowCheck000325.sound (fun j : Fin 2 => Row036From000Test (indexAfter (n := 38) 36 j)) (by checked_rfl)
 
 theorem Row036From000Check : ∀ j : Fin 38, 36 ≤ j.val + 0 → Row036From000Claim j := by
   intro j hupper
@@ -221,31 +220,21 @@ noncomputable def Row037From000Witnesses : Array (List (VerifiedReplayKey × Che
   [],
   [],
   [],
-  [(EN.Certificate.SharedKeys.v00028, EN.Certificate.ReplayGluingRows.Block309.Rows032From000.MaskMoves.Part0000.maskMove1)]
+  [(EN.Certificate.SharedKeys.v00028, EN.Certificate.RowMoves000325.m1)]
 ]
 
 noncomputable def Row037From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row037From000Claim (j : Fin 38) : Prop :=
+def Row037From000Test (j : Fin 38) : Bool :=
     treeMaskGluingCellOK block root (blockIndex 37) (Row037From000Column j)
       (flagsPresent _) (flagsPresent _)
-      (Row037From000Witnesses[j.val]?.getD []) (Row037From000[j.val]?.getD ([], [])).1 = true
+      (Row037From000Witnesses[j.val]?.getD []) (Row037From000[j.val]?.getD ([], [])).1
 
-theorem Row037From000Slice0Cell0 : Row037From000Claim (indexAfter (n := 38) 37 (indexFromSlice (0 : Fin ((1 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row037From000Slice0 : ∀ j : Fin (indexSliceWidth 1 (0 : Fin ((1 + 15) / 16))),
-    Row037From000Claim (indexAfter (n := 38) 37 (indexFromSlice (0 : Fin ((1 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row037From000Slice0Cell0
+abbrev Row037From000Claim (j : Fin 38) : Prop := Row037From000Test j = true
 
 theorem Row037From000Tail : ∀ j : Fin 1, Row037From000Claim (indexAfter (n := 38) 37 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row037From000Slice0
+  exact RowCheck000325.sound (fun j : Fin 1 => Row037From000Test (indexAfter (n := 38) 37 j)) (by checked_rfl)
 
 theorem Row037From000Check : ∀ j : Fin 38, 37 ≤ j.val + 0 → Row037From000Claim j := by
   intro j hupper

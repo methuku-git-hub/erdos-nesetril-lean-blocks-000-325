@@ -1,9 +1,38 @@
 module
+public import EN.Certificate.ReplayCatalogueKeys.Size4Part000
+public import EN.Certificate.ReplayCatalogueKeys.Size4Part001
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part001
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part002
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part003
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part001
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part003
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part005
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part006
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part007
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part008
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part009
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part010
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part011
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part012
+public import EN.Certificate.ReplayCatalogueKeys.Size6Part013
+public import EN.Certificate.ReplayCompact.Counts3Part000
+public import EN.Certificate.ReplayCompactTargets
+public import EN.Certificate.ReplayDirectWitness
+public import EN.Certificate.ReplayMaskMoves
+public import EN.Certificate.ReplayMin.Minimum3
+public import EN.Certificate.ReplayMin.Minimum4
+public import EN.Certificate.ReplayMin.Minimum5
+public import EN.Certificate.ReplayMin.Minimum6
+public import EN.Certificate.ReplayObjectiveWitness
+public import EN.Certificate.ReplayPreparedTargets
+public import ENReplay.RowMoves000325.P000
+public import ENReplay.RowMoves000325.P001
+public import ENReplay.RowMoves000325.P002
+public import ENReplay.RowCheck000325
+meta import ENReplay.KernelRfl
 public import EN.Certificate.ReplayGluingRows.Block017.Flags
-public import EN.Certificate.ReplayGluingRows.Block017.Rows008From000.Targets
 public import EN.Certificate.ReplayGluingMaskMoves
 public import EN.Certificate.ReplayFinSlices
-public import EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000
 public import ENReplay.Keys.P002
 public import ENReplay.Keys.P003
 public import ENReplay.Keys.P004
@@ -18,7 +47,6 @@ public import ENReplay.Keys.P013
 public import ENReplay.Keys.P014
 public import ENReplay.Keys.P015
 public import ENReplay.Keys.P017
-public import EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000
 public import ENReplay.Keys.P001
 public import ENReplay.Keys.P016
 public import ENReplay.Keys.P018
@@ -111,268 +139,66 @@ noncomputable def Row012From000Witnesses : Array (List (VerifiedReplayKey × Che
   [],
   [],
   [],
-  [(EN.Certificate.SharedKeys.v01446, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove19), (EN.Certificate.SharedKeys.v02276, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove48)],
-  [(EN.Certificate.SharedKeys.v01483, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove19), (EN.Certificate.SharedKeys.v02308, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove48)],
-  [(EN.Certificate.SharedKeys.v01462, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove20), (EN.Certificate.SharedKeys.v02292, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove49)],
-  [(EN.Certificate.SharedKeys.v01499, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove20), (EN.Certificate.SharedKeys.v02324, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove49)],
-  [(EN.Certificate.SharedKeys.v00270, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v01954, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove23), (EN.Certificate.SharedKeys.v02717, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove61)],
-  [(EN.Certificate.SharedKeys.v00329, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v01864, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove23), (EN.Certificate.SharedKeys.v02641, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove61)],
-  [(EN.Certificate.SharedKeys.v01917, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove23), (EN.Certificate.SharedKeys.v02751, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove61)],
-  [(EN.Certificate.SharedKeys.v02420, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove27), (EN.Certificate.SharedKeys.v02924, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove65)],
-  [(EN.Certificate.SharedKeys.v02436, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove29), (EN.Certificate.SharedKeys.v02945, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove66)],
-  [(EN.Certificate.SharedKeys.v02436, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove28), (EN.Certificate.SharedKeys.v02819, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove65)],
-  [(EN.Certificate.SharedKeys.v02477, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove27), (EN.Certificate.SharedKeys.v02979, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove65)],
-  [(EN.Certificate.SharedKeys.v02552, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove36), (EN.Certificate.SharedKeys.v03089, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove69)],
-  [(EN.Certificate.SharedKeys.v02565, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove36), (EN.Certificate.SharedKeys.v03126, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove69)],
-  [(EN.Certificate.SharedKeys.v02565, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove37), (EN.Certificate.SharedKeys.v03147, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove69)],
-  [(EN.Certificate.SharedKeys.v02607, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove36), (EN.Certificate.SharedKeys.v03176, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove69)],
-  [(EN.Certificate.SharedKeys.v02785, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v03335, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove74)],
-  [(EN.Certificate.SharedKeys.v02819, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v03372, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove74)],
-  [(EN.Certificate.SharedKeys.v02806, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v03286, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove74)],
-  [(EN.Certificate.SharedKeys.v02861, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v03393, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove74)],
-  [(EN.Certificate.SharedKeys.v02903, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v03422, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove74)],
-  [(EN.Certificate.SharedKeys.v01477, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove20), (EN.Certificate.SharedKeys.v02303, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove49)],
-  [(EN.Certificate.SharedKeys.v04132, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove80), (EN.Certificate.SharedKeys.v04647, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove95), (EN.Certificate.SharedKeys.v05705, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove110), (EN.Certificate.SharedKeys.v06862, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove119)],
-  [(EN.Certificate.SharedKeys.v04138, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove81), (EN.Certificate.SharedKeys.v04652, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove96), (EN.Certificate.SharedKeys.v05698, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove110), (EN.Certificate.SharedKeys.v06868, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove119)],
-  [(EN.Certificate.SharedKeys.v01514, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove20), (EN.Certificate.SharedKeys.v02339, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove49)],
-  [(EN.Certificate.SharedKeys.v04144, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove80), (EN.Certificate.SharedKeys.v04658, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove95), (EN.Certificate.SharedKeys.v05726, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove110), (EN.Certificate.SharedKeys.v06903, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove119)],
-  [(EN.Certificate.SharedKeys.v00285, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v01114, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove15), (EN.Certificate.SharedKeys.v02038, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove44)],
-  [(EN.Certificate.SharedKeys.v03967, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove84), (EN.Certificate.SharedKeys.v05213, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove103), (EN.Certificate.SharedKeys.v05213, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove113), (EN.Certificate.SharedKeys.v07497, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove122)],
-  [(EN.Certificate.SharedKeys.v00344, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v01151, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove15), (EN.Certificate.SharedKeys.v02075, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove44)],
-  [(EN.Certificate.SharedKeys.v03992, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove84), (EN.Certificate.SharedKeys.v05248, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove103), (EN.Certificate.SharedKeys.v05248, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove113), (EN.Certificate.SharedKeys.v07522, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove122)],
-  [(EN.Certificate.SharedKeys.v01156, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove16), (EN.Certificate.SharedKeys.v02117, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove44)],
-  [(EN.Certificate.SharedKeys.v03979, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove84), (EN.Certificate.SharedKeys.v05227, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove103), (EN.Certificate.SharedKeys.v05234, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove113), (EN.Certificate.SharedKeys.v07503, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove122)],
-  [(EN.Certificate.SharedKeys.v01453, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove19), (EN.Certificate.SharedKeys.v02283, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove48)],
-  [(EN.Certificate.SharedKeys.v04255, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove87), (EN.Certificate.SharedKeys.v05884, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove105), (EN.Certificate.SharedKeys.v06403, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v08908, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove125)],
-  [(EN.Certificate.SharedKeys.v01490, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove19), (EN.Certificate.SharedKeys.v02315, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove48)],
-  [(EN.Certificate.SharedKeys.v04266, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove87), (EN.Certificate.SharedKeys.v05895, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove105), (EN.Certificate.SharedKeys.v06424, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v08928, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove125)],
-  [(EN.Certificate.SharedKeys.v01472, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove20), (EN.Certificate.SharedKeys.v02298, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove51)],
-  [(EN.Certificate.SharedKeys.v04259, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove88), (EN.Certificate.SharedKeys.v05888, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove106), (EN.Certificate.SharedKeys.v06417, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v08921, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove125)],
-  [(EN.Certificate.SharedKeys.v01509, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove20), (EN.Certificate.SharedKeys.v02334, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove49)],
-  [(EN.Certificate.SharedKeys.v04259, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove90), (EN.Certificate.SharedKeys.v05888, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove108), (EN.Certificate.SharedKeys.v06445, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v08942, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove125)],
-  [(EN.Certificate.SharedKeys.v04266, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove89), (EN.Certificate.SharedKeys.v05895, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove107), (EN.Certificate.SharedKeys.v06438, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v08949, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove125)],
-  [(EN.Certificate.SharedKeys.v00290, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v01964, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove23), (EN.Certificate.SharedKeys.v02732, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove61)]
+  [(EN.Certificate.SharedKeys.v01446, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02276, EN.Certificate.RowMoves000325.m161)],
+  [(EN.Certificate.SharedKeys.v01483, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02308, EN.Certificate.RowMoves000325.m161)],
+  [(EN.Certificate.SharedKeys.v01462, EN.Certificate.RowMoves000325.m129), (EN.Certificate.SharedKeys.v02292, EN.Certificate.RowMoves000325.m162)],
+  [(EN.Certificate.SharedKeys.v01499, EN.Certificate.RowMoves000325.m129), (EN.Certificate.SharedKeys.v02324, EN.Certificate.RowMoves000325.m162)],
+  [(EN.Certificate.SharedKeys.v00270, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v01954, EN.Certificate.RowMoves000325.m132), (EN.Certificate.SharedKeys.v02717, EN.Certificate.RowMoves000325.m173)],
+  [(EN.Certificate.SharedKeys.v00329, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v01864, EN.Certificate.RowMoves000325.m132), (EN.Certificate.SharedKeys.v02641, EN.Certificate.RowMoves000325.m173)],
+  [(EN.Certificate.SharedKeys.v01917, EN.Certificate.RowMoves000325.m132), (EN.Certificate.SharedKeys.v02751, EN.Certificate.RowMoves000325.m173)],
+  [(EN.Certificate.SharedKeys.v02420, EN.Certificate.RowMoves000325.m136), (EN.Certificate.SharedKeys.v02924, EN.Certificate.RowMoves000325.m177)],
+  [(EN.Certificate.SharedKeys.v02436, EN.Certificate.RowMoves000325.m138), (EN.Certificate.SharedKeys.v02945, EN.Certificate.RowMoves000325.m178)],
+  [(EN.Certificate.SharedKeys.v02436, EN.Certificate.RowMoves000325.m137), (EN.Certificate.SharedKeys.v02819, EN.Certificate.RowMoves000325.m177)],
+  [(EN.Certificate.SharedKeys.v02477, EN.Certificate.RowMoves000325.m136), (EN.Certificate.SharedKeys.v02979, EN.Certificate.RowMoves000325.m177)],
+  [(EN.Certificate.SharedKeys.v02552, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03089, EN.Certificate.RowMoves000325.m181)],
+  [(EN.Certificate.SharedKeys.v02565, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03126, EN.Certificate.RowMoves000325.m181)],
+  [(EN.Certificate.SharedKeys.v02565, EN.Certificate.RowMoves000325.m146), (EN.Certificate.SharedKeys.v03147, EN.Certificate.RowMoves000325.m181)],
+  [(EN.Certificate.SharedKeys.v02607, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03176, EN.Certificate.RowMoves000325.m181)],
+  [(EN.Certificate.SharedKeys.v02785, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03335, EN.Certificate.RowMoves000325.m186)],
+  [(EN.Certificate.SharedKeys.v02819, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03372, EN.Certificate.RowMoves000325.m186)],
+  [(EN.Certificate.SharedKeys.v02806, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03286, EN.Certificate.RowMoves000325.m186)],
+  [(EN.Certificate.SharedKeys.v02861, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03393, EN.Certificate.RowMoves000325.m186)],
+  [(EN.Certificate.SharedKeys.v02903, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03422, EN.Certificate.RowMoves000325.m186)],
+  [(EN.Certificate.SharedKeys.v01477, EN.Certificate.RowMoves000325.m129), (EN.Certificate.SharedKeys.v02303, EN.Certificate.RowMoves000325.m162)],
+  [(EN.Certificate.SharedKeys.v04132, EN.Certificate.RowMoves000325.m775), (EN.Certificate.SharedKeys.v04647, EN.Certificate.RowMoves000325.m788), (EN.Certificate.SharedKeys.v05705, EN.Certificate.RowMoves000325.m226), (EN.Certificate.SharedKeys.v06862, EN.Certificate.RowMoves000325.m235)],
+  [(EN.Certificate.SharedKeys.v04138, EN.Certificate.RowMoves000325.m776), (EN.Certificate.SharedKeys.v04652, EN.Certificate.RowMoves000325.m789), (EN.Certificate.SharedKeys.v05698, EN.Certificate.RowMoves000325.m226), (EN.Certificate.SharedKeys.v06868, EN.Certificate.RowMoves000325.m235)],
+  [(EN.Certificate.SharedKeys.v01514, EN.Certificate.RowMoves000325.m129), (EN.Certificate.SharedKeys.v02339, EN.Certificate.RowMoves000325.m162)],
+  [(EN.Certificate.SharedKeys.v04144, EN.Certificate.RowMoves000325.m775), (EN.Certificate.SharedKeys.v04658, EN.Certificate.RowMoves000325.m788), (EN.Certificate.SharedKeys.v05726, EN.Certificate.RowMoves000325.m226), (EN.Certificate.SharedKeys.v06903, EN.Certificate.RowMoves000325.m235)],
+  [(EN.Certificate.SharedKeys.v00285, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v01114, EN.Certificate.RowMoves000325.m124), (EN.Certificate.SharedKeys.v02038, EN.Certificate.RowMoves000325.m157)],
+  [(EN.Certificate.SharedKeys.v03967, EN.Certificate.RowMoves000325.m779), (EN.Certificate.SharedKeys.v05213, EN.Certificate.RowMoves000325.m795), (EN.Certificate.SharedKeys.v05213, EN.Certificate.RowMoves000325.m802), (EN.Certificate.SharedKeys.v07497, EN.Certificate.RowMoves000325.m809)],
+  [(EN.Certificate.SharedKeys.v00344, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v01151, EN.Certificate.RowMoves000325.m124), (EN.Certificate.SharedKeys.v02075, EN.Certificate.RowMoves000325.m157)],
+  [(EN.Certificate.SharedKeys.v03992, EN.Certificate.RowMoves000325.m779), (EN.Certificate.SharedKeys.v05248, EN.Certificate.RowMoves000325.m795), (EN.Certificate.SharedKeys.v05248, EN.Certificate.RowMoves000325.m802), (EN.Certificate.SharedKeys.v07522, EN.Certificate.RowMoves000325.m809)],
+  [(EN.Certificate.SharedKeys.v01156, EN.Certificate.RowMoves000325.m125), (EN.Certificate.SharedKeys.v02117, EN.Certificate.RowMoves000325.m157)],
+  [(EN.Certificate.SharedKeys.v03979, EN.Certificate.RowMoves000325.m779), (EN.Certificate.SharedKeys.v05227, EN.Certificate.RowMoves000325.m795), (EN.Certificate.SharedKeys.v05234, EN.Certificate.RowMoves000325.m802), (EN.Certificate.SharedKeys.v07503, EN.Certificate.RowMoves000325.m809)],
+  [(EN.Certificate.SharedKeys.v01453, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02283, EN.Certificate.RowMoves000325.m161)],
+  [(EN.Certificate.SharedKeys.v04255, EN.Certificate.RowMoves000325.m782), (EN.Certificate.SharedKeys.v05884, EN.Certificate.RowMoves000325.m797), (EN.Certificate.SharedKeys.v06403, EN.Certificate.RowMoves000325.m805), (EN.Certificate.SharedKeys.v08908, EN.Certificate.RowMoves000325.m812)],
+  [(EN.Certificate.SharedKeys.v01490, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02315, EN.Certificate.RowMoves000325.m161)],
+  [(EN.Certificate.SharedKeys.v04266, EN.Certificate.RowMoves000325.m782), (EN.Certificate.SharedKeys.v05895, EN.Certificate.RowMoves000325.m797), (EN.Certificate.SharedKeys.v06424, EN.Certificate.RowMoves000325.m805), (EN.Certificate.SharedKeys.v08928, EN.Certificate.RowMoves000325.m812)],
+  [(EN.Certificate.SharedKeys.v01472, EN.Certificate.RowMoves000325.m129), (EN.Certificate.SharedKeys.v02298, EN.Certificate.RowMoves000325.m164)],
+  [(EN.Certificate.SharedKeys.v04259, EN.Certificate.RowMoves000325.m783), (EN.Certificate.SharedKeys.v05888, EN.Certificate.RowMoves000325.m798), (EN.Certificate.SharedKeys.v06417, EN.Certificate.RowMoves000325.m805), (EN.Certificate.SharedKeys.v08921, EN.Certificate.RowMoves000325.m812)],
+  [(EN.Certificate.SharedKeys.v01509, EN.Certificate.RowMoves000325.m129), (EN.Certificate.SharedKeys.v02334, EN.Certificate.RowMoves000325.m162)],
+  [(EN.Certificate.SharedKeys.v04259, EN.Certificate.RowMoves000325.m785), (EN.Certificate.SharedKeys.v05888, EN.Certificate.RowMoves000325.m800), (EN.Certificate.SharedKeys.v06445, EN.Certificate.RowMoves000325.m805), (EN.Certificate.SharedKeys.v08942, EN.Certificate.RowMoves000325.m812)],
+  [(EN.Certificate.SharedKeys.v04266, EN.Certificate.RowMoves000325.m784), (EN.Certificate.SharedKeys.v05895, EN.Certificate.RowMoves000325.m799), (EN.Certificate.SharedKeys.v06438, EN.Certificate.RowMoves000325.m805), (EN.Certificate.SharedKeys.v08949, EN.Certificate.RowMoves000325.m812)],
+  [(EN.Certificate.SharedKeys.v00290, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v01964, EN.Certificate.RowMoves000325.m132), (EN.Certificate.SharedKeys.v02732, EN.Certificate.RowMoves000325.m173)]
 ]
 
 noncomputable def Row012From000Column (j : Fin 58) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row012From000Claim (j : Fin 58) : Prop :=
+def Row012From000Test (j : Fin 58) : Bool :=
     treeMaskGluingCellOK block root (blockIndex 12) (Row012From000Column j)
       (flagsPresent _) (flagsPresent _)
-      (Row012From000Witnesses[j.val]?.getD []) (Row012From000[j.val]?.getD ([], [])).1 = true
+      (Row012From000Witnesses[j.val]?.getD []) (Row012From000[j.val]?.getD ([], [])).1
 
-theorem Row012From000Slice0Cell0 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (0 : Fin ((46 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice0Cell1 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (0 : Fin ((46 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice0Cell2 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (0 : Fin ((46 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice0Cell3 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (0 : Fin ((46 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice0Cell4 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (0 : Fin ((46 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice0Cell5 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (0 : Fin ((46 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice0Cell6 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (0 : Fin ((46 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice0Cell7 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (0 : Fin ((46 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice0Cell8 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (0 : Fin ((46 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice0Cell9 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (0 : Fin ((46 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice0Cell10 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (0 : Fin ((46 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice0Cell11 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (0 : Fin ((46 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice0Cell12 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (0 : Fin ((46 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice0Cell13 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (0 : Fin ((46 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice0Cell14 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (0 : Fin ((46 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice0Cell15 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (0 : Fin ((46 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice0 : ∀ j : Fin (indexSliceWidth 46 (0 : Fin ((46 + 15) / 16))),
-    Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (0 : Fin ((46 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row012From000Slice0Cell0
-  · exact Row012From000Slice0Cell1
-  · exact Row012From000Slice0Cell2
-  · exact Row012From000Slice0Cell3
-  · exact Row012From000Slice0Cell4
-  · exact Row012From000Slice0Cell5
-  · exact Row012From000Slice0Cell6
-  · exact Row012From000Slice0Cell7
-  · exact Row012From000Slice0Cell8
-  · exact Row012From000Slice0Cell9
-  · exact Row012From000Slice0Cell10
-  · exact Row012From000Slice0Cell11
-  · exact Row012From000Slice0Cell12
-  · exact Row012From000Slice0Cell13
-  · exact Row012From000Slice0Cell14
-  · exact Row012From000Slice0Cell15
-
-theorem Row012From000Slice1Cell0 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (1 : Fin ((46 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice1Cell1 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (1 : Fin ((46 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice1Cell2 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (1 : Fin ((46 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice1Cell3 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (1 : Fin ((46 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice1Cell4 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (1 : Fin ((46 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice1Cell5 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (1 : Fin ((46 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice1Cell6 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (1 : Fin ((46 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice1Cell7 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (1 : Fin ((46 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice1Cell8 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (1 : Fin ((46 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice1Cell9 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (1 : Fin ((46 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice1Cell10 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (1 : Fin ((46 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice1Cell11 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (1 : Fin ((46 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice1Cell12 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (1 : Fin ((46 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice1Cell13 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (1 : Fin ((46 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice1Cell14 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (1 : Fin ((46 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice1Cell15 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (1 : Fin ((46 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice1 : ∀ j : Fin (indexSliceWidth 46 (1 : Fin ((46 + 15) / 16))),
-    Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (1 : Fin ((46 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row012From000Slice1Cell0
-  · exact Row012From000Slice1Cell1
-  · exact Row012From000Slice1Cell2
-  · exact Row012From000Slice1Cell3
-  · exact Row012From000Slice1Cell4
-  · exact Row012From000Slice1Cell5
-  · exact Row012From000Slice1Cell6
-  · exact Row012From000Slice1Cell7
-  · exact Row012From000Slice1Cell8
-  · exact Row012From000Slice1Cell9
-  · exact Row012From000Slice1Cell10
-  · exact Row012From000Slice1Cell11
-  · exact Row012From000Slice1Cell12
-  · exact Row012From000Slice1Cell13
-  · exact Row012From000Slice1Cell14
-  · exact Row012From000Slice1Cell15
-
-theorem Row012From000Slice2Cell0 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (2 : Fin ((46 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice2Cell1 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (2 : Fin ((46 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice2Cell2 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (2 : Fin ((46 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice2Cell3 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (2 : Fin ((46 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice2Cell4 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (2 : Fin ((46 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice2Cell5 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (2 : Fin ((46 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice2Cell6 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (2 : Fin ((46 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice2Cell7 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (2 : Fin ((46 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice2Cell8 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (2 : Fin ((46 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice2Cell9 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (2 : Fin ((46 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice2Cell10 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (2 : Fin ((46 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice2Cell11 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (2 : Fin ((46 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice2Cell12 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (2 : Fin ((46 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice2Cell13 : Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (2 : Fin ((46 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row012From000Slice2 : ∀ j : Fin (indexSliceWidth 46 (2 : Fin ((46 + 15) / 16))),
-    Row012From000Claim (indexAfter (n := 58) 12 (indexFromSlice (2 : Fin ((46 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row012From000Slice2Cell0
-  · exact Row012From000Slice2Cell1
-  · exact Row012From000Slice2Cell2
-  · exact Row012From000Slice2Cell3
-  · exact Row012From000Slice2Cell4
-  · exact Row012From000Slice2Cell5
-  · exact Row012From000Slice2Cell6
-  · exact Row012From000Slice2Cell7
-  · exact Row012From000Slice2Cell8
-  · exact Row012From000Slice2Cell9
-  · exact Row012From000Slice2Cell10
-  · exact Row012From000Slice2Cell11
-  · exact Row012From000Slice2Cell12
-  · exact Row012From000Slice2Cell13
+abbrev Row012From000Claim (j : Fin 58) : Prop := Row012From000Test j = true
 
 theorem Row012From000Tail : ∀ j : Fin 46, Row012From000Claim (indexAfter (n := 58) 12 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row012From000Slice0
-  · exact Row012From000Slice1
-  · exact Row012From000Slice2
+  exact RowCheck000325.sound (fun j : Fin 46 => Row012From000Test (indexAfter (n := 58) 12 j)) (by checked_rfl)
 
 theorem Row012From000Check : ∀ j : Fin 58, 12 ≤ j.val + 0 → Row012From000Claim j := by
   intro j hupper
@@ -465,263 +291,65 @@ noncomputable def Row013From000Witnesses : Array (List (VerifiedReplayKey × Che
   [],
   [],
   [],
-  [(EN.Certificate.SharedKeys.v01620, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove19), (EN.Certificate.SharedKeys.v02361, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove48)],
-  [(EN.Certificate.SharedKeys.v01557, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove20), (EN.Certificate.SharedKeys.v02308, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove51)],
-  [(EN.Certificate.SharedKeys.v01636, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove20), (EN.Certificate.SharedKeys.v02372, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove49)],
-  [(EN.Certificate.SharedKeys.v00329, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v01864, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove23), (EN.Certificate.SharedKeys.v02641, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove61)],
-  [(EN.Certificate.SharedKeys.v00399, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v01832, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove23), (EN.Certificate.SharedKeys.v02620, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove61)],
-  [(EN.Certificate.SharedKeys.v01848, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove23), (EN.Certificate.SharedKeys.v02696, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove61)],
-  [(EN.Certificate.SharedKeys.v02436, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove29), (EN.Certificate.SharedKeys.v02945, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove66)],
-  [(EN.Certificate.SharedKeys.v02420, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove29), (EN.Certificate.SharedKeys.v02924, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove66)],
-  [(EN.Certificate.SharedKeys.v02449, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove29), (EN.Certificate.SharedKeys.v02840, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove65)],
-  [(EN.Certificate.SharedKeys.v02461, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove29), (EN.Certificate.SharedKeys.v03000, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove66)],
-  [(EN.Certificate.SharedKeys.v02565, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove36), (EN.Certificate.SharedKeys.v03126, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove69)],
-  [(EN.Certificate.SharedKeys.v02620, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove36), (EN.Certificate.SharedKeys.v03218, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove69)],
-  [(EN.Certificate.SharedKeys.v02662, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove36), (EN.Certificate.SharedKeys.v03176, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove71)],
-  [(EN.Certificate.SharedKeys.v02696, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove36), (EN.Certificate.SharedKeys.v03234, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove69)],
-  [(EN.Certificate.SharedKeys.v02819, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v03372, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove74)],
-  [(EN.Certificate.SharedKeys.v02924, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v03464, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove74)],
-  [(EN.Certificate.SharedKeys.v02840, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove41), (EN.Certificate.SharedKeys.v03307, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove74)],
-  [(EN.Certificate.SharedKeys.v02958, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v03422, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove76)],
-  [(EN.Certificate.SharedKeys.v03000, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v03480, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove74)],
-  [(EN.Certificate.SharedKeys.v01572, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove20), (EN.Certificate.SharedKeys.v02319, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove51)],
-  [(EN.Certificate.SharedKeys.v04161, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove80), (EN.Certificate.SharedKeys.v04652, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove98), (EN.Certificate.SharedKeys.v05752, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove111), (EN.Certificate.SharedKeys.v06875, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove120)],
-  [(EN.Certificate.SharedKeys.v04186, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove79), (EN.Certificate.SharedKeys.v04674, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove94), (EN.Certificate.SharedKeys.v05752, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove110), (EN.Certificate.SharedKeys.v06916, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove119)],
-  [(EN.Certificate.SharedKeys.v01651, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove20), (EN.Certificate.SharedKeys.v02383, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove49)],
-  [(EN.Certificate.SharedKeys.v04191, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove80), (EN.Certificate.SharedKeys.v04678, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove95), (EN.Certificate.SharedKeys.v05790, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove110), (EN.Certificate.SharedKeys.v06960, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove119)],
-  [(EN.Certificate.SharedKeys.v00344, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v01151, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove15), (EN.Certificate.SharedKeys.v02075, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove44)],
-  [(EN.Certificate.SharedKeys.v03992, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove84), (EN.Certificate.SharedKeys.v05248, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove103), (EN.Certificate.SharedKeys.v05248, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove113), (EN.Certificate.SharedKeys.v07522, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove122)],
-  [(EN.Certificate.SharedKeys.v00405, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove5)],
-  [(EN.Certificate.SharedKeys.v01248, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove15), (EN.Certificate.SharedKeys.v02155, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove45)],
-  [(EN.Certificate.SharedKeys.v04062, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove84), (EN.Certificate.SharedKeys.v05388, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove103), (EN.Certificate.SharedKeys.v05388, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove113), (EN.Certificate.SharedKeys.v07559, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove122)],
-  [(EN.Certificate.SharedKeys.v01266, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove15), (EN.Certificate.SharedKeys.v02191, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove44)],
-  [(EN.Certificate.SharedKeys.v04043, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove84), (EN.Certificate.SharedKeys.v05325, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove103), (EN.Certificate.SharedKeys.v05353, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove113), (EN.Certificate.SharedKeys.v07552, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove122)],
-  [(EN.Certificate.SharedKeys.v01490, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove19), (EN.Certificate.SharedKeys.v02315, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove48)],
-  [(EN.Certificate.SharedKeys.v04266, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove87), (EN.Certificate.SharedKeys.v05895, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove105), (EN.Certificate.SharedKeys.v06424, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v08928, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove125)],
-  [(EN.Certificate.SharedKeys.v01627, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove19), (EN.Certificate.SharedKeys.v02364, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove53)],
-  [(EN.Certificate.SharedKeys.v04308, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove87), (EN.Certificate.SharedKeys.v05948, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove105), (EN.Certificate.SharedKeys.v06550, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v09002, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove125)],
-  [(EN.Certificate.SharedKeys.v01567, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove20), (EN.Certificate.SharedKeys.v02311, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove53)],
-  [(EN.Certificate.SharedKeys.v04285, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove88), (EN.Certificate.SharedKeys.v05918, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove106), (EN.Certificate.SharedKeys.v06515, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v08976, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove125)],
-  [(EN.Certificate.SharedKeys.v01646, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove20), (EN.Certificate.SharedKeys.v02378, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove51)],
-  [(EN.Certificate.SharedKeys.v04301, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove90), (EN.Certificate.SharedKeys.v05934, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove108), (EN.Certificate.SharedKeys.v06571, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v09014, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove125)],
-  [(EN.Certificate.SharedKeys.v04314, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove87), (EN.Certificate.SharedKeys.v05954, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove105), (EN.Certificate.SharedKeys.v06564, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v09021, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove125)],
-  [(EN.Certificate.SharedKeys.v00349, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v01874, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove23), (EN.Certificate.SharedKeys.v02656, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove61)]
+  [(EN.Certificate.SharedKeys.v01620, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02361, EN.Certificate.RowMoves000325.m161)],
+  [(EN.Certificate.SharedKeys.v01557, EN.Certificate.RowMoves000325.m129), (EN.Certificate.SharedKeys.v02308, EN.Certificate.RowMoves000325.m164)],
+  [(EN.Certificate.SharedKeys.v01636, EN.Certificate.RowMoves000325.m129), (EN.Certificate.SharedKeys.v02372, EN.Certificate.RowMoves000325.m162)],
+  [(EN.Certificate.SharedKeys.v00329, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v01864, EN.Certificate.RowMoves000325.m132), (EN.Certificate.SharedKeys.v02641, EN.Certificate.RowMoves000325.m173)],
+  [(EN.Certificate.SharedKeys.v00399, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v01832, EN.Certificate.RowMoves000325.m132), (EN.Certificate.SharedKeys.v02620, EN.Certificate.RowMoves000325.m173)],
+  [(EN.Certificate.SharedKeys.v01848, EN.Certificate.RowMoves000325.m132), (EN.Certificate.SharedKeys.v02696, EN.Certificate.RowMoves000325.m173)],
+  [(EN.Certificate.SharedKeys.v02436, EN.Certificate.RowMoves000325.m138), (EN.Certificate.SharedKeys.v02945, EN.Certificate.RowMoves000325.m178)],
+  [(EN.Certificate.SharedKeys.v02420, EN.Certificate.RowMoves000325.m138), (EN.Certificate.SharedKeys.v02924, EN.Certificate.RowMoves000325.m178)],
+  [(EN.Certificate.SharedKeys.v02449, EN.Certificate.RowMoves000325.m138), (EN.Certificate.SharedKeys.v02840, EN.Certificate.RowMoves000325.m177)],
+  [(EN.Certificate.SharedKeys.v02461, EN.Certificate.RowMoves000325.m138), (EN.Certificate.SharedKeys.v03000, EN.Certificate.RowMoves000325.m178)],
+  [(EN.Certificate.SharedKeys.v02565, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03126, EN.Certificate.RowMoves000325.m181)],
+  [(EN.Certificate.SharedKeys.v02620, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03218, EN.Certificate.RowMoves000325.m181)],
+  [(EN.Certificate.SharedKeys.v02662, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03176, EN.Certificate.RowMoves000325.m183)],
+  [(EN.Certificate.SharedKeys.v02696, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03234, EN.Certificate.RowMoves000325.m181)],
+  [(EN.Certificate.SharedKeys.v02819, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03372, EN.Certificate.RowMoves000325.m186)],
+  [(EN.Certificate.SharedKeys.v02924, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03464, EN.Certificate.RowMoves000325.m186)],
+  [(EN.Certificate.SharedKeys.v02840, EN.Certificate.RowMoves000325.m150), (EN.Certificate.SharedKeys.v03307, EN.Certificate.RowMoves000325.m186)],
+  [(EN.Certificate.SharedKeys.v02958, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03422, EN.Certificate.RowMoves000325.m188)],
+  [(EN.Certificate.SharedKeys.v03000, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03480, EN.Certificate.RowMoves000325.m186)],
+  [(EN.Certificate.SharedKeys.v01572, EN.Certificate.RowMoves000325.m129), (EN.Certificate.SharedKeys.v02319, EN.Certificate.RowMoves000325.m164)],
+  [(EN.Certificate.SharedKeys.v04161, EN.Certificate.RowMoves000325.m775), (EN.Certificate.SharedKeys.v04652, EN.Certificate.RowMoves000325.m790), (EN.Certificate.SharedKeys.v05752, EN.Certificate.RowMoves000325.m227), (EN.Certificate.SharedKeys.v06875, EN.Certificate.RowMoves000325.m807)],
+  [(EN.Certificate.SharedKeys.v04186, EN.Certificate.RowMoves000325.m203), (EN.Certificate.SharedKeys.v04674, EN.Certificate.RowMoves000325.m216), (EN.Certificate.SharedKeys.v05752, EN.Certificate.RowMoves000325.m226), (EN.Certificate.SharedKeys.v06916, EN.Certificate.RowMoves000325.m235)],
+  [(EN.Certificate.SharedKeys.v01651, EN.Certificate.RowMoves000325.m129), (EN.Certificate.SharedKeys.v02383, EN.Certificate.RowMoves000325.m162)],
+  [(EN.Certificate.SharedKeys.v04191, EN.Certificate.RowMoves000325.m775), (EN.Certificate.SharedKeys.v04678, EN.Certificate.RowMoves000325.m788), (EN.Certificate.SharedKeys.v05790, EN.Certificate.RowMoves000325.m226), (EN.Certificate.SharedKeys.v06960, EN.Certificate.RowMoves000325.m235)],
+  [(EN.Certificate.SharedKeys.v00344, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v01151, EN.Certificate.RowMoves000325.m124), (EN.Certificate.SharedKeys.v02075, EN.Certificate.RowMoves000325.m157)],
+  [(EN.Certificate.SharedKeys.v03992, EN.Certificate.RowMoves000325.m779), (EN.Certificate.SharedKeys.v05248, EN.Certificate.RowMoves000325.m795), (EN.Certificate.SharedKeys.v05248, EN.Certificate.RowMoves000325.m802), (EN.Certificate.SharedKeys.v07522, EN.Certificate.RowMoves000325.m809)],
+  [(EN.Certificate.SharedKeys.v00405, EN.Certificate.RowMoves000325.m11)],
+  [(EN.Certificate.SharedKeys.v01248, EN.Certificate.RowMoves000325.m124), (EN.Certificate.SharedKeys.v02155, EN.Certificate.RowMoves000325.m158)],
+  [(EN.Certificate.SharedKeys.v04062, EN.Certificate.RowMoves000325.m779), (EN.Certificate.SharedKeys.v05388, EN.Certificate.RowMoves000325.m795), (EN.Certificate.SharedKeys.v05388, EN.Certificate.RowMoves000325.m802), (EN.Certificate.SharedKeys.v07559, EN.Certificate.RowMoves000325.m809)],
+  [(EN.Certificate.SharedKeys.v01266, EN.Certificate.RowMoves000325.m124), (EN.Certificate.SharedKeys.v02191, EN.Certificate.RowMoves000325.m157)],
+  [(EN.Certificate.SharedKeys.v04043, EN.Certificate.RowMoves000325.m779), (EN.Certificate.SharedKeys.v05325, EN.Certificate.RowMoves000325.m795), (EN.Certificate.SharedKeys.v05353, EN.Certificate.RowMoves000325.m802), (EN.Certificate.SharedKeys.v07552, EN.Certificate.RowMoves000325.m809)],
+  [(EN.Certificate.SharedKeys.v01490, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02315, EN.Certificate.RowMoves000325.m161)],
+  [(EN.Certificate.SharedKeys.v04266, EN.Certificate.RowMoves000325.m782), (EN.Certificate.SharedKeys.v05895, EN.Certificate.RowMoves000325.m797), (EN.Certificate.SharedKeys.v06424, EN.Certificate.RowMoves000325.m805), (EN.Certificate.SharedKeys.v08928, EN.Certificate.RowMoves000325.m812)],
+  [(EN.Certificate.SharedKeys.v01627, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02364, EN.Certificate.RowMoves000325.m165)],
+  [(EN.Certificate.SharedKeys.v04308, EN.Certificate.RowMoves000325.m782), (EN.Certificate.SharedKeys.v05948, EN.Certificate.RowMoves000325.m797), (EN.Certificate.SharedKeys.v06550, EN.Certificate.RowMoves000325.m805), (EN.Certificate.SharedKeys.v09002, EN.Certificate.RowMoves000325.m812)],
+  [(EN.Certificate.SharedKeys.v01567, EN.Certificate.RowMoves000325.m129), (EN.Certificate.SharedKeys.v02311, EN.Certificate.RowMoves000325.m165)],
+  [(EN.Certificate.SharedKeys.v04285, EN.Certificate.RowMoves000325.m783), (EN.Certificate.SharedKeys.v05918, EN.Certificate.RowMoves000325.m798), (EN.Certificate.SharedKeys.v06515, EN.Certificate.RowMoves000325.m805), (EN.Certificate.SharedKeys.v08976, EN.Certificate.RowMoves000325.m812)],
+  [(EN.Certificate.SharedKeys.v01646, EN.Certificate.RowMoves000325.m129), (EN.Certificate.SharedKeys.v02378, EN.Certificate.RowMoves000325.m164)],
+  [(EN.Certificate.SharedKeys.v04301, EN.Certificate.RowMoves000325.m785), (EN.Certificate.SharedKeys.v05934, EN.Certificate.RowMoves000325.m800), (EN.Certificate.SharedKeys.v06571, EN.Certificate.RowMoves000325.m805), (EN.Certificate.SharedKeys.v09014, EN.Certificate.RowMoves000325.m812)],
+  [(EN.Certificate.SharedKeys.v04314, EN.Certificate.RowMoves000325.m782), (EN.Certificate.SharedKeys.v05954, EN.Certificate.RowMoves000325.m797), (EN.Certificate.SharedKeys.v06564, EN.Certificate.RowMoves000325.m805), (EN.Certificate.SharedKeys.v09021, EN.Certificate.RowMoves000325.m812)],
+  [(EN.Certificate.SharedKeys.v00349, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v01874, EN.Certificate.RowMoves000325.m132), (EN.Certificate.SharedKeys.v02656, EN.Certificate.RowMoves000325.m173)]
 ]
 
 noncomputable def Row013From000Column (j : Fin 58) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row013From000Claim (j : Fin 58) : Prop :=
+def Row013From000Test (j : Fin 58) : Bool :=
     treeMaskGluingCellOK block root (blockIndex 13) (Row013From000Column j)
       (flagsPresent _) (flagsPresent _)
-      (Row013From000Witnesses[j.val]?.getD []) (Row013From000[j.val]?.getD ([], [])).1 = true
+      (Row013From000Witnesses[j.val]?.getD []) (Row013From000[j.val]?.getD ([], [])).1
 
-theorem Row013From000Slice0Cell0 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (0 : Fin ((45 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice0Cell1 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (0 : Fin ((45 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice0Cell2 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (0 : Fin ((45 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice0Cell3 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (0 : Fin ((45 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice0Cell4 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (0 : Fin ((45 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice0Cell5 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (0 : Fin ((45 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice0Cell6 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (0 : Fin ((45 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice0Cell7 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (0 : Fin ((45 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice0Cell8 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (0 : Fin ((45 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice0Cell9 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (0 : Fin ((45 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice0Cell10 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (0 : Fin ((45 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice0Cell11 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (0 : Fin ((45 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice0Cell12 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (0 : Fin ((45 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice0Cell13 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (0 : Fin ((45 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice0Cell14 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (0 : Fin ((45 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice0Cell15 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (0 : Fin ((45 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice0 : ∀ j : Fin (indexSliceWidth 45 (0 : Fin ((45 + 15) / 16))),
-    Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (0 : Fin ((45 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row013From000Slice0Cell0
-  · exact Row013From000Slice0Cell1
-  · exact Row013From000Slice0Cell2
-  · exact Row013From000Slice0Cell3
-  · exact Row013From000Slice0Cell4
-  · exact Row013From000Slice0Cell5
-  · exact Row013From000Slice0Cell6
-  · exact Row013From000Slice0Cell7
-  · exact Row013From000Slice0Cell8
-  · exact Row013From000Slice0Cell9
-  · exact Row013From000Slice0Cell10
-  · exact Row013From000Slice0Cell11
-  · exact Row013From000Slice0Cell12
-  · exact Row013From000Slice0Cell13
-  · exact Row013From000Slice0Cell14
-  · exact Row013From000Slice0Cell15
-
-theorem Row013From000Slice1Cell0 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (1 : Fin ((45 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice1Cell1 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (1 : Fin ((45 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice1Cell2 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (1 : Fin ((45 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice1Cell3 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (1 : Fin ((45 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice1Cell4 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (1 : Fin ((45 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice1Cell5 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (1 : Fin ((45 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice1Cell6 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (1 : Fin ((45 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice1Cell7 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (1 : Fin ((45 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice1Cell8 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (1 : Fin ((45 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice1Cell9 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (1 : Fin ((45 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice1Cell10 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (1 : Fin ((45 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice1Cell11 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (1 : Fin ((45 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice1Cell12 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (1 : Fin ((45 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice1Cell13 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (1 : Fin ((45 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice1Cell14 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (1 : Fin ((45 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice1Cell15 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (1 : Fin ((45 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice1 : ∀ j : Fin (indexSliceWidth 45 (1 : Fin ((45 + 15) / 16))),
-    Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (1 : Fin ((45 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row013From000Slice1Cell0
-  · exact Row013From000Slice1Cell1
-  · exact Row013From000Slice1Cell2
-  · exact Row013From000Slice1Cell3
-  · exact Row013From000Slice1Cell4
-  · exact Row013From000Slice1Cell5
-  · exact Row013From000Slice1Cell6
-  · exact Row013From000Slice1Cell7
-  · exact Row013From000Slice1Cell8
-  · exact Row013From000Slice1Cell9
-  · exact Row013From000Slice1Cell10
-  · exact Row013From000Slice1Cell11
-  · exact Row013From000Slice1Cell12
-  · exact Row013From000Slice1Cell13
-  · exact Row013From000Slice1Cell14
-  · exact Row013From000Slice1Cell15
-
-theorem Row013From000Slice2Cell0 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (2 : Fin ((45 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice2Cell1 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (2 : Fin ((45 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice2Cell2 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (2 : Fin ((45 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice2Cell3 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (2 : Fin ((45 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice2Cell4 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (2 : Fin ((45 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice2Cell5 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (2 : Fin ((45 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice2Cell6 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (2 : Fin ((45 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice2Cell7 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (2 : Fin ((45 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice2Cell8 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (2 : Fin ((45 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice2Cell9 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (2 : Fin ((45 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice2Cell10 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (2 : Fin ((45 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice2Cell11 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (2 : Fin ((45 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice2Cell12 : Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (2 : Fin ((45 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row013From000Slice2 : ∀ j : Fin (indexSliceWidth 45 (2 : Fin ((45 + 15) / 16))),
-    Row013From000Claim (indexAfter (n := 58) 13 (indexFromSlice (2 : Fin ((45 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row013From000Slice2Cell0
-  · exact Row013From000Slice2Cell1
-  · exact Row013From000Slice2Cell2
-  · exact Row013From000Slice2Cell3
-  · exact Row013From000Slice2Cell4
-  · exact Row013From000Slice2Cell5
-  · exact Row013From000Slice2Cell6
-  · exact Row013From000Slice2Cell7
-  · exact Row013From000Slice2Cell8
-  · exact Row013From000Slice2Cell9
-  · exact Row013From000Slice2Cell10
-  · exact Row013From000Slice2Cell11
-  · exact Row013From000Slice2Cell12
+abbrev Row013From000Claim (j : Fin 58) : Prop := Row013From000Test j = true
 
 theorem Row013From000Tail : ∀ j : Fin 45, Row013From000Claim (indexAfter (n := 58) 13 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row013From000Slice0
-  · exact Row013From000Slice1
-  · exact Row013From000Slice2
+  exact RowCheck000325.sound (fun j : Fin 45 => Row013From000Test (indexAfter (n := 58) 13 j)) (by checked_rfl)
 
 theorem Row013From000Check : ∀ j : Fin 58, 13 ≤ j.val + 0 → Row013From000Claim j := by
   intro j hupper
@@ -823,258 +451,64 @@ noncomputable def Row014From000Witnesses : Array (List (VerifiedReplayKey × Che
   [],
   [],
   [],
-  [(EN.Certificate.SharedKeys.v01541, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove19), (EN.Certificate.SharedKeys.v02292, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove53)],
-  [(EN.Certificate.SharedKeys.v01599, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove19), (EN.Certificate.SharedKeys.v02345, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove50)],
-  [(EN.Certificate.SharedKeys.v00305, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v01975, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove23), (EN.Certificate.SharedKeys.v02586, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove61)],
-  [(EN.Certificate.SharedKeys.v00329, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove5)],
-  [(EN.Certificate.SharedKeys.v01864, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove24), (EN.Certificate.SharedKeys.v02565, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove61)],
-  [(EN.Certificate.SharedKeys.v01917, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove24), (EN.Certificate.SharedKeys.v02607, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove61)],
-  [(EN.Certificate.SharedKeys.v02449, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove27), (EN.Certificate.SharedKeys.v02840, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove66)],
-  [(EN.Certificate.SharedKeys.v02436, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove31), (EN.Certificate.SharedKeys.v02819, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove66)],
-  [(EN.Certificate.SharedKeys.v02436, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove33), (EN.Certificate.SharedKeys.v02806, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove66)],
-  [(EN.Certificate.SharedKeys.v02477, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove32), (EN.Certificate.SharedKeys.v02903, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove66)],
-  [(EN.Certificate.SharedKeys.v02586, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove36), (EN.Certificate.SharedKeys.v03110, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove69)],
-  [(EN.Certificate.SharedKeys.v02641, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove36), (EN.Certificate.SharedKeys.v03126, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove70)],
-  [(EN.Certificate.SharedKeys.v02675, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove37), (EN.Certificate.SharedKeys.v03163, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove70)],
-  [(EN.Certificate.SharedKeys.v02751, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove36), (EN.Certificate.SharedKeys.v03176, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove70)],
-  [(EN.Certificate.SharedKeys.v02840, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v03356, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove74)],
-  [(EN.Certificate.SharedKeys.v02945, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v03372, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove75)],
-  [(EN.Certificate.SharedKeys.v02819, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove41), (EN.Certificate.SharedKeys.v03286, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove75)],
-  [(EN.Certificate.SharedKeys.v02958, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove41), (EN.Certificate.SharedKeys.v03409, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove75)],
-  [(EN.Certificate.SharedKeys.v02979, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove41), (EN.Certificate.SharedKeys.v03422, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove75)],
-  [(EN.Certificate.SharedKeys.v01552, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove19), (EN.Certificate.SharedKeys.v02303, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove53)],
-  [(EN.Certificate.SharedKeys.v04156, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove79), (EN.Certificate.SharedKeys.v04647, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove100), (EN.Certificate.SharedKeys.v05698, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove111), (EN.Certificate.SharedKeys.v06817, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove120)],
-  [(EN.Certificate.SharedKeys.v04161, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove81), (EN.Certificate.SharedKeys.v04652, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove99), (EN.Certificate.SharedKeys.v05705, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove111), (EN.Certificate.SharedKeys.v06824, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove119)],
-  [(EN.Certificate.SharedKeys.v01614, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove19), (EN.Certificate.SharedKeys.v02356, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove50)],
-  [(EN.Certificate.SharedKeys.v04174, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove79), (EN.Certificate.SharedKeys.v04664, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove97), (EN.Certificate.SharedKeys.v05733, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove111), (EN.Certificate.SharedKeys.v06849, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove119)],
-  [(EN.Certificate.SharedKeys.v00311, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove5)],
-  [(EN.Certificate.SharedKeys.v01130, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove15), (EN.Certificate.SharedKeys.v02055, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove45)],
-  [(EN.Certificate.SharedKeys.v03986, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove84), (EN.Certificate.SharedKeys.v05241, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove103), (EN.Certificate.SharedKeys.v05241, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove113), (EN.Certificate.SharedKeys.v07510, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove122)],
-  [(EN.Certificate.SharedKeys.v00335, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove5)],
-  [(EN.Certificate.SharedKeys.v01193, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove15), (EN.Certificate.SharedKeys.v02071, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove45)],
-  [(EN.Certificate.SharedKeys.v04056, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove84), (EN.Certificate.SharedKeys.v05374, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove103), (EN.Certificate.SharedKeys.v05374, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove113), (EN.Certificate.SharedKeys.v07522, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove123)],
-  [(EN.Certificate.SharedKeys.v01227, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove15), (EN.Certificate.SharedKeys.v02134, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove45)],
-  [(EN.Certificate.SharedKeys.v04036, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove84), (EN.Certificate.SharedKeys.v05318, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove103), (EN.Certificate.SharedKeys.v05346, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove113), (EN.Certificate.SharedKeys.v07515, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove123)],
-  [(EN.Certificate.SharedKeys.v01472, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove19), (EN.Certificate.SharedKeys.v02298, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove50)],
-  [(EN.Certificate.SharedKeys.v04259, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove87), (EN.Certificate.SharedKeys.v05888, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove105), (EN.Certificate.SharedKeys.v06410, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v08915, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove125)],
-  [(EN.Certificate.SharedKeys.v01567, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove19), (EN.Certificate.SharedKeys.v02311, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove52)],
-  [(EN.Certificate.SharedKeys.v04285, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove87), (EN.Certificate.SharedKeys.v05918, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove105), (EN.Certificate.SharedKeys.v06473, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v08928, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove126)],
-  [(EN.Certificate.SharedKeys.v01548, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove19), (EN.Certificate.SharedKeys.v02295, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove53)],
-  [(EN.Certificate.SharedKeys.v04279, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove87), (EN.Certificate.SharedKeys.v05912, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove105), (EN.Certificate.SharedKeys.v06466, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v08921, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove126)],
-  [(EN.Certificate.SharedKeys.v01609, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove19), (EN.Certificate.SharedKeys.v02348, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove52)],
-  [(EN.Certificate.SharedKeys.v04297, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove87), (EN.Certificate.SharedKeys.v05930, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove105), (EN.Certificate.SharedKeys.v06494, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v08956, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove126)],
-  [(EN.Certificate.SharedKeys.v04301, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove87), (EN.Certificate.SharedKeys.v05934, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove105), (EN.Certificate.SharedKeys.v06487, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v08963, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove126)],
-  [(EN.Certificate.SharedKeys.v00318, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v01982, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove23), (EN.Certificate.SharedKeys.v02601, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove61)]
+  [(EN.Certificate.SharedKeys.v01541, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02292, EN.Certificate.RowMoves000325.m165)],
+  [(EN.Certificate.SharedKeys.v01599, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02345, EN.Certificate.RowMoves000325.m163)],
+  [(EN.Certificate.SharedKeys.v00305, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v01975, EN.Certificate.RowMoves000325.m132), (EN.Certificate.SharedKeys.v02586, EN.Certificate.RowMoves000325.m173)],
+  [(EN.Certificate.SharedKeys.v00329, EN.Certificate.RowMoves000325.m11)],
+  [(EN.Certificate.SharedKeys.v01864, EN.Certificate.RowMoves000325.m133), (EN.Certificate.SharedKeys.v02565, EN.Certificate.RowMoves000325.m173)],
+  [(EN.Certificate.SharedKeys.v01917, EN.Certificate.RowMoves000325.m133), (EN.Certificate.SharedKeys.v02607, EN.Certificate.RowMoves000325.m173)],
+  [(EN.Certificate.SharedKeys.v02449, EN.Certificate.RowMoves000325.m136), (EN.Certificate.SharedKeys.v02840, EN.Certificate.RowMoves000325.m178)],
+  [(EN.Certificate.SharedKeys.v02436, EN.Certificate.RowMoves000325.m140), (EN.Certificate.SharedKeys.v02819, EN.Certificate.RowMoves000325.m178)],
+  [(EN.Certificate.SharedKeys.v02436, EN.Certificate.RowMoves000325.m142), (EN.Certificate.SharedKeys.v02806, EN.Certificate.RowMoves000325.m178)],
+  [(EN.Certificate.SharedKeys.v02477, EN.Certificate.RowMoves000325.m141), (EN.Certificate.SharedKeys.v02903, EN.Certificate.RowMoves000325.m178)],
+  [(EN.Certificate.SharedKeys.v02586, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03110, EN.Certificate.RowMoves000325.m181)],
+  [(EN.Certificate.SharedKeys.v02641, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03126, EN.Certificate.RowMoves000325.m182)],
+  [(EN.Certificate.SharedKeys.v02675, EN.Certificate.RowMoves000325.m146), (EN.Certificate.SharedKeys.v03163, EN.Certificate.RowMoves000325.m182)],
+  [(EN.Certificate.SharedKeys.v02751, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03176, EN.Certificate.RowMoves000325.m182)],
+  [(EN.Certificate.SharedKeys.v02840, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03356, EN.Certificate.RowMoves000325.m186)],
+  [(EN.Certificate.SharedKeys.v02945, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03372, EN.Certificate.RowMoves000325.m187)],
+  [(EN.Certificate.SharedKeys.v02819, EN.Certificate.RowMoves000325.m150), (EN.Certificate.SharedKeys.v03286, EN.Certificate.RowMoves000325.m187)],
+  [(EN.Certificate.SharedKeys.v02958, EN.Certificate.RowMoves000325.m150), (EN.Certificate.SharedKeys.v03409, EN.Certificate.RowMoves000325.m187)],
+  [(EN.Certificate.SharedKeys.v02979, EN.Certificate.RowMoves000325.m150), (EN.Certificate.SharedKeys.v03422, EN.Certificate.RowMoves000325.m187)],
+  [(EN.Certificate.SharedKeys.v01552, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02303, EN.Certificate.RowMoves000325.m165)],
+  [(EN.Certificate.SharedKeys.v04156, EN.Certificate.RowMoves000325.m203), (EN.Certificate.SharedKeys.v04647, EN.Certificate.RowMoves000325.m792), (EN.Certificate.SharedKeys.v05698, EN.Certificate.RowMoves000325.m227), (EN.Certificate.SharedKeys.v06817, EN.Certificate.RowMoves000325.m807)],
+  [(EN.Certificate.SharedKeys.v04161, EN.Certificate.RowMoves000325.m776), (EN.Certificate.SharedKeys.v04652, EN.Certificate.RowMoves000325.m791), (EN.Certificate.SharedKeys.v05705, EN.Certificate.RowMoves000325.m227), (EN.Certificate.SharedKeys.v06824, EN.Certificate.RowMoves000325.m235)],
+  [(EN.Certificate.SharedKeys.v01614, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02356, EN.Certificate.RowMoves000325.m163)],
+  [(EN.Certificate.SharedKeys.v04174, EN.Certificate.RowMoves000325.m203), (EN.Certificate.SharedKeys.v04664, EN.Certificate.RowMoves000325.m217), (EN.Certificate.SharedKeys.v05733, EN.Certificate.RowMoves000325.m227), (EN.Certificate.SharedKeys.v06849, EN.Certificate.RowMoves000325.m235)],
+  [(EN.Certificate.SharedKeys.v00311, EN.Certificate.RowMoves000325.m11)],
+  [(EN.Certificate.SharedKeys.v01130, EN.Certificate.RowMoves000325.m124), (EN.Certificate.SharedKeys.v02055, EN.Certificate.RowMoves000325.m158)],
+  [(EN.Certificate.SharedKeys.v03986, EN.Certificate.RowMoves000325.m779), (EN.Certificate.SharedKeys.v05241, EN.Certificate.RowMoves000325.m795), (EN.Certificate.SharedKeys.v05241, EN.Certificate.RowMoves000325.m802), (EN.Certificate.SharedKeys.v07510, EN.Certificate.RowMoves000325.m809)],
+  [(EN.Certificate.SharedKeys.v00335, EN.Certificate.RowMoves000325.m11)],
+  [(EN.Certificate.SharedKeys.v01193, EN.Certificate.RowMoves000325.m124), (EN.Certificate.SharedKeys.v02071, EN.Certificate.RowMoves000325.m158)],
+  [(EN.Certificate.SharedKeys.v04056, EN.Certificate.RowMoves000325.m779), (EN.Certificate.SharedKeys.v05374, EN.Certificate.RowMoves000325.m795), (EN.Certificate.SharedKeys.v05374, EN.Certificate.RowMoves000325.m802), (EN.Certificate.SharedKeys.v07522, EN.Certificate.RowMoves000325.m810)],
+  [(EN.Certificate.SharedKeys.v01227, EN.Certificate.RowMoves000325.m124), (EN.Certificate.SharedKeys.v02134, EN.Certificate.RowMoves000325.m158)],
+  [(EN.Certificate.SharedKeys.v04036, EN.Certificate.RowMoves000325.m779), (EN.Certificate.SharedKeys.v05318, EN.Certificate.RowMoves000325.m795), (EN.Certificate.SharedKeys.v05346, EN.Certificate.RowMoves000325.m802), (EN.Certificate.SharedKeys.v07515, EN.Certificate.RowMoves000325.m810)],
+  [(EN.Certificate.SharedKeys.v01472, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02298, EN.Certificate.RowMoves000325.m163)],
+  [(EN.Certificate.SharedKeys.v04259, EN.Certificate.RowMoves000325.m782), (EN.Certificate.SharedKeys.v05888, EN.Certificate.RowMoves000325.m797), (EN.Certificate.SharedKeys.v06410, EN.Certificate.RowMoves000325.m805), (EN.Certificate.SharedKeys.v08915, EN.Certificate.RowMoves000325.m812)],
+  [(EN.Certificate.SharedKeys.v01567, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02311, EN.Certificate.RowMoves000325.m773)],
+  [(EN.Certificate.SharedKeys.v04285, EN.Certificate.RowMoves000325.m782), (EN.Certificate.SharedKeys.v05918, EN.Certificate.RowMoves000325.m797), (EN.Certificate.SharedKeys.v06473, EN.Certificate.RowMoves000325.m805), (EN.Certificate.SharedKeys.v08928, EN.Certificate.RowMoves000325.m813)],
+  [(EN.Certificate.SharedKeys.v01548, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02295, EN.Certificate.RowMoves000325.m165)],
+  [(EN.Certificate.SharedKeys.v04279, EN.Certificate.RowMoves000325.m782), (EN.Certificate.SharedKeys.v05912, EN.Certificate.RowMoves000325.m797), (EN.Certificate.SharedKeys.v06466, EN.Certificate.RowMoves000325.m805), (EN.Certificate.SharedKeys.v08921, EN.Certificate.RowMoves000325.m813)],
+  [(EN.Certificate.SharedKeys.v01609, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02348, EN.Certificate.RowMoves000325.m773)],
+  [(EN.Certificate.SharedKeys.v04297, EN.Certificate.RowMoves000325.m782), (EN.Certificate.SharedKeys.v05930, EN.Certificate.RowMoves000325.m797), (EN.Certificate.SharedKeys.v06494, EN.Certificate.RowMoves000325.m805), (EN.Certificate.SharedKeys.v08956, EN.Certificate.RowMoves000325.m813)],
+  [(EN.Certificate.SharedKeys.v04301, EN.Certificate.RowMoves000325.m782), (EN.Certificate.SharedKeys.v05934, EN.Certificate.RowMoves000325.m797), (EN.Certificate.SharedKeys.v06487, EN.Certificate.RowMoves000325.m805), (EN.Certificate.SharedKeys.v08963, EN.Certificate.RowMoves000325.m813)],
+  [(EN.Certificate.SharedKeys.v00318, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v01982, EN.Certificate.RowMoves000325.m132), (EN.Certificate.SharedKeys.v02601, EN.Certificate.RowMoves000325.m173)]
 ]
 
 noncomputable def Row014From000Column (j : Fin 58) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row014From000Claim (j : Fin 58) : Prop :=
+def Row014From000Test (j : Fin 58) : Bool :=
     treeMaskGluingCellOK block root (blockIndex 14) (Row014From000Column j)
       (flagsPresent _) (flagsPresent _)
-      (Row014From000Witnesses[j.val]?.getD []) (Row014From000[j.val]?.getD ([], [])).1 = true
+      (Row014From000Witnesses[j.val]?.getD []) (Row014From000[j.val]?.getD ([], [])).1
 
-theorem Row014From000Slice0Cell0 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (0 : Fin ((44 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice0Cell1 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (0 : Fin ((44 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice0Cell2 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (0 : Fin ((44 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice0Cell3 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (0 : Fin ((44 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice0Cell4 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (0 : Fin ((44 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice0Cell5 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (0 : Fin ((44 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice0Cell6 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (0 : Fin ((44 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice0Cell7 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (0 : Fin ((44 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice0Cell8 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (0 : Fin ((44 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice0Cell9 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (0 : Fin ((44 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice0Cell10 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (0 : Fin ((44 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice0Cell11 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (0 : Fin ((44 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice0Cell12 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (0 : Fin ((44 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice0Cell13 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (0 : Fin ((44 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice0Cell14 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (0 : Fin ((44 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice0Cell15 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (0 : Fin ((44 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice0 : ∀ j : Fin (indexSliceWidth 44 (0 : Fin ((44 + 15) / 16))),
-    Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (0 : Fin ((44 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row014From000Slice0Cell0
-  · exact Row014From000Slice0Cell1
-  · exact Row014From000Slice0Cell2
-  · exact Row014From000Slice0Cell3
-  · exact Row014From000Slice0Cell4
-  · exact Row014From000Slice0Cell5
-  · exact Row014From000Slice0Cell6
-  · exact Row014From000Slice0Cell7
-  · exact Row014From000Slice0Cell8
-  · exact Row014From000Slice0Cell9
-  · exact Row014From000Slice0Cell10
-  · exact Row014From000Slice0Cell11
-  · exact Row014From000Slice0Cell12
-  · exact Row014From000Slice0Cell13
-  · exact Row014From000Slice0Cell14
-  · exact Row014From000Slice0Cell15
-
-theorem Row014From000Slice1Cell0 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (1 : Fin ((44 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice1Cell1 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (1 : Fin ((44 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice1Cell2 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (1 : Fin ((44 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice1Cell3 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (1 : Fin ((44 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice1Cell4 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (1 : Fin ((44 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice1Cell5 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (1 : Fin ((44 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice1Cell6 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (1 : Fin ((44 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice1Cell7 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (1 : Fin ((44 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice1Cell8 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (1 : Fin ((44 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice1Cell9 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (1 : Fin ((44 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice1Cell10 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (1 : Fin ((44 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice1Cell11 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (1 : Fin ((44 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice1Cell12 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (1 : Fin ((44 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice1Cell13 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (1 : Fin ((44 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice1Cell14 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (1 : Fin ((44 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice1Cell15 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (1 : Fin ((44 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice1 : ∀ j : Fin (indexSliceWidth 44 (1 : Fin ((44 + 15) / 16))),
-    Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (1 : Fin ((44 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row014From000Slice1Cell0
-  · exact Row014From000Slice1Cell1
-  · exact Row014From000Slice1Cell2
-  · exact Row014From000Slice1Cell3
-  · exact Row014From000Slice1Cell4
-  · exact Row014From000Slice1Cell5
-  · exact Row014From000Slice1Cell6
-  · exact Row014From000Slice1Cell7
-  · exact Row014From000Slice1Cell8
-  · exact Row014From000Slice1Cell9
-  · exact Row014From000Slice1Cell10
-  · exact Row014From000Slice1Cell11
-  · exact Row014From000Slice1Cell12
-  · exact Row014From000Slice1Cell13
-  · exact Row014From000Slice1Cell14
-  · exact Row014From000Slice1Cell15
-
-theorem Row014From000Slice2Cell0 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (2 : Fin ((44 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice2Cell1 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (2 : Fin ((44 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice2Cell2 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (2 : Fin ((44 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice2Cell3 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (2 : Fin ((44 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice2Cell4 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (2 : Fin ((44 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice2Cell5 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (2 : Fin ((44 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice2Cell6 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (2 : Fin ((44 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice2Cell7 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (2 : Fin ((44 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice2Cell8 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (2 : Fin ((44 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice2Cell9 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (2 : Fin ((44 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice2Cell10 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (2 : Fin ((44 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice2Cell11 : Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (2 : Fin ((44 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row014From000Slice2 : ∀ j : Fin (indexSliceWidth 44 (2 : Fin ((44 + 15) / 16))),
-    Row014From000Claim (indexAfter (n := 58) 14 (indexFromSlice (2 : Fin ((44 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row014From000Slice2Cell0
-  · exact Row014From000Slice2Cell1
-  · exact Row014From000Slice2Cell2
-  · exact Row014From000Slice2Cell3
-  · exact Row014From000Slice2Cell4
-  · exact Row014From000Slice2Cell5
-  · exact Row014From000Slice2Cell6
-  · exact Row014From000Slice2Cell7
-  · exact Row014From000Slice2Cell8
-  · exact Row014From000Slice2Cell9
-  · exact Row014From000Slice2Cell10
-  · exact Row014From000Slice2Cell11
+abbrev Row014From000Claim (j : Fin 58) : Prop := Row014From000Test j = true
 
 theorem Row014From000Tail : ∀ j : Fin 44, Row014From000Claim (indexAfter (n := 58) 14 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row014From000Slice0
-  · exact Row014From000Slice1
-  · exact Row014From000Slice2
+  exact RowCheck000325.sound (fun j : Fin 44 => Row014From000Test (indexAfter (n := 58) 14 j)) (by checked_rfl)
 
 theorem Row014From000Check : ∀ j : Fin 58, 14 ≤ j.val + 0 → Row014From000Claim j := by
   intro j hupper
@@ -1169,253 +603,63 @@ noncomputable def Row015From000Witnesses : Array (List (VerifiedReplayKey × Che
   [],
   [],
   [],
-  [(EN.Certificate.SharedKeys.v01678, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove19), (EN.Certificate.SharedKeys.v02404, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove48)],
-  [(EN.Certificate.SharedKeys.v00364, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v01991, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove23), (EN.Certificate.SharedKeys.v02738, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove61)],
-  [(EN.Certificate.SharedKeys.v00423, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v01885, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove23), (EN.Certificate.SharedKeys.v02675, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove61)],
-  [(EN.Certificate.SharedKeys.v01938, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove23), (EN.Certificate.SharedKeys.v02751, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove62)],
-  [(EN.Certificate.SharedKeys.v02461, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove27), (EN.Certificate.SharedKeys.v03000, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove65)],
-  [(EN.Certificate.SharedKeys.v02477, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove29), (EN.Certificate.SharedKeys.v02979, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove66)],
-  [(EN.Certificate.SharedKeys.v02477, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove30), (EN.Certificate.SharedKeys.v02903, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove65)],
-  [(EN.Certificate.SharedKeys.v02505, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove29), (EN.Certificate.SharedKeys.v03076, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove66)],
-  [(EN.Certificate.SharedKeys.v02586, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove37), (EN.Certificate.SharedKeys.v03197, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove69)],
-  [(EN.Certificate.SharedKeys.v02675, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove36), (EN.Certificate.SharedKeys.v03246, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove69)],
-  [(EN.Certificate.SharedKeys.v02641, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove37), (EN.Certificate.SharedKeys.v03197, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove71)],
-  [(EN.Certificate.SharedKeys.v02751, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove37), (EN.Certificate.SharedKeys.v03246, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove71)],
-  [(EN.Certificate.SharedKeys.v02882, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v03443, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove74)],
-  [(EN.Certificate.SharedKeys.v02979, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v03492, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove74)],
-  [(EN.Certificate.SharedKeys.v02903, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove41), (EN.Certificate.SharedKeys.v03323, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove74)],
-  [(EN.Certificate.SharedKeys.v03034, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v03443, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove76)],
-  [(EN.Certificate.SharedKeys.v03076, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v03492, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove76)],
-  [(EN.Certificate.SharedKeys.v01614, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove20), (EN.Certificate.SharedKeys.v02356, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove51)],
-  [(EN.Certificate.SharedKeys.v04174, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove80), (EN.Certificate.SharedKeys.v04664, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove98), (EN.Certificate.SharedKeys.v05759, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove111), (EN.Certificate.SharedKeys.v06889, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove120)],
-  [(EN.Certificate.SharedKeys.v04191, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove81), (EN.Certificate.SharedKeys.v04678, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove96), (EN.Certificate.SharedKeys.v05759, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove110), (EN.Certificate.SharedKeys.v06922, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove119)],
-  [(EN.Certificate.SharedKeys.v01689, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove19), (EN.Certificate.SharedKeys.v02415, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove48)],
-  [(EN.Certificate.SharedKeys.v04204, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove79), (EN.Certificate.SharedKeys.v04689, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove94), (EN.Certificate.SharedKeys.v05802, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove110), (EN.Certificate.SharedKeys.v06986, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove119)],
-  [(EN.Certificate.SharedKeys.v00379, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v01135, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove16), (EN.Certificate.SharedKeys.v02096, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove44)],
-  [(EN.Certificate.SharedKeys.v03973, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove84), (EN.Certificate.SharedKeys.v05220, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove103), (EN.Certificate.SharedKeys.v05220, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove113), (EN.Certificate.SharedKeys.v07479, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove122)],
-  [(EN.Certificate.SharedKeys.v00429, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove5)],
-  [(EN.Certificate.SharedKeys.v01232, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove16), (EN.Certificate.SharedKeys.v02171, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove45)],
-  [(EN.Certificate.SharedKeys.v04017, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove84), (EN.Certificate.SharedKeys.v05290, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove103), (EN.Certificate.SharedKeys.v05290, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove113), (EN.Certificate.SharedKeys.v07492, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove122)],
-  [(EN.Certificate.SharedKeys.v01198, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove16), (EN.Certificate.SharedKeys.v02228, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove44)],
-  [(EN.Certificate.SharedKeys.v04004, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove84), (EN.Certificate.SharedKeys.v05269, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove103), (EN.Certificate.SharedKeys.v05276, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove113), (EN.Certificate.SharedKeys.v07485, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove122)],
-  [(EN.Certificate.SharedKeys.v01509, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove19), (EN.Certificate.SharedKeys.v02334, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove48)],
-  [(EN.Certificate.SharedKeys.v04259, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove89), (EN.Certificate.SharedKeys.v05888, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove107), (EN.Certificate.SharedKeys.v06431, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v08935, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove125)],
-  [(EN.Certificate.SharedKeys.v01646, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove19), (EN.Certificate.SharedKeys.v02378, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove50)],
-  [(EN.Certificate.SharedKeys.v04301, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove89), (EN.Certificate.SharedKeys.v05934, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove107), (EN.Certificate.SharedKeys.v06557, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v09008, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove125)],
-  [(EN.Certificate.SharedKeys.v01609, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove20), (EN.Certificate.SharedKeys.v02348, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove53)],
-  [(EN.Certificate.SharedKeys.v04297, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove88), (EN.Certificate.SharedKeys.v05930, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove106), (EN.Certificate.SharedKeys.v06522, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v08982, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove125)],
-  [(EN.Certificate.SharedKeys.v01685, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove19), (EN.Certificate.SharedKeys.v02411, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove48)],
-  [(EN.Certificate.SharedKeys.v04279, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove89), (EN.Certificate.SharedKeys.v05912, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove107), (EN.Certificate.SharedKeys.v06599, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v09034, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove125)],
-  [(EN.Certificate.SharedKeys.v04285, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove89), (EN.Certificate.SharedKeys.v05918, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove107), (EN.Certificate.SharedKeys.v06592, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v09041, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove125)],
-  [(EN.Certificate.SharedKeys.v00384, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v02001, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove23), (EN.Certificate.SharedKeys.v02745, EN.Certificate.ReplayGluingRows.Block017.Rows008From000.MaskMoves.Part0000.maskMove62)]
+  [(EN.Certificate.SharedKeys.v01678, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02404, EN.Certificate.RowMoves000325.m161)],
+  [(EN.Certificate.SharedKeys.v00364, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v01991, EN.Certificate.RowMoves000325.m132), (EN.Certificate.SharedKeys.v02738, EN.Certificate.RowMoves000325.m173)],
+  [(EN.Certificate.SharedKeys.v00423, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v01885, EN.Certificate.RowMoves000325.m132), (EN.Certificate.SharedKeys.v02675, EN.Certificate.RowMoves000325.m173)],
+  [(EN.Certificate.SharedKeys.v01938, EN.Certificate.RowMoves000325.m132), (EN.Certificate.SharedKeys.v02751, EN.Certificate.RowMoves000325.m174)],
+  [(EN.Certificate.SharedKeys.v02461, EN.Certificate.RowMoves000325.m136), (EN.Certificate.SharedKeys.v03000, EN.Certificate.RowMoves000325.m177)],
+  [(EN.Certificate.SharedKeys.v02477, EN.Certificate.RowMoves000325.m138), (EN.Certificate.SharedKeys.v02979, EN.Certificate.RowMoves000325.m178)],
+  [(EN.Certificate.SharedKeys.v02477, EN.Certificate.RowMoves000325.m139), (EN.Certificate.SharedKeys.v02903, EN.Certificate.RowMoves000325.m177)],
+  [(EN.Certificate.SharedKeys.v02505, EN.Certificate.RowMoves000325.m138), (EN.Certificate.SharedKeys.v03076, EN.Certificate.RowMoves000325.m178)],
+  [(EN.Certificate.SharedKeys.v02586, EN.Certificate.RowMoves000325.m146), (EN.Certificate.SharedKeys.v03197, EN.Certificate.RowMoves000325.m181)],
+  [(EN.Certificate.SharedKeys.v02675, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03246, EN.Certificate.RowMoves000325.m181)],
+  [(EN.Certificate.SharedKeys.v02641, EN.Certificate.RowMoves000325.m146), (EN.Certificate.SharedKeys.v03197, EN.Certificate.RowMoves000325.m183)],
+  [(EN.Certificate.SharedKeys.v02751, EN.Certificate.RowMoves000325.m146), (EN.Certificate.SharedKeys.v03246, EN.Certificate.RowMoves000325.m183)],
+  [(EN.Certificate.SharedKeys.v02882, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03443, EN.Certificate.RowMoves000325.m186)],
+  [(EN.Certificate.SharedKeys.v02979, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03492, EN.Certificate.RowMoves000325.m186)],
+  [(EN.Certificate.SharedKeys.v02903, EN.Certificate.RowMoves000325.m150), (EN.Certificate.SharedKeys.v03323, EN.Certificate.RowMoves000325.m186)],
+  [(EN.Certificate.SharedKeys.v03034, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03443, EN.Certificate.RowMoves000325.m188)],
+  [(EN.Certificate.SharedKeys.v03076, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03492, EN.Certificate.RowMoves000325.m188)],
+  [(EN.Certificate.SharedKeys.v01614, EN.Certificate.RowMoves000325.m129), (EN.Certificate.SharedKeys.v02356, EN.Certificate.RowMoves000325.m164)],
+  [(EN.Certificate.SharedKeys.v04174, EN.Certificate.RowMoves000325.m775), (EN.Certificate.SharedKeys.v04664, EN.Certificate.RowMoves000325.m790), (EN.Certificate.SharedKeys.v05759, EN.Certificate.RowMoves000325.m227), (EN.Certificate.SharedKeys.v06889, EN.Certificate.RowMoves000325.m807)],
+  [(EN.Certificate.SharedKeys.v04191, EN.Certificate.RowMoves000325.m776), (EN.Certificate.SharedKeys.v04678, EN.Certificate.RowMoves000325.m789), (EN.Certificate.SharedKeys.v05759, EN.Certificate.RowMoves000325.m226), (EN.Certificate.SharedKeys.v06922, EN.Certificate.RowMoves000325.m235)],
+  [(EN.Certificate.SharedKeys.v01689, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02415, EN.Certificate.RowMoves000325.m161)],
+  [(EN.Certificate.SharedKeys.v04204, EN.Certificate.RowMoves000325.m203), (EN.Certificate.SharedKeys.v04689, EN.Certificate.RowMoves000325.m216), (EN.Certificate.SharedKeys.v05802, EN.Certificate.RowMoves000325.m226), (EN.Certificate.SharedKeys.v06986, EN.Certificate.RowMoves000325.m235)],
+  [(EN.Certificate.SharedKeys.v00379, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v01135, EN.Certificate.RowMoves000325.m125), (EN.Certificate.SharedKeys.v02096, EN.Certificate.RowMoves000325.m157)],
+  [(EN.Certificate.SharedKeys.v03973, EN.Certificate.RowMoves000325.m779), (EN.Certificate.SharedKeys.v05220, EN.Certificate.RowMoves000325.m795), (EN.Certificate.SharedKeys.v05220, EN.Certificate.RowMoves000325.m802), (EN.Certificate.SharedKeys.v07479, EN.Certificate.RowMoves000325.m809)],
+  [(EN.Certificate.SharedKeys.v00429, EN.Certificate.RowMoves000325.m11)],
+  [(EN.Certificate.SharedKeys.v01232, EN.Certificate.RowMoves000325.m125), (EN.Certificate.SharedKeys.v02171, EN.Certificate.RowMoves000325.m158)],
+  [(EN.Certificate.SharedKeys.v04017, EN.Certificate.RowMoves000325.m779), (EN.Certificate.SharedKeys.v05290, EN.Certificate.RowMoves000325.m795), (EN.Certificate.SharedKeys.v05290, EN.Certificate.RowMoves000325.m802), (EN.Certificate.SharedKeys.v07492, EN.Certificate.RowMoves000325.m809)],
+  [(EN.Certificate.SharedKeys.v01198, EN.Certificate.RowMoves000325.m125), (EN.Certificate.SharedKeys.v02228, EN.Certificate.RowMoves000325.m157)],
+  [(EN.Certificate.SharedKeys.v04004, EN.Certificate.RowMoves000325.m779), (EN.Certificate.SharedKeys.v05269, EN.Certificate.RowMoves000325.m795), (EN.Certificate.SharedKeys.v05276, EN.Certificate.RowMoves000325.m802), (EN.Certificate.SharedKeys.v07485, EN.Certificate.RowMoves000325.m809)],
+  [(EN.Certificate.SharedKeys.v01509, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02334, EN.Certificate.RowMoves000325.m161)],
+  [(EN.Certificate.SharedKeys.v04259, EN.Certificate.RowMoves000325.m784), (EN.Certificate.SharedKeys.v05888, EN.Certificate.RowMoves000325.m799), (EN.Certificate.SharedKeys.v06431, EN.Certificate.RowMoves000325.m805), (EN.Certificate.SharedKeys.v08935, EN.Certificate.RowMoves000325.m812)],
+  [(EN.Certificate.SharedKeys.v01646, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02378, EN.Certificate.RowMoves000325.m163)],
+  [(EN.Certificate.SharedKeys.v04301, EN.Certificate.RowMoves000325.m784), (EN.Certificate.SharedKeys.v05934, EN.Certificate.RowMoves000325.m799), (EN.Certificate.SharedKeys.v06557, EN.Certificate.RowMoves000325.m805), (EN.Certificate.SharedKeys.v09008, EN.Certificate.RowMoves000325.m812)],
+  [(EN.Certificate.SharedKeys.v01609, EN.Certificate.RowMoves000325.m129), (EN.Certificate.SharedKeys.v02348, EN.Certificate.RowMoves000325.m165)],
+  [(EN.Certificate.SharedKeys.v04297, EN.Certificate.RowMoves000325.m783), (EN.Certificate.SharedKeys.v05930, EN.Certificate.RowMoves000325.m798), (EN.Certificate.SharedKeys.v06522, EN.Certificate.RowMoves000325.m805), (EN.Certificate.SharedKeys.v08982, EN.Certificate.RowMoves000325.m812)],
+  [(EN.Certificate.SharedKeys.v01685, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02411, EN.Certificate.RowMoves000325.m161)],
+  [(EN.Certificate.SharedKeys.v04279, EN.Certificate.RowMoves000325.m784), (EN.Certificate.SharedKeys.v05912, EN.Certificate.RowMoves000325.m799), (EN.Certificate.SharedKeys.v06599, EN.Certificate.RowMoves000325.m805), (EN.Certificate.SharedKeys.v09034, EN.Certificate.RowMoves000325.m812)],
+  [(EN.Certificate.SharedKeys.v04285, EN.Certificate.RowMoves000325.m784), (EN.Certificate.SharedKeys.v05918, EN.Certificate.RowMoves000325.m799), (EN.Certificate.SharedKeys.v06592, EN.Certificate.RowMoves000325.m805), (EN.Certificate.SharedKeys.v09041, EN.Certificate.RowMoves000325.m812)],
+  [(EN.Certificate.SharedKeys.v00384, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v02001, EN.Certificate.RowMoves000325.m132), (EN.Certificate.SharedKeys.v02745, EN.Certificate.RowMoves000325.m174)]
 ]
 
 noncomputable def Row015From000Column (j : Fin 58) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row015From000Claim (j : Fin 58) : Prop :=
+def Row015From000Test (j : Fin 58) : Bool :=
     treeMaskGluingCellOK block root (blockIndex 15) (Row015From000Column j)
       (flagsPresent _) (flagsPresent _)
-      (Row015From000Witnesses[j.val]?.getD []) (Row015From000[j.val]?.getD ([], [])).1 = true
+      (Row015From000Witnesses[j.val]?.getD []) (Row015From000[j.val]?.getD ([], [])).1
 
-theorem Row015From000Slice0Cell0 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (0 : Fin ((43 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice0Cell1 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (0 : Fin ((43 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice0Cell2 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (0 : Fin ((43 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice0Cell3 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (0 : Fin ((43 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice0Cell4 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (0 : Fin ((43 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice0Cell5 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (0 : Fin ((43 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice0Cell6 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (0 : Fin ((43 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice0Cell7 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (0 : Fin ((43 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice0Cell8 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (0 : Fin ((43 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice0Cell9 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (0 : Fin ((43 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice0Cell10 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (0 : Fin ((43 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice0Cell11 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (0 : Fin ((43 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice0Cell12 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (0 : Fin ((43 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice0Cell13 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (0 : Fin ((43 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice0Cell14 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (0 : Fin ((43 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice0Cell15 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (0 : Fin ((43 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice0 : ∀ j : Fin (indexSliceWidth 43 (0 : Fin ((43 + 15) / 16))),
-    Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (0 : Fin ((43 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row015From000Slice0Cell0
-  · exact Row015From000Slice0Cell1
-  · exact Row015From000Slice0Cell2
-  · exact Row015From000Slice0Cell3
-  · exact Row015From000Slice0Cell4
-  · exact Row015From000Slice0Cell5
-  · exact Row015From000Slice0Cell6
-  · exact Row015From000Slice0Cell7
-  · exact Row015From000Slice0Cell8
-  · exact Row015From000Slice0Cell9
-  · exact Row015From000Slice0Cell10
-  · exact Row015From000Slice0Cell11
-  · exact Row015From000Slice0Cell12
-  · exact Row015From000Slice0Cell13
-  · exact Row015From000Slice0Cell14
-  · exact Row015From000Slice0Cell15
-
-theorem Row015From000Slice1Cell0 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (1 : Fin ((43 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice1Cell1 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (1 : Fin ((43 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice1Cell2 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (1 : Fin ((43 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice1Cell3 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (1 : Fin ((43 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice1Cell4 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (1 : Fin ((43 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice1Cell5 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (1 : Fin ((43 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice1Cell6 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (1 : Fin ((43 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice1Cell7 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (1 : Fin ((43 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice1Cell8 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (1 : Fin ((43 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice1Cell9 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (1 : Fin ((43 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice1Cell10 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (1 : Fin ((43 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice1Cell11 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (1 : Fin ((43 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice1Cell12 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (1 : Fin ((43 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice1Cell13 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (1 : Fin ((43 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice1Cell14 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (1 : Fin ((43 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice1Cell15 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (1 : Fin ((43 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice1 : ∀ j : Fin (indexSliceWidth 43 (1 : Fin ((43 + 15) / 16))),
-    Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (1 : Fin ((43 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row015From000Slice1Cell0
-  · exact Row015From000Slice1Cell1
-  · exact Row015From000Slice1Cell2
-  · exact Row015From000Slice1Cell3
-  · exact Row015From000Slice1Cell4
-  · exact Row015From000Slice1Cell5
-  · exact Row015From000Slice1Cell6
-  · exact Row015From000Slice1Cell7
-  · exact Row015From000Slice1Cell8
-  · exact Row015From000Slice1Cell9
-  · exact Row015From000Slice1Cell10
-  · exact Row015From000Slice1Cell11
-  · exact Row015From000Slice1Cell12
-  · exact Row015From000Slice1Cell13
-  · exact Row015From000Slice1Cell14
-  · exact Row015From000Slice1Cell15
-
-theorem Row015From000Slice2Cell0 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (2 : Fin ((43 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice2Cell1 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (2 : Fin ((43 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice2Cell2 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (2 : Fin ((43 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice2Cell3 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (2 : Fin ((43 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice2Cell4 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (2 : Fin ((43 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice2Cell5 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (2 : Fin ((43 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice2Cell6 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (2 : Fin ((43 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice2Cell7 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (2 : Fin ((43 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice2Cell8 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (2 : Fin ((43 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice2Cell9 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (2 : Fin ((43 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice2Cell10 : Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (2 : Fin ((43 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row015From000Slice2 : ∀ j : Fin (indexSliceWidth 43 (2 : Fin ((43 + 15) / 16))),
-    Row015From000Claim (indexAfter (n := 58) 15 (indexFromSlice (2 : Fin ((43 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row015From000Slice2Cell0
-  · exact Row015From000Slice2Cell1
-  · exact Row015From000Slice2Cell2
-  · exact Row015From000Slice2Cell3
-  · exact Row015From000Slice2Cell4
-  · exact Row015From000Slice2Cell5
-  · exact Row015From000Slice2Cell6
-  · exact Row015From000Slice2Cell7
-  · exact Row015From000Slice2Cell8
-  · exact Row015From000Slice2Cell9
-  · exact Row015From000Slice2Cell10
+abbrev Row015From000Claim (j : Fin 58) : Prop := Row015From000Test j = true
 
 theorem Row015From000Tail : ∀ j : Fin 43, Row015From000Claim (indexAfter (n := 58) 15 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row015From000Slice0
-  · exact Row015From000Slice1
-  · exact Row015From000Slice2
+  exact RowCheck000325.sound (fun j : Fin 43 => Row015From000Test (indexAfter (n := 58) 15 j)) (by checked_rfl)
 
 theorem Row015From000Check : ∀ j : Fin 58, 15 ≤ j.val + 0 → Row015From000Claim j := by
   intro j hupper
@@ -1519,248 +763,62 @@ noncomputable def Row016From000Witnesses : Array (List (VerifiedReplayKey × Che
   [],
   [],
   [],
-  [(EN.Certificate.SharedKeys.v00014, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove0)],
-  [(EN.Certificate.SharedKeys.v00225, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove6)],
-  [(EN.Certificate.SharedKeys.v00049, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove0)],
-  [(EN.Certificate.SharedKeys.v00190, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove6)],
-  [(EN.Certificate.SharedKeys.v00256, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove6)],
-  [(EN.Certificate.SharedKeys.v00402, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove9)],
-  [(EN.Certificate.SharedKeys.v00338, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove8)],
-  [(EN.Certificate.SharedKeys.v00332, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove9)],
-  [(EN.Certificate.SharedKeys.v00426, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove9)],
-  [(EN.Certificate.SharedKeys.v00471, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove10)],
-  [(EN.Certificate.SharedKeys.v00490, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove10)],
-  [(EN.Certificate.SharedKeys.v00495, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove13)],
-  [(EN.Certificate.SharedKeys.v00514, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove10)],
-  [(EN.Certificate.SharedKeys.v00576, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove15)],
-  [(EN.Certificate.SharedKeys.v00611, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove15)],
-  [(EN.Certificate.SharedKeys.v00541, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove15)],
-  [(EN.Certificate.SharedKeys.v00635, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove15)],
-  [(EN.Certificate.SharedKeys.v00659, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove15)],
-  [(EN.Certificate.SharedKeys.v00318, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v00893, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove19)],
-  [(EN.Certificate.SharedKeys.v00905, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove19)],
-  [(EN.Certificate.SharedKeys.v00384, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v00926, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove19)],
-  [(EN.Certificate.SharedKeys.v00022, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove0)],
-  [(EN.Certificate.SharedKeys.v00168, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove2)],
-  [(EN.Certificate.SharedKeys.v00753, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove21)],
-  [(EN.Certificate.SharedKeys.v00053, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove1)],
-  [(EN.Certificate.SharedKeys.v00191, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove2)],
-  [(EN.Certificate.SharedKeys.v00790, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove21)],
-  [(EN.Certificate.SharedKeys.v00203, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove3)],
-  [(EN.Certificate.SharedKeys.v00771, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove21)],
-  [(EN.Certificate.SharedKeys.v00280, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v01108, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove22)],
-  [(EN.Certificate.SharedKeys.v00339, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v01142, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove22)],
-  [(EN.Certificate.SharedKeys.v00309, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove5)],
-  [(EN.Certificate.SharedKeys.v01121, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove22)],
-  [(EN.Certificate.SharedKeys.v00374, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v01123, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove23)],
-  [(EN.Certificate.SharedKeys.v01144, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove23)],
-  [(EN.Certificate.SharedKeys.v00029, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove0)],
-  [(EN.Certificate.SharedKeys.v00241, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove6)]
+  [(EN.Certificate.SharedKeys.v00014, EN.Certificate.RowMoves000325.m0)],
+  [(EN.Certificate.SharedKeys.v00225, EN.Certificate.RowMoves000325.m12)],
+  [(EN.Certificate.SharedKeys.v00049, EN.Certificate.RowMoves000325.m0)],
+  [(EN.Certificate.SharedKeys.v00190, EN.Certificate.RowMoves000325.m12)],
+  [(EN.Certificate.SharedKeys.v00256, EN.Certificate.RowMoves000325.m12)],
+  [(EN.Certificate.SharedKeys.v00402, EN.Certificate.RowMoves000325.m15)],
+  [(EN.Certificate.SharedKeys.v00338, EN.Certificate.RowMoves000325.m14)],
+  [(EN.Certificate.SharedKeys.v00332, EN.Certificate.RowMoves000325.m15)],
+  [(EN.Certificate.SharedKeys.v00426, EN.Certificate.RowMoves000325.m15)],
+  [(EN.Certificate.SharedKeys.v00471, EN.Certificate.RowMoves000325.m16)],
+  [(EN.Certificate.SharedKeys.v00490, EN.Certificate.RowMoves000325.m16)],
+  [(EN.Certificate.SharedKeys.v00495, EN.Certificate.RowMoves000325.m19)],
+  [(EN.Certificate.SharedKeys.v00514, EN.Certificate.RowMoves000325.m16)],
+  [(EN.Certificate.SharedKeys.v00576, EN.Certificate.RowMoves000325.m23)],
+  [(EN.Certificate.SharedKeys.v00611, EN.Certificate.RowMoves000325.m23)],
+  [(EN.Certificate.SharedKeys.v00541, EN.Certificate.RowMoves000325.m23)],
+  [(EN.Certificate.SharedKeys.v00635, EN.Certificate.RowMoves000325.m23)],
+  [(EN.Certificate.SharedKeys.v00659, EN.Certificate.RowMoves000325.m23)],
+  [(EN.Certificate.SharedKeys.v00318, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v00893, EN.Certificate.RowMoves000325.m119)],
+  [(EN.Certificate.SharedKeys.v00905, EN.Certificate.RowMoves000325.m119)],
+  [(EN.Certificate.SharedKeys.v00384, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v00926, EN.Certificate.RowMoves000325.m119)],
+  [(EN.Certificate.SharedKeys.v00022, EN.Certificate.RowMoves000325.m0)],
+  [(EN.Certificate.SharedKeys.v00168, EN.Certificate.RowMoves000325.m8)],
+  [(EN.Certificate.SharedKeys.v00753, EN.Certificate.RowMoves000325.m122)],
+  [(EN.Certificate.SharedKeys.v00053, EN.Certificate.RowMoves000325.m1)],
+  [(EN.Certificate.SharedKeys.v00191, EN.Certificate.RowMoves000325.m8)],
+  [(EN.Certificate.SharedKeys.v00790, EN.Certificate.RowMoves000325.m122)],
+  [(EN.Certificate.SharedKeys.v00203, EN.Certificate.RowMoves000325.m9)],
+  [(EN.Certificate.SharedKeys.v00771, EN.Certificate.RowMoves000325.m122)],
+  [(EN.Certificate.SharedKeys.v00280, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v01108, EN.Certificate.RowMoves000325.m124)],
+  [(EN.Certificate.SharedKeys.v00339, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v01142, EN.Certificate.RowMoves000325.m124)],
+  [(EN.Certificate.SharedKeys.v00309, EN.Certificate.RowMoves000325.m11)],
+  [(EN.Certificate.SharedKeys.v01121, EN.Certificate.RowMoves000325.m124)],
+  [(EN.Certificate.SharedKeys.v00374, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v01123, EN.Certificate.RowMoves000325.m125)],
+  [(EN.Certificate.SharedKeys.v01144, EN.Certificate.RowMoves000325.m125)],
+  [(EN.Certificate.SharedKeys.v00029, EN.Certificate.RowMoves000325.m0)],
+  [(EN.Certificate.SharedKeys.v00241, EN.Certificate.RowMoves000325.m12)]
 ]
 
 noncomputable def Row016From000Column (j : Fin 58) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row016From000Claim (j : Fin 58) : Prop :=
+def Row016From000Test (j : Fin 58) : Bool :=
     treeMaskGluingCellOK block root (blockIndex 16) (Row016From000Column j)
       (flagsPresent _) (flagsPresent _)
-      (Row016From000Witnesses[j.val]?.getD []) (Row016From000[j.val]?.getD ([], [])).1 = true
+      (Row016From000Witnesses[j.val]?.getD []) (Row016From000[j.val]?.getD ([], [])).1
 
-theorem Row016From000Slice0Cell0 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (0 : Fin ((42 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice0Cell1 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (0 : Fin ((42 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice0Cell2 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (0 : Fin ((42 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice0Cell3 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (0 : Fin ((42 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice0Cell4 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (0 : Fin ((42 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice0Cell5 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (0 : Fin ((42 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice0Cell6 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (0 : Fin ((42 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice0Cell7 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (0 : Fin ((42 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice0Cell8 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (0 : Fin ((42 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice0Cell9 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (0 : Fin ((42 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice0Cell10 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (0 : Fin ((42 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice0Cell11 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (0 : Fin ((42 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice0Cell12 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (0 : Fin ((42 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice0Cell13 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (0 : Fin ((42 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice0Cell14 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (0 : Fin ((42 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice0Cell15 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (0 : Fin ((42 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice0 : ∀ j : Fin (indexSliceWidth 42 (0 : Fin ((42 + 15) / 16))),
-    Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (0 : Fin ((42 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row016From000Slice0Cell0
-  · exact Row016From000Slice0Cell1
-  · exact Row016From000Slice0Cell2
-  · exact Row016From000Slice0Cell3
-  · exact Row016From000Slice0Cell4
-  · exact Row016From000Slice0Cell5
-  · exact Row016From000Slice0Cell6
-  · exact Row016From000Slice0Cell7
-  · exact Row016From000Slice0Cell8
-  · exact Row016From000Slice0Cell9
-  · exact Row016From000Slice0Cell10
-  · exact Row016From000Slice0Cell11
-  · exact Row016From000Slice0Cell12
-  · exact Row016From000Slice0Cell13
-  · exact Row016From000Slice0Cell14
-  · exact Row016From000Slice0Cell15
-
-theorem Row016From000Slice1Cell0 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (1 : Fin ((42 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice1Cell1 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (1 : Fin ((42 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice1Cell2 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (1 : Fin ((42 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice1Cell3 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (1 : Fin ((42 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice1Cell4 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (1 : Fin ((42 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice1Cell5 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (1 : Fin ((42 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice1Cell6 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (1 : Fin ((42 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice1Cell7 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (1 : Fin ((42 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice1Cell8 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (1 : Fin ((42 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice1Cell9 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (1 : Fin ((42 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice1Cell10 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (1 : Fin ((42 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice1Cell11 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (1 : Fin ((42 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice1Cell12 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (1 : Fin ((42 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice1Cell13 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (1 : Fin ((42 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice1Cell14 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (1 : Fin ((42 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice1Cell15 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (1 : Fin ((42 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice1 : ∀ j : Fin (indexSliceWidth 42 (1 : Fin ((42 + 15) / 16))),
-    Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (1 : Fin ((42 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row016From000Slice1Cell0
-  · exact Row016From000Slice1Cell1
-  · exact Row016From000Slice1Cell2
-  · exact Row016From000Slice1Cell3
-  · exact Row016From000Slice1Cell4
-  · exact Row016From000Slice1Cell5
-  · exact Row016From000Slice1Cell6
-  · exact Row016From000Slice1Cell7
-  · exact Row016From000Slice1Cell8
-  · exact Row016From000Slice1Cell9
-  · exact Row016From000Slice1Cell10
-  · exact Row016From000Slice1Cell11
-  · exact Row016From000Slice1Cell12
-  · exact Row016From000Slice1Cell13
-  · exact Row016From000Slice1Cell14
-  · exact Row016From000Slice1Cell15
-
-theorem Row016From000Slice2Cell0 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (2 : Fin ((42 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice2Cell1 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (2 : Fin ((42 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice2Cell2 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (2 : Fin ((42 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice2Cell3 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (2 : Fin ((42 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice2Cell4 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (2 : Fin ((42 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice2Cell5 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (2 : Fin ((42 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice2Cell6 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (2 : Fin ((42 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice2Cell7 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (2 : Fin ((42 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice2Cell8 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (2 : Fin ((42 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice2Cell9 : Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (2 : Fin ((42 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row016From000Slice2 : ∀ j : Fin (indexSliceWidth 42 (2 : Fin ((42 + 15) / 16))),
-    Row016From000Claim (indexAfter (n := 58) 16 (indexFromSlice (2 : Fin ((42 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row016From000Slice2Cell0
-  · exact Row016From000Slice2Cell1
-  · exact Row016From000Slice2Cell2
-  · exact Row016From000Slice2Cell3
-  · exact Row016From000Slice2Cell4
-  · exact Row016From000Slice2Cell5
-  · exact Row016From000Slice2Cell6
-  · exact Row016From000Slice2Cell7
-  · exact Row016From000Slice2Cell8
-  · exact Row016From000Slice2Cell9
+abbrev Row016From000Claim (j : Fin 58) : Prop := Row016From000Test j = true
 
 theorem Row016From000Tail : ∀ j : Fin 42, Row016From000Claim (indexAfter (n := 58) 16 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row016From000Slice0
-  · exact Row016From000Slice1
-  · exact Row016From000Slice2
+  exact RowCheck000325.sound (fun j : Fin 42 => Row016From000Test (indexAfter (n := 58) 16 j)) (by checked_rfl)
 
 theorem Row016From000Check : ∀ j : Fin 58, 16 ≤ j.val + 0 → Row016From000Claim j := by
   intro j hupper
@@ -1857,243 +915,61 @@ noncomputable def Row017From000Witnesses : Array (List (VerifiedReplayKey × Che
   [],
   [],
   [],
-  [(EN.Certificate.SharedKeys.v00860, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove37), (EN.Certificate.SharedKeys.v01901, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove64)],
-  [(EN.Certificate.SharedKeys.v00190, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove6)],
-  [(EN.Certificate.SharedKeys.v00786, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove37), (EN.Certificate.SharedKeys.v01848, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove64)],
-  [(EN.Certificate.SharedKeys.v00839, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove38), (EN.Certificate.SharedKeys.v01917, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove65)],
-  [(EN.Certificate.SharedKeys.v01238, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v02149, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove68)],
-  [(EN.Certificate.SharedKeys.v01141, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v02065, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove68)],
-  [(EN.Certificate.SharedKeys.v01183, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v02065, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove69)],
-  [(EN.Certificate.SharedKeys.v01217, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove41), (EN.Certificate.SharedKeys.v02165, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove68)],
-  [(EN.Certificate.SharedKeys.v01409, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove44), (EN.Certificate.SharedKeys.v02772, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove76)],
-  [(EN.Certificate.SharedKeys.v01330, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove44), (EN.Certificate.SharedKeys.v02696, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove76)],
-  [(EN.Certificate.SharedKeys.v01430, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove44), (EN.Certificate.SharedKeys.v02696, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove75)],
-  [(EN.Certificate.SharedKeys.v01351, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove45), (EN.Certificate.SharedKeys.v02607, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove76)],
-  [(EN.Certificate.SharedKeys.v02239, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove48), (EN.Certificate.SharedKeys.v03055, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove80)],
-  [(EN.Certificate.SharedKeys.v02107, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove48), (EN.Certificate.SharedKeys.v03034, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove80)],
-  [(EN.Certificate.SharedKeys.v02218, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove48), (EN.Certificate.SharedKeys.v02882, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove80)],
-  [(EN.Certificate.SharedKeys.v02260, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove48), (EN.Certificate.SharedKeys.v03000, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove81)],
-  [(EN.Certificate.SharedKeys.v02128, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove49), (EN.Certificate.SharedKeys.v02903, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove81)],
-  [(EN.Certificate.SharedKeys.v01982, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove28), (EN.Certificate.SharedKeys.v02601, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove60)],
-  [(EN.Certificate.SharedKeys.v04789, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove85), (EN.Certificate.SharedKeys.v05504, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove98), (EN.Certificate.SharedKeys.v07221, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove107), (EN.Certificate.SharedKeys.v07717, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove120)],
-  [(EN.Certificate.SharedKeys.v04795, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove85), (EN.Certificate.SharedKeys.v05588, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove98), (EN.Certificate.SharedKeys.v07226, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove108), (EN.Certificate.SharedKeys.v07755, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove121)],
-  [(EN.Certificate.SharedKeys.v02001, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove28), (EN.Certificate.SharedKeys.v02745, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove61)],
-  [(EN.Certificate.SharedKeys.v04809, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove85), (EN.Certificate.SharedKeys.v05602, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove98), (EN.Certificate.SharedKeys.v07240, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove107), (EN.Certificate.SharedKeys.v07775, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove120)],
-  [(EN.Certificate.SharedKeys.v00217, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove6)],
-  [(EN.Certificate.SharedKeys.v01012, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove24), (EN.Certificate.SharedKeys.v02516, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove52)],
-  [(EN.Certificate.SharedKeys.v03897, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove92), (EN.Certificate.SharedKeys.v05409, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove101), (EN.Certificate.SharedKeys.v05409, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove113), (EN.Certificate.SharedKeys.v07564, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove125)],
-  [(EN.Certificate.SharedKeys.v00182, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove6)],
-  [(EN.Certificate.SharedKeys.v01046, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove25), (EN.Certificate.SharedKeys.v02527, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove53)],
-  [(EN.Certificate.SharedKeys.v03910, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove92), (EN.Certificate.SharedKeys.v05442, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove101), (EN.Certificate.SharedKeys.v05442, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove113), (EN.Certificate.SharedKeys.v07588, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove125)],
-  [(EN.Certificate.SharedKeys.v01033, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove24), (EN.Certificate.SharedKeys.v02535, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove56)],
-  [(EN.Certificate.SharedKeys.v03903, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove92), (EN.Certificate.SharedKeys.v05416, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove101), (EN.Certificate.SharedKeys.v05421, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove113), (EN.Certificate.SharedKeys.v07570, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove125)],
-  [(EN.Certificate.SharedKeys.v01960, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove28), (EN.Certificate.SharedKeys.v02718, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove60)],
-  [(EN.Certificate.SharedKeys.v05066, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove95), (EN.Certificate.SharedKeys.v08227, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove104), (EN.Certificate.SharedKeys.v09508, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v10354, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove127)],
-  [(EN.Certificate.SharedKeys.v01870, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove28), (EN.Certificate.SharedKeys.v02642, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove60)],
-  [(EN.Certificate.SharedKeys.v05087, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove95), (EN.Certificate.SharedKeys.v08253, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove104), (EN.Certificate.SharedKeys.v09513, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v10366, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove127)],
-  [(EN.Certificate.SharedKeys.v01978, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove29), (EN.Certificate.SharedKeys.v02587, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove60)],
-  [(EN.Certificate.SharedKeys.v05101, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove95), (EN.Certificate.SharedKeys.v08246, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove104), (EN.Certificate.SharedKeys.v09520, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v10359, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove127)],
-  [(EN.Certificate.SharedKeys.v01997, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove28), (EN.Certificate.SharedKeys.v02739, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove60)],
-  [(EN.Certificate.SharedKeys.v05073, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove95), (EN.Certificate.SharedKeys.v08234, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove104), (EN.Certificate.SharedKeys.v09520, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove117), (EN.Certificate.SharedKeys.v10359, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove128)],
-  [(EN.Certificate.SharedKeys.v05080, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove95), (EN.Certificate.SharedKeys.v08239, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove104), (EN.Certificate.SharedKeys.v09513, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove117), (EN.Certificate.SharedKeys.v10366, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove128)],
-  [(EN.Certificate.SharedKeys.v00241, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove6)],
-  [(EN.Certificate.SharedKeys.v00867, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove37), (EN.Certificate.SharedKeys.v01912, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove64)]
+  [(EN.Certificate.SharedKeys.v00860, EN.Certificate.RowMoves000325.m253), (EN.Certificate.SharedKeys.v01901, EN.Certificate.RowMoves000325.m281)],
+  [(EN.Certificate.SharedKeys.v00190, EN.Certificate.RowMoves000325.m12)],
+  [(EN.Certificate.SharedKeys.v00786, EN.Certificate.RowMoves000325.m253), (EN.Certificate.SharedKeys.v01848, EN.Certificate.RowMoves000325.m281)],
+  [(EN.Certificate.SharedKeys.v00839, EN.Certificate.RowMoves000325.m254), (EN.Certificate.SharedKeys.v01917, EN.Certificate.RowMoves000325.m282)],
+  [(EN.Certificate.SharedKeys.v01238, EN.Certificate.RowMoves000325.m255), (EN.Certificate.SharedKeys.v02149, EN.Certificate.RowMoves000325.m283)],
+  [(EN.Certificate.SharedKeys.v01141, EN.Certificate.RowMoves000325.m255), (EN.Certificate.SharedKeys.v02065, EN.Certificate.RowMoves000325.m283)],
+  [(EN.Certificate.SharedKeys.v01183, EN.Certificate.RowMoves000325.m255), (EN.Certificate.SharedKeys.v02065, EN.Certificate.RowMoves000325.m284)],
+  [(EN.Certificate.SharedKeys.v01217, EN.Certificate.RowMoves000325.m256), (EN.Certificate.SharedKeys.v02165, EN.Certificate.RowMoves000325.m283)],
+  [(EN.Certificate.SharedKeys.v01409, EN.Certificate.RowMoves000325.m259), (EN.Certificate.SharedKeys.v02772, EN.Certificate.RowMoves000325.m291)],
+  [(EN.Certificate.SharedKeys.v01330, EN.Certificate.RowMoves000325.m259), (EN.Certificate.SharedKeys.v02696, EN.Certificate.RowMoves000325.m291)],
+  [(EN.Certificate.SharedKeys.v01430, EN.Certificate.RowMoves000325.m259), (EN.Certificate.SharedKeys.v02696, EN.Certificate.RowMoves000325.m290)],
+  [(EN.Certificate.SharedKeys.v01351, EN.Certificate.RowMoves000325.m260), (EN.Certificate.SharedKeys.v02607, EN.Certificate.RowMoves000325.m291)],
+  [(EN.Certificate.SharedKeys.v02239, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v03055, EN.Certificate.RowMoves000325.m295)],
+  [(EN.Certificate.SharedKeys.v02107, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v03034, EN.Certificate.RowMoves000325.m295)],
+  [(EN.Certificate.SharedKeys.v02218, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v02882, EN.Certificate.RowMoves000325.m295)],
+  [(EN.Certificate.SharedKeys.v02260, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v03000, EN.Certificate.RowMoves000325.m296)],
+  [(EN.Certificate.SharedKeys.v02128, EN.Certificate.RowMoves000325.m264), (EN.Certificate.SharedKeys.v02903, EN.Certificate.RowMoves000325.m296)],
+  [(EN.Certificate.SharedKeys.v01982, EN.Certificate.RowMoves000325.m249), (EN.Certificate.SharedKeys.v02601, EN.Certificate.RowMoves000325.m278)],
+  [(EN.Certificate.SharedKeys.v04789, EN.Certificate.RowMoves000325.m310), (EN.Certificate.SharedKeys.v05504, EN.Certificate.RowMoves000325.m321), (EN.Certificate.SharedKeys.v07221, EN.Certificate.RowMoves000325.m332), (EN.Certificate.SharedKeys.v07717, EN.Certificate.RowMoves000325.m343)],
+  [(EN.Certificate.SharedKeys.v04795, EN.Certificate.RowMoves000325.m310), (EN.Certificate.SharedKeys.v05588, EN.Certificate.RowMoves000325.m321), (EN.Certificate.SharedKeys.v07226, EN.Certificate.RowMoves000325.m843), (EN.Certificate.SharedKeys.v07755, EN.Certificate.RowMoves000325.m854)],
+  [(EN.Certificate.SharedKeys.v02001, EN.Certificate.RowMoves000325.m249), (EN.Certificate.SharedKeys.v02745, EN.Certificate.RowMoves000325.m824)],
+  [(EN.Certificate.SharedKeys.v04809, EN.Certificate.RowMoves000325.m310), (EN.Certificate.SharedKeys.v05602, EN.Certificate.RowMoves000325.m321), (EN.Certificate.SharedKeys.v07240, EN.Certificate.RowMoves000325.m332), (EN.Certificate.SharedKeys.v07775, EN.Certificate.RowMoves000325.m343)],
+  [(EN.Certificate.SharedKeys.v00217, EN.Certificate.RowMoves000325.m12)],
+  [(EN.Certificate.SharedKeys.v01012, EN.Certificate.RowMoves000325.m245), (EN.Certificate.SharedKeys.v02516, EN.Certificate.RowMoves000325.m271)],
+  [(EN.Certificate.SharedKeys.v03897, EN.Certificate.RowMoves000325.m831), (EN.Certificate.SharedKeys.v05409, EN.Certificate.RowMoves000325.m837), (EN.Certificate.SharedKeys.v05409, EN.Certificate.RowMoves000325.m847), (EN.Certificate.SharedKeys.v07564, EN.Certificate.RowMoves000325.m857)],
+  [(EN.Certificate.SharedKeys.v00182, EN.Certificate.RowMoves000325.m12)],
+  [(EN.Certificate.SharedKeys.v01046, EN.Certificate.RowMoves000325.m246), (EN.Certificate.SharedKeys.v02527, EN.Certificate.RowMoves000325.m821)],
+  [(EN.Certificate.SharedKeys.v03910, EN.Certificate.RowMoves000325.m831), (EN.Certificate.SharedKeys.v05442, EN.Certificate.RowMoves000325.m837), (EN.Certificate.SharedKeys.v05442, EN.Certificate.RowMoves000325.m847), (EN.Certificate.SharedKeys.v07588, EN.Certificate.RowMoves000325.m857)],
+  [(EN.Certificate.SharedKeys.v01033, EN.Certificate.RowMoves000325.m245), (EN.Certificate.SharedKeys.v02535, EN.Certificate.RowMoves000325.m272)],
+  [(EN.Certificate.SharedKeys.v03903, EN.Certificate.RowMoves000325.m831), (EN.Certificate.SharedKeys.v05416, EN.Certificate.RowMoves000325.m837), (EN.Certificate.SharedKeys.v05421, EN.Certificate.RowMoves000325.m847), (EN.Certificate.SharedKeys.v07570, EN.Certificate.RowMoves000325.m857)],
+  [(EN.Certificate.SharedKeys.v01960, EN.Certificate.RowMoves000325.m249), (EN.Certificate.SharedKeys.v02718, EN.Certificate.RowMoves000325.m278)],
+  [(EN.Certificate.SharedKeys.v05066, EN.Certificate.RowMoves000325.m834), (EN.Certificate.SharedKeys.v08227, EN.Certificate.RowMoves000325.m840), (EN.Certificate.SharedKeys.v09508, EN.Certificate.RowMoves000325.m850), (EN.Certificate.SharedKeys.v10354, EN.Certificate.RowMoves000325.m859)],
+  [(EN.Certificate.SharedKeys.v01870, EN.Certificate.RowMoves000325.m249), (EN.Certificate.SharedKeys.v02642, EN.Certificate.RowMoves000325.m278)],
+  [(EN.Certificate.SharedKeys.v05087, EN.Certificate.RowMoves000325.m834), (EN.Certificate.SharedKeys.v08253, EN.Certificate.RowMoves000325.m840), (EN.Certificate.SharedKeys.v09513, EN.Certificate.RowMoves000325.m850), (EN.Certificate.SharedKeys.v10366, EN.Certificate.RowMoves000325.m859)],
+  [(EN.Certificate.SharedKeys.v01978, EN.Certificate.RowMoves000325.m814), (EN.Certificate.SharedKeys.v02587, EN.Certificate.RowMoves000325.m278)],
+  [(EN.Certificate.SharedKeys.v05101, EN.Certificate.RowMoves000325.m834), (EN.Certificate.SharedKeys.v08246, EN.Certificate.RowMoves000325.m840), (EN.Certificate.SharedKeys.v09520, EN.Certificate.RowMoves000325.m850), (EN.Certificate.SharedKeys.v10359, EN.Certificate.RowMoves000325.m859)],
+  [(EN.Certificate.SharedKeys.v01997, EN.Certificate.RowMoves000325.m249), (EN.Certificate.SharedKeys.v02739, EN.Certificate.RowMoves000325.m278)],
+  [(EN.Certificate.SharedKeys.v05073, EN.Certificate.RowMoves000325.m834), (EN.Certificate.SharedKeys.v08234, EN.Certificate.RowMoves000325.m840), (EN.Certificate.SharedKeys.v09520, EN.Certificate.RowMoves000325.m851), (EN.Certificate.SharedKeys.v10359, EN.Certificate.RowMoves000325.m860)],
+  [(EN.Certificate.SharedKeys.v05080, EN.Certificate.RowMoves000325.m834), (EN.Certificate.SharedKeys.v08239, EN.Certificate.RowMoves000325.m840), (EN.Certificate.SharedKeys.v09513, EN.Certificate.RowMoves000325.m851), (EN.Certificate.SharedKeys.v10366, EN.Certificate.RowMoves000325.m860)],
+  [(EN.Certificate.SharedKeys.v00241, EN.Certificate.RowMoves000325.m12)],
+  [(EN.Certificate.SharedKeys.v00867, EN.Certificate.RowMoves000325.m253), (EN.Certificate.SharedKeys.v01912, EN.Certificate.RowMoves000325.m281)]
 ]
 
 noncomputable def Row017From000Column (j : Fin 58) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row017From000Claim (j : Fin 58) : Prop :=
+def Row017From000Test (j : Fin 58) : Bool :=
     treeMaskGluingCellOK block root (blockIndex 17) (Row017From000Column j)
       (flagsPresent _) (flagsPresent _)
-      (Row017From000Witnesses[j.val]?.getD []) (Row017From000[j.val]?.getD ([], [])).1 = true
+      (Row017From000Witnesses[j.val]?.getD []) (Row017From000[j.val]?.getD ([], [])).1
 
-theorem Row017From000Slice0Cell0 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (0 : Fin ((41 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice0Cell1 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (0 : Fin ((41 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice0Cell2 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (0 : Fin ((41 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice0Cell3 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (0 : Fin ((41 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice0Cell4 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (0 : Fin ((41 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice0Cell5 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (0 : Fin ((41 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice0Cell6 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (0 : Fin ((41 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice0Cell7 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (0 : Fin ((41 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice0Cell8 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (0 : Fin ((41 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice0Cell9 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (0 : Fin ((41 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice0Cell10 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (0 : Fin ((41 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice0Cell11 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (0 : Fin ((41 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice0Cell12 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (0 : Fin ((41 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice0Cell13 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (0 : Fin ((41 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice0Cell14 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (0 : Fin ((41 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice0Cell15 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (0 : Fin ((41 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice0 : ∀ j : Fin (indexSliceWidth 41 (0 : Fin ((41 + 15) / 16))),
-    Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (0 : Fin ((41 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row017From000Slice0Cell0
-  · exact Row017From000Slice0Cell1
-  · exact Row017From000Slice0Cell2
-  · exact Row017From000Slice0Cell3
-  · exact Row017From000Slice0Cell4
-  · exact Row017From000Slice0Cell5
-  · exact Row017From000Slice0Cell6
-  · exact Row017From000Slice0Cell7
-  · exact Row017From000Slice0Cell8
-  · exact Row017From000Slice0Cell9
-  · exact Row017From000Slice0Cell10
-  · exact Row017From000Slice0Cell11
-  · exact Row017From000Slice0Cell12
-  · exact Row017From000Slice0Cell13
-  · exact Row017From000Slice0Cell14
-  · exact Row017From000Slice0Cell15
-
-theorem Row017From000Slice1Cell0 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (1 : Fin ((41 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice1Cell1 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (1 : Fin ((41 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice1Cell2 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (1 : Fin ((41 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice1Cell3 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (1 : Fin ((41 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice1Cell4 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (1 : Fin ((41 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice1Cell5 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (1 : Fin ((41 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice1Cell6 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (1 : Fin ((41 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice1Cell7 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (1 : Fin ((41 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice1Cell8 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (1 : Fin ((41 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice1Cell9 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (1 : Fin ((41 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice1Cell10 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (1 : Fin ((41 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice1Cell11 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (1 : Fin ((41 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice1Cell12 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (1 : Fin ((41 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice1Cell13 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (1 : Fin ((41 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice1Cell14 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (1 : Fin ((41 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice1Cell15 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (1 : Fin ((41 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice1 : ∀ j : Fin (indexSliceWidth 41 (1 : Fin ((41 + 15) / 16))),
-    Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (1 : Fin ((41 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row017From000Slice1Cell0
-  · exact Row017From000Slice1Cell1
-  · exact Row017From000Slice1Cell2
-  · exact Row017From000Slice1Cell3
-  · exact Row017From000Slice1Cell4
-  · exact Row017From000Slice1Cell5
-  · exact Row017From000Slice1Cell6
-  · exact Row017From000Slice1Cell7
-  · exact Row017From000Slice1Cell8
-  · exact Row017From000Slice1Cell9
-  · exact Row017From000Slice1Cell10
-  · exact Row017From000Slice1Cell11
-  · exact Row017From000Slice1Cell12
-  · exact Row017From000Slice1Cell13
-  · exact Row017From000Slice1Cell14
-  · exact Row017From000Slice1Cell15
-
-theorem Row017From000Slice2Cell0 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (2 : Fin ((41 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice2Cell1 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (2 : Fin ((41 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice2Cell2 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (2 : Fin ((41 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice2Cell3 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (2 : Fin ((41 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice2Cell4 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (2 : Fin ((41 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice2Cell5 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (2 : Fin ((41 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice2Cell6 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (2 : Fin ((41 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice2Cell7 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (2 : Fin ((41 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice2Cell8 : Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (2 : Fin ((41 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row017From000Slice2 : ∀ j : Fin (indexSliceWidth 41 (2 : Fin ((41 + 15) / 16))),
-    Row017From000Claim (indexAfter (n := 58) 17 (indexFromSlice (2 : Fin ((41 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row017From000Slice2Cell0
-  · exact Row017From000Slice2Cell1
-  · exact Row017From000Slice2Cell2
-  · exact Row017From000Slice2Cell3
-  · exact Row017From000Slice2Cell4
-  · exact Row017From000Slice2Cell5
-  · exact Row017From000Slice2Cell6
-  · exact Row017From000Slice2Cell7
-  · exact Row017From000Slice2Cell8
+abbrev Row017From000Claim (j : Fin 58) : Prop := Row017From000Test j = true
 
 theorem Row017From000Tail : ∀ j : Fin 41, Row017From000Claim (indexAfter (n := 58) 17 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row017From000Slice0
-  · exact Row017From000Slice1
-  · exact Row017From000Slice2
+  exact RowCheck000325.sound (fun j : Fin 41 => Row017From000Test (indexAfter (n := 58) 17 j)) (by checked_rfl)
 
 theorem Row017From000Check : ∀ j : Fin 58, 17 ≤ j.val + 0 → Row017From000Claim j := by
   intro j hupper
@@ -2199,238 +1075,60 @@ noncomputable def Row018From000Witnesses : Array (List (VerifiedReplayKey × Che
   [],
   [],
   [],
-  [(EN.Certificate.SharedKeys.v00021, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove1)],
-  [(EN.Certificate.SharedKeys.v00167, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove6)],
-  [(EN.Certificate.SharedKeys.v00200, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove7)],
-  [(EN.Certificate.SharedKeys.v00338, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove8)],
-  [(EN.Certificate.SharedKeys.v00279, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove8)],
-  [(EN.Certificate.SharedKeys.v00308, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove9)],
-  [(EN.Certificate.SharedKeys.v00373, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove8)],
-  [(EN.Certificate.SharedKeys.v00490, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove10)],
-  [(EN.Certificate.SharedKeys.v00474, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove11)],
-  [(EN.Certificate.SharedKeys.v00514, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove12)],
-  [(EN.Certificate.SharedKeys.v00502, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove14)],
-  [(EN.Certificate.SharedKeys.v00611, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove15)],
-  [(EN.Certificate.SharedKeys.v00579, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove16)],
-  [(EN.Certificate.SharedKeys.v00544, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove16)],
-  [(EN.Certificate.SharedKeys.v00659, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove17)],
-  [(EN.Certificate.SharedKeys.v00638, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove16)],
-  [(EN.Certificate.SharedKeys.v00349, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove5)],
-  [(EN.Certificate.SharedKeys.v00907, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove20)],
-  [(EN.Certificate.SharedKeys.v00958, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove19)],
-  [(EN.Certificate.SharedKeys.v00436, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v00972, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove18)],
-  [(EN.Certificate.SharedKeys.v00053, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove1)],
-  [(EN.Certificate.SharedKeys.v00191, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove2)],
-  [(EN.Certificate.SharedKeys.v00790, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove21)],
-  [(EN.Certificate.SharedKeys.v00019, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove1)],
-  [(EN.Certificate.SharedKeys.v00226, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove2)],
-  [(EN.Certificate.SharedKeys.v00864, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove21)],
-  [(EN.Certificate.SharedKeys.v00257, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove2)],
-  [(EN.Certificate.SharedKeys.v00845, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove21)],
-  [(EN.Certificate.SharedKeys.v00339, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove4)],
-  [(EN.Certificate.SharedKeys.v01142, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove22)],
-  [(EN.Certificate.SharedKeys.v00403, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove5)],
-  [(EN.Certificate.SharedKeys.v01239, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove22)],
-  [(EN.Certificate.SharedKeys.v00333, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove5)],
-  [(EN.Certificate.SharedKeys.v01184, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove22)],
-  [(EN.Certificate.SharedKeys.v00427, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove5)],
-  [(EN.Certificate.SharedKeys.v01220, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove23)],
-  [(EN.Certificate.SharedKeys.v01260, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove22)],
-  [(EN.Certificate.SharedKeys.v00058, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove0)],
-  [(EN.Certificate.SharedKeys.v00206, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove6)]
+  [(EN.Certificate.SharedKeys.v00021, EN.Certificate.RowMoves000325.m1)],
+  [(EN.Certificate.SharedKeys.v00167, EN.Certificate.RowMoves000325.m12)],
+  [(EN.Certificate.SharedKeys.v00200, EN.Certificate.RowMoves000325.m13)],
+  [(EN.Certificate.SharedKeys.v00338, EN.Certificate.RowMoves000325.m14)],
+  [(EN.Certificate.SharedKeys.v00279, EN.Certificate.RowMoves000325.m14)],
+  [(EN.Certificate.SharedKeys.v00308, EN.Certificate.RowMoves000325.m15)],
+  [(EN.Certificate.SharedKeys.v00373, EN.Certificate.RowMoves000325.m14)],
+  [(EN.Certificate.SharedKeys.v00490, EN.Certificate.RowMoves000325.m16)],
+  [(EN.Certificate.SharedKeys.v00474, EN.Certificate.RowMoves000325.m17)],
+  [(EN.Certificate.SharedKeys.v00514, EN.Certificate.RowMoves000325.m236)],
+  [(EN.Certificate.SharedKeys.v00502, EN.Certificate.RowMoves000325.m20)],
+  [(EN.Certificate.SharedKeys.v00611, EN.Certificate.RowMoves000325.m23)],
+  [(EN.Certificate.SharedKeys.v00579, EN.Certificate.RowMoves000325.m24)],
+  [(EN.Certificate.SharedKeys.v00544, EN.Certificate.RowMoves000325.m24)],
+  [(EN.Certificate.SharedKeys.v00659, EN.Certificate.RowMoves000325.m25)],
+  [(EN.Certificate.SharedKeys.v00638, EN.Certificate.RowMoves000325.m24)],
+  [(EN.Certificate.SharedKeys.v00349, EN.Certificate.RowMoves000325.m11)],
+  [(EN.Certificate.SharedKeys.v00907, EN.Certificate.RowMoves000325.m120)],
+  [(EN.Certificate.SharedKeys.v00958, EN.Certificate.RowMoves000325.m119)],
+  [(EN.Certificate.SharedKeys.v00436, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v00972, EN.Certificate.RowMoves000325.m42)],
+  [(EN.Certificate.SharedKeys.v00053, EN.Certificate.RowMoves000325.m1)],
+  [(EN.Certificate.SharedKeys.v00191, EN.Certificate.RowMoves000325.m8)],
+  [(EN.Certificate.SharedKeys.v00790, EN.Certificate.RowMoves000325.m122)],
+  [(EN.Certificate.SharedKeys.v00019, EN.Certificate.RowMoves000325.m1)],
+  [(EN.Certificate.SharedKeys.v00226, EN.Certificate.RowMoves000325.m8)],
+  [(EN.Certificate.SharedKeys.v00864, EN.Certificate.RowMoves000325.m122)],
+  [(EN.Certificate.SharedKeys.v00257, EN.Certificate.RowMoves000325.m8)],
+  [(EN.Certificate.SharedKeys.v00845, EN.Certificate.RowMoves000325.m122)],
+  [(EN.Certificate.SharedKeys.v00339, EN.Certificate.RowMoves000325.m10)],
+  [(EN.Certificate.SharedKeys.v01142, EN.Certificate.RowMoves000325.m124)],
+  [(EN.Certificate.SharedKeys.v00403, EN.Certificate.RowMoves000325.m11)],
+  [(EN.Certificate.SharedKeys.v01239, EN.Certificate.RowMoves000325.m124)],
+  [(EN.Certificate.SharedKeys.v00333, EN.Certificate.RowMoves000325.m11)],
+  [(EN.Certificate.SharedKeys.v01184, EN.Certificate.RowMoves000325.m124)],
+  [(EN.Certificate.SharedKeys.v00427, EN.Certificate.RowMoves000325.m11)],
+  [(EN.Certificate.SharedKeys.v01220, EN.Certificate.RowMoves000325.m125)],
+  [(EN.Certificate.SharedKeys.v01260, EN.Certificate.RowMoves000325.m124)],
+  [(EN.Certificate.SharedKeys.v00058, EN.Certificate.RowMoves000325.m0)],
+  [(EN.Certificate.SharedKeys.v00206, EN.Certificate.RowMoves000325.m12)]
 ]
 
 noncomputable def Row018From000Column (j : Fin 58) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row018From000Claim (j : Fin 58) : Prop :=
+def Row018From000Test (j : Fin 58) : Bool :=
     treeMaskGluingCellOK block root (blockIndex 18) (Row018From000Column j)
       (flagsPresent _) (flagsPresent _)
-      (Row018From000Witnesses[j.val]?.getD []) (Row018From000[j.val]?.getD ([], [])).1 = true
+      (Row018From000Witnesses[j.val]?.getD []) (Row018From000[j.val]?.getD ([], [])).1
 
-theorem Row018From000Slice0Cell0 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (0 : Fin ((40 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice0Cell1 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (0 : Fin ((40 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice0Cell2 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (0 : Fin ((40 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice0Cell3 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (0 : Fin ((40 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice0Cell4 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (0 : Fin ((40 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice0Cell5 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (0 : Fin ((40 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice0Cell6 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (0 : Fin ((40 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice0Cell7 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (0 : Fin ((40 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice0Cell8 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (0 : Fin ((40 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice0Cell9 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (0 : Fin ((40 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice0Cell10 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (0 : Fin ((40 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice0Cell11 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (0 : Fin ((40 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice0Cell12 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (0 : Fin ((40 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice0Cell13 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (0 : Fin ((40 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice0Cell14 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (0 : Fin ((40 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice0Cell15 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (0 : Fin ((40 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice0 : ∀ j : Fin (indexSliceWidth 40 (0 : Fin ((40 + 15) / 16))),
-    Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (0 : Fin ((40 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row018From000Slice0Cell0
-  · exact Row018From000Slice0Cell1
-  · exact Row018From000Slice0Cell2
-  · exact Row018From000Slice0Cell3
-  · exact Row018From000Slice0Cell4
-  · exact Row018From000Slice0Cell5
-  · exact Row018From000Slice0Cell6
-  · exact Row018From000Slice0Cell7
-  · exact Row018From000Slice0Cell8
-  · exact Row018From000Slice0Cell9
-  · exact Row018From000Slice0Cell10
-  · exact Row018From000Slice0Cell11
-  · exact Row018From000Slice0Cell12
-  · exact Row018From000Slice0Cell13
-  · exact Row018From000Slice0Cell14
-  · exact Row018From000Slice0Cell15
-
-theorem Row018From000Slice1Cell0 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (1 : Fin ((40 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice1Cell1 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (1 : Fin ((40 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice1Cell2 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (1 : Fin ((40 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice1Cell3 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (1 : Fin ((40 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice1Cell4 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (1 : Fin ((40 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice1Cell5 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (1 : Fin ((40 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice1Cell6 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (1 : Fin ((40 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice1Cell7 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (1 : Fin ((40 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice1Cell8 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (1 : Fin ((40 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice1Cell9 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (1 : Fin ((40 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice1Cell10 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (1 : Fin ((40 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice1Cell11 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (1 : Fin ((40 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice1Cell12 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (1 : Fin ((40 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice1Cell13 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (1 : Fin ((40 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice1Cell14 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (1 : Fin ((40 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice1Cell15 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (1 : Fin ((40 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice1 : ∀ j : Fin (indexSliceWidth 40 (1 : Fin ((40 + 15) / 16))),
-    Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (1 : Fin ((40 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row018From000Slice1Cell0
-  · exact Row018From000Slice1Cell1
-  · exact Row018From000Slice1Cell2
-  · exact Row018From000Slice1Cell3
-  · exact Row018From000Slice1Cell4
-  · exact Row018From000Slice1Cell5
-  · exact Row018From000Slice1Cell6
-  · exact Row018From000Slice1Cell7
-  · exact Row018From000Slice1Cell8
-  · exact Row018From000Slice1Cell9
-  · exact Row018From000Slice1Cell10
-  · exact Row018From000Slice1Cell11
-  · exact Row018From000Slice1Cell12
-  · exact Row018From000Slice1Cell13
-  · exact Row018From000Slice1Cell14
-  · exact Row018From000Slice1Cell15
-
-theorem Row018From000Slice2Cell0 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (2 : Fin ((40 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice2Cell1 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (2 : Fin ((40 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice2Cell2 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (2 : Fin ((40 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice2Cell3 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (2 : Fin ((40 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice2Cell4 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (2 : Fin ((40 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice2Cell5 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (2 : Fin ((40 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice2Cell6 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (2 : Fin ((40 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice2Cell7 : Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (2 : Fin ((40 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row018From000Slice2 : ∀ j : Fin (indexSliceWidth 40 (2 : Fin ((40 + 15) / 16))),
-    Row018From000Claim (indexAfter (n := 58) 18 (indexFromSlice (2 : Fin ((40 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row018From000Slice2Cell0
-  · exact Row018From000Slice2Cell1
-  · exact Row018From000Slice2Cell2
-  · exact Row018From000Slice2Cell3
-  · exact Row018From000Slice2Cell4
-  · exact Row018From000Slice2Cell5
-  · exact Row018From000Slice2Cell6
-  · exact Row018From000Slice2Cell7
+abbrev Row018From000Claim (j : Fin 58) : Prop := Row018From000Test j = true
 
 theorem Row018From000Tail : ∀ j : Fin 40, Row018From000Claim (indexAfter (n := 58) 18 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row018From000Slice0
-  · exact Row018From000Slice1
-  · exact Row018From000Slice2
+  exact RowCheck000325.sound (fun j : Fin 40 => Row018From000Test (indexAfter (n := 58) 18 j)) (by checked_rfl)
 
 theorem Row018From000Check : ∀ j : Fin 58, 18 ≤ j.val + 0 → Row018From000Claim j := by
   intro j hupper
@@ -2529,233 +1227,59 @@ noncomputable def Row019From000Witnesses : Array (List (VerifiedReplayKey × Che
   [],
   [],
   [],
-  [(EN.Certificate.SharedKeys.v00749, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove37), (EN.Certificate.SharedKeys.v01832, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove64)],
-  [(EN.Certificate.SharedKeys.v00765, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove38), (EN.Certificate.SharedKeys.v01864, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove65)],
-  [(EN.Certificate.SharedKeys.v01141, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v02065, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove68)],
-  [(EN.Certificate.SharedKeys.v01107, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v02028, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove68)],
-  [(EN.Certificate.SharedKeys.v01120, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v02049, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove68)],
-  [(EN.Certificate.SharedKeys.v01120, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove41), (EN.Certificate.SharedKeys.v02086, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove68)],
-  [(EN.Certificate.SharedKeys.v01330, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove44), (EN.Certificate.SharedKeys.v02696, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove76)],
-  [(EN.Certificate.SharedKeys.v01272, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove44), (EN.Certificate.SharedKeys.v02620, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove76)],
-  [(EN.Certificate.SharedKeys.v01351, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove44), (EN.Certificate.SharedKeys.v02662, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove76)],
-  [(EN.Certificate.SharedKeys.v01293, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove44), (EN.Certificate.SharedKeys.v02565, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove76)],
-  [(EN.Certificate.SharedKeys.v02107, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove48), (EN.Certificate.SharedKeys.v03034, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove80)],
-  [(EN.Certificate.SharedKeys.v02028, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove48), (EN.Certificate.SharedKeys.v03021, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove80)],
-  [(EN.Certificate.SharedKeys.v02086, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove48), (EN.Certificate.SharedKeys.v02861, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove80)],
-  [(EN.Certificate.SharedKeys.v02128, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove48), (EN.Certificate.SharedKeys.v02958, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove81)],
-  [(EN.Certificate.SharedKeys.v02049, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove48), (EN.Certificate.SharedKeys.v02861, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove81)],
-  [(EN.Certificate.SharedKeys.v01874, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove29), (EN.Certificate.SharedKeys.v02580, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove60)],
-  [(EN.Certificate.SharedKeys.v04757, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove86), (EN.Certificate.SharedKeys.v05497, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove98), (EN.Certificate.SharedKeys.v07226, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove109), (EN.Certificate.SharedKeys.v07723, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove120)],
-  [(EN.Certificate.SharedKeys.v04764, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove85), (EN.Certificate.SharedKeys.v05553, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove98), (EN.Certificate.SharedKeys.v07252, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove107), (EN.Certificate.SharedKeys.v07788, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove120)],
-  [(EN.Certificate.SharedKeys.v01892, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove28), (EN.Certificate.SharedKeys.v02690, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove60)],
-  [(EN.Certificate.SharedKeys.v04776, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove85), (EN.Certificate.SharedKeys.v05567, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove98), (EN.Certificate.SharedKeys.v07269, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove107), (EN.Certificate.SharedKeys.v07815, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove120)],
-  [(EN.Certificate.SharedKeys.v00182, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove6)],
-  [(EN.Certificate.SharedKeys.v01046, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove25), (EN.Certificate.SharedKeys.v02527, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove53)],
-  [(EN.Certificate.SharedKeys.v03910, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove92), (EN.Certificate.SharedKeys.v05442, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove101), (EN.Certificate.SharedKeys.v05442, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove113), (EN.Certificate.SharedKeys.v07588, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove125)],
-  [(EN.Certificate.SharedKeys.v00163, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove6)],
-  [(EN.Certificate.SharedKeys.v01007, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove25), (EN.Certificate.SharedKeys.v02514, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove53)],
-  [(EN.Certificate.SharedKeys.v03949, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove92), (EN.Certificate.SharedKeys.v05478, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove102), (EN.Certificate.SharedKeys.v05478, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove114), (EN.Certificate.SharedKeys.v07623, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove124)],
-  [(EN.Certificate.SharedKeys.v01062, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove25), (EN.Certificate.SharedKeys.v02542, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove55)],
-  [(EN.Certificate.SharedKeys.v03935, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove92), (EN.Certificate.SharedKeys.v05435, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove102), (EN.Certificate.SharedKeys.v05459, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove114), (EN.Certificate.SharedKeys.v07616, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove125)],
-  [(EN.Certificate.SharedKeys.v01870, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove28), (EN.Certificate.SharedKeys.v02642, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove60)],
-  [(EN.Certificate.SharedKeys.v05087, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove95), (EN.Certificate.SharedKeys.v08253, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove104), (EN.Certificate.SharedKeys.v09513, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v10366, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove127)],
-  [(EN.Certificate.SharedKeys.v01835, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove29), (EN.Certificate.SharedKeys.v02621, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove60)],
-  [(EN.Certificate.SharedKeys.v05171, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove95), (EN.Certificate.SharedKeys.v08313, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove104), (EN.Certificate.SharedKeys.v09534, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v10399, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove127)],
-  [(EN.Certificate.SharedKeys.v01867, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove29), (EN.Certificate.SharedKeys.v02566, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove60)],
-  [(EN.Certificate.SharedKeys.v05185, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove95), (EN.Certificate.SharedKeys.v08301, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove104), (EN.Certificate.SharedKeys.v09541, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v10380, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove127)],
-  [(EN.Certificate.SharedKeys.v01888, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove29), (EN.Certificate.SharedKeys.v02676, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove60)],
-  [(EN.Certificate.SharedKeys.v05122, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove95), (EN.Certificate.SharedKeys.v08260, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove105), (EN.Certificate.SharedKeys.v09553, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v10392, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove128)],
-  [(EN.Certificate.SharedKeys.v05150, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove95), (EN.Certificate.SharedKeys.v08284, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove104), (EN.Certificate.SharedKeys.v09548, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v10406, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove127)],
-  [(EN.Certificate.SharedKeys.v00206, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove6)],
-  [(EN.Certificate.SharedKeys.v00793, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove37), (EN.Certificate.SharedKeys.v01859, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove64)]
+  [(EN.Certificate.SharedKeys.v00749, EN.Certificate.RowMoves000325.m253), (EN.Certificate.SharedKeys.v01832, EN.Certificate.RowMoves000325.m281)],
+  [(EN.Certificate.SharedKeys.v00765, EN.Certificate.RowMoves000325.m254), (EN.Certificate.SharedKeys.v01864, EN.Certificate.RowMoves000325.m282)],
+  [(EN.Certificate.SharedKeys.v01141, EN.Certificate.RowMoves000325.m255), (EN.Certificate.SharedKeys.v02065, EN.Certificate.RowMoves000325.m283)],
+  [(EN.Certificate.SharedKeys.v01107, EN.Certificate.RowMoves000325.m255), (EN.Certificate.SharedKeys.v02028, EN.Certificate.RowMoves000325.m283)],
+  [(EN.Certificate.SharedKeys.v01120, EN.Certificate.RowMoves000325.m255), (EN.Certificate.SharedKeys.v02049, EN.Certificate.RowMoves000325.m283)],
+  [(EN.Certificate.SharedKeys.v01120, EN.Certificate.RowMoves000325.m256), (EN.Certificate.SharedKeys.v02086, EN.Certificate.RowMoves000325.m283)],
+  [(EN.Certificate.SharedKeys.v01330, EN.Certificate.RowMoves000325.m259), (EN.Certificate.SharedKeys.v02696, EN.Certificate.RowMoves000325.m291)],
+  [(EN.Certificate.SharedKeys.v01272, EN.Certificate.RowMoves000325.m259), (EN.Certificate.SharedKeys.v02620, EN.Certificate.RowMoves000325.m291)],
+  [(EN.Certificate.SharedKeys.v01351, EN.Certificate.RowMoves000325.m259), (EN.Certificate.SharedKeys.v02662, EN.Certificate.RowMoves000325.m291)],
+  [(EN.Certificate.SharedKeys.v01293, EN.Certificate.RowMoves000325.m259), (EN.Certificate.SharedKeys.v02565, EN.Certificate.RowMoves000325.m291)],
+  [(EN.Certificate.SharedKeys.v02107, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v03034, EN.Certificate.RowMoves000325.m295)],
+  [(EN.Certificate.SharedKeys.v02028, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v03021, EN.Certificate.RowMoves000325.m295)],
+  [(EN.Certificate.SharedKeys.v02086, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v02861, EN.Certificate.RowMoves000325.m295)],
+  [(EN.Certificate.SharedKeys.v02128, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v02958, EN.Certificate.RowMoves000325.m296)],
+  [(EN.Certificate.SharedKeys.v02049, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v02861, EN.Certificate.RowMoves000325.m296)],
+  [(EN.Certificate.SharedKeys.v01874, EN.Certificate.RowMoves000325.m814), (EN.Certificate.SharedKeys.v02580, EN.Certificate.RowMoves000325.m278)],
+  [(EN.Certificate.SharedKeys.v04757, EN.Certificate.RowMoves000325.m827), (EN.Certificate.SharedKeys.v05497, EN.Certificate.RowMoves000325.m321), (EN.Certificate.SharedKeys.v07226, EN.Certificate.RowMoves000325.m844), (EN.Certificate.SharedKeys.v07723, EN.Certificate.RowMoves000325.m343)],
+  [(EN.Certificate.SharedKeys.v04764, EN.Certificate.RowMoves000325.m310), (EN.Certificate.SharedKeys.v05553, EN.Certificate.RowMoves000325.m321), (EN.Certificate.SharedKeys.v07252, EN.Certificate.RowMoves000325.m332), (EN.Certificate.SharedKeys.v07788, EN.Certificate.RowMoves000325.m343)],
+  [(EN.Certificate.SharedKeys.v01892, EN.Certificate.RowMoves000325.m249), (EN.Certificate.SharedKeys.v02690, EN.Certificate.RowMoves000325.m278)],
+  [(EN.Certificate.SharedKeys.v04776, EN.Certificate.RowMoves000325.m310), (EN.Certificate.SharedKeys.v05567, EN.Certificate.RowMoves000325.m321), (EN.Certificate.SharedKeys.v07269, EN.Certificate.RowMoves000325.m332), (EN.Certificate.SharedKeys.v07815, EN.Certificate.RowMoves000325.m343)],
+  [(EN.Certificate.SharedKeys.v00182, EN.Certificate.RowMoves000325.m12)],
+  [(EN.Certificate.SharedKeys.v01046, EN.Certificate.RowMoves000325.m246), (EN.Certificate.SharedKeys.v02527, EN.Certificate.RowMoves000325.m821)],
+  [(EN.Certificate.SharedKeys.v03910, EN.Certificate.RowMoves000325.m831), (EN.Certificate.SharedKeys.v05442, EN.Certificate.RowMoves000325.m837), (EN.Certificate.SharedKeys.v05442, EN.Certificate.RowMoves000325.m847), (EN.Certificate.SharedKeys.v07588, EN.Certificate.RowMoves000325.m857)],
+  [(EN.Certificate.SharedKeys.v00163, EN.Certificate.RowMoves000325.m12)],
+  [(EN.Certificate.SharedKeys.v01007, EN.Certificate.RowMoves000325.m246), (EN.Certificate.SharedKeys.v02514, EN.Certificate.RowMoves000325.m821)],
+  [(EN.Certificate.SharedKeys.v03949, EN.Certificate.RowMoves000325.m831), (EN.Certificate.SharedKeys.v05478, EN.Certificate.RowMoves000325.m838), (EN.Certificate.SharedKeys.v05478, EN.Certificate.RowMoves000325.m848), (EN.Certificate.SharedKeys.v07623, EN.Certificate.RowMoves000325.m856)],
+  [(EN.Certificate.SharedKeys.v01062, EN.Certificate.RowMoves000325.m246), (EN.Certificate.SharedKeys.v02542, EN.Certificate.RowMoves000325.m823)],
+  [(EN.Certificate.SharedKeys.v03935, EN.Certificate.RowMoves000325.m831), (EN.Certificate.SharedKeys.v05435, EN.Certificate.RowMoves000325.m838), (EN.Certificate.SharedKeys.v05459, EN.Certificate.RowMoves000325.m848), (EN.Certificate.SharedKeys.v07616, EN.Certificate.RowMoves000325.m857)],
+  [(EN.Certificate.SharedKeys.v01870, EN.Certificate.RowMoves000325.m249), (EN.Certificate.SharedKeys.v02642, EN.Certificate.RowMoves000325.m278)],
+  [(EN.Certificate.SharedKeys.v05087, EN.Certificate.RowMoves000325.m834), (EN.Certificate.SharedKeys.v08253, EN.Certificate.RowMoves000325.m840), (EN.Certificate.SharedKeys.v09513, EN.Certificate.RowMoves000325.m850), (EN.Certificate.SharedKeys.v10366, EN.Certificate.RowMoves000325.m859)],
+  [(EN.Certificate.SharedKeys.v01835, EN.Certificate.RowMoves000325.m814), (EN.Certificate.SharedKeys.v02621, EN.Certificate.RowMoves000325.m278)],
+  [(EN.Certificate.SharedKeys.v05171, EN.Certificate.RowMoves000325.m834), (EN.Certificate.SharedKeys.v08313, EN.Certificate.RowMoves000325.m840), (EN.Certificate.SharedKeys.v09534, EN.Certificate.RowMoves000325.m850), (EN.Certificate.SharedKeys.v10399, EN.Certificate.RowMoves000325.m859)],
+  [(EN.Certificate.SharedKeys.v01867, EN.Certificate.RowMoves000325.m814), (EN.Certificate.SharedKeys.v02566, EN.Certificate.RowMoves000325.m278)],
+  [(EN.Certificate.SharedKeys.v05185, EN.Certificate.RowMoves000325.m834), (EN.Certificate.SharedKeys.v08301, EN.Certificate.RowMoves000325.m840), (EN.Certificate.SharedKeys.v09541, EN.Certificate.RowMoves000325.m850), (EN.Certificate.SharedKeys.v10380, EN.Certificate.RowMoves000325.m859)],
+  [(EN.Certificate.SharedKeys.v01888, EN.Certificate.RowMoves000325.m814), (EN.Certificate.SharedKeys.v02676, EN.Certificate.RowMoves000325.m278)],
+  [(EN.Certificate.SharedKeys.v05122, EN.Certificate.RowMoves000325.m834), (EN.Certificate.SharedKeys.v08260, EN.Certificate.RowMoves000325.m841), (EN.Certificate.SharedKeys.v09553, EN.Certificate.RowMoves000325.m850), (EN.Certificate.SharedKeys.v10392, EN.Certificate.RowMoves000325.m860)],
+  [(EN.Certificate.SharedKeys.v05150, EN.Certificate.RowMoves000325.m834), (EN.Certificate.SharedKeys.v08284, EN.Certificate.RowMoves000325.m840), (EN.Certificate.SharedKeys.v09548, EN.Certificate.RowMoves000325.m850), (EN.Certificate.SharedKeys.v10406, EN.Certificate.RowMoves000325.m859)],
+  [(EN.Certificate.SharedKeys.v00206, EN.Certificate.RowMoves000325.m12)],
+  [(EN.Certificate.SharedKeys.v00793, EN.Certificate.RowMoves000325.m253), (EN.Certificate.SharedKeys.v01859, EN.Certificate.RowMoves000325.m281)]
 ]
 
 noncomputable def Row019From000Column (j : Fin 58) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row019From000Claim (j : Fin 58) : Prop :=
+def Row019From000Test (j : Fin 58) : Bool :=
     treeMaskGluingCellOK block root (blockIndex 19) (Row019From000Column j)
       (flagsPresent _) (flagsPresent _)
-      (Row019From000Witnesses[j.val]?.getD []) (Row019From000[j.val]?.getD ([], [])).1 = true
+      (Row019From000Witnesses[j.val]?.getD []) (Row019From000[j.val]?.getD ([], [])).1
 
-theorem Row019From000Slice0Cell0 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (0 : Fin ((39 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice0Cell1 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (0 : Fin ((39 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice0Cell2 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (0 : Fin ((39 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice0Cell3 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (0 : Fin ((39 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice0Cell4 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (0 : Fin ((39 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice0Cell5 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (0 : Fin ((39 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice0Cell6 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (0 : Fin ((39 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice0Cell7 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (0 : Fin ((39 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice0Cell8 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (0 : Fin ((39 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice0Cell9 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (0 : Fin ((39 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice0Cell10 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (0 : Fin ((39 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice0Cell11 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (0 : Fin ((39 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice0Cell12 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (0 : Fin ((39 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice0Cell13 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (0 : Fin ((39 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice0Cell14 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (0 : Fin ((39 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice0Cell15 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (0 : Fin ((39 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice0 : ∀ j : Fin (indexSliceWidth 39 (0 : Fin ((39 + 15) / 16))),
-    Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (0 : Fin ((39 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row019From000Slice0Cell0
-  · exact Row019From000Slice0Cell1
-  · exact Row019From000Slice0Cell2
-  · exact Row019From000Slice0Cell3
-  · exact Row019From000Slice0Cell4
-  · exact Row019From000Slice0Cell5
-  · exact Row019From000Slice0Cell6
-  · exact Row019From000Slice0Cell7
-  · exact Row019From000Slice0Cell8
-  · exact Row019From000Slice0Cell9
-  · exact Row019From000Slice0Cell10
-  · exact Row019From000Slice0Cell11
-  · exact Row019From000Slice0Cell12
-  · exact Row019From000Slice0Cell13
-  · exact Row019From000Slice0Cell14
-  · exact Row019From000Slice0Cell15
-
-theorem Row019From000Slice1Cell0 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (1 : Fin ((39 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice1Cell1 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (1 : Fin ((39 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice1Cell2 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (1 : Fin ((39 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice1Cell3 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (1 : Fin ((39 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice1Cell4 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (1 : Fin ((39 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice1Cell5 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (1 : Fin ((39 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice1Cell6 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (1 : Fin ((39 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice1Cell7 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (1 : Fin ((39 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice1Cell8 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (1 : Fin ((39 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice1Cell9 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (1 : Fin ((39 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice1Cell10 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (1 : Fin ((39 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice1Cell11 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (1 : Fin ((39 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice1Cell12 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (1 : Fin ((39 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice1Cell13 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (1 : Fin ((39 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice1Cell14 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (1 : Fin ((39 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice1Cell15 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (1 : Fin ((39 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice1 : ∀ j : Fin (indexSliceWidth 39 (1 : Fin ((39 + 15) / 16))),
-    Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (1 : Fin ((39 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row019From000Slice1Cell0
-  · exact Row019From000Slice1Cell1
-  · exact Row019From000Slice1Cell2
-  · exact Row019From000Slice1Cell3
-  · exact Row019From000Slice1Cell4
-  · exact Row019From000Slice1Cell5
-  · exact Row019From000Slice1Cell6
-  · exact Row019From000Slice1Cell7
-  · exact Row019From000Slice1Cell8
-  · exact Row019From000Slice1Cell9
-  · exact Row019From000Slice1Cell10
-  · exact Row019From000Slice1Cell11
-  · exact Row019From000Slice1Cell12
-  · exact Row019From000Slice1Cell13
-  · exact Row019From000Slice1Cell14
-  · exact Row019From000Slice1Cell15
-
-theorem Row019From000Slice2Cell0 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (2 : Fin ((39 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice2Cell1 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (2 : Fin ((39 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice2Cell2 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (2 : Fin ((39 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice2Cell3 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (2 : Fin ((39 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice2Cell4 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (2 : Fin ((39 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice2Cell5 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (2 : Fin ((39 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice2Cell6 : Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (2 : Fin ((39 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row019From000Slice2 : ∀ j : Fin (indexSliceWidth 39 (2 : Fin ((39 + 15) / 16))),
-    Row019From000Claim (indexAfter (n := 58) 19 (indexFromSlice (2 : Fin ((39 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row019From000Slice2Cell0
-  · exact Row019From000Slice2Cell1
-  · exact Row019From000Slice2Cell2
-  · exact Row019From000Slice2Cell3
-  · exact Row019From000Slice2Cell4
-  · exact Row019From000Slice2Cell5
-  · exact Row019From000Slice2Cell6
+abbrev Row019From000Claim (j : Fin 58) : Prop := Row019From000Test j = true
 
 theorem Row019From000Tail : ∀ j : Fin 39, Row019From000Claim (indexAfter (n := 58) 19 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row019From000Slice0
-  · exact Row019From000Slice1
-  · exact Row019From000Slice2
+  exact RowCheck000325.sound (fun j : Fin 39 => Row019From000Test (indexAfter (n := 58) 19 j)) (by checked_rfl)
 
 theorem Row019From000Check : ∀ j : Fin 58, 19 ≤ j.val + 0 → Row019From000Claim j := by
   intro j hupper
@@ -2863,228 +1387,58 @@ noncomputable def Row020From000Witnesses : Array (List (VerifiedReplayKey × Che
   [],
   [],
   [],
-  [(EN.Certificate.SharedKeys.v00823, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove37), (EN.Certificate.SharedKeys.v01975, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove64)],
-  [(EN.Certificate.SharedKeys.v01259, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v02181, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove68)],
-  [(EN.Certificate.SharedKeys.v01141, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove41), (EN.Certificate.SharedKeys.v02107, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove68)],
-  [(EN.Certificate.SharedKeys.v01217, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove40), (EN.Certificate.SharedKeys.v02128, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove69)],
-  [(EN.Certificate.SharedKeys.v01183, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove41), (EN.Certificate.SharedKeys.v02218, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove68)],
-  [(EN.Certificate.SharedKeys.v01388, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove44), (EN.Certificate.SharedKeys.v02751, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove76)],
-  [(EN.Certificate.SharedKeys.v01309, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove44), (EN.Certificate.SharedKeys.v02641, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove76)],
-  [(EN.Certificate.SharedKeys.v01388, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove45), (EN.Certificate.SharedKeys.v02675, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove75)],
-  [(EN.Certificate.SharedKeys.v01309, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove45), (EN.Certificate.SharedKeys.v02586, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove76)],
-  [(EN.Certificate.SharedKeys.v02181, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove48), (EN.Certificate.SharedKeys.v03076, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove80)],
-  [(EN.Certificate.SharedKeys.v02065, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove48), (EN.Certificate.SharedKeys.v03034, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove81)],
-  [(EN.Certificate.SharedKeys.v02165, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove48), (EN.Certificate.SharedKeys.v02903, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove80)],
-  [(EN.Certificate.SharedKeys.v02181, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove49), (EN.Certificate.SharedKeys.v02979, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove81)],
-  [(EN.Certificate.SharedKeys.v02065, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove49), (EN.Certificate.SharedKeys.v02882, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove81)],
-  [(EN.Certificate.SharedKeys.v01927, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove29), (EN.Certificate.SharedKeys.v02614, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove61)],
-  [(EN.Certificate.SharedKeys.v04802, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove86), (EN.Certificate.SharedKeys.v05532, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove98), (EN.Certificate.SharedKeys.v07233, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove109), (EN.Certificate.SharedKeys.v07736, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove120)],
-  [(EN.Certificate.SharedKeys.v04822, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove85), (EN.Certificate.SharedKeys.v05637, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove98), (EN.Certificate.SharedKeys.v07263, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove108), (EN.Certificate.SharedKeys.v07808, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove121)],
-  [(EN.Certificate.SharedKeys.v01945, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove28), (EN.Certificate.SharedKeys.v02761, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove61)],
-  [(EN.Certificate.SharedKeys.v04840, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove85), (EN.Certificate.SharedKeys.v05672, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove98), (EN.Certificate.SharedKeys.v07286, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove107), (EN.Certificate.SharedKeys.v07854, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove120)],
-  [(EN.Certificate.SharedKeys.v00252, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove6)],
-  [(EN.Certificate.SharedKeys.v01067, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove24), (EN.Certificate.SharedKeys.v02546, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove54)],
-  [(EN.Certificate.SharedKeys.v03916, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove92), (EN.Certificate.SharedKeys.v05428, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove101), (EN.Certificate.SharedKeys.v05428, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove113), (EN.Certificate.SharedKeys.v07577, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove124)],
-  [(EN.Certificate.SharedKeys.v00187, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove7)],
-  [(EN.Certificate.SharedKeys.v01028, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove25), (EN.Certificate.SharedKeys.v02530, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove57)],
-  [(EN.Certificate.SharedKeys.v03955, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove92), (EN.Certificate.SharedKeys.v05471, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove102), (EN.Certificate.SharedKeys.v05471, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove114), (EN.Certificate.SharedKeys.v07588, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove124)],
-  [(EN.Certificate.SharedKeys.v01101, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove25), (EN.Certificate.SharedKeys.v02546, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove58)],
-  [(EN.Certificate.SharedKeys.v03942, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove92), (EN.Certificate.SharedKeys.v05428, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove102), (EN.Certificate.SharedKeys.v05454, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove114), (EN.Certificate.SharedKeys.v07581, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove124)],
-  [(EN.Certificate.SharedKeys.v01923, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove28), (EN.Certificate.SharedKeys.v02752, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove60)],
-  [(EN.Certificate.SharedKeys.v05094, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove95), (EN.Certificate.SharedKeys.v08267, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove104), (EN.Certificate.SharedKeys.v09527, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove117), (EN.Certificate.SharedKeys.v10319, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove128)],
-  [(EN.Certificate.SharedKeys.v01851, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove29), (EN.Certificate.SharedKeys.v02697, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove60)],
-  [(EN.Certificate.SharedKeys.v05178, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove95), (EN.Certificate.SharedKeys.v08325, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove104), (EN.Certificate.SharedKeys.v09567, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v10347, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove128)],
-  [(EN.Certificate.SharedKeys.v01920, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove29), (EN.Certificate.SharedKeys.v02608, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove60)],
-  [(EN.Certificate.SharedKeys.v05199, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove95), (EN.Certificate.SharedKeys.v08308, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove104), (EN.Certificate.SharedKeys.v09593, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove116), (EN.Certificate.SharedKeys.v10340, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove128)],
-  [(EN.Certificate.SharedKeys.v01941, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove29), (EN.Certificate.SharedKeys.v02752, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove61)],
-  [(EN.Certificate.SharedKeys.v05129, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove95), (EN.Certificate.SharedKeys.v08267, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove105), (EN.Certificate.SharedKeys.v09586, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove117), (EN.Certificate.SharedKeys.v10326, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove128)],
-  [(EN.Certificate.SharedKeys.v05157, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove95), (EN.Certificate.SharedKeys.v08291, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove104), (EN.Certificate.SharedKeys.v09560, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove117), (EN.Certificate.SharedKeys.v10333, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove128)],
-  [(EN.Certificate.SharedKeys.v00266, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove6)],
-  [(EN.Certificate.SharedKeys.v00849, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove37), (EN.Certificate.SharedKeys.v01932, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove64)]
+  [(EN.Certificate.SharedKeys.v00823, EN.Certificate.RowMoves000325.m253), (EN.Certificate.SharedKeys.v01975, EN.Certificate.RowMoves000325.m281)],
+  [(EN.Certificate.SharedKeys.v01259, EN.Certificate.RowMoves000325.m255), (EN.Certificate.SharedKeys.v02181, EN.Certificate.RowMoves000325.m283)],
+  [(EN.Certificate.SharedKeys.v01141, EN.Certificate.RowMoves000325.m256), (EN.Certificate.SharedKeys.v02107, EN.Certificate.RowMoves000325.m283)],
+  [(EN.Certificate.SharedKeys.v01217, EN.Certificate.RowMoves000325.m255), (EN.Certificate.SharedKeys.v02128, EN.Certificate.RowMoves000325.m284)],
+  [(EN.Certificate.SharedKeys.v01183, EN.Certificate.RowMoves000325.m256), (EN.Certificate.SharedKeys.v02218, EN.Certificate.RowMoves000325.m283)],
+  [(EN.Certificate.SharedKeys.v01388, EN.Certificate.RowMoves000325.m259), (EN.Certificate.SharedKeys.v02751, EN.Certificate.RowMoves000325.m291)],
+  [(EN.Certificate.SharedKeys.v01309, EN.Certificate.RowMoves000325.m259), (EN.Certificate.SharedKeys.v02641, EN.Certificate.RowMoves000325.m291)],
+  [(EN.Certificate.SharedKeys.v01388, EN.Certificate.RowMoves000325.m260), (EN.Certificate.SharedKeys.v02675, EN.Certificate.RowMoves000325.m290)],
+  [(EN.Certificate.SharedKeys.v01309, EN.Certificate.RowMoves000325.m260), (EN.Certificate.SharedKeys.v02586, EN.Certificate.RowMoves000325.m291)],
+  [(EN.Certificate.SharedKeys.v02181, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v03076, EN.Certificate.RowMoves000325.m295)],
+  [(EN.Certificate.SharedKeys.v02065, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v03034, EN.Certificate.RowMoves000325.m296)],
+  [(EN.Certificate.SharedKeys.v02165, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v02903, EN.Certificate.RowMoves000325.m295)],
+  [(EN.Certificate.SharedKeys.v02181, EN.Certificate.RowMoves000325.m264), (EN.Certificate.SharedKeys.v02979, EN.Certificate.RowMoves000325.m296)],
+  [(EN.Certificate.SharedKeys.v02065, EN.Certificate.RowMoves000325.m264), (EN.Certificate.SharedKeys.v02882, EN.Certificate.RowMoves000325.m296)],
+  [(EN.Certificate.SharedKeys.v01927, EN.Certificate.RowMoves000325.m814), (EN.Certificate.SharedKeys.v02614, EN.Certificate.RowMoves000325.m824)],
+  [(EN.Certificate.SharedKeys.v04802, EN.Certificate.RowMoves000325.m827), (EN.Certificate.SharedKeys.v05532, EN.Certificate.RowMoves000325.m321), (EN.Certificate.SharedKeys.v07233, EN.Certificate.RowMoves000325.m844), (EN.Certificate.SharedKeys.v07736, EN.Certificate.RowMoves000325.m343)],
+  [(EN.Certificate.SharedKeys.v04822, EN.Certificate.RowMoves000325.m310), (EN.Certificate.SharedKeys.v05637, EN.Certificate.RowMoves000325.m321), (EN.Certificate.SharedKeys.v07263, EN.Certificate.RowMoves000325.m843), (EN.Certificate.SharedKeys.v07808, EN.Certificate.RowMoves000325.m854)],
+  [(EN.Certificate.SharedKeys.v01945, EN.Certificate.RowMoves000325.m249), (EN.Certificate.SharedKeys.v02761, EN.Certificate.RowMoves000325.m824)],
+  [(EN.Certificate.SharedKeys.v04840, EN.Certificate.RowMoves000325.m310), (EN.Certificate.SharedKeys.v05672, EN.Certificate.RowMoves000325.m321), (EN.Certificate.SharedKeys.v07286, EN.Certificate.RowMoves000325.m332), (EN.Certificate.SharedKeys.v07854, EN.Certificate.RowMoves000325.m343)],
+  [(EN.Certificate.SharedKeys.v00252, EN.Certificate.RowMoves000325.m12)],
+  [(EN.Certificate.SharedKeys.v01067, EN.Certificate.RowMoves000325.m245), (EN.Certificate.SharedKeys.v02546, EN.Certificate.RowMoves000325.m822)],
+  [(EN.Certificate.SharedKeys.v03916, EN.Certificate.RowMoves000325.m831), (EN.Certificate.SharedKeys.v05428, EN.Certificate.RowMoves000325.m837), (EN.Certificate.SharedKeys.v05428, EN.Certificate.RowMoves000325.m847), (EN.Certificate.SharedKeys.v07577, EN.Certificate.RowMoves000325.m856)],
+  [(EN.Certificate.SharedKeys.v00187, EN.Certificate.RowMoves000325.m13)],
+  [(EN.Certificate.SharedKeys.v01028, EN.Certificate.RowMoves000325.m246), (EN.Certificate.SharedKeys.v02530, EN.Certificate.RowMoves000325.m273)],
+  [(EN.Certificate.SharedKeys.v03955, EN.Certificate.RowMoves000325.m831), (EN.Certificate.SharedKeys.v05471, EN.Certificate.RowMoves000325.m838), (EN.Certificate.SharedKeys.v05471, EN.Certificate.RowMoves000325.m848), (EN.Certificate.SharedKeys.v07588, EN.Certificate.RowMoves000325.m856)],
+  [(EN.Certificate.SharedKeys.v01101, EN.Certificate.RowMoves000325.m246), (EN.Certificate.SharedKeys.v02546, EN.Certificate.RowMoves000325.m275)],
+  [(EN.Certificate.SharedKeys.v03942, EN.Certificate.RowMoves000325.m831), (EN.Certificate.SharedKeys.v05428, EN.Certificate.RowMoves000325.m838), (EN.Certificate.SharedKeys.v05454, EN.Certificate.RowMoves000325.m848), (EN.Certificate.SharedKeys.v07581, EN.Certificate.RowMoves000325.m856)],
+  [(EN.Certificate.SharedKeys.v01923, EN.Certificate.RowMoves000325.m249), (EN.Certificate.SharedKeys.v02752, EN.Certificate.RowMoves000325.m278)],
+  [(EN.Certificate.SharedKeys.v05094, EN.Certificate.RowMoves000325.m834), (EN.Certificate.SharedKeys.v08267, EN.Certificate.RowMoves000325.m840), (EN.Certificate.SharedKeys.v09527, EN.Certificate.RowMoves000325.m851), (EN.Certificate.SharedKeys.v10319, EN.Certificate.RowMoves000325.m860)],
+  [(EN.Certificate.SharedKeys.v01851, EN.Certificate.RowMoves000325.m814), (EN.Certificate.SharedKeys.v02697, EN.Certificate.RowMoves000325.m278)],
+  [(EN.Certificate.SharedKeys.v05178, EN.Certificate.RowMoves000325.m834), (EN.Certificate.SharedKeys.v08325, EN.Certificate.RowMoves000325.m840), (EN.Certificate.SharedKeys.v09567, EN.Certificate.RowMoves000325.m850), (EN.Certificate.SharedKeys.v10347, EN.Certificate.RowMoves000325.m860)],
+  [(EN.Certificate.SharedKeys.v01920, EN.Certificate.RowMoves000325.m814), (EN.Certificate.SharedKeys.v02608, EN.Certificate.RowMoves000325.m278)],
+  [(EN.Certificate.SharedKeys.v05199, EN.Certificate.RowMoves000325.m834), (EN.Certificate.SharedKeys.v08308, EN.Certificate.RowMoves000325.m840), (EN.Certificate.SharedKeys.v09593, EN.Certificate.RowMoves000325.m850), (EN.Certificate.SharedKeys.v10340, EN.Certificate.RowMoves000325.m860)],
+  [(EN.Certificate.SharedKeys.v01941, EN.Certificate.RowMoves000325.m814), (EN.Certificate.SharedKeys.v02752, EN.Certificate.RowMoves000325.m824)],
+  [(EN.Certificate.SharedKeys.v05129, EN.Certificate.RowMoves000325.m834), (EN.Certificate.SharedKeys.v08267, EN.Certificate.RowMoves000325.m841), (EN.Certificate.SharedKeys.v09586, EN.Certificate.RowMoves000325.m851), (EN.Certificate.SharedKeys.v10326, EN.Certificate.RowMoves000325.m860)],
+  [(EN.Certificate.SharedKeys.v05157, EN.Certificate.RowMoves000325.m834), (EN.Certificate.SharedKeys.v08291, EN.Certificate.RowMoves000325.m840), (EN.Certificate.SharedKeys.v09560, EN.Certificate.RowMoves000325.m851), (EN.Certificate.SharedKeys.v10333, EN.Certificate.RowMoves000325.m860)],
+  [(EN.Certificate.SharedKeys.v00266, EN.Certificate.RowMoves000325.m12)],
+  [(EN.Certificate.SharedKeys.v00849, EN.Certificate.RowMoves000325.m253), (EN.Certificate.SharedKeys.v01932, EN.Certificate.RowMoves000325.m281)]
 ]
 
 noncomputable def Row020From000Column (j : Fin 58) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row020From000Claim (j : Fin 58) : Prop :=
+def Row020From000Test (j : Fin 58) : Bool :=
     treeMaskGluingCellOK block root (blockIndex 20) (Row020From000Column j)
       (flagsPresent _) (flagsPresent _)
-      (Row020From000Witnesses[j.val]?.getD []) (Row020From000[j.val]?.getD ([], [])).1 = true
+      (Row020From000Witnesses[j.val]?.getD []) (Row020From000[j.val]?.getD ([], [])).1
 
-theorem Row020From000Slice0Cell0 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (0 : Fin ((38 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice0Cell1 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (0 : Fin ((38 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice0Cell2 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (0 : Fin ((38 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice0Cell3 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (0 : Fin ((38 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice0Cell4 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (0 : Fin ((38 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice0Cell5 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (0 : Fin ((38 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice0Cell6 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (0 : Fin ((38 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice0Cell7 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (0 : Fin ((38 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice0Cell8 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (0 : Fin ((38 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice0Cell9 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (0 : Fin ((38 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice0Cell10 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (0 : Fin ((38 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice0Cell11 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (0 : Fin ((38 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice0Cell12 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (0 : Fin ((38 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice0Cell13 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (0 : Fin ((38 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice0Cell14 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (0 : Fin ((38 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice0Cell15 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (0 : Fin ((38 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice0 : ∀ j : Fin (indexSliceWidth 38 (0 : Fin ((38 + 15) / 16))),
-    Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (0 : Fin ((38 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row020From000Slice0Cell0
-  · exact Row020From000Slice0Cell1
-  · exact Row020From000Slice0Cell2
-  · exact Row020From000Slice0Cell3
-  · exact Row020From000Slice0Cell4
-  · exact Row020From000Slice0Cell5
-  · exact Row020From000Slice0Cell6
-  · exact Row020From000Slice0Cell7
-  · exact Row020From000Slice0Cell8
-  · exact Row020From000Slice0Cell9
-  · exact Row020From000Slice0Cell10
-  · exact Row020From000Slice0Cell11
-  · exact Row020From000Slice0Cell12
-  · exact Row020From000Slice0Cell13
-  · exact Row020From000Slice0Cell14
-  · exact Row020From000Slice0Cell15
-
-theorem Row020From000Slice1Cell0 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (1 : Fin ((38 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice1Cell1 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (1 : Fin ((38 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice1Cell2 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (1 : Fin ((38 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice1Cell3 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (1 : Fin ((38 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice1Cell4 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (1 : Fin ((38 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice1Cell5 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (1 : Fin ((38 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice1Cell6 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (1 : Fin ((38 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice1Cell7 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (1 : Fin ((38 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice1Cell8 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (1 : Fin ((38 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice1Cell9 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (1 : Fin ((38 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice1Cell10 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (1 : Fin ((38 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice1Cell11 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (1 : Fin ((38 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice1Cell12 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (1 : Fin ((38 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice1Cell13 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (1 : Fin ((38 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice1Cell14 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (1 : Fin ((38 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice1Cell15 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (1 : Fin ((38 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice1 : ∀ j : Fin (indexSliceWidth 38 (1 : Fin ((38 + 15) / 16))),
-    Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (1 : Fin ((38 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row020From000Slice1Cell0
-  · exact Row020From000Slice1Cell1
-  · exact Row020From000Slice1Cell2
-  · exact Row020From000Slice1Cell3
-  · exact Row020From000Slice1Cell4
-  · exact Row020From000Slice1Cell5
-  · exact Row020From000Slice1Cell6
-  · exact Row020From000Slice1Cell7
-  · exact Row020From000Slice1Cell8
-  · exact Row020From000Slice1Cell9
-  · exact Row020From000Slice1Cell10
-  · exact Row020From000Slice1Cell11
-  · exact Row020From000Slice1Cell12
-  · exact Row020From000Slice1Cell13
-  · exact Row020From000Slice1Cell14
-  · exact Row020From000Slice1Cell15
-
-theorem Row020From000Slice2Cell0 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (2 : Fin ((38 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice2Cell1 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (2 : Fin ((38 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice2Cell2 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (2 : Fin ((38 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice2Cell3 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (2 : Fin ((38 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice2Cell4 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (2 : Fin ((38 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice2Cell5 : Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (2 : Fin ((38 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row020From000Slice2 : ∀ j : Fin (indexSliceWidth 38 (2 : Fin ((38 + 15) / 16))),
-    Row020From000Claim (indexAfter (n := 58) 20 (indexFromSlice (2 : Fin ((38 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row020From000Slice2Cell0
-  · exact Row020From000Slice2Cell1
-  · exact Row020From000Slice2Cell2
-  · exact Row020From000Slice2Cell3
-  · exact Row020From000Slice2Cell4
-  · exact Row020From000Slice2Cell5
+abbrev Row020From000Claim (j : Fin 58) : Prop := Row020From000Test j = true
 
 theorem Row020From000Tail : ∀ j : Fin 38, Row020From000Claim (indexAfter (n := 58) 20 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row020From000Slice0
-  · exact Row020From000Slice1
-  · exact Row020From000Slice2
+  exact RowCheck000325.sound (fun j : Fin 38 => Row020From000Test (indexAfter (n := 58) 20 j)) (by checked_rfl)
 
 theorem Row020From000Check : ∀ j : Fin 58, 20 ≤ j.val + 0 → Row020From000Claim j := by
   intro j hupper
@@ -3185,223 +1539,57 @@ noncomputable def Row021From000Witnesses : Array (List (VerifiedReplayKey × Che
   [],
   [],
   [],
-  [(EN.Certificate.SharedKeys.v01620, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove42), (EN.Certificate.SharedKeys.v02361, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove70)],
-  [(EN.Certificate.SharedKeys.v01483, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove42), (EN.Certificate.SharedKeys.v02308, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove70)],
-  [(EN.Certificate.SharedKeys.v01557, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove43), (EN.Certificate.SharedKeys.v02308, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove73)],
-  [(EN.Certificate.SharedKeys.v01636, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove43), (EN.Certificate.SharedKeys.v02372, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove71)],
-  [(EN.Certificate.SharedKeys.v02620, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove46), (EN.Certificate.SharedKeys.v03218, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove77)],
-  [(EN.Certificate.SharedKeys.v02565, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove46), (EN.Certificate.SharedKeys.v03126, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove77)],
-  [(EN.Certificate.SharedKeys.v02696, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove46), (EN.Certificate.SharedKeys.v03234, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove77)],
-  [(EN.Certificate.SharedKeys.v02662, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove46), (EN.Certificate.SharedKeys.v03176, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove79)],
-  [(EN.Certificate.SharedKeys.v02924, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove50), (EN.Certificate.SharedKeys.v03464, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove82)],
-  [(EN.Certificate.SharedKeys.v02819, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove50), (EN.Certificate.SharedKeys.v03372, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove82)],
-  [(EN.Certificate.SharedKeys.v02840, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove51), (EN.Certificate.SharedKeys.v03307, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove82)],
-  [(EN.Certificate.SharedKeys.v03000, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove50), (EN.Certificate.SharedKeys.v03480, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove82)],
-  [(EN.Certificate.SharedKeys.v02958, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove50), (EN.Certificate.SharedKeys.v03422, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove84)],
-  [(EN.Certificate.SharedKeys.v02457, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove30), (EN.Certificate.SharedKeys.v02855, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove63)],
-  [(EN.Certificate.SharedKeys.v04863, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove87), (EN.Certificate.SharedKeys.v05705, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove100), (EN.Certificate.SharedKeys.v07331, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove110), (EN.Certificate.SharedKeys.v07917, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove122)],
-  [(EN.Certificate.SharedKeys.v04868, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove87), (EN.Certificate.SharedKeys.v05752, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove99), (EN.Certificate.SharedKeys.v07336, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove111), (EN.Certificate.SharedKeys.v07955, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove123)],
-  [(EN.Certificate.SharedKeys.v02472, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove30), (EN.Certificate.SharedKeys.v03015, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove62)],
-  [(EN.Certificate.SharedKeys.v04874, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove87), (EN.Certificate.SharedKeys.v05773, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove99), (EN.Certificate.SharedKeys.v07350, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove110), (EN.Certificate.SharedKeys.v07975, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove122)],
-  [(EN.Certificate.SharedKeys.v00400, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove8)],
-  [(EN.Certificate.SharedKeys.v01843, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove26), (EN.Certificate.SharedKeys.v02623, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove59)],
-  [(EN.Certificate.SharedKeys.v04492, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove93), (EN.Certificate.SharedKeys.v06207, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove103), (EN.Certificate.SharedKeys.v06207, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove115), (EN.Certificate.SharedKeys.v07822, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove126)],
-  [(EN.Certificate.SharedKeys.v00330, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove8)],
-  [(EN.Certificate.SharedKeys.v01879, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove26), (EN.Certificate.SharedKeys.v02644, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove59)],
-  [(EN.Certificate.SharedKeys.v04503, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove93), (EN.Certificate.SharedKeys.v06249, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove103), (EN.Certificate.SharedKeys.v06249, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove115), (EN.Certificate.SharedKeys.v07835, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove126)],
-  [(EN.Certificate.SharedKeys.v01859, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove26), (EN.Certificate.SharedKeys.v02699, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove59)],
-  [(EN.Certificate.SharedKeys.v04497, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove93), (EN.Certificate.SharedKeys.v06214, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove103), (EN.Certificate.SharedKeys.v06221, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove115), (EN.Certificate.SharedKeys.v07828, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove126)],
-  [(EN.Certificate.SharedKeys.v02427, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove30), (EN.Certificate.SharedKeys.v02927, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove62)],
-  [(EN.Certificate.SharedKeys.v06069, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove96), (EN.Certificate.SharedKeys.v08656, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove106), (EN.Certificate.SharedKeys.v09612, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove118), (EN.Certificate.SharedKeys.v10621, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove129)],
-  [(EN.Certificate.SharedKeys.v02440, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove31), (EN.Certificate.SharedKeys.v02946, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove63)],
-  [(EN.Certificate.SharedKeys.v06087, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove96), (EN.Certificate.SharedKeys.v08691, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove106), (EN.Certificate.SharedKeys.v09624, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove118), (EN.Certificate.SharedKeys.v10635, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove129)],
-  [(EN.Certificate.SharedKeys.v02450, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove35), (EN.Certificate.SharedKeys.v02841, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove63)],
-  [(EN.Certificate.SharedKeys.v06094, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove96), (EN.Certificate.SharedKeys.v08684, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove106), (EN.Certificate.SharedKeys.v09631, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove118), (EN.Certificate.SharedKeys.v10628, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove129)],
-  [(EN.Certificate.SharedKeys.v02468, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove30), (EN.Certificate.SharedKeys.v03003, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove62)],
-  [(EN.Certificate.SharedKeys.v06075, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove96), (EN.Certificate.SharedKeys.v08663, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove106), (EN.Certificate.SharedKeys.v09645, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove118), (EN.Certificate.SharedKeys.v10642, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove129)],
-  [(EN.Certificate.SharedKeys.v06081, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove96), (EN.Certificate.SharedKeys.v08670, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove106), (EN.Certificate.SharedKeys.v09638, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove118), (EN.Certificate.SharedKeys.v10649, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove129)],
-  [(EN.Certificate.SharedKeys.v00414, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove9)],
-  [(EN.Certificate.SharedKeys.v01253, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove39), (EN.Certificate.SharedKeys.v02160, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove66)]
+  [(EN.Certificate.SharedKeys.v01620, EN.Certificate.RowMoves000325.m257), (EN.Certificate.SharedKeys.v02361, EN.Certificate.RowMoves000325.m285)],
+  [(EN.Certificate.SharedKeys.v01483, EN.Certificate.RowMoves000325.m257), (EN.Certificate.SharedKeys.v02308, EN.Certificate.RowMoves000325.m285)],
+  [(EN.Certificate.SharedKeys.v01557, EN.Certificate.RowMoves000325.m258), (EN.Certificate.SharedKeys.v02308, EN.Certificate.RowMoves000325.m288)],
+  [(EN.Certificate.SharedKeys.v01636, EN.Certificate.RowMoves000325.m258), (EN.Certificate.SharedKeys.v02372, EN.Certificate.RowMoves000325.m286)],
+  [(EN.Certificate.SharedKeys.v02620, EN.Certificate.RowMoves000325.m261), (EN.Certificate.SharedKeys.v03218, EN.Certificate.RowMoves000325.m292)],
+  [(EN.Certificate.SharedKeys.v02565, EN.Certificate.RowMoves000325.m261), (EN.Certificate.SharedKeys.v03126, EN.Certificate.RowMoves000325.m292)],
+  [(EN.Certificate.SharedKeys.v02696, EN.Certificate.RowMoves000325.m261), (EN.Certificate.SharedKeys.v03234, EN.Certificate.RowMoves000325.m292)],
+  [(EN.Certificate.SharedKeys.v02662, EN.Certificate.RowMoves000325.m261), (EN.Certificate.SharedKeys.v03176, EN.Certificate.RowMoves000325.m294)],
+  [(EN.Certificate.SharedKeys.v02924, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03464, EN.Certificate.RowMoves000325.m297)],
+  [(EN.Certificate.SharedKeys.v02819, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03372, EN.Certificate.RowMoves000325.m297)],
+  [(EN.Certificate.SharedKeys.v02840, EN.Certificate.RowMoves000325.m266), (EN.Certificate.SharedKeys.v03307, EN.Certificate.RowMoves000325.m297)],
+  [(EN.Certificate.SharedKeys.v03000, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03480, EN.Certificate.RowMoves000325.m297)],
+  [(EN.Certificate.SharedKeys.v02958, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03422, EN.Certificate.RowMoves000325.m299)],
+  [(EN.Certificate.SharedKeys.v02457, EN.Certificate.RowMoves000325.m250), (EN.Certificate.SharedKeys.v02855, EN.Certificate.RowMoves000325.m280)],
+  [(EN.Certificate.SharedKeys.v04863, EN.Certificate.RowMoves000325.m311), (EN.Certificate.SharedKeys.v05705, EN.Certificate.RowMoves000325.m323), (EN.Certificate.SharedKeys.v07331, EN.Certificate.RowMoves000325.m333), (EN.Certificate.SharedKeys.v07917, EN.Certificate.RowMoves000325.m344)],
+  [(EN.Certificate.SharedKeys.v04868, EN.Certificate.RowMoves000325.m311), (EN.Certificate.SharedKeys.v05752, EN.Certificate.RowMoves000325.m322), (EN.Certificate.SharedKeys.v07336, EN.Certificate.RowMoves000325.m845), (EN.Certificate.SharedKeys.v07955, EN.Certificate.RowMoves000325.m855)],
+  [(EN.Certificate.SharedKeys.v02472, EN.Certificate.RowMoves000325.m250), (EN.Certificate.SharedKeys.v03015, EN.Certificate.RowMoves000325.m279)],
+  [(EN.Certificate.SharedKeys.v04874, EN.Certificate.RowMoves000325.m311), (EN.Certificate.SharedKeys.v05773, EN.Certificate.RowMoves000325.m322), (EN.Certificate.SharedKeys.v07350, EN.Certificate.RowMoves000325.m333), (EN.Certificate.SharedKeys.v07975, EN.Certificate.RowMoves000325.m344)],
+  [(EN.Certificate.SharedKeys.v00400, EN.Certificate.RowMoves000325.m14)],
+  [(EN.Certificate.SharedKeys.v01843, EN.Certificate.RowMoves000325.m247), (EN.Certificate.SharedKeys.v02623, EN.Certificate.RowMoves000325.m276)],
+  [(EN.Certificate.SharedKeys.v04492, EN.Certificate.RowMoves000325.m832), (EN.Certificate.SharedKeys.v06207, EN.Certificate.RowMoves000325.m839), (EN.Certificate.SharedKeys.v06207, EN.Certificate.RowMoves000325.m849), (EN.Certificate.SharedKeys.v07822, EN.Certificate.RowMoves000325.m858)],
+  [(EN.Certificate.SharedKeys.v00330, EN.Certificate.RowMoves000325.m14)],
+  [(EN.Certificate.SharedKeys.v01879, EN.Certificate.RowMoves000325.m247), (EN.Certificate.SharedKeys.v02644, EN.Certificate.RowMoves000325.m276)],
+  [(EN.Certificate.SharedKeys.v04503, EN.Certificate.RowMoves000325.m832), (EN.Certificate.SharedKeys.v06249, EN.Certificate.RowMoves000325.m839), (EN.Certificate.SharedKeys.v06249, EN.Certificate.RowMoves000325.m849), (EN.Certificate.SharedKeys.v07835, EN.Certificate.RowMoves000325.m858)],
+  [(EN.Certificate.SharedKeys.v01859, EN.Certificate.RowMoves000325.m247), (EN.Certificate.SharedKeys.v02699, EN.Certificate.RowMoves000325.m276)],
+  [(EN.Certificate.SharedKeys.v04497, EN.Certificate.RowMoves000325.m832), (EN.Certificate.SharedKeys.v06214, EN.Certificate.RowMoves000325.m839), (EN.Certificate.SharedKeys.v06221, EN.Certificate.RowMoves000325.m849), (EN.Certificate.SharedKeys.v07828, EN.Certificate.RowMoves000325.m858)],
+  [(EN.Certificate.SharedKeys.v02427, EN.Certificate.RowMoves000325.m250), (EN.Certificate.SharedKeys.v02927, EN.Certificate.RowMoves000325.m279)],
+  [(EN.Certificate.SharedKeys.v06069, EN.Certificate.RowMoves000325.m835), (EN.Certificate.SharedKeys.v08656, EN.Certificate.RowMoves000325.m842), (EN.Certificate.SharedKeys.v09612, EN.Certificate.RowMoves000325.m852), (EN.Certificate.SharedKeys.v10621, EN.Certificate.RowMoves000325.m861)],
+  [(EN.Certificate.SharedKeys.v02440, EN.Certificate.RowMoves000325.m252), (EN.Certificate.SharedKeys.v02946, EN.Certificate.RowMoves000325.m280)],
+  [(EN.Certificate.SharedKeys.v06087, EN.Certificate.RowMoves000325.m835), (EN.Certificate.SharedKeys.v08691, EN.Certificate.RowMoves000325.m842), (EN.Certificate.SharedKeys.v09624, EN.Certificate.RowMoves000325.m852), (EN.Certificate.SharedKeys.v10635, EN.Certificate.RowMoves000325.m861)],
+  [(EN.Certificate.SharedKeys.v02450, EN.Certificate.RowMoves000325.m818), (EN.Certificate.SharedKeys.v02841, EN.Certificate.RowMoves000325.m280)],
+  [(EN.Certificate.SharedKeys.v06094, EN.Certificate.RowMoves000325.m835), (EN.Certificate.SharedKeys.v08684, EN.Certificate.RowMoves000325.m842), (EN.Certificate.SharedKeys.v09631, EN.Certificate.RowMoves000325.m852), (EN.Certificate.SharedKeys.v10628, EN.Certificate.RowMoves000325.m861)],
+  [(EN.Certificate.SharedKeys.v02468, EN.Certificate.RowMoves000325.m250), (EN.Certificate.SharedKeys.v03003, EN.Certificate.RowMoves000325.m279)],
+  [(EN.Certificate.SharedKeys.v06075, EN.Certificate.RowMoves000325.m835), (EN.Certificate.SharedKeys.v08663, EN.Certificate.RowMoves000325.m842), (EN.Certificate.SharedKeys.v09645, EN.Certificate.RowMoves000325.m852), (EN.Certificate.SharedKeys.v10642, EN.Certificate.RowMoves000325.m861)],
+  [(EN.Certificate.SharedKeys.v06081, EN.Certificate.RowMoves000325.m835), (EN.Certificate.SharedKeys.v08670, EN.Certificate.RowMoves000325.m842), (EN.Certificate.SharedKeys.v09638, EN.Certificate.RowMoves000325.m852), (EN.Certificate.SharedKeys.v10649, EN.Certificate.RowMoves000325.m861)],
+  [(EN.Certificate.SharedKeys.v00414, EN.Certificate.RowMoves000325.m15)],
+  [(EN.Certificate.SharedKeys.v01253, EN.Certificate.RowMoves000325.m820), (EN.Certificate.SharedKeys.v02160, EN.Certificate.RowMoves000325.m825)]
 ]
 
 noncomputable def Row021From000Column (j : Fin 58) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row021From000Claim (j : Fin 58) : Prop :=
+def Row021From000Test (j : Fin 58) : Bool :=
     treeMaskGluingCellOK block root (blockIndex 21) (Row021From000Column j)
       (flagsPresent _) (flagsPresent _)
-      (Row021From000Witnesses[j.val]?.getD []) (Row021From000[j.val]?.getD ([], [])).1 = true
+      (Row021From000Witnesses[j.val]?.getD []) (Row021From000[j.val]?.getD ([], [])).1
 
-theorem Row021From000Slice0Cell0 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (0 : Fin ((37 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice0Cell1 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (0 : Fin ((37 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice0Cell2 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (0 : Fin ((37 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice0Cell3 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (0 : Fin ((37 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice0Cell4 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (0 : Fin ((37 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice0Cell5 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (0 : Fin ((37 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice0Cell6 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (0 : Fin ((37 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice0Cell7 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (0 : Fin ((37 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice0Cell8 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (0 : Fin ((37 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice0Cell9 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (0 : Fin ((37 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice0Cell10 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (0 : Fin ((37 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice0Cell11 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (0 : Fin ((37 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice0Cell12 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (0 : Fin ((37 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice0Cell13 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (0 : Fin ((37 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice0Cell14 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (0 : Fin ((37 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice0Cell15 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (0 : Fin ((37 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice0 : ∀ j : Fin (indexSliceWidth 37 (0 : Fin ((37 + 15) / 16))),
-    Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (0 : Fin ((37 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row021From000Slice0Cell0
-  · exact Row021From000Slice0Cell1
-  · exact Row021From000Slice0Cell2
-  · exact Row021From000Slice0Cell3
-  · exact Row021From000Slice0Cell4
-  · exact Row021From000Slice0Cell5
-  · exact Row021From000Slice0Cell6
-  · exact Row021From000Slice0Cell7
-  · exact Row021From000Slice0Cell8
-  · exact Row021From000Slice0Cell9
-  · exact Row021From000Slice0Cell10
-  · exact Row021From000Slice0Cell11
-  · exact Row021From000Slice0Cell12
-  · exact Row021From000Slice0Cell13
-  · exact Row021From000Slice0Cell14
-  · exact Row021From000Slice0Cell15
-
-theorem Row021From000Slice1Cell0 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (1 : Fin ((37 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice1Cell1 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (1 : Fin ((37 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice1Cell2 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (1 : Fin ((37 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice1Cell3 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (1 : Fin ((37 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice1Cell4 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (1 : Fin ((37 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice1Cell5 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (1 : Fin ((37 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice1Cell6 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (1 : Fin ((37 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice1Cell7 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (1 : Fin ((37 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice1Cell8 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (1 : Fin ((37 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice1Cell9 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (1 : Fin ((37 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice1Cell10 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (1 : Fin ((37 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice1Cell11 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (1 : Fin ((37 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice1Cell12 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (1 : Fin ((37 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice1Cell13 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (1 : Fin ((37 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice1Cell14 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (1 : Fin ((37 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice1Cell15 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (1 : Fin ((37 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice1 : ∀ j : Fin (indexSliceWidth 37 (1 : Fin ((37 + 15) / 16))),
-    Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (1 : Fin ((37 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row021From000Slice1Cell0
-  · exact Row021From000Slice1Cell1
-  · exact Row021From000Slice1Cell2
-  · exact Row021From000Slice1Cell3
-  · exact Row021From000Slice1Cell4
-  · exact Row021From000Slice1Cell5
-  · exact Row021From000Slice1Cell6
-  · exact Row021From000Slice1Cell7
-  · exact Row021From000Slice1Cell8
-  · exact Row021From000Slice1Cell9
-  · exact Row021From000Slice1Cell10
-  · exact Row021From000Slice1Cell11
-  · exact Row021From000Slice1Cell12
-  · exact Row021From000Slice1Cell13
-  · exact Row021From000Slice1Cell14
-  · exact Row021From000Slice1Cell15
-
-theorem Row021From000Slice2Cell0 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (2 : Fin ((37 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice2Cell1 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (2 : Fin ((37 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice2Cell2 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (2 : Fin ((37 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice2Cell3 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (2 : Fin ((37 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice2Cell4 : Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (2 : Fin ((37 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row021From000Slice2 : ∀ j : Fin (indexSliceWidth 37 (2 : Fin ((37 + 15) / 16))),
-    Row021From000Claim (indexAfter (n := 58) 21 (indexFromSlice (2 : Fin ((37 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row021From000Slice2Cell0
-  · exact Row021From000Slice2Cell1
-  · exact Row021From000Slice2Cell2
-  · exact Row021From000Slice2Cell3
-  · exact Row021From000Slice2Cell4
+abbrev Row021From000Claim (j : Fin 58) : Prop := Row021From000Test j = true
 
 theorem Row021From000Tail : ∀ j : Fin 37, Row021From000Claim (indexAfter (n := 58) 21 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row021From000Slice0
-  · exact Row021From000Slice1
-  · exact Row021From000Slice2
+  exact RowCheck000325.sound (fun j : Fin 37 => Row021From000Test (indexAfter (n := 58) 21 j)) (by checked_rfl)
 
 theorem Row021From000Check : ∀ j : Fin 58, 21 ≤ j.val + 0 → Row021From000Claim j := by
   intro j hupper
@@ -3511,218 +1699,56 @@ noncomputable def Row022From000Witnesses : Array (List (VerifiedReplayKey × Che
   [],
   [],
   [],
-  [(EN.Certificate.SharedKeys.v01446, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove42), (EN.Certificate.SharedKeys.v02276, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove70)],
-  [(EN.Certificate.SharedKeys.v01462, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove43), (EN.Certificate.SharedKeys.v02292, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove71)],
-  [(EN.Certificate.SharedKeys.v01499, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove43), (EN.Certificate.SharedKeys.v02324, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove71)],
-  [(EN.Certificate.SharedKeys.v02565, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove46), (EN.Certificate.SharedKeys.v03126, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove77)],
-  [(EN.Certificate.SharedKeys.v02552, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove46), (EN.Certificate.SharedKeys.v03089, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove77)],
-  [(EN.Certificate.SharedKeys.v02607, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove46), (EN.Certificate.SharedKeys.v03176, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove77)],
-  [(EN.Certificate.SharedKeys.v02565, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove47), (EN.Certificate.SharedKeys.v03147, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove77)],
-  [(EN.Certificate.SharedKeys.v02819, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove50), (EN.Certificate.SharedKeys.v03372, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove82)],
-  [(EN.Certificate.SharedKeys.v02785, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove50), (EN.Certificate.SharedKeys.v03335, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove82)],
-  [(EN.Certificate.SharedKeys.v02806, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove50), (EN.Certificate.SharedKeys.v03286, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove82)],
-  [(EN.Certificate.SharedKeys.v02903, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove50), (EN.Certificate.SharedKeys.v03422, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove82)],
-  [(EN.Certificate.SharedKeys.v02861, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove50), (EN.Certificate.SharedKeys.v03393, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove82)],
-  [(EN.Certificate.SharedKeys.v02445, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove33), (EN.Certificate.SharedKeys.v02834, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove63)],
-  [(EN.Certificate.SharedKeys.v04858, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove90), (EN.Certificate.SharedKeys.v05698, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove100), (EN.Certificate.SharedKeys.v07336, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove112), (EN.Certificate.SharedKeys.v07923, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove122)],
-  [(EN.Certificate.SharedKeys.v04868, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove88), (EN.Certificate.SharedKeys.v05752, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove100), (EN.Certificate.SharedKeys.v07362, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove110), (EN.Certificate.SharedKeys.v07988, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove122)],
-  [(EN.Certificate.SharedKeys.v02488, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove31), (EN.Certificate.SharedKeys.v02994, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove63)],
-  [(EN.Certificate.SharedKeys.v04880, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove88), (EN.Certificate.SharedKeys.v05766, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove100), (EN.Certificate.SharedKeys.v07379, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove110), (EN.Certificate.SharedKeys.v08015, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove122)],
-  [(EN.Certificate.SharedKeys.v00330, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove8)],
-  [(EN.Certificate.SharedKeys.v01879, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove26), (EN.Certificate.SharedKeys.v02644, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove59)],
-  [(EN.Certificate.SharedKeys.v04503, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove93), (EN.Certificate.SharedKeys.v06249, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove103), (EN.Certificate.SharedKeys.v06249, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove115), (EN.Certificate.SharedKeys.v07835, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove126)],
-  [(EN.Certificate.SharedKeys.v00271, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove8)],
-  [(EN.Certificate.SharedKeys.v01969, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove26), (EN.Certificate.SharedKeys.v02720, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove59)],
-  [(EN.Certificate.SharedKeys.v04538, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove93), (EN.Certificate.SharedKeys.v06396, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove103), (EN.Certificate.SharedKeys.v06396, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove115), (EN.Certificate.SharedKeys.v07861, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove126)],
-  [(EN.Certificate.SharedKeys.v01932, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove26), (EN.Certificate.SharedKeys.v02754, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove59)],
-  [(EN.Certificate.SharedKeys.v04525, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove93), (EN.Certificate.SharedKeys.v06291, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove103), (EN.Certificate.SharedKeys.v06326, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove115), (EN.Certificate.SharedKeys.v07854, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove126)],
-  [(EN.Certificate.SharedKeys.v02440, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove31), (EN.Certificate.SharedKeys.v02946, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove63)],
-  [(EN.Certificate.SharedKeys.v06087, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove96), (EN.Certificate.SharedKeys.v08691, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove106), (EN.Certificate.SharedKeys.v09624, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove118), (EN.Certificate.SharedKeys.v10635, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove129)],
-  [(EN.Certificate.SharedKeys.v02423, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove33), (EN.Certificate.SharedKeys.v02925, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove63)],
-  [(EN.Certificate.SharedKeys.v06162, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove96), (EN.Certificate.SharedKeys.v08866, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove106), (EN.Certificate.SharedKeys.v09666, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove118), (EN.Certificate.SharedKeys.v10684, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove129)],
-  [(EN.Certificate.SharedKeys.v02437, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove35), (EN.Certificate.SharedKeys.v02820, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove63)],
-  [(EN.Certificate.SharedKeys.v06175, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove96), (EN.Certificate.SharedKeys.v08845, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove106), (EN.Certificate.SharedKeys.v09673, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove118), (EN.Certificate.SharedKeys.v10663, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove129)],
-  [(EN.Certificate.SharedKeys.v02480, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove33), (EN.Certificate.SharedKeys.v02980, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove63)],
-  [(EN.Certificate.SharedKeys.v06118, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove96), (EN.Certificate.SharedKeys.v08740, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove106), (EN.Certificate.SharedKeys.v09685, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove118), (EN.Certificate.SharedKeys.v10691, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove129)],
-  [(EN.Certificate.SharedKeys.v06143, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove96), (EN.Certificate.SharedKeys.v08782, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove106), (EN.Certificate.SharedKeys.v09678, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove118), (EN.Certificate.SharedKeys.v10698, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove129)],
-  [(EN.Certificate.SharedKeys.v00354, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove8)],
-  [(EN.Certificate.SharedKeys.v01156, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove39), (EN.Certificate.SharedKeys.v02080, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove66)]
+  [(EN.Certificate.SharedKeys.v01446, EN.Certificate.RowMoves000325.m257), (EN.Certificate.SharedKeys.v02276, EN.Certificate.RowMoves000325.m285)],
+  [(EN.Certificate.SharedKeys.v01462, EN.Certificate.RowMoves000325.m258), (EN.Certificate.SharedKeys.v02292, EN.Certificate.RowMoves000325.m286)],
+  [(EN.Certificate.SharedKeys.v01499, EN.Certificate.RowMoves000325.m258), (EN.Certificate.SharedKeys.v02324, EN.Certificate.RowMoves000325.m286)],
+  [(EN.Certificate.SharedKeys.v02565, EN.Certificate.RowMoves000325.m261), (EN.Certificate.SharedKeys.v03126, EN.Certificate.RowMoves000325.m292)],
+  [(EN.Certificate.SharedKeys.v02552, EN.Certificate.RowMoves000325.m261), (EN.Certificate.SharedKeys.v03089, EN.Certificate.RowMoves000325.m292)],
+  [(EN.Certificate.SharedKeys.v02607, EN.Certificate.RowMoves000325.m261), (EN.Certificate.SharedKeys.v03176, EN.Certificate.RowMoves000325.m292)],
+  [(EN.Certificate.SharedKeys.v02565, EN.Certificate.RowMoves000325.m262), (EN.Certificate.SharedKeys.v03147, EN.Certificate.RowMoves000325.m292)],
+  [(EN.Certificate.SharedKeys.v02819, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03372, EN.Certificate.RowMoves000325.m297)],
+  [(EN.Certificate.SharedKeys.v02785, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03335, EN.Certificate.RowMoves000325.m297)],
+  [(EN.Certificate.SharedKeys.v02806, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03286, EN.Certificate.RowMoves000325.m297)],
+  [(EN.Certificate.SharedKeys.v02903, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03422, EN.Certificate.RowMoves000325.m297)],
+  [(EN.Certificate.SharedKeys.v02861, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03393, EN.Certificate.RowMoves000325.m297)],
+  [(EN.Certificate.SharedKeys.v02445, EN.Certificate.RowMoves000325.m816), (EN.Certificate.SharedKeys.v02834, EN.Certificate.RowMoves000325.m280)],
+  [(EN.Certificate.SharedKeys.v04858, EN.Certificate.RowMoves000325.m829), (EN.Certificate.SharedKeys.v05698, EN.Certificate.RowMoves000325.m323), (EN.Certificate.SharedKeys.v07336, EN.Certificate.RowMoves000325.m846), (EN.Certificate.SharedKeys.v07923, EN.Certificate.RowMoves000325.m344)],
+  [(EN.Certificate.SharedKeys.v04868, EN.Certificate.RowMoves000325.m313), (EN.Certificate.SharedKeys.v05752, EN.Certificate.RowMoves000325.m323), (EN.Certificate.SharedKeys.v07362, EN.Certificate.RowMoves000325.m333), (EN.Certificate.SharedKeys.v07988, EN.Certificate.RowMoves000325.m344)],
+  [(EN.Certificate.SharedKeys.v02488, EN.Certificate.RowMoves000325.m252), (EN.Certificate.SharedKeys.v02994, EN.Certificate.RowMoves000325.m280)],
+  [(EN.Certificate.SharedKeys.v04880, EN.Certificate.RowMoves000325.m313), (EN.Certificate.SharedKeys.v05766, EN.Certificate.RowMoves000325.m323), (EN.Certificate.SharedKeys.v07379, EN.Certificate.RowMoves000325.m333), (EN.Certificate.SharedKeys.v08015, EN.Certificate.RowMoves000325.m344)],
+  [(EN.Certificate.SharedKeys.v00330, EN.Certificate.RowMoves000325.m14)],
+  [(EN.Certificate.SharedKeys.v01879, EN.Certificate.RowMoves000325.m247), (EN.Certificate.SharedKeys.v02644, EN.Certificate.RowMoves000325.m276)],
+  [(EN.Certificate.SharedKeys.v04503, EN.Certificate.RowMoves000325.m832), (EN.Certificate.SharedKeys.v06249, EN.Certificate.RowMoves000325.m839), (EN.Certificate.SharedKeys.v06249, EN.Certificate.RowMoves000325.m849), (EN.Certificate.SharedKeys.v07835, EN.Certificate.RowMoves000325.m858)],
+  [(EN.Certificate.SharedKeys.v00271, EN.Certificate.RowMoves000325.m14)],
+  [(EN.Certificate.SharedKeys.v01969, EN.Certificate.RowMoves000325.m247), (EN.Certificate.SharedKeys.v02720, EN.Certificate.RowMoves000325.m276)],
+  [(EN.Certificate.SharedKeys.v04538, EN.Certificate.RowMoves000325.m832), (EN.Certificate.SharedKeys.v06396, EN.Certificate.RowMoves000325.m839), (EN.Certificate.SharedKeys.v06396, EN.Certificate.RowMoves000325.m849), (EN.Certificate.SharedKeys.v07861, EN.Certificate.RowMoves000325.m858)],
+  [(EN.Certificate.SharedKeys.v01932, EN.Certificate.RowMoves000325.m247), (EN.Certificate.SharedKeys.v02754, EN.Certificate.RowMoves000325.m276)],
+  [(EN.Certificate.SharedKeys.v04525, EN.Certificate.RowMoves000325.m832), (EN.Certificate.SharedKeys.v06291, EN.Certificate.RowMoves000325.m839), (EN.Certificate.SharedKeys.v06326, EN.Certificate.RowMoves000325.m849), (EN.Certificate.SharedKeys.v07854, EN.Certificate.RowMoves000325.m858)],
+  [(EN.Certificate.SharedKeys.v02440, EN.Certificate.RowMoves000325.m252), (EN.Certificate.SharedKeys.v02946, EN.Certificate.RowMoves000325.m280)],
+  [(EN.Certificate.SharedKeys.v06087, EN.Certificate.RowMoves000325.m835), (EN.Certificate.SharedKeys.v08691, EN.Certificate.RowMoves000325.m842), (EN.Certificate.SharedKeys.v09624, EN.Certificate.RowMoves000325.m852), (EN.Certificate.SharedKeys.v10635, EN.Certificate.RowMoves000325.m861)],
+  [(EN.Certificate.SharedKeys.v02423, EN.Certificate.RowMoves000325.m816), (EN.Certificate.SharedKeys.v02925, EN.Certificate.RowMoves000325.m280)],
+  [(EN.Certificate.SharedKeys.v06162, EN.Certificate.RowMoves000325.m835), (EN.Certificate.SharedKeys.v08866, EN.Certificate.RowMoves000325.m842), (EN.Certificate.SharedKeys.v09666, EN.Certificate.RowMoves000325.m852), (EN.Certificate.SharedKeys.v10684, EN.Certificate.RowMoves000325.m861)],
+  [(EN.Certificate.SharedKeys.v02437, EN.Certificate.RowMoves000325.m818), (EN.Certificate.SharedKeys.v02820, EN.Certificate.RowMoves000325.m280)],
+  [(EN.Certificate.SharedKeys.v06175, EN.Certificate.RowMoves000325.m835), (EN.Certificate.SharedKeys.v08845, EN.Certificate.RowMoves000325.m842), (EN.Certificate.SharedKeys.v09673, EN.Certificate.RowMoves000325.m852), (EN.Certificate.SharedKeys.v10663, EN.Certificate.RowMoves000325.m861)],
+  [(EN.Certificate.SharedKeys.v02480, EN.Certificate.RowMoves000325.m816), (EN.Certificate.SharedKeys.v02980, EN.Certificate.RowMoves000325.m280)],
+  [(EN.Certificate.SharedKeys.v06118, EN.Certificate.RowMoves000325.m835), (EN.Certificate.SharedKeys.v08740, EN.Certificate.RowMoves000325.m842), (EN.Certificate.SharedKeys.v09685, EN.Certificate.RowMoves000325.m852), (EN.Certificate.SharedKeys.v10691, EN.Certificate.RowMoves000325.m861)],
+  [(EN.Certificate.SharedKeys.v06143, EN.Certificate.RowMoves000325.m835), (EN.Certificate.SharedKeys.v08782, EN.Certificate.RowMoves000325.m842), (EN.Certificate.SharedKeys.v09678, EN.Certificate.RowMoves000325.m852), (EN.Certificate.SharedKeys.v10698, EN.Certificate.RowMoves000325.m861)],
+  [(EN.Certificate.SharedKeys.v00354, EN.Certificate.RowMoves000325.m14)],
+  [(EN.Certificate.SharedKeys.v01156, EN.Certificate.RowMoves000325.m820), (EN.Certificate.SharedKeys.v02080, EN.Certificate.RowMoves000325.m825)]
 ]
 
 noncomputable def Row022From000Column (j : Fin 58) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row022From000Claim (j : Fin 58) : Prop :=
+def Row022From000Test (j : Fin 58) : Bool :=
     treeMaskGluingCellOK block root (blockIndex 22) (Row022From000Column j)
       (flagsPresent _) (flagsPresent _)
-      (Row022From000Witnesses[j.val]?.getD []) (Row022From000[j.val]?.getD ([], [])).1 = true
+      (Row022From000Witnesses[j.val]?.getD []) (Row022From000[j.val]?.getD ([], [])).1
 
-theorem Row022From000Slice0Cell0 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (0 : Fin ((36 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice0Cell1 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (0 : Fin ((36 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice0Cell2 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (0 : Fin ((36 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice0Cell3 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (0 : Fin ((36 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice0Cell4 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (0 : Fin ((36 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice0Cell5 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (0 : Fin ((36 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice0Cell6 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (0 : Fin ((36 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice0Cell7 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (0 : Fin ((36 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice0Cell8 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (0 : Fin ((36 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice0Cell9 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (0 : Fin ((36 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice0Cell10 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (0 : Fin ((36 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice0Cell11 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (0 : Fin ((36 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice0Cell12 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (0 : Fin ((36 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice0Cell13 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (0 : Fin ((36 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice0Cell14 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (0 : Fin ((36 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice0Cell15 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (0 : Fin ((36 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice0 : ∀ j : Fin (indexSliceWidth 36 (0 : Fin ((36 + 15) / 16))),
-    Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (0 : Fin ((36 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row022From000Slice0Cell0
-  · exact Row022From000Slice0Cell1
-  · exact Row022From000Slice0Cell2
-  · exact Row022From000Slice0Cell3
-  · exact Row022From000Slice0Cell4
-  · exact Row022From000Slice0Cell5
-  · exact Row022From000Slice0Cell6
-  · exact Row022From000Slice0Cell7
-  · exact Row022From000Slice0Cell8
-  · exact Row022From000Slice0Cell9
-  · exact Row022From000Slice0Cell10
-  · exact Row022From000Slice0Cell11
-  · exact Row022From000Slice0Cell12
-  · exact Row022From000Slice0Cell13
-  · exact Row022From000Slice0Cell14
-  · exact Row022From000Slice0Cell15
-
-theorem Row022From000Slice1Cell0 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (1 : Fin ((36 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice1Cell1 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (1 : Fin ((36 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice1Cell2 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (1 : Fin ((36 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice1Cell3 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (1 : Fin ((36 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice1Cell4 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (1 : Fin ((36 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice1Cell5 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (1 : Fin ((36 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice1Cell6 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (1 : Fin ((36 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice1Cell7 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (1 : Fin ((36 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice1Cell8 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (1 : Fin ((36 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice1Cell9 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (1 : Fin ((36 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice1Cell10 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (1 : Fin ((36 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice1Cell11 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (1 : Fin ((36 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice1Cell12 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (1 : Fin ((36 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice1Cell13 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (1 : Fin ((36 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice1Cell14 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (1 : Fin ((36 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice1Cell15 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (1 : Fin ((36 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice1 : ∀ j : Fin (indexSliceWidth 36 (1 : Fin ((36 + 15) / 16))),
-    Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (1 : Fin ((36 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row022From000Slice1Cell0
-  · exact Row022From000Slice1Cell1
-  · exact Row022From000Slice1Cell2
-  · exact Row022From000Slice1Cell3
-  · exact Row022From000Slice1Cell4
-  · exact Row022From000Slice1Cell5
-  · exact Row022From000Slice1Cell6
-  · exact Row022From000Slice1Cell7
-  · exact Row022From000Slice1Cell8
-  · exact Row022From000Slice1Cell9
-  · exact Row022From000Slice1Cell10
-  · exact Row022From000Slice1Cell11
-  · exact Row022From000Slice1Cell12
-  · exact Row022From000Slice1Cell13
-  · exact Row022From000Slice1Cell14
-  · exact Row022From000Slice1Cell15
-
-theorem Row022From000Slice2Cell0 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (2 : Fin ((36 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice2Cell1 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (2 : Fin ((36 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice2Cell2 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (2 : Fin ((36 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice2Cell3 : Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (2 : Fin ((36 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row022From000Slice2 : ∀ j : Fin (indexSliceWidth 36 (2 : Fin ((36 + 15) / 16))),
-    Row022From000Claim (indexAfter (n := 58) 22 (indexFromSlice (2 : Fin ((36 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row022From000Slice2Cell0
-  · exact Row022From000Slice2Cell1
-  · exact Row022From000Slice2Cell2
-  · exact Row022From000Slice2Cell3
+abbrev Row022From000Claim (j : Fin 58) : Prop := Row022From000Test j = true
 
 theorem Row022From000Tail : ∀ j : Fin 36, Row022From000Claim (indexAfter (n := 58) 22 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row022From000Slice0
-  · exact Row022From000Slice1
-  · exact Row022From000Slice2
+  exact RowCheck000325.sound (fun j : Fin 36 => Row022From000Test (indexAfter (n := 58) 22 j)) (by checked_rfl)
 
 theorem Row022From000Check : ∀ j : Fin 58, 22 ≤ j.val + 0 → Row022From000Claim j := by
   intro j hupper
@@ -3825,213 +1851,55 @@ noncomputable def Row023From000Witnesses : Array (List (VerifiedReplayKey × Che
   [],
   [],
   [],
-  [(EN.Certificate.SharedKeys.v01541, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove42), (EN.Certificate.SharedKeys.v02292, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove74)],
-  [(EN.Certificate.SharedKeys.v01599, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove42), (EN.Certificate.SharedKeys.v02345, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove72)],
-  [(EN.Certificate.SharedKeys.v02641, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove46), (EN.Certificate.SharedKeys.v03126, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove78)],
-  [(EN.Certificate.SharedKeys.v02586, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove46), (EN.Certificate.SharedKeys.v03110, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove77)],
-  [(EN.Certificate.SharedKeys.v02751, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove46), (EN.Certificate.SharedKeys.v03176, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove78)],
-  [(EN.Certificate.SharedKeys.v02675, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove47), (EN.Certificate.SharedKeys.v03163, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove78)],
-  [(EN.Certificate.SharedKeys.v02945, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove50), (EN.Certificate.SharedKeys.v03372, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove83)],
-  [(EN.Certificate.SharedKeys.v02840, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove50), (EN.Certificate.SharedKeys.v03356, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove82)],
-  [(EN.Certificate.SharedKeys.v02819, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove51), (EN.Certificate.SharedKeys.v03286, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove83)],
-  [(EN.Certificate.SharedKeys.v02979, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove51), (EN.Certificate.SharedKeys.v03422, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove83)],
-  [(EN.Certificate.SharedKeys.v02958, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove51), (EN.Certificate.SharedKeys.v03409, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove83)],
-  [(EN.Certificate.SharedKeys.v02445, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove34), (EN.Certificate.SharedKeys.v02815, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove62)],
-  [(EN.Certificate.SharedKeys.v04858, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove91), (EN.Certificate.SharedKeys.v05693, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove99), (EN.Certificate.SharedKeys.v07302, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove112), (EN.Certificate.SharedKeys.v07873, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove122)],
-  [(EN.Certificate.SharedKeys.v04868, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove89), (EN.Certificate.SharedKeys.v05712, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove99), (EN.Certificate.SharedKeys.v07308, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove111), (EN.Certificate.SharedKeys.v07885, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove123)],
-  [(EN.Certificate.SharedKeys.v02488, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove32), (EN.Certificate.SharedKeys.v02918, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove62)],
-  [(EN.Certificate.SharedKeys.v04880, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove89), (EN.Certificate.SharedKeys.v05733, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove99), (EN.Certificate.SharedKeys.v07320, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove110), (EN.Certificate.SharedKeys.v07905, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove122)],
-  [(EN.Certificate.SharedKeys.v00330, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove9)],
-  [(EN.Certificate.SharedKeys.v01879, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove27), (EN.Certificate.SharedKeys.v02568, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove59)],
-  [(EN.Certificate.SharedKeys.v04503, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove94), (EN.Certificate.SharedKeys.v06228, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove103), (EN.Certificate.SharedKeys.v06228, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove115), (EN.Certificate.SharedKeys.v07730, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove126)],
-  [(EN.Certificate.SharedKeys.v00306, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove8)],
-  [(EN.Certificate.SharedKeys.v01986, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove26), (EN.Certificate.SharedKeys.v02589, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove59)],
-  [(EN.Certificate.SharedKeys.v04544, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove93), (EN.Certificate.SharedKeys.v06354, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove103), (EN.Certificate.SharedKeys.v06354, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove115), (EN.Certificate.SharedKeys.v07743, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove126)],
-  [(EN.Certificate.SharedKeys.v01932, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove27), (EN.Certificate.SharedKeys.v02610, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove59)],
-  [(EN.Certificate.SharedKeys.v04525, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove94), (EN.Certificate.SharedKeys.v06270, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove103), (EN.Certificate.SharedKeys.v06305, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove115), (EN.Certificate.SharedKeys.v07736, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove126)],
-  [(EN.Certificate.SharedKeys.v02440, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove32), (EN.Certificate.SharedKeys.v02822, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove62)],
-  [(EN.Certificate.SharedKeys.v06087, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove97), (EN.Certificate.SharedKeys.v08677, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove106), (EN.Certificate.SharedKeys.v09619, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove118), (EN.Certificate.SharedKeys.v10439, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove129)],
-  [(EN.Certificate.SharedKeys.v02452, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove33), (EN.Certificate.SharedKeys.v02843, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove62)],
-  [(EN.Certificate.SharedKeys.v06169, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove96), (EN.Certificate.SharedKeys.v08817, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove106), (EN.Certificate.SharedKeys.v09631, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove119), (EN.Certificate.SharedKeys.v10453, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove129)],
-  [(EN.Certificate.SharedKeys.v02437, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove36), (EN.Certificate.SharedKeys.v02807, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove63)],
-  [(EN.Certificate.SharedKeys.v06175, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove97), (EN.Certificate.SharedKeys.v08810, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove106), (EN.Certificate.SharedKeys.v09624, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove119), (EN.Certificate.SharedKeys.v10446, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove129)],
-  [(EN.Certificate.SharedKeys.v02480, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove34), (EN.Certificate.SharedKeys.v02906, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove62)],
-  [(EN.Certificate.SharedKeys.v06118, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove97), (EN.Certificate.SharedKeys.v08726, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove106), (EN.Certificate.SharedKeys.v09659, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove119), (EN.Certificate.SharedKeys.v10460, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove129)],
-  [(EN.Certificate.SharedKeys.v06143, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove97), (EN.Certificate.SharedKeys.v08768, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove106), (EN.Certificate.SharedKeys.v09652, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove119), (EN.Certificate.SharedKeys.v10467, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0001.maskMove129)],
-  [(EN.Certificate.SharedKeys.v00351, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove9)],
-  [(EN.Certificate.SharedKeys.v01198, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove39), (EN.Certificate.SharedKeys.v02080, EN.Certificate.ReplayGluingRows.Block017.Rows016From000.MaskMoves.Part0000.maskMove67)]
+  [(EN.Certificate.SharedKeys.v01541, EN.Certificate.RowMoves000325.m257), (EN.Certificate.SharedKeys.v02292, EN.Certificate.RowMoves000325.m289)],
+  [(EN.Certificate.SharedKeys.v01599, EN.Certificate.RowMoves000325.m257), (EN.Certificate.SharedKeys.v02345, EN.Certificate.RowMoves000325.m287)],
+  [(EN.Certificate.SharedKeys.v02641, EN.Certificate.RowMoves000325.m261), (EN.Certificate.SharedKeys.v03126, EN.Certificate.RowMoves000325.m293)],
+  [(EN.Certificate.SharedKeys.v02586, EN.Certificate.RowMoves000325.m261), (EN.Certificate.SharedKeys.v03110, EN.Certificate.RowMoves000325.m292)],
+  [(EN.Certificate.SharedKeys.v02751, EN.Certificate.RowMoves000325.m261), (EN.Certificate.SharedKeys.v03176, EN.Certificate.RowMoves000325.m293)],
+  [(EN.Certificate.SharedKeys.v02675, EN.Certificate.RowMoves000325.m262), (EN.Certificate.SharedKeys.v03163, EN.Certificate.RowMoves000325.m293)],
+  [(EN.Certificate.SharedKeys.v02945, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03372, EN.Certificate.RowMoves000325.m298)],
+  [(EN.Certificate.SharedKeys.v02840, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03356, EN.Certificate.RowMoves000325.m297)],
+  [(EN.Certificate.SharedKeys.v02819, EN.Certificate.RowMoves000325.m266), (EN.Certificate.SharedKeys.v03286, EN.Certificate.RowMoves000325.m298)],
+  [(EN.Certificate.SharedKeys.v02979, EN.Certificate.RowMoves000325.m266), (EN.Certificate.SharedKeys.v03422, EN.Certificate.RowMoves000325.m298)],
+  [(EN.Certificate.SharedKeys.v02958, EN.Certificate.RowMoves000325.m266), (EN.Certificate.SharedKeys.v03409, EN.Certificate.RowMoves000325.m298)],
+  [(EN.Certificate.SharedKeys.v02445, EN.Certificate.RowMoves000325.m817), (EN.Certificate.SharedKeys.v02815, EN.Certificate.RowMoves000325.m279)],
+  [(EN.Certificate.SharedKeys.v04858, EN.Certificate.RowMoves000325.m830), (EN.Certificate.SharedKeys.v05693, EN.Certificate.RowMoves000325.m322), (EN.Certificate.SharedKeys.v07302, EN.Certificate.RowMoves000325.m846), (EN.Certificate.SharedKeys.v07873, EN.Certificate.RowMoves000325.m344)],
+  [(EN.Certificate.SharedKeys.v04868, EN.Certificate.RowMoves000325.m828), (EN.Certificate.SharedKeys.v05712, EN.Certificate.RowMoves000325.m322), (EN.Certificate.SharedKeys.v07308, EN.Certificate.RowMoves000325.m845), (EN.Certificate.SharedKeys.v07885, EN.Certificate.RowMoves000325.m855)],
+  [(EN.Certificate.SharedKeys.v02488, EN.Certificate.RowMoves000325.m815), (EN.Certificate.SharedKeys.v02918, EN.Certificate.RowMoves000325.m279)],
+  [(EN.Certificate.SharedKeys.v04880, EN.Certificate.RowMoves000325.m828), (EN.Certificate.SharedKeys.v05733, EN.Certificate.RowMoves000325.m322), (EN.Certificate.SharedKeys.v07320, EN.Certificate.RowMoves000325.m333), (EN.Certificate.SharedKeys.v07905, EN.Certificate.RowMoves000325.m344)],
+  [(EN.Certificate.SharedKeys.v00330, EN.Certificate.RowMoves000325.m15)],
+  [(EN.Certificate.SharedKeys.v01879, EN.Certificate.RowMoves000325.m248), (EN.Certificate.SharedKeys.v02568, EN.Certificate.RowMoves000325.m276)],
+  [(EN.Certificate.SharedKeys.v04503, EN.Certificate.RowMoves000325.m833), (EN.Certificate.SharedKeys.v06228, EN.Certificate.RowMoves000325.m839), (EN.Certificate.SharedKeys.v06228, EN.Certificate.RowMoves000325.m849), (EN.Certificate.SharedKeys.v07730, EN.Certificate.RowMoves000325.m858)],
+  [(EN.Certificate.SharedKeys.v00306, EN.Certificate.RowMoves000325.m14)],
+  [(EN.Certificate.SharedKeys.v01986, EN.Certificate.RowMoves000325.m247), (EN.Certificate.SharedKeys.v02589, EN.Certificate.RowMoves000325.m276)],
+  [(EN.Certificate.SharedKeys.v04544, EN.Certificate.RowMoves000325.m832), (EN.Certificate.SharedKeys.v06354, EN.Certificate.RowMoves000325.m839), (EN.Certificate.SharedKeys.v06354, EN.Certificate.RowMoves000325.m849), (EN.Certificate.SharedKeys.v07743, EN.Certificate.RowMoves000325.m858)],
+  [(EN.Certificate.SharedKeys.v01932, EN.Certificate.RowMoves000325.m248), (EN.Certificate.SharedKeys.v02610, EN.Certificate.RowMoves000325.m276)],
+  [(EN.Certificate.SharedKeys.v04525, EN.Certificate.RowMoves000325.m833), (EN.Certificate.SharedKeys.v06270, EN.Certificate.RowMoves000325.m839), (EN.Certificate.SharedKeys.v06305, EN.Certificate.RowMoves000325.m849), (EN.Certificate.SharedKeys.v07736, EN.Certificate.RowMoves000325.m858)],
+  [(EN.Certificate.SharedKeys.v02440, EN.Certificate.RowMoves000325.m815), (EN.Certificate.SharedKeys.v02822, EN.Certificate.RowMoves000325.m279)],
+  [(EN.Certificate.SharedKeys.v06087, EN.Certificate.RowMoves000325.m836), (EN.Certificate.SharedKeys.v08677, EN.Certificate.RowMoves000325.m842), (EN.Certificate.SharedKeys.v09619, EN.Certificate.RowMoves000325.m852), (EN.Certificate.SharedKeys.v10439, EN.Certificate.RowMoves000325.m861)],
+  [(EN.Certificate.SharedKeys.v02452, EN.Certificate.RowMoves000325.m816), (EN.Certificate.SharedKeys.v02843, EN.Certificate.RowMoves000325.m279)],
+  [(EN.Certificate.SharedKeys.v06169, EN.Certificate.RowMoves000325.m835), (EN.Certificate.SharedKeys.v08817, EN.Certificate.RowMoves000325.m842), (EN.Certificate.SharedKeys.v09631, EN.Certificate.RowMoves000325.m853), (EN.Certificate.SharedKeys.v10453, EN.Certificate.RowMoves000325.m861)],
+  [(EN.Certificate.SharedKeys.v02437, EN.Certificate.RowMoves000325.m819), (EN.Certificate.SharedKeys.v02807, EN.Certificate.RowMoves000325.m280)],
+  [(EN.Certificate.SharedKeys.v06175, EN.Certificate.RowMoves000325.m836), (EN.Certificate.SharedKeys.v08810, EN.Certificate.RowMoves000325.m842), (EN.Certificate.SharedKeys.v09624, EN.Certificate.RowMoves000325.m853), (EN.Certificate.SharedKeys.v10446, EN.Certificate.RowMoves000325.m861)],
+  [(EN.Certificate.SharedKeys.v02480, EN.Certificate.RowMoves000325.m817), (EN.Certificate.SharedKeys.v02906, EN.Certificate.RowMoves000325.m279)],
+  [(EN.Certificate.SharedKeys.v06118, EN.Certificate.RowMoves000325.m836), (EN.Certificate.SharedKeys.v08726, EN.Certificate.RowMoves000325.m842), (EN.Certificate.SharedKeys.v09659, EN.Certificate.RowMoves000325.m853), (EN.Certificate.SharedKeys.v10460, EN.Certificate.RowMoves000325.m861)],
+  [(EN.Certificate.SharedKeys.v06143, EN.Certificate.RowMoves000325.m836), (EN.Certificate.SharedKeys.v08768, EN.Certificate.RowMoves000325.m842), (EN.Certificate.SharedKeys.v09652, EN.Certificate.RowMoves000325.m853), (EN.Certificate.SharedKeys.v10467, EN.Certificate.RowMoves000325.m861)],
+  [(EN.Certificate.SharedKeys.v00351, EN.Certificate.RowMoves000325.m15)],
+  [(EN.Certificate.SharedKeys.v01198, EN.Certificate.RowMoves000325.m820), (EN.Certificate.SharedKeys.v02080, EN.Certificate.RowMoves000325.m826)]
 ]
 
 noncomputable def Row023From000Column (j : Fin 58) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row023From000Claim (j : Fin 58) : Prop :=
+def Row023From000Test (j : Fin 58) : Bool :=
     treeMaskGluingCellOK block root (blockIndex 23) (Row023From000Column j)
       (flagsPresent _) (flagsPresent _)
-      (Row023From000Witnesses[j.val]?.getD []) (Row023From000[j.val]?.getD ([], [])).1 = true
+      (Row023From000Witnesses[j.val]?.getD []) (Row023From000[j.val]?.getD ([], [])).1
 
-theorem Row023From000Slice0Cell0 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (0 : Fin ((35 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice0Cell1 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (0 : Fin ((35 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice0Cell2 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (0 : Fin ((35 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice0Cell3 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (0 : Fin ((35 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice0Cell4 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (0 : Fin ((35 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice0Cell5 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (0 : Fin ((35 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice0Cell6 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (0 : Fin ((35 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice0Cell7 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (0 : Fin ((35 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice0Cell8 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (0 : Fin ((35 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice0Cell9 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (0 : Fin ((35 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice0Cell10 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (0 : Fin ((35 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice0Cell11 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (0 : Fin ((35 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice0Cell12 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (0 : Fin ((35 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice0Cell13 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (0 : Fin ((35 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice0Cell14 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (0 : Fin ((35 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice0Cell15 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (0 : Fin ((35 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice0 : ∀ j : Fin (indexSliceWidth 35 (0 : Fin ((35 + 15) / 16))),
-    Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (0 : Fin ((35 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row023From000Slice0Cell0
-  · exact Row023From000Slice0Cell1
-  · exact Row023From000Slice0Cell2
-  · exact Row023From000Slice0Cell3
-  · exact Row023From000Slice0Cell4
-  · exact Row023From000Slice0Cell5
-  · exact Row023From000Slice0Cell6
-  · exact Row023From000Slice0Cell7
-  · exact Row023From000Slice0Cell8
-  · exact Row023From000Slice0Cell9
-  · exact Row023From000Slice0Cell10
-  · exact Row023From000Slice0Cell11
-  · exact Row023From000Slice0Cell12
-  · exact Row023From000Slice0Cell13
-  · exact Row023From000Slice0Cell14
-  · exact Row023From000Slice0Cell15
-
-theorem Row023From000Slice1Cell0 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (1 : Fin ((35 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice1Cell1 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (1 : Fin ((35 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice1Cell2 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (1 : Fin ((35 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice1Cell3 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (1 : Fin ((35 + 15) / 16)) ⟨3, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice1Cell4 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (1 : Fin ((35 + 15) / 16)) ⟨4, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice1Cell5 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (1 : Fin ((35 + 15) / 16)) ⟨5, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice1Cell6 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (1 : Fin ((35 + 15) / 16)) ⟨6, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice1Cell7 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (1 : Fin ((35 + 15) / 16)) ⟨7, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice1Cell8 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (1 : Fin ((35 + 15) / 16)) ⟨8, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice1Cell9 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (1 : Fin ((35 + 15) / 16)) ⟨9, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice1Cell10 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (1 : Fin ((35 + 15) / 16)) ⟨10, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice1Cell11 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (1 : Fin ((35 + 15) / 16)) ⟨11, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice1Cell12 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (1 : Fin ((35 + 15) / 16)) ⟨12, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice1Cell13 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (1 : Fin ((35 + 15) / 16)) ⟨13, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice1Cell14 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (1 : Fin ((35 + 15) / 16)) ⟨14, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice1Cell15 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (1 : Fin ((35 + 15) / 16)) ⟨15, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice1 : ∀ j : Fin (indexSliceWidth 35 (1 : Fin ((35 + 15) / 16))),
-    Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (1 : Fin ((35 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row023From000Slice1Cell0
-  · exact Row023From000Slice1Cell1
-  · exact Row023From000Slice1Cell2
-  · exact Row023From000Slice1Cell3
-  · exact Row023From000Slice1Cell4
-  · exact Row023From000Slice1Cell5
-  · exact Row023From000Slice1Cell6
-  · exact Row023From000Slice1Cell7
-  · exact Row023From000Slice1Cell8
-  · exact Row023From000Slice1Cell9
-  · exact Row023From000Slice1Cell10
-  · exact Row023From000Slice1Cell11
-  · exact Row023From000Slice1Cell12
-  · exact Row023From000Slice1Cell13
-  · exact Row023From000Slice1Cell14
-  · exact Row023From000Slice1Cell15
-
-theorem Row023From000Slice2Cell0 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (2 : Fin ((35 + 15) / 16)) ⟨0, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice2Cell1 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (2 : Fin ((35 + 15) / 16)) ⟨1, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice2Cell2 : Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (2 : Fin ((35 + 15) / 16)) ⟨2, by decide⟩)) := by
-  decide +kernel
-
-theorem Row023From000Slice2 : ∀ j : Fin (indexSliceWidth 35 (2 : Fin ((35 + 15) / 16))),
-    Row023From000Claim (indexAfter (n := 58) 23 (indexFromSlice (2 : Fin ((35 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row023From000Slice2Cell0
-  · exact Row023From000Slice2Cell1
-  · exact Row023From000Slice2Cell2
+abbrev Row023From000Claim (j : Fin 58) : Prop := Row023From000Test j = true
 
 theorem Row023From000Tail : ∀ j : Fin 35, Row023From000Claim (indexAfter (n := 58) 23 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row023From000Slice0
-  · exact Row023From000Slice1
-  · exact Row023From000Slice2
+  exact RowCheck000325.sound (fun j : Fin 35 => Row023From000Test (indexAfter (n := 58) 23 j)) (by checked_rfl)
 
 theorem Row023From000Check : ∀ j : Fin 58, 23 ≤ j.val + 0 → Row023From000Claim j := by
   intro j hupper
