@@ -5,8 +5,6 @@ meta import ENReplay.KernelRfl
 public import ENReplay.Coefficients.Block299UpperMerge02Part0000
 public import ENReplay.Coefficients.Block299UpperMerge02Part0003
 public import ENReplay.Coefficients.Block299UpperMerge02Part0005
-public import ENReplay.Coefficients.Block299UpperMerge02Part0008
-public import ENReplay.Coefficients.Block299UpperMerge02Part0011
 
 @[expose] public section
 

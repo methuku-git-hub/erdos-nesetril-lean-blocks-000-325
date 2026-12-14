@@ -3,7 +3,6 @@ public import EN.Certificate.ReplaySquareRows.Block316Input
 public import EN.Certificate.ReplayMatrixTiles
 public import ENReplay.Matrix.Block316.B000
 public import ENReplay.Matrix.Block316.B003
-public import ENReplay.Matrix.Block316.B006
 
 @[expose] public section
 
