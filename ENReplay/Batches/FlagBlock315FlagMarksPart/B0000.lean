@@ -1,5 +1,5 @@
 module
-public import EN.Certificate.ReplayGluingRows.Block315.Flags
+public import EN.Certificate.ReplayGluingRows.Block309.Flags
 public import EN.Certificate.ReplayGluingTemplateMarks
 
 @[expose] public section

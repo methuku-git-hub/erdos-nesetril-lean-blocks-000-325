@@ -1,7 +1,7 @@
 module
 
-public import EN.Certificate.ReplayGluingRows.Block002.Flags
-public import EN.Certificate.ReplayGluingRows.Block002.Targets
+public import EN.Certificate.ReplayGluingRows.Block001.Flags
+public import EN.Certificate.ReplayGluingRows.Block000.Targets
 public import EN.Certificate.ReplayFinSlices
 
 @[expose] public section

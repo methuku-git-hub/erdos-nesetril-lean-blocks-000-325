@@ -7,6 +7,8 @@ public import EN.Certificate.ReplayPackedMatrix
 
 @[expose] public section
 
+/- EN.Certificate.ReplaySquareRows.Block292Matrix -/
+section
 section
 section
 namespace EN.Certificate.ReplaySquareRows.Block292
@@ -462,5 +464,1467 @@ theorem matrixQ_eq (i j : Fin 33) : matrixQ i j = replaySquareCoefficient block 
 
 
 end EN.Certificate.ReplaySquareRows.Block292
+end
+end
+end
+
+/- EN.Certificate.ReplaySquareRows.Block295Matrix -/
+section
+section
+section
+namespace EN.Certificate.ReplaySquareRows.Block295
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector0_0 : Array (Nat × Int) := sparseVector% "0 35987"
+
+noncomputable def vectorPart0_0 : Array (Array (Nat × Int)) := #[vector0_0]
+
+noncomputable def codePart0_0 : List Int := [(35987) * (1102101756115 : Int)^0]
+
+end EN.Certificate.ReplaySquareRows.Block295
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block295
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector1_0 : Array (Nat × Int) := sparseVector% "0 1"
+
+noncomputable def vectorPart1_0 : Array (Array (Nat × Int)) := #[vector1_0]
+
+noncomputable def codePart1_0 : List Int := [(1) * (1102101756115 : Int)^0]
+
+end EN.Certificate.ReplaySquareRows.Block295
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block295
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 25000000
+
+noncomputable def block : CertificateBlock := ⟨5, #[
+  ⟨1, 31, 33, 4⟩
+], #[
+  ⟨mkRat (1) 4503599627370496, vectorPart0_0⟩,
+  ⟨mkRat (1) 8192, vectorPart1_0⟩
+]⟩
+
+noncomputable def encodings : List (List Int) :=
+  [
+  codePart0_0,
+  codePart1_0
+]
+
+theorem boundOK : sparseSquareBound block 4503599627370496 = 551050878057 := by
+  decide +kernel
+
+theorem baseOK : sparseSquareBase block 4503599627370496 = 1102101756115 := by
+  rw [sparseSquareBase, boundOK]
+  decide +kernel
+
+theorem denOK : ∀ sq ∈ block.squares.toList, sq.weight.den ∣ 4503599627370496 := by
+  have h : (block.squares.toList.all fun sq => decide (sq.weight.den ∣ 4503599627370496)) = true := by
+    decide +kernel
+  exact fun sq hs => of_decide_eq_true (List.all_eq_true.mp h sq hs)
+
+theorem encodingsOK : (block.squares.toList.map fun sq =>
+    sq.vectors.toList.map (packSparseVector 1102101756115 1)) = encodings := by
+  decide +kernel
+
+theorem packedOK :
+    proposedPackedVectors block 4503599627370496 encodings =
+      packSparseSquares block (sparseSquareBase block 4503599627370496) 1 4503599627370496 := by
+  rw [baseOK]
+  exact proposedPackedVectors_eq block 1102101756115 1 4503599627370496 encodings encodingsOK
+
+end EN.Certificate.ReplaySquareRows.Block295
+end
+end
+
+section
+section
+namespace EN.Certificate.ReplaySquareRows.Block295
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 20000000
+
+noncomputable def matrixRow0 : List Int := integerRow% "551050878057"
+
+noncomputable def matrixPart0 : List (List Int) := [matrixRow0]
+
+theorem matrixPartOK0 : ∀ row ∈ matrixPart0, row.length = 1 ∧
+    ∀ d ∈ row, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+  have h : matrixPart0.all (fun row => decide (row.length = 1) &&
+      row.all (fun d => decide (d.natAbs ≤ 551050878057))) = true := by
+    decide +kernel
+  intro row hr
+  obtain ⟨hlen, hbound⟩ := Bool.and_eq_true_iff.mp (List.all_eq_true.mp h row hr)
+  exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
+    of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
+
+end EN.Certificate.ReplaySquareRows.Block295
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block295
+
+set_option maxRecDepth 500000
+set_option maxHeartbeats 120000000
+
+noncomputable def matrixParts : List (List (List Int)) := [matrixPart0]
+
+noncomputable def matrixRows : List (List Int) := matrixParts.flatten
+
+theorem matrixCheck :
+    packRow (1102101756115 ^ 1) (matrixRows.map (packRow 1102101756115)) =
+      packSparseMatrix block 1102101756115 1 4503599627370496 := by
+  decide +kernel
+
+theorem checkedNumerators : matrixRows = List.ofFn (fun i : Fin 1 =>
+    List.ofFn fun j : Fin 1 => replaySquareNumerator block 4503599627370496 i.val j.val) := by
+  refine packedSparseMatrix_sound block 1 4503599627370496 matrixRows (by decide +kernel) ?_ ?_
+  · intro row hr
+    have checks : ∀ l ∈ matrixParts, ∀ z ∈ l, z.length = 1 ∧
+        ∀ d ∈ z, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+      intro l hl
+      simp only [matrixParts, List.mem_cons, List.mem_nil_iff, or_false] at hl
+      rcases hl with rfl
+      · exact matrixPartOK0
+    obtain ⟨part, hpart, hrow⟩ := List.mem_flatten.mp hr
+    exact checks part hpart row hrow
+  · rw [baseOK]
+    exact matrixCheck
+
+noncomputable def matrixQ (i j : Fin 1) : ℚ :=
+  (((matrixRows[i.val]?.getD [])[j.val]?.getD 0 : Int) : ℚ) / 4503599627370496
+
+theorem matrixQ_eq (i j : Fin 1) : matrixQ i j = replaySquareCoefficient block i.val j.val := by
+  have hr : matrixRows[i.val]?.getD [] =
+      List.ofFn (fun h : Fin 1 => replaySquareNumerator block 4503599627370496 i.val h.val) := by
+    rw [checkedNumerators, List.getElem?_ofFn, dif_pos i.isLt, Option.getD_some]
+  exact replaySquareCoefficient_of_row block 1 4503599627370496 i.val _ hr denOK (by decide) j
+
+
+end EN.Certificate.ReplaySquareRows.Block295
+end
+end
+end
+
+/- EN.Certificate.ReplaySquareRows.Block296Matrix -/
+section
+section
+section
+namespace EN.Certificate.ReplaySquareRows.Block296
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector0_0 : Array (Nat × Int) := sparseVector% "0 16208"
+
+noncomputable def vectorPart0_0 : Array (Array (Nat × Int)) := #[vector0_0]
+
+noncomputable def codePart0_0 : List Int := [(16208) * (1100037026305 : Int)^0]
+
+end EN.Certificate.ReplaySquareRows.Block296
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block296
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector1_0 : Array (Nat × Int) := sparseVector% "0 1"
+
+noncomputable def vectorPart1_0 : Array (Array (Nat × Int)) := #[vector1_0]
+
+noncomputable def codePart1_0 : List Int := [(1) * (1100037026305 : Int)^0]
+
+end EN.Certificate.ReplaySquareRows.Block296
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block296
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 25000000
+
+noncomputable def block : CertificateBlock := ⟨5, #[
+  ⟨1, 271, 34, 8⟩
+], #[
+  ⟨mkRat (1) 4503599627370496, vectorPart0_0⟩,
+  ⟨mkRat (1) 8192, vectorPart1_0⟩
+]⟩
+
+noncomputable def encodings : List (List Int) :=
+  [
+  codePart0_0,
+  codePart1_0
+]
+
+theorem boundOK : sparseSquareBound block 4503599627370496 = 550018513152 := by
+  decide +kernel
+
+theorem baseOK : sparseSquareBase block 4503599627370496 = 1100037026305 := by
+  rw [sparseSquareBase, boundOK]
+  decide +kernel
+
+theorem denOK : ∀ sq ∈ block.squares.toList, sq.weight.den ∣ 4503599627370496 := by
+  have h : (block.squares.toList.all fun sq => decide (sq.weight.den ∣ 4503599627370496)) = true := by
+    decide +kernel
+  exact fun sq hs => of_decide_eq_true (List.all_eq_true.mp h sq hs)
+
+theorem encodingsOK : (block.squares.toList.map fun sq =>
+    sq.vectors.toList.map (packSparseVector 1100037026305 1)) = encodings := by
+  decide +kernel
+
+theorem packedOK :
+    proposedPackedVectors block 4503599627370496 encodings =
+      packSparseSquares block (sparseSquareBase block 4503599627370496) 1 4503599627370496 := by
+  rw [baseOK]
+  exact proposedPackedVectors_eq block 1100037026305 1 4503599627370496 encodings encodingsOK
+
+end EN.Certificate.ReplaySquareRows.Block296
+end
+end
+
+section
+section
+namespace EN.Certificate.ReplaySquareRows.Block296
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 20000000
+
+noncomputable def matrixRow0 : List Int := integerRow% "550018513152"
+
+noncomputable def matrixPart0 : List (List Int) := [matrixRow0]
+
+theorem matrixPartOK0 : ∀ row ∈ matrixPart0, row.length = 1 ∧
+    ∀ d ∈ row, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+  have h : matrixPart0.all (fun row => decide (row.length = 1) &&
+      row.all (fun d => decide (d.natAbs ≤ 550018513152))) = true := by
+    decide +kernel
+  intro row hr
+  obtain ⟨hlen, hbound⟩ := Bool.and_eq_true_iff.mp (List.all_eq_true.mp h row hr)
+  exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
+    of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
+
+end EN.Certificate.ReplaySquareRows.Block296
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block296
+
+set_option maxRecDepth 500000
+set_option maxHeartbeats 120000000
+
+noncomputable def matrixParts : List (List (List Int)) := [matrixPart0]
+
+noncomputable def matrixRows : List (List Int) := matrixParts.flatten
+
+theorem matrixCheck :
+    packRow (1100037026305 ^ 1) (matrixRows.map (packRow 1100037026305)) =
+      packSparseMatrix block 1100037026305 1 4503599627370496 := by
+  decide +kernel
+
+theorem checkedNumerators : matrixRows = List.ofFn (fun i : Fin 1 =>
+    List.ofFn fun j : Fin 1 => replaySquareNumerator block 4503599627370496 i.val j.val) := by
+  refine packedSparseMatrix_sound block 1 4503599627370496 matrixRows (by decide +kernel) ?_ ?_
+  · intro row hr
+    have checks : ∀ l ∈ matrixParts, ∀ z ∈ l, z.length = 1 ∧
+        ∀ d ∈ z, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+      intro l hl
+      simp only [matrixParts, List.mem_cons, List.mem_nil_iff, or_false] at hl
+      rcases hl with rfl
+      · exact matrixPartOK0
+    obtain ⟨part, hpart, hrow⟩ := List.mem_flatten.mp hr
+    exact checks part hpart row hrow
+  · rw [baseOK]
+    exact matrixCheck
+
+noncomputable def matrixQ (i j : Fin 1) : ℚ :=
+  (((matrixRows[i.val]?.getD [])[j.val]?.getD 0 : Int) : ℚ) / 4503599627370496
+
+theorem matrixQ_eq (i j : Fin 1) : matrixQ i j = replaySquareCoefficient block i.val j.val := by
+  have hr : matrixRows[i.val]?.getD [] =
+      List.ofFn (fun h : Fin 1 => replaySquareNumerator block 4503599627370496 i.val h.val) := by
+    rw [checkedNumerators, List.getElem?_ofFn, dif_pos i.isLt, Option.getD_some]
+  exact replaySquareCoefficient_of_row block 1 4503599627370496 i.val _ hr denOK (by decide) j
+
+
+end EN.Certificate.ReplaySquareRows.Block296
+end
+end
+end
+
+/- EN.Certificate.ReplaySquareRows.Block297Matrix -/
+section
+section
+section
+namespace EN.Certificate.ReplaySquareRows.Block297
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector0_0 : Array (Nat × Int) := sparseVector% "0 -310767;1 -680047;2 125190;3 -905875;4 723953;5 -418488;6 555869;7 1158602;8 -706484;9 -1023494;10 -1833554;11 2556637;12 166835"
+
+noncomputable def vector0_1 : Array (Nat × Int) := sparseVector% "0 229120;1 -602107;2 -14762;3 -9542;4 -382880;5 826608;6 -2040137;7 1709319;8 -540302;9 219232;10 -740935;11 1869056;12 276783"
+
+noncomputable def vector0_2 : Array (Nat × Int) := sparseVector% "0 27645;1 -529518;2 877325;3 -1721515;4 729814;5 -1465659;6 1463577;7 -133954;8 -368036;9 -577527;10 -780470;11 1255393;12 64495"
+
+noncomputable def vector0_3 : Array (Nat × Int) := sparseVector% "0 719555;1 769961;2 322573;3 505276;4 582273;5 -250628;6 120598;7 999997;8 660370;9 -627725;10 -156854;11 540307;12 -1659692"
+
+noncomputable def vector0_4 : Array (Nat × Int) := sparseVector% "0 1337039;1 -1563594;2 1010565;3 -2605263;4 -1476428;5 2143793;6 -363325;7 1929660;8 520271;9 3316126;10 -624376;11 -1936816;12 1005256"
+
+noncomputable def vector0_5 : Array (Nat × Int) := sparseVector% "0 298295;1 650628;2 61706;3 514611;4 262162;5 -1785846;6 661212;7 -1322224;8 -162691;9 -179640;10 1538013;11 -633299;12 -769675"
+
+noncomputable def vector0_6 : Array (Nat × Int) := sparseVector% "0 -1025063;1 -839331;2 1365155;3 -2481439;4 -732063;5 352389;6 570671;7 2151568;8 -1297668;9 603004;10 1627106;11 -1984924;12 1257534"
+
+noncomputable def vector0_7 : Array (Nat × Int) := sparseVector% "0 -121701;1 862437;2 914859;3 -395440;4 287035;5 109761;6 1458141;7 53184;8 1459744;9 -1253703;10 -2463665;11 743330;12 -473827"
+
+noncomputable def vector0_8 : Array (Nat × Int) := sparseVector% "0 -160223;1 -1569053;2 -913619;3 -624975;4 -229010;5 493179;6 -365061;7 -851990;8 -618028;9 -140142;10 -518784;11 235422;12 1913968"
+
+noncomputable def vector0_9 : Array (Nat × Int) := sparseVector% "0 471574;1 461486;2 -1347728;3 1851690;4 3096708;5 1460065;6 36280;7 -13196;8 -1217565;9 306309;10 274598;11 -1839285;12 -852685"
+
+noncomputable def vector0_10 : Array (Nat × Int) := sparseVector% "0 -245909;1 -1500287;2 27565;3 -1964489;4 -456662;5 -99661;6 964295;7 2773879;8 -3760372;9 881925;10 -583508;11 -65387;12 1609533"
+
+noncomputable def vector0_11 : Array (Nat × Int) := sparseVector% "0 2083209;1 -2192566;2 657748;3 -2662844;4 -2801425;5 2199852;6 -2023678;7 1987115;8 301648;9 -1069376;10 924809;11 -190324;12 -787944"
+
+noncomputable def vector0_12 : Array (Nat × Int) := sparseVector% "0 -1581340;1 448612;2 574833;3 -154228;4 2061446;5 -1525910;6 887194;7 -3582050;8 -410879;9 329760;10 1352450;11 1582408;12 -1195959"
+
+noncomputable def vectorPart0_0 : Array (Array (Nat × Int)) := #[vector0_0, vector0_1, vector0_2, vector0_3, vector0_4, vector0_5, vector0_6, vector0_7, vector0_8, vector0_9, vector0_10, vector0_11, vector0_12]
+
+noncomputable def codePart0_0 : List Int := [19080692045323373470030163771797839971453940037237919871069849373336467663806288406592830463348306380938240683343464350962072949129092002094902084389320537422369021948558683215159701400297021203, 31655295270061615577785010255103562397494070484284855006886372552645707990797181520161172405787207636582585097303728371548761617008872702491274979724446454867926543725103291376948067187524875505, 7376205433291168265204626268092725130820999373687515515812246291813038045728477507405162476327516733338479096608379495464644430902645091680955420577583917376314304520386362025253078008015379322, -189816716768584138669781030989595916158045706659227959174105187083425630236078845923124384243010775658336075161678877950037145318406299702664319631601051634826833021745911538901041833001586263357, 114969761517148815450353825026061657207223470492956028908870181427383827326550557555697185018709028188045475227784177984458916569766136281628312548457008177989746335801794476615987787354855142856, -88026682950125705657398276959513784574307518078144709526337229742167850406632013051608784043598303882041805737165511757337773093533303949876578985649478425590428883671200616695919592578230887208, 143822453265343583341689087850710669759650490614762921727487164091740057117027006469201562082157696213832237809520429200762355045560551356902841240221394164963585139352191047718111933450519984989, -54190949559501336905477992949810612883903492659788388647297115245079807601736869228126245877553296311427774740340826490389648634387694207868063512451932834000969743465117228255098421726165990031, 218897917059390225077539910508849839061874007953758229873144714406085153567390359275979722399928974109267101484512942955572319449895110936103161679470038646164270443813492990739297142264981988042, -97520423752009560742333885334476936510583177379008909073250475590240136159844015635401155908535078781019451329816165100816533220602278214151167548627253756174394500090606267213496379686771312775, 184080100157553059851411100619196808635225443114591832135634693995340186204709117732035297816862493864498475156325689223183465342610747561427974518293628006391526487369606426184371279862285355090, -90116083633291766562707718759678936258564770236764362559265353957992945004642843211798746172628016641584034259603370204861510520362510803600118821997605768600787292400222086868988358382051035402, -136780204260693592336390074846946460818275681197639939211006653080252009805867498726906656093281059826053208952701558212928088365676486176567237521097849132211001868512727275571137261752573887343]
+
+end EN.Certificate.ReplaySquareRows.Block297
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block297
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector1_0 : Array (Nat × Int) := sparseVector% "0 1"
+
+noncomputable def vector1_1 : Array (Nat × Int) := sparseVector% "1 1"
+
+noncomputable def vector1_2 : Array (Nat × Int) := sparseVector% "2 1"
+
+noncomputable def vector1_3 : Array (Nat × Int) := sparseVector% "3 1"
+
+noncomputable def vector1_4 : Array (Nat × Int) := sparseVector% "4 1"
+
+noncomputable def vector1_5 : Array (Nat × Int) := sparseVector% "5 1"
+
+noncomputable def vector1_6 : Array (Nat × Int) := sparseVector% "6 1"
+
+noncomputable def vector1_7 : Array (Nat × Int) := sparseVector% "7 1"
+
+noncomputable def vector1_8 : Array (Nat × Int) := sparseVector% "8 1"
+
+noncomputable def vector1_9 : Array (Nat × Int) := sparseVector% "9 1"
+
+noncomputable def vector1_10 : Array (Nat × Int) := sparseVector% "10 1"
+
+noncomputable def vector1_11 : Array (Nat × Int) := sparseVector% "11 1"
+
+noncomputable def vector1_12 : Array (Nat × Int) := sparseVector% "12 1"
+
+noncomputable def vectorPart1_0 : Array (Array (Nat × Int)) := #[vector1_0, vector1_1, vector1_2, vector1_3, vector1_4, vector1_5, vector1_6, vector1_7, vector1_8, vector1_9, vector1_10, vector1_11, vector1_12]
+
+noncomputable def codePart1_0 : List Int := [(1) * (4693810797996583 : Int)^0, (1) * (4693810797996583 : Int)^1, (1) * (4693810797996583 : Int)^2, (1) * (4693810797996583 : Int)^3, (1) * (4693810797996583 : Int)^4, (1) * (4693810797996583 : Int)^5, (1) * (4693810797996583 : Int)^6, (1) * (4693810797996583 : Int)^7, (1) * (4693810797996583 : Int)^8, (1) * (4693810797996583 : Int)^9, (1) * (4693810797996583 : Int)^10, (1) * (4693810797996583 : Int)^11, (1) * (4693810797996583 : Int)^12]
+
+end EN.Certificate.ReplaySquareRows.Block297
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block297
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 25000000
+
+noncomputable def block : CertificateBlock := ⟨5, #[
+  ⟨0, 15, 3, 0⟩,
+  ⟨1, 31, 3, 0⟩,
+  ⟨1, 31, 35, 0⟩,
+  ⟨1, 31, 35, 4⟩,
+  ⟨1, 271, 3, 0⟩,
+  ⟨1, 271, 35, 0⟩,
+  ⟨1, 271, 35, 8⟩,
+  ⟨1, 287, 35, 0⟩,
+  ⟨1, 287, 35, 4⟩,
+  ⟨1, 287, 35, 8⟩,
+  ⟨1, 2063, 3, 0⟩,
+  ⟨1, 8207, 3, 0⟩,
+  ⟨1, 16399, 3, 0⟩
+], #[
+  ⟨mkRat (1) 4503599627370496, vectorPart0_0⟩,
+  ⟨mkRat (1) 8192, vectorPart1_0⟩
+]⟩
+
+noncomputable def encodings : List (List Int) :=
+  [
+  codePart0_0,
+  codePart1_0
+]
+
+theorem boundOK : sparseSquareBound block 4503599627370496 = 2346905398998291 := by
+  decide +kernel
+
+theorem baseOK : sparseSquareBase block 4503599627370496 = 4693810797996583 := by
+  rw [sparseSquareBase, boundOK]
+  decide +kernel
+
+theorem denOK : ∀ sq ∈ block.squares.toList, sq.weight.den ∣ 4503599627370496 := by
+  have h : (block.squares.toList.all fun sq => decide (sq.weight.den ∣ 4503599627370496)) = true := by
+    decide +kernel
+  exact fun sq hs => of_decide_eq_true (List.all_eq_true.mp h sq hs)
+
+theorem encodingsOK : (block.squares.toList.map fun sq =>
+    sq.vectors.toList.map (packSparseVector 4693810797996583 13)) = encodings := by
+  decide +kernel
+
+theorem packedOK :
+    proposedPackedVectors block 4503599627370496 encodings =
+      packSparseSquares block (sparseSquareBase block 4503599627370496) 13 4503599627370496 := by
+  rw [baseOK]
+  exact proposedPackedVectors_eq block 4693810797996583 13 4503599627370496 encodings encodingsOK
+
+end EN.Certificate.ReplaySquareRows.Block297
+end
+end
+
+section
+section
+namespace EN.Certificate.ReplaySquareRows.Block297
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 20000000
+
+noncomputable def matrixRow0 : List Int := integerRow% "11308490659310 -4967351269644 38208696543 -3989707141715 -8540398812559 9687384493760 -7344147385651 9973264649733 4088082800756 1016145747336 -1334493838807 -4564904152485 -2152595735113"
+noncomputable def matrixRow1 : List Int := integerRow% "-4967351269644 16498755045415 -2603287210985 18624217290610 12681826085300 -9803414832140 5922974802434 -15408415940199 8141627369536 -4972084579483 867207750148 1817783002781 -9749158753354"
+noncomputable def matrixRow2 : List Int := integerRow% "38208696543 -2603287210985 8579958853916 -11629831327023 -5922763621185 -644862316592 2699455214906 5299781848888 1953487656268 1401477375152 -49122491035 588509500229 28809754504"
+noncomputable def matrixRow3 : List Int := integerRow% "-3989707141715 18624217290610 -11629831327023 32748597277655 17986325885026 -7685646811609 4311323590 -21077841328403 7595103838120 -6411299850404 1594971175799 1967821082540 -10705945604926"
+noncomputable def matrixRow4 : List Int := integerRow% "-8540398812559 12681826085300 -5922763621185 17986325885026 26907132897393 -10549190379450 10286127835989 -18150070858442 -3234233112502 -3102844416708 -845052850408 4801508260928 -7718970858796"
+noncomputable def matrixRow5 : List Int := integerRow% "9687384493760 -9803414832140 -644862316592 -7685646811609 -10549190379450 21093157146559 -11721661465822 17257232504117 914563907902 6552672768942 -2270198413993 -10535524967539 4031236670228"
+noncomputable def matrixRow6 : List Int := integerRow% "-7344147385651 5922974802434 2699455214906 4311323590 10286127835989 -11721661465822 16145390041508 -7402512174588 -3077692859727 -1375377052343 -3123779544694 1319971743683 -69208915077"
+noncomputable def matrixRow7 : List Int := integerRow% "9973264649733 -15408415940199 5299781848888 -21077841328403 -18150070858442 17257232504117 -7402512174588 41135934971316 -10344738044414 5761322216844 -7498836595100 -7006262646954 10199504187434"
+
+noncomputable def matrixPart0 : List (List Int) := [matrixRow0, matrixRow1, matrixRow2, matrixRow3, matrixRow4, matrixRow5, matrixRow6, matrixRow7]
+
+theorem matrixPartOK0 : ∀ row ∈ matrixPart0, row.length = 13 ∧
+    ∀ d ∈ row, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+  have h : matrixPart0.all (fun row => decide (row.length = 13) &&
+      row.all (fun d => decide (d.natAbs ≤ 2346905398998291))) = true := by
+    decide +kernel
+  intro row hr
+  obtain ⟨hlen, hbound⟩ := Bool.and_eq_true_iff.mp (List.all_eq_true.mp h row hr)
+  exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
+    of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
+
+end EN.Certificate.ReplaySquareRows.Block297
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block297
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 20000000
+
+noncomputable def matrixRow8 : List Int := integerRow% "4088082800756 8141627369536 1953487656268 7595103838120 -3234233112502 914563907902 -3077692859727 -10344738044414 22288919585164 -4516195913961 -2499701831261 1467143628036 -9005879488771"
+noncomputable def matrixRow9 : List Int := integerRow% "1016145747336 -4972084579483 1401477375152 -6411299850404 -3102844416708 6552672768942 -1375377052343 5761322216844 -4516195913961 17480845153049 3085676351845 -11637631243574 7056967925782"
+noncomputable def matrixRow10 : List Int := integerRow% "-1334493838807 867207750148 -49122491035 1594971175799 -845052850408 -2270198413993 -3123779544694 -7498836595100 -2499701831261 3085676351845 19936261077556 -10587774376809 -3411351445401"
+noncomputable def matrixRow11 : List Int := integerRow% "-4564904152485 1817783002781 588509500229 1967821082540 4801508260928 -10535524967539 1319971743683 -7006262646954 1467143628036 -11637631243574 -10587774376809 27075155341942 -4008649976529"
+noncomputable def matrixRow12 : List Int := integerRow% "-2152595735113 -9749158753354 28809754504 -10705945604926 -7718970858796 4031236670228 -69208915077 10199504187434 -9005879488771 7056967925782 -3411351445401 -4008649976529 15853894087492"
+
+noncomputable def matrixPart8 : List (List Int) := [matrixRow8, matrixRow9, matrixRow10, matrixRow11, matrixRow12]
+
+theorem matrixPartOK8 : ∀ row ∈ matrixPart8, row.length = 13 ∧
+    ∀ d ∈ row, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+  have h : matrixPart8.all (fun row => decide (row.length = 13) &&
+      row.all (fun d => decide (d.natAbs ≤ 2346905398998291))) = true := by
+    decide +kernel
+  intro row hr
+  obtain ⟨hlen, hbound⟩ := Bool.and_eq_true_iff.mp (List.all_eq_true.mp h row hr)
+  exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
+    of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
+
+end EN.Certificate.ReplaySquareRows.Block297
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block297
+
+set_option maxRecDepth 500000
+set_option maxHeartbeats 120000000
+
+noncomputable def matrixParts : List (List (List Int)) := [matrixPart0, matrixPart8]
+
+noncomputable def matrixRows : List (List Int) := matrixParts.flatten
+
+theorem matrixCheck :
+    packRow (4693810797996583 ^ 13) (matrixRows.map (packRow 4693810797996583)) =
+      packSparseMatrix block 4693810797996583 13 4503599627370496 := by
+  decide +kernel
+
+theorem checkedNumerators : matrixRows = List.ofFn (fun i : Fin 13 =>
+    List.ofFn fun j : Fin 13 => replaySquareNumerator block 4503599627370496 i.val j.val) := by
+  refine packedSparseMatrix_sound block 13 4503599627370496 matrixRows (by decide +kernel) ?_ ?_
+  · intro row hr
+    have checks : ∀ l ∈ matrixParts, ∀ z ∈ l, z.length = 13 ∧
+        ∀ d ∈ z, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+      intro l hl
+      simp only [matrixParts, List.mem_cons, List.mem_nil_iff, or_false] at hl
+      rcases hl with rfl | rfl
+      · exact matrixPartOK0
+      · exact matrixPartOK8
+    obtain ⟨part, hpart, hrow⟩ := List.mem_flatten.mp hr
+    exact checks part hpart row hrow
+  · rw [baseOK]
+    exact matrixCheck
+
+noncomputable def matrixQ (i j : Fin 13) : ℚ :=
+  (((matrixRows[i.val]?.getD [])[j.val]?.getD 0 : Int) : ℚ) / 4503599627370496
+
+theorem matrixQ_eq (i j : Fin 13) : matrixQ i j = replaySquareCoefficient block i.val j.val := by
+  have hr : matrixRows[i.val]?.getD [] =
+      List.ofFn (fun h : Fin 13 => replaySquareNumerator block 4503599627370496 i.val h.val) := by
+    rw [checkedNumerators, List.getElem?_ofFn, dif_pos i.isLt, Option.getD_some]
+  exact replaySquareCoefficient_of_row block 13 4503599627370496 i.val _ hr denOK (by decide) j
+
+
+end EN.Certificate.ReplaySquareRows.Block297
+end
+end
+end
+
+/- EN.Certificate.ReplaySquareRows.Block301Matrix -/
+section
+section
+section
+namespace EN.Certificate.ReplaySquareRows.Block301
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector0_0 : Array (Nat × Int) := sparseVector% "0 5410"
+
+noncomputable def vectorPart0_0 : Array (Array (Nat × Int)) := #[vector0_0]
+
+noncomputable def codePart0_0 : List Int := [(5410) * (1099570163977 : Int)^0]
+
+end EN.Certificate.ReplaySquareRows.Block301
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block301
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector1_0 : Array (Nat × Int) := sparseVector% "0 1"
+
+noncomputable def vectorPart1_0 : Array (Array (Nat × Int)) := #[vector1_0]
+
+noncomputable def codePart1_0 : List Int := [(1) * (1099570163977 : Int)^0]
+
+end EN.Certificate.ReplaySquareRows.Block301
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block301
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 25000000
+
+noncomputable def block : CertificateBlock := ⟨5, #[
+  ⟨1, 61, 33, 4⟩
+], #[
+  ⟨mkRat (1) 4503599627370496, vectorPart0_0⟩,
+  ⟨mkRat (1) 8192, vectorPart1_0⟩
+]⟩
+
+noncomputable def encodings : List (List Int) :=
+  [
+  codePart0_0,
+  codePart1_0
+]
+
+theorem boundOK : sparseSquareBound block 4503599627370496 = 549785081988 := by
+  decide +kernel
+
+theorem baseOK : sparseSquareBase block 4503599627370496 = 1099570163977 := by
+  rw [sparseSquareBase, boundOK]
+  decide +kernel
+
+theorem denOK : ∀ sq ∈ block.squares.toList, sq.weight.den ∣ 4503599627370496 := by
+  have h : (block.squares.toList.all fun sq => decide (sq.weight.den ∣ 4503599627370496)) = true := by
+    decide +kernel
+  exact fun sq hs => of_decide_eq_true (List.all_eq_true.mp h sq hs)
+
+theorem encodingsOK : (block.squares.toList.map fun sq =>
+    sq.vectors.toList.map (packSparseVector 1099570163977 1)) = encodings := by
+  decide +kernel
+
+theorem packedOK :
+    proposedPackedVectors block 4503599627370496 encodings =
+      packSparseSquares block (sparseSquareBase block 4503599627370496) 1 4503599627370496 := by
+  rw [baseOK]
+  exact proposedPackedVectors_eq block 1099570163977 1 4503599627370496 encodings encodingsOK
+
+end EN.Certificate.ReplaySquareRows.Block301
+end
+end
+
+section
+section
+namespace EN.Certificate.ReplaySquareRows.Block301
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 20000000
+
+noncomputable def matrixRow0 : List Int := integerRow% "549785081988"
+
+noncomputable def matrixPart0 : List (List Int) := [matrixRow0]
+
+theorem matrixPartOK0 : ∀ row ∈ matrixPart0, row.length = 1 ∧
+    ∀ d ∈ row, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+  have h : matrixPart0.all (fun row => decide (row.length = 1) &&
+      row.all (fun d => decide (d.natAbs ≤ 549785081988))) = true := by
+    decide +kernel
+  intro row hr
+  obtain ⟨hlen, hbound⟩ := Bool.and_eq_true_iff.mp (List.all_eq_true.mp h row hr)
+  exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
+    of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
+
+end EN.Certificate.ReplaySquareRows.Block301
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block301
+
+set_option maxRecDepth 500000
+set_option maxHeartbeats 120000000
+
+noncomputable def matrixParts : List (List (List Int)) := [matrixPart0]
+
+noncomputable def matrixRows : List (List Int) := matrixParts.flatten
+
+theorem matrixCheck :
+    packRow (1099570163977 ^ 1) (matrixRows.map (packRow 1099570163977)) =
+      packSparseMatrix block 1099570163977 1 4503599627370496 := by
+  decide +kernel
+
+theorem checkedNumerators : matrixRows = List.ofFn (fun i : Fin 1 =>
+    List.ofFn fun j : Fin 1 => replaySquareNumerator block 4503599627370496 i.val j.val) := by
+  refine packedSparseMatrix_sound block 1 4503599627370496 matrixRows (by decide +kernel) ?_ ?_
+  · intro row hr
+    have checks : ∀ l ∈ matrixParts, ∀ z ∈ l, z.length = 1 ∧
+        ∀ d ∈ z, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+      intro l hl
+      simp only [matrixParts, List.mem_cons, List.mem_nil_iff, or_false] at hl
+      rcases hl with rfl
+      · exact matrixPartOK0
+    obtain ⟨part, hpart, hrow⟩ := List.mem_flatten.mp hr
+    exact checks part hpart row hrow
+  · rw [baseOK]
+    exact matrixCheck
+
+noncomputable def matrixQ (i j : Fin 1) : ℚ :=
+  (((matrixRows[i.val]?.getD [])[j.val]?.getD 0 : Int) : ℚ) / 4503599627370496
+
+theorem matrixQ_eq (i j : Fin 1) : matrixQ i j = replaySquareCoefficient block i.val j.val := by
+  have hr : matrixRows[i.val]?.getD [] =
+      List.ofFn (fun h : Fin 1 => replaySquareNumerator block 4503599627370496 i.val h.val) := by
+    rw [checkedNumerators, List.getElem?_ofFn, dif_pos i.isLt, Option.getD_some]
+  exact replaySquareCoefficient_of_row block 1 4503599627370496 i.val _ hr denOK (by decide) j
+
+
+end EN.Certificate.ReplaySquareRows.Block301
+end
+end
+end
+
+/- EN.Certificate.ReplaySquareRows.Block302Matrix -/
+section
+section
+section
+namespace EN.Certificate.ReplaySquareRows.Block302
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector0_0 : Array (Nat × Int) := sparseVector% "0 13115"
+
+noncomputable def vectorPart0_0 : Array (Array (Nat × Int)) := #[vector0_0]
+
+noncomputable def codePart0_0 : List Int := [(13115) * (1099855634227 : Int)^0]
+
+end EN.Certificate.ReplaySquareRows.Block302
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block302
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector1_0 : Array (Nat × Int) := sparseVector% "0 1"
+
+noncomputable def vectorPart1_0 : Array (Array (Nat × Int)) := #[vector1_0]
+
+noncomputable def codePart1_0 : List Int := [(1) * (1099855634227 : Int)^0]
+
+end EN.Certificate.ReplaySquareRows.Block302
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block302
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 25000000
+
+noncomputable def block : CertificateBlock := ⟨5, #[
+  ⟨1, 301, 34, 8⟩
+], #[
+  ⟨mkRat (1) 4503599627370496, vectorPart0_0⟩,
+  ⟨mkRat (1) 8192, vectorPart1_0⟩
+]⟩
+
+noncomputable def encodings : List (List Int) :=
+  [
+  codePart0_0,
+  codePart1_0
+]
+
+theorem boundOK : sparseSquareBound block 4503599627370496 = 549927817113 := by
+  decide +kernel
+
+theorem baseOK : sparseSquareBase block 4503599627370496 = 1099855634227 := by
+  rw [sparseSquareBase, boundOK]
+  decide +kernel
+
+theorem denOK : ∀ sq ∈ block.squares.toList, sq.weight.den ∣ 4503599627370496 := by
+  have h : (block.squares.toList.all fun sq => decide (sq.weight.den ∣ 4503599627370496)) = true := by
+    decide +kernel
+  exact fun sq hs => of_decide_eq_true (List.all_eq_true.mp h sq hs)
+
+theorem encodingsOK : (block.squares.toList.map fun sq =>
+    sq.vectors.toList.map (packSparseVector 1099855634227 1)) = encodings := by
+  decide +kernel
+
+theorem packedOK :
+    proposedPackedVectors block 4503599627370496 encodings =
+      packSparseSquares block (sparseSquareBase block 4503599627370496) 1 4503599627370496 := by
+  rw [baseOK]
+  exact proposedPackedVectors_eq block 1099855634227 1 4503599627370496 encodings encodingsOK
+
+end EN.Certificate.ReplaySquareRows.Block302
+end
+end
+
+section
+section
+namespace EN.Certificate.ReplaySquareRows.Block302
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 20000000
+
+noncomputable def matrixRow0 : List Int := integerRow% "549927817113"
+
+noncomputable def matrixPart0 : List (List Int) := [matrixRow0]
+
+theorem matrixPartOK0 : ∀ row ∈ matrixPart0, row.length = 1 ∧
+    ∀ d ∈ row, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+  have h : matrixPart0.all (fun row => decide (row.length = 1) &&
+      row.all (fun d => decide (d.natAbs ≤ 549927817113))) = true := by
+    decide +kernel
+  intro row hr
+  obtain ⟨hlen, hbound⟩ := Bool.and_eq_true_iff.mp (List.all_eq_true.mp h row hr)
+  exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
+    of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
+
+end EN.Certificate.ReplaySquareRows.Block302
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block302
+
+set_option maxRecDepth 500000
+set_option maxHeartbeats 120000000
+
+noncomputable def matrixParts : List (List (List Int)) := [matrixPart0]
+
+noncomputable def matrixRows : List (List Int) := matrixParts.flatten
+
+theorem matrixCheck :
+    packRow (1099855634227 ^ 1) (matrixRows.map (packRow 1099855634227)) =
+      packSparseMatrix block 1099855634227 1 4503599627370496 := by
+  decide +kernel
+
+theorem checkedNumerators : matrixRows = List.ofFn (fun i : Fin 1 =>
+    List.ofFn fun j : Fin 1 => replaySquareNumerator block 4503599627370496 i.val j.val) := by
+  refine packedSparseMatrix_sound block 1 4503599627370496 matrixRows (by decide +kernel) ?_ ?_
+  · intro row hr
+    have checks : ∀ l ∈ matrixParts, ∀ z ∈ l, z.length = 1 ∧
+        ∀ d ∈ z, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+      intro l hl
+      simp only [matrixParts, List.mem_cons, List.mem_nil_iff, or_false] at hl
+      rcases hl with rfl
+      · exact matrixPartOK0
+    obtain ⟨part, hpart, hrow⟩ := List.mem_flatten.mp hr
+    exact checks part hpart row hrow
+  · rw [baseOK]
+    exact matrixCheck
+
+noncomputable def matrixQ (i j : Fin 1) : ℚ :=
+  (((matrixRows[i.val]?.getD [])[j.val]?.getD 0 : Int) : ℚ) / 4503599627370496
+
+theorem matrixQ_eq (i j : Fin 1) : matrixQ i j = replaySquareCoefficient block i.val j.val := by
+  have hr : matrixRows[i.val]?.getD [] =
+      List.ofFn (fun h : Fin 1 => replaySquareNumerator block 4503599627370496 i.val h.val) := by
+    rw [checkedNumerators, List.getElem?_ofFn, dif_pos i.isLt, Option.getD_some]
+  exact replaySquareCoefficient_of_row block 1 4503599627370496 i.val _ hr denOK (by decide) j
+
+
+end EN.Certificate.ReplaySquareRows.Block302
+end
+end
+end
+
+/- EN.Certificate.ReplaySquareRows.Block303Matrix -/
+section
+section
+section
+namespace EN.Certificate.ReplaySquareRows.Block303
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector0_0 : Array (Nat × Int) := sparseVector% "0 -95857;1 -2706593;2 2596866;3 2026503;4 -4421796;5 2214694;6 1555360;7 1026290;8 164671;9 -1544023;10 -898613;11 670539;12 1688301"
+
+noncomputable def vector0_1 : Array (Nat × Int) := sparseVector% "0 -504974;1 2890073;2 -1962788;3 886543;4 1401199;5 311381;6 -69405;7 -332109;8 790018;9 -1579368;10 28216;11 -1777;12 -2282278"
+
+noncomputable def vector0_2 : Array (Nat × Int) := sparseVector% "0 -1000175;1 34958;2 381026;3 170202;4 -672113;5 1316740;6 1655303;7 1241976;8 -2069296;9 -1072900;10 -110755;11 1092650;12 -1182559"
+
+noncomputable def vector0_3 : Array (Nat × Int) := sparseVector% "0 -436803;1 -463449;2 -1420891;3 -289586;4 -199338;5 -2520606;6 940439;7 -868700;8 -1926397;9 -1303240;10 909905;11 776516;12 589093"
+
+noncomputable def vector0_4 : Array (Nat × Int) := sparseVector% "0 -1373325;1 1686357;2 -2918516;3 731028;4 1589767;5 -444062;6 -1325343;7 272311;8 2316262;9 -1069886;10 207724;11 -804439;12 1036665"
+
+noncomputable def vector0_5 : Array (Nat × Int) := sparseVector% "0 -359467;1 2126385;2 -3158574;3 -1601458;4 1769361;5 299422;6 -2595973;7 -1586982;8 927740;9 -1434450;10 143253;11 -494037;12 360162"
+
+noncomputable def vector0_6 : Array (Nat × Int) := sparseVector% "0 -1501030;1 -409132;2 -74093;3 408989;4 -1304144;5 240755;6 -1235648;7 -226516;8 2475181;9 888059;10 374206;11 700809;12 1580657"
+
+noncomputable def vector0_7 : Array (Nat × Int) := sparseVector% "0 -2985134;1 -1417032;2 1468772;3 -444908;4 -956053;5 1174611;6 1647940;7 1150664;8 1700524;9 -1081406;10 2382264;11 145370;12 318348"
+
+noncomputable def vector0_8 : Array (Nat × Int) := sparseVector% "0 -2107989;1 -484941;2 2391092;3 486955;4 -730396;5 -1225478;6 3573971;7 -683127;8 522321;9 -721100;10 -7127;11 -399989;12 1750850"
+
+noncomputable def vector0_9 : Array (Nat × Int) := sparseVector% "0 1085010;1 -1033444;2 -1009497;3 -482605;4 1267144;5 -288528;6 903584;7 557190;8 210406;9 -567717;10 -1137321;11 321411;12 -103980"
+
+noncomputable def vector0_10 : Array (Nat × Int) := sparseVector% "0 769125;1 1889731;2 -2764240;3 -4091116;4 1712146;5 -2218812;6 -2149014;7 -744026;8 -2925950;9 645872;10 477003;11 -1008162;12 1205083"
+
+noncomputable def vector0_11 : Array (Nat × Int) := sparseVector% "0 1779835;1 534179;2 -1843760;3 -2919863;4 901985;5 -3865680;6 -1942020;7 -454072;8 1097214;9 -570592;10 485896;11 -1147785;12 1859563"
+
+noncomputable def vector0_12 : Array (Nat × Int) := sparseVector% "0 718443;1 -743776;2 1067857;3 464023;4 -2283616;5 2305055;6 162337;7 36749;8 -3380054;9 1254135;10 -1894941;11 810870;12 603875"
+
+noncomputable def vectorPart0_0 : Array (Array (Nat × Int)) := #[vector0_0, vector0_1, vector0_2, vector0_3, vector0_4, vector0_5, vector0_6, vector0_7, vector0_8, vector0_9, vector0_10, vector0_11, vector0_12]
+
+noncomputable def codePart0_0 : List Int := [13268434699025670910255835779045376936461991381873453280962242063691336280232577100403559570470718053441403963477829810921028827159274169978430927365458945486890491141226201763737137226364424309522, -17936527081381168616321736811638191355824438361968803858030285103381095822758924480080823404173732846555474502160729398736150756818114238730977094593159664959466617315698045600581873939781035778275, -9293785213208483120940874750895213064919180636529145803874288756798615758493556194456866289031022621987432606094376309609398797928339629202291303477175229830838070794678784274747527722496104998835, 4629708803201046869957187521813912782065720276249370673090009067453647695873297456939720611191189630277525559694099331230267325301972581425527159383020063500146961809508713754438809893898371982033, 8147197601177423171347822747183775112367685280743573541054515443626447728896279024832220355662578320821895785074309221218016440407292293711474826975388221501433463751977619863169946237622959495365, 2830529614133073676125094681040588611228638113063078449285894416684319975004280010738522065006549170655018967489284940730978305929692015209988422480491228034581005933169816947707132766358816902742, 12422455584672294839066620313976027706713736655994346585793758698328316914124657321635432422379016735967414268831669162995218780837053881812996304353131070986829970514872788631060665229882537941605, 2501911477612951908787260760775021909610885421973723787192591016296996066432828365097364909681413554923942342541539825017251487410521647645638819209438830505723183693847831599374595617725544691282, 13760010147947015216292520354418015233743406966834947848082241937511772273560004976952039509569395912334062557143531156225809556081592849787875182378817111805789079765400259732004884437764742604082, -817183570941845405845188733658695591336651511200125181689014731251593856857149013577553935672465321231156228293953058895791631511290474745127203962096460727746734560983034164161062556580899585361, 9470802358350761874366706676096785256082518993999325139189498886590036214610068157345226916050253675495504832432512906768411895636361597476060198719819270493202417730263357869552099215850509684906, 14614390582143983760393894854272504622210634690561603509726258893540222057914397976592955278881691878144875430966233677170544412115127206374445463155152311629209425324190009940155351697464500532126, 4745881216604224101974611805026682199955323715582333289236113004655262341520316273871827482016665152983640604271687591243704048014688171909248263192228248427392175723551087170754737383057415408285]
+
+end EN.Certificate.ReplaySquareRows.Block303
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block303
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector1_0 : Array (Nat × Int) := sparseVector% "0 1"
+
+noncomputable def vector1_1 : Array (Nat × Int) := sparseVector% "1 1"
+
+noncomputable def vector1_2 : Array (Nat × Int) := sparseVector% "2 1"
+
+noncomputable def vector1_3 : Array (Nat × Int) := sparseVector% "3 1"
+
+noncomputable def vector1_4 : Array (Nat × Int) := sparseVector% "4 1"
+
+noncomputable def vector1_5 : Array (Nat × Int) := sparseVector% "5 1"
+
+noncomputable def vector1_6 : Array (Nat × Int) := sparseVector% "6 1"
+
+noncomputable def vector1_7 : Array (Nat × Int) := sparseVector% "7 1"
+
+noncomputable def vector1_8 : Array (Nat × Int) := sparseVector% "8 1"
+
+noncomputable def vector1_9 : Array (Nat × Int) := sparseVector% "9 1"
+
+noncomputable def vector1_10 : Array (Nat × Int) := sparseVector% "10 1"
+
+noncomputable def vector1_11 : Array (Nat × Int) := sparseVector% "11 1"
+
+noncomputable def vector1_12 : Array (Nat × Int) := sparseVector% "12 1"
+
+noncomputable def vectorPart1_0 : Array (Array (Nat × Int)) := #[vector1_0, vector1_1, vector1_2, vector1_3, vector1_4, vector1_5, vector1_6, vector1_7, vector1_8, vector1_9, vector1_10, vector1_11, vector1_12]
+
+noncomputable def codePart1_0 : List Int := [(1) * (6677503912250239 : Int)^0, (1) * (6677503912250239 : Int)^1, (1) * (6677503912250239 : Int)^2, (1) * (6677503912250239 : Int)^3, (1) * (6677503912250239 : Int)^4, (1) * (6677503912250239 : Int)^5, (1) * (6677503912250239 : Int)^6, (1) * (6677503912250239 : Int)^7, (1) * (6677503912250239 : Int)^8, (1) * (6677503912250239 : Int)^9, (1) * (6677503912250239 : Int)^10, (1) * (6677503912250239 : Int)^11, (1) * (6677503912250239 : Int)^12]
+
+end EN.Certificate.ReplaySquareRows.Block303
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block303
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 25000000
+
+noncomputable def block : CertificateBlock := ⟨5, #[
+  ⟨0, 29, 3, 0⟩,
+  ⟨1, 61, 3, 0⟩,
+  ⟨1, 61, 35, 0⟩,
+  ⟨1, 61, 35, 4⟩,
+  ⟨1, 301, 3, 0⟩,
+  ⟨1, 301, 35, 0⟩,
+  ⟨1, 301, 35, 8⟩,
+  ⟨1, 317, 35, 0⟩,
+  ⟨1, 317, 35, 4⟩,
+  ⟨1, 317, 35, 8⟩,
+  ⟨1, 2093, 3, 0⟩,
+  ⟨1, 8237, 3, 0⟩,
+  ⟨1, 16429, 3, 0⟩
+], #[
+  ⟨mkRat (1) 4503599627370496, vectorPart0_0⟩,
+  ⟨mkRat (1) 8192, vectorPart1_0⟩
+]⟩
+
+noncomputable def encodings : List (List Int) :=
+  [
+  codePart0_0,
+  codePart1_0
+]
+
+theorem boundOK : sparseSquareBound block 4503599627370496 = 3338751956125119 := by
+  decide +kernel
+
+theorem baseOK : sparseSquareBase block 4503599627370496 = 6677503912250239 := by
+  rw [sparseSquareBase, boundOK]
+  decide +kernel
+
+theorem denOK : ∀ sq ∈ block.squares.toList, sq.weight.den ∣ 4503599627370496 := by
+  have h : (block.squares.toList.all fun sq => decide (sq.weight.den ∣ 4503599627370496)) = true := by
+    decide +kernel
+  exact fun sq hs => of_decide_eq_true (List.all_eq_true.mp h sq hs)
+
+theorem encodingsOK : (block.squares.toList.map fun sq =>
+    sq.vectors.toList.map (packSparseVector 6677503912250239 13)) = encodings := by
+  decide +kernel
+
+theorem packedOK :
+    proposedPackedVectors block 4503599627370496 encodings =
+      packSparseSquares block (sparseSquareBase block 4503599627370496) 13 4503599627370496 := by
+  rw [baseOK]
+  exact proposedPackedVectors_eq block 6677503912250239 13 4503599627370496 encodings encodingsOK
+
+end EN.Certificate.ReplaySquareRows.Block303
+end
+end
+
+section
+section
+namespace EN.Certificate.ReplaySquareRows.Block303
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 20000000
+
+noncomputable def matrixRow0 : List Int := integerRow% "25080834710337 2502156696705 -8924155675534 -9959944815418 6663926500016 -8611565325655 -14037906938884 -3001235263101 -13408386532755 7754282782312 -9573322313575 -2742742402203 -2093132729505"
+noncomputable def matrixRow1 : List Int := integerRow% "2502156696705 31697419715548 -32837511118141 -13865376882992 28878531100328 -12835186518333 -22259127081815 -9665173484769 2214480624305 -2584992044861 2963411672699 -8301064539820 -7983751431431"
+noncomputable def matrixRow2 : List Int := integerRow% "-8924155675534 -32837511118141 52884421364832 25079223167559 -37601960996990 24364181874458 35377239628516 11686460473635 -3058231688492 5987279486547 -4418351905471 9615643194174 1940176523095"
+noncomputable def matrixRow3 : List Int := integerRow% "-9959944815418 -13865376882992 25079223167559 34967722445883 -21219758121702 25466683702703 20891654755375 8169493124407 9054078625971 -2446426712128 -6766891783790 9245689703032 -7464800180476"
+noncomputable def matrixRow4 : List Int := integerRow% "6663926500016 28878531100328 -37601960996990 -21219758121702 41928747348822 -23372401139688 -22206262824374 -9407073097520 6207551981060 -1233455203710 5870534030064 -10976284376670 -9115327213747"
+noncomputable def matrixRow5 : List Int := integerRow% "-8611565325655 -12835186518333 24364181874458 25466683702703 -23372401139688 42128292696832 12690755121494 10862714749262 -1657112813967 1661065774078 -8549496925821 10455135221730 -10197589013216"
+noncomputable def matrixRow6 : List Int := integerRow% "-14037906938884 -22259127081815 35377239628516 20891654755375 -22206262824374 12690755121494 41342102147987 9341860699174 -5104732051698 -6197613895125 -1240454873319 8692340366208 -2296079925454"
+noncomputable def matrixRow7 : List Int := integerRow% "-3001235263101 -9665173484769 11686460473635 8169493124407 -9407073097520 10862714749262 9341860699174 9516699481732 879553463193 -719965281095 -647957305236 3698145780299 -2743597630770"
+
+noncomputable def matrixPart0 : List (List Int) := [matrixRow0, matrixRow1, matrixRow2, matrixRow3, matrixRow4, matrixRow5, matrixRow6, matrixRow7]
+
+theorem matrixPartOK0 : ∀ row ∈ matrixPart0, row.length = 13 ∧
+    ∀ d ∈ row, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+  have h : matrixPart0.all (fun row => decide (row.length = 13) &&
+      row.all (fun d => decide (d.natAbs ≤ 3338751956125119))) = true := by
+    decide +kernel
+  intro row hr
+  obtain ⟨hlen, hbound⟩ := Bool.and_eq_true_iff.mp (List.all_eq_true.mp h row hr)
+  exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
+    of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
+
+end EN.Certificate.ReplaySquareRows.Block303
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block303
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 20000000
+
+noncomputable def matrixRow8 : List Int := integerRow% "-13408386532755 2214480624305 -3058231688492 9054078625971 6207551981060 -1657112813967 -5104732051698 879553463193 45944983066348 -7472054146154 9241457824905 -5179289385331 4342129713241"
+noncomputable def matrixRow9 : List Int := integerRow% "7754282782312 -2584992044861 5987279486547 -2446426712128 -1233455203710 1661065774078 -6197613895125 -719965281095 -7472054146154 16595973876416 -4090549276427 -55651492067 203636389411"
+noncomputable def matrixRow10 : List Int := integerRow% "-9573322313575 2963411672699 -4418351905471 -6766891783790 5870534030064 -8549496925821 -1240454873319 -647957305236 9241457824905 -4090549276427 13425111667156 -2584230786716 1142137069261"
+noncomputable def matrixRow11 : List Int := integerRow% "-2742742402203 -8301064539820 9615643194174 9245689703032 -10976284376670 10455135221730 8692340366208 3698145780299 -5179289385331 -55651492067 -2584230786716 7454310408776 -3149780229354"
+noncomputable def matrixRow12 : List Int := integerRow% "-2093132729505 -7983751431431 1940176523095 -7464800180476 -9115327213747 -10197589013216 -2296079925454 -2743597630770 4342129713241 203636389411 1142137069261 -3149780229354 22509750456508"
+
+noncomputable def matrixPart8 : List (List Int) := [matrixRow8, matrixRow9, matrixRow10, matrixRow11, matrixRow12]
+
+theorem matrixPartOK8 : ∀ row ∈ matrixPart8, row.length = 13 ∧
+    ∀ d ∈ row, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+  have h : matrixPart8.all (fun row => decide (row.length = 13) &&
+      row.all (fun d => decide (d.natAbs ≤ 3338751956125119))) = true := by
+    decide +kernel
+  intro row hr
+  obtain ⟨hlen, hbound⟩ := Bool.and_eq_true_iff.mp (List.all_eq_true.mp h row hr)
+  exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
+    of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
+
+end EN.Certificate.ReplaySquareRows.Block303
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block303
+
+set_option maxRecDepth 500000
+set_option maxHeartbeats 120000000
+
+noncomputable def matrixParts : List (List (List Int)) := [matrixPart0, matrixPart8]
+
+noncomputable def matrixRows : List (List Int) := matrixParts.flatten
+
+theorem matrixCheck :
+    packRow (6677503912250239 ^ 13) (matrixRows.map (packRow 6677503912250239)) =
+      packSparseMatrix block 6677503912250239 13 4503599627370496 := by
+  decide +kernel
+
+theorem checkedNumerators : matrixRows = List.ofFn (fun i : Fin 13 =>
+    List.ofFn fun j : Fin 13 => replaySquareNumerator block 4503599627370496 i.val j.val) := by
+  refine packedSparseMatrix_sound block 13 4503599627370496 matrixRows (by decide +kernel) ?_ ?_
+  · intro row hr
+    have checks : ∀ l ∈ matrixParts, ∀ z ∈ l, z.length = 13 ∧
+        ∀ d ∈ z, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+      intro l hl
+      simp only [matrixParts, List.mem_cons, List.mem_nil_iff, or_false] at hl
+      rcases hl with rfl | rfl
+      · exact matrixPartOK0
+      · exact matrixPartOK8
+    obtain ⟨part, hpart, hrow⟩ := List.mem_flatten.mp hr
+    exact checks part hpart row hrow
+  · rw [baseOK]
+    exact matrixCheck
+
+noncomputable def matrixQ (i j : Fin 13) : ℚ :=
+  (((matrixRows[i.val]?.getD [])[j.val]?.getD 0 : Int) : ℚ) / 4503599627370496
+
+theorem matrixQ_eq (i j : Fin 13) : matrixQ i j = replaySquareCoefficient block i.val j.val := by
+  have hr : matrixRows[i.val]?.getD [] =
+      List.ofFn (fun h : Fin 13 => replaySquareNumerator block 4503599627370496 i.val h.val) := by
+    rw [checkedNumerators, List.getElem?_ofFn, dif_pos i.isLt, Option.getD_some]
+  exact replaySquareCoefficient_of_row block 13 4503599627370496 i.val _ hr denOK (by decide) j
+
+
+end EN.Certificate.ReplaySquareRows.Block303
+end
+end
+end
+
+/- EN.Certificate.ReplaySquareRows.Block304Matrix -/
+section
+section
+section
+namespace EN.Certificate.ReplaySquareRows.Block304
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector0_0 : Array (Nat × Int) := sparseVector% "0 908"
+
+noncomputable def vectorPart0_0 : Array (Array (Nat × Int)) := #[vector0_0]
+
+noncomputable def codePart0_0 : List Int := [(908) * (1099513276705 : Int)^0]
+
+end EN.Certificate.ReplaySquareRows.Block304
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block304
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector1_0 : Array (Nat × Int) := sparseVector% "0 1"
+
+noncomputable def vectorPart1_0 : Array (Array (Nat × Int)) := #[vector1_0]
+
+noncomputable def codePart1_0 : List Int := [(1) * (1099513276705 : Int)^0]
+
+end EN.Certificate.ReplaySquareRows.Block304
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block304
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 25000000
+
+noncomputable def block : CertificateBlock := ⟨5, #[
+  ⟨1, 2093, 36, 11⟩
+], #[
+  ⟨mkRat (1) 4503599627370496, vectorPart0_0⟩,
+  ⟨mkRat (1) 8192, vectorPart1_0⟩
+]⟩
+
+noncomputable def encodings : List (List Int) :=
+  [
+  codePart0_0,
+  codePart1_0
+]
+
+theorem boundOK : sparseSquareBound block 4503599627370496 = 549756638352 := by
+  decide +kernel
+
+theorem baseOK : sparseSquareBase block 4503599627370496 = 1099513276705 := by
+  rw [sparseSquareBase, boundOK]
+  decide +kernel
+
+theorem denOK : ∀ sq ∈ block.squares.toList, sq.weight.den ∣ 4503599627370496 := by
+  have h : (block.squares.toList.all fun sq => decide (sq.weight.den ∣ 4503599627370496)) = true := by
+    decide +kernel
+  exact fun sq hs => of_decide_eq_true (List.all_eq_true.mp h sq hs)
+
+theorem encodingsOK : (block.squares.toList.map fun sq =>
+    sq.vectors.toList.map (packSparseVector 1099513276705 1)) = encodings := by
+  decide +kernel
+
+theorem packedOK :
+    proposedPackedVectors block 4503599627370496 encodings =
+      packSparseSquares block (sparseSquareBase block 4503599627370496) 1 4503599627370496 := by
+  rw [baseOK]
+  exact proposedPackedVectors_eq block 1099513276705 1 4503599627370496 encodings encodingsOK
+
+end EN.Certificate.ReplaySquareRows.Block304
+end
+end
+
+section
+section
+namespace EN.Certificate.ReplaySquareRows.Block304
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 20000000
+
+noncomputable def matrixRow0 : List Int := integerRow% "549756638352"
+
+noncomputable def matrixPart0 : List (List Int) := [matrixRow0]
+
+theorem matrixPartOK0 : ∀ row ∈ matrixPart0, row.length = 1 ∧
+    ∀ d ∈ row, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+  have h : matrixPart0.all (fun row => decide (row.length = 1) &&
+      row.all (fun d => decide (d.natAbs ≤ 549756638352))) = true := by
+    decide +kernel
+  intro row hr
+  obtain ⟨hlen, hbound⟩ := Bool.and_eq_true_iff.mp (List.all_eq_true.mp h row hr)
+  exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
+    of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
+
+end EN.Certificate.ReplaySquareRows.Block304
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block304
+
+set_option maxRecDepth 500000
+set_option maxHeartbeats 120000000
+
+noncomputable def matrixParts : List (List (List Int)) := [matrixPart0]
+
+noncomputable def matrixRows : List (List Int) := matrixParts.flatten
+
+theorem matrixCheck :
+    packRow (1099513276705 ^ 1) (matrixRows.map (packRow 1099513276705)) =
+      packSparseMatrix block 1099513276705 1 4503599627370496 := by
+  decide +kernel
+
+theorem checkedNumerators : matrixRows = List.ofFn (fun i : Fin 1 =>
+    List.ofFn fun j : Fin 1 => replaySquareNumerator block 4503599627370496 i.val j.val) := by
+  refine packedSparseMatrix_sound block 1 4503599627370496 matrixRows (by decide +kernel) ?_ ?_
+  · intro row hr
+    have checks : ∀ l ∈ matrixParts, ∀ z ∈ l, z.length = 1 ∧
+        ∀ d ∈ z, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+      intro l hl
+      simp only [matrixParts, List.mem_cons, List.mem_nil_iff, or_false] at hl
+      rcases hl with rfl
+      · exact matrixPartOK0
+    obtain ⟨part, hpart, hrow⟩ := List.mem_flatten.mp hr
+    exact checks part hpart row hrow
+  · rw [baseOK]
+    exact matrixCheck
+
+noncomputable def matrixQ (i j : Fin 1) : ℚ :=
+  (((matrixRows[i.val]?.getD [])[j.val]?.getD 0 : Int) : ℚ) / 4503599627370496
+
+theorem matrixQ_eq (i j : Fin 1) : matrixQ i j = replaySquareCoefficient block i.val j.val := by
+  have hr : matrixRows[i.val]?.getD [] =
+      List.ofFn (fun h : Fin 1 => replaySquareNumerator block 4503599627370496 i.val h.val) := by
+    rw [checkedNumerators, List.getElem?_ofFn, dif_pos i.isLt, Option.getD_some]
+  exact replaySquareCoefficient_of_row block 1 4503599627370496 i.val _ hr denOK (by decide) j
+
+
+end EN.Certificate.ReplaySquareRows.Block304
+end
+end
+end
+
+/- EN.Certificate.ReplaySquareRows.Block305Matrix -/
+section
+section
+section
+namespace EN.Certificate.ReplaySquareRows.Block305
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector0_0 : Array (Nat × Int) := sparseVector% "0 -1318955;1 921241;2 -6612;3 -1146251;4 1483816;5 1197868;6 940044;7 40937;8 -944043;9 -11259;10 -960536;11 507447;12 -1112089"
+
+noncomputable def vector0_1 : Array (Nat × Int) := sparseVector% "0 -1269448;1 -1756485;2 1495036;3 2412428;4 -555019;5 1432433;6 905229;7 -88455;8 -3094588;9 -2852951;10 -422613;11 -966145;12 1630037"
+
+noncomputable def vector0_2 : Array (Nat × Int) := sparseVector% "0 270897;1 918616;2 -729432;3 520411;4 -1298401;5 927608;6 -2388698;7 2562886;8 -2428153;9 -2843646;10 1462479;11 -3337960;12 2766327"
+
+noncomputable def vector0_3 : Array (Nat × Int) := sparseVector% "0 -78033;1 579105;2 -1902073;3 -318993;4 -2011337;5 -76003;6 -1664366;7 1600881;8 -1573602;9 1677048;10 877147;11 1712183;12 -161209"
+
+noncomputable def vector0_4 : Array (Nat × Int) := sparseVector% "0 -1315192;1 -521313;2 -738595;3 909341;4 -1828892;5 565638;6 -1057705;7 1409620;8 -813769;9 1090704;10 329554;11 -1130101;12 3404428"
+
+noncomputable def vector0_5 : Array (Nat × Int) := sparseVector% "0 2060019;1 -860820;2 -23183;3 1458420;4 -1539681;5 -187480;6 -2294614;7 1471533;8 304909;9 -3532943;10 -1711806;11 -929980;12 624281"
+
+noncomputable def vector0_6 : Array (Nat × Int) := sparseVector% "0 -67907;1 -1360010;2 1259950;3 734547;4 537690;5 1558788;6 -901853;7 2022688;8 -307958;9 -2110037;10 2225130;11 273500;12 -1188940"
+
+noncomputable def vector0_7 : Array (Nat × Int) := sparseVector% "0 910971;1 1102101;2 371769;3 1409632;4 -1207620;5 -1422497;6 -1222050;7 -245999;8 -577316;9 -1309304;10 1170290;11 -747935;12 -167194"
+
+noncomputable def vector0_8 : Array (Nat × Int) := sparseVector% "0 1704873;1 744216;2 -1118626;3 -565737;4 -553413;5 228463;6 420318;7 -77308;8 1361630;9 1979794;10 -2233569;11 -2642613;12 979202"
+
+noncomputable def vector0_9 : Array (Nat × Int) := sparseVector% "0 1013717;1 -533767;2 -124100;3 1981170;4 -2361137;5 -774148;6 -1443357;7 495614;8 1912176;9 -2902441;10 1471727;11 -1550723;12 2171305"
+
+noncomputable def vector0_10 : Array (Nat × Int) := sparseVector% "0 64707;1 2093332;2 1326564;3 809022;4 567990;5 426064;6 -553797;7 706063;8 -1035872;9 -1588554;10 860054;11 -1084014;12 -2547730"
+
+noncomputable def vector0_11 : Array (Nat × Int) := sparseVector% "0 -654406;1 224658;2 -1641220;3 -758790;4 -1317608;5 -2025996;6 -863409;7 -606787;8 2208807;9 1532234;10 605830;11 -230390;12 3806589"
+
+noncomputable def vector0_12 : Array (Nat × Int) := sparseVector% "0 -443224;1 125227;2 187055;3 1070572;4 -985464;5 23950;6 377138;7 -248562;8 925193;9 187216;10 557270;11 827324;12 -825107"
+
+noncomputable def vectorPart0_0 : Array (Array (Nat × Int)) := #[vector0_0, vector0_1, vector0_2, vector0_3, vector0_4, vector0_5, vector0_6, vector0_7, vector0_8, vector0_9, vector0_10, vector0_11, vector0_12]
+
+noncomputable def codePart0_0 : List Int := [-3892914855780546979940048556558530501008260791692534021420062186423545739509361210234662501621744847995558321678184544221741118917406697249645073379561957374720447501022764020519256616885615518998, 5706013864692443967047952949011009936614810498650259534251148540214541305967932662828530495680157317441455248866998131608200973612012131878619343182666723822809559463109452138444737694947048031313, 9683645350549130412142008644017498659270950552574994507218542032690809679427132890485147429323728231734119314771551537499934950971151780250702829120283216706342570331617655088435376848648701279408, -564318962767840681983914286047270129057330524638620093105620824715566335330604201679283803971493037305607689609677588799964901730297636600085645231530389891148797621303411114775453430872599252286, 11917345047595341971581463672061700383190289165984402438438605211635446416206629106532338804681252658868241929828260882530518142709646008910183140475051690050461713405623008975830686159977761279604, 2185322199105948576835695952880728462650500217136999861454677365765836113318012765961409137438877263345873579763504359205467984055531403014945343666133231401603757147857677734191681829168011267019, -4161935050730403496569516989272377022546510226147160069411935937625852116677062818096053685381431207133010477752352508113293241263355822362033888435908551550816665822257257037921651776834982067300, -585269709885965319124541750494050898718844775425770306160209536184012329318597929647685845918952297603401369100632129336047028310683190618220375192127643328032691407376964398640819844743305750604, 3427738258907355251668348396372656914698018350912009193476684649503321988895041048511612686379160812676289840990512142644558206438840194966110899033179760907208699924423533429359484009346263021136, 7600745525700353309016949758168216582922830198056481249857940333214412955796200479734034058584345007453860428399642567646066383316038625041014610475365832333278275193364556848140205382059051479522, -8918437252340212301556930518670212824568916649405344534642103380789025146574199853495153658955544039699796303444632671137507868652229736275839097735839789749059831704218915734784110307878124466829, 13325126737114401353997464144653568425992360832212871733760573264740818377336098399153161221183818559862925081249765415788165078883135179545234326673820897049315439306385029653850547121068655749222, -2888322155788358212180826935965491584432684154530530548923524791963925776228054075632586466535142952863885547227888682367587053993043039606325579387774501695651165131126365083495455197539639580402]
+
+end EN.Certificate.ReplaySquareRows.Block305
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block305
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 10000000
+
+noncomputable def vector1_0 : Array (Nat × Int) := sparseVector% "0 1"
+
+noncomputable def vector1_1 : Array (Nat × Int) := sparseVector% "1 1"
+
+noncomputable def vector1_2 : Array (Nat × Int) := sparseVector% "2 1"
+
+noncomputable def vector1_3 : Array (Nat × Int) := sparseVector% "3 1"
+
+noncomputable def vector1_4 : Array (Nat × Int) := sparseVector% "4 1"
+
+noncomputable def vector1_5 : Array (Nat × Int) := sparseVector% "5 1"
+
+noncomputable def vector1_6 : Array (Nat × Int) := sparseVector% "6 1"
+
+noncomputable def vector1_7 : Array (Nat × Int) := sparseVector% "7 1"
+
+noncomputable def vector1_8 : Array (Nat × Int) := sparseVector% "8 1"
+
+noncomputable def vector1_9 : Array (Nat × Int) := sparseVector% "9 1"
+
+noncomputable def vector1_10 : Array (Nat × Int) := sparseVector% "10 1"
+
+noncomputable def vector1_11 : Array (Nat × Int) := sparseVector% "11 1"
+
+noncomputable def vector1_12 : Array (Nat × Int) := sparseVector% "12 1"
+
+noncomputable def vectorPart1_0 : Array (Array (Nat × Int)) := #[vector1_0, vector1_1, vector1_2, vector1_3, vector1_4, vector1_5, vector1_6, vector1_7, vector1_8, vector1_9, vector1_10, vector1_11, vector1_12]
+
+noncomputable def codePart1_0 : List Int := [(1) * (6242299664519407 : Int)^0, (1) * (6242299664519407 : Int)^1, (1) * (6242299664519407 : Int)^2, (1) * (6242299664519407 : Int)^3, (1) * (6242299664519407 : Int)^4, (1) * (6242299664519407 : Int)^5, (1) * (6242299664519407 : Int)^6, (1) * (6242299664519407 : Int)^7, (1) * (6242299664519407 : Int)^8, (1) * (6242299664519407 : Int)^9, (1) * (6242299664519407 : Int)^10, (1) * (6242299664519407 : Int)^11, (1) * (6242299664519407 : Int)^12]
+
+end EN.Certificate.ReplaySquareRows.Block305
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block305
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 25000000
+
+noncomputable def block : CertificateBlock := ⟨5, #[
+  ⟨0, 29, 6, 4⟩,
+  ⟨1, 61, 6, 5⟩,
+  ⟨1, 301, 6, 5⟩,
+  ⟨1, 301, 38, 5⟩,
+  ⟨1, 301, 38, 8⟩,
+  ⟨1, 2093, 6, 5⟩,
+  ⟨1, 2093, 38, 5⟩,
+  ⟨1, 2093, 38, 11⟩,
+  ⟨1, 2349, 38, 5⟩,
+  ⟨1, 2349, 38, 8⟩,
+  ⟨1, 2349, 38, 11⟩,
+  ⟨1, 8237, 6, 5⟩,
+  ⟨1, 16429, 6, 5⟩
+], #[
+  ⟨mkRat (1) 4503599627370496, vectorPart0_0⟩,
+  ⟨mkRat (1) 8192, vectorPart1_0⟩
+]⟩
+
+noncomputable def encodings : List (List Int) :=
+  [
+  codePart0_0,
+  codePart1_0
+]
+
+theorem boundOK : sparseSquareBound block 4503599627370496 = 3121149832259703 := by
+  decide +kernel
+
+theorem baseOK : sparseSquareBase block 4503599627370496 = 6242299664519407 := by
+  rw [sparseSquareBase, boundOK]
+  decide +kernel
+
+theorem denOK : ∀ sq ∈ block.squares.toList, sq.weight.den ∣ 4503599627370496 := by
+  have h : (block.squares.toList.all fun sq => decide (sq.weight.den ∣ 4503599627370496)) = true := by
+    decide +kernel
+  exact fun sq hs => of_decide_eq_true (List.all_eq_true.mp h sq hs)
+
+theorem encodingsOK : (block.squares.toList.map fun sq =>
+    sq.vectors.toList.map (packSparseVector 6242299664519407 13)) = encodings := by
+  decide +kernel
+
+theorem packedOK :
+    proposedPackedVectors block 4503599627370496 encodings =
+      packSparseSquares block (sparseSquareBase block 4503599627370496) 13 4503599627370496 := by
+  rw [baseOK]
+  exact proposedPackedVectors_eq block 6242299664519407 13 4503599627370496 encodings encodingsOK
+
+end EN.Certificate.ReplaySquareRows.Block305
+end
+end
+
+section
+section
+namespace EN.Certificate.ReplaySquareRows.Block305
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 20000000
+
+noncomputable def matrixRow0 : List Int := integerRow% "15351354290109 1887646507226 -1717540457401 2776178122103 -5351587540933 -4725445835461 -7678643633517 2367216838021 8169216561907 -7781972532464 -3817497084446 -7973453749371 -1523199420241"
+noncomputable def matrixRow1 : List Int := integerRow% "1887646507226 15026886982007 -3637098369808 -5996328178185 1818969792725 -3402633815721 -1698602542127 -560599122096 -195240998259 7324001343321 832631130981 -3073157426902 -7330885645875"
+noncomputable def matrixRow2 : List Int := integerRow% "-1717540457401 -3637098369808 14961720776453 7491295509890 9191935401678 6358571900000 5960958894301 -1754192567789 -6451345455419 -15691283458397 2241004292883 896527092759 -14502364780613"
+noncomputable def matrixRow3 : List Int := integerRow% "2776178122103 -5996328178185 7491295509890 20158047978194 -12250231517937 2214977005470 -8785789364492 6920871070662 -6985907805863 -25558378012196 6662120504725 -9826751057006 7510212892691"
+noncomputable def matrixRow4 : List Int := integerRow% "-5351587540933 1818969792725 9191935401678 -12250231517937 25164830298798 6330299650093 17426559992402 -9578745740139 -1493949683660 8428997044299 -6135518671791 10724887504112 -24765507859853"
+noncomputable def matrixRow5 : List Int := integerRow% "-4725445835461 -3402633815721 6358571900000 2214977005470 6330299650093 14649418152756 3233672586205 7325221708221 -13936127207528 -8090130205213 -652156026011 -2355670406832 -6500327842534"
+noncomputable def matrixRow6 : List Int := integerRow% "-7678643633517 -1698602542127 5960958894301 -8785789364492 17426559992402 3233672586205 22873954647662 -15927802797143 2702591450638 16513107122177 -9948595342910 10961503923297 -14575549948455"
+noncomputable def matrixRow7 : List Int := integerRow% "2367216838021 -560599122096 -1754192567789 6920871070662 -9578745740139 7325221708221 -15927802797143 19174788986915 -11145646357861 -15647950422723 8312063813278 -9327379537576 7092741228239"
+
+noncomputable def matrixPart0 : List (List Int) := [matrixRow0, matrixRow1, matrixRow2, matrixRow3, matrixRow4, matrixRow5, matrixRow6, matrixRow7]
+
+theorem matrixPartOK0 : ∀ row ∈ matrixPart0, row.length = 13 ∧
+    ∀ d ∈ row, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+  have h : matrixPart0.all (fun row => decide (row.length = 13) &&
+      row.all (fun d => decide (d.natAbs ≤ 3121149832259703))) = true := by
+    decide +kernel
+  intro row hr
+  obtain ⟨hlen, hbound⟩ := Bool.and_eq_true_iff.mp (List.all_eq_true.mp h row hr)
+  exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
+    of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
+
+end EN.Certificate.ReplaySquareRows.Block305
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block305
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 20000000
+
+noncomputable def matrixRow8 : List Int := integerRow% "8169216561907 -195240998259 -6451345455419 -6985907805863 -1493949683660 -13936127207528 2702591450638 -11145646357861 32891214075314 14894943699432 -4132057768835 3721132784634 3193766287151"
+noncomputable def matrixRow9 : List Int := integerRow% "-7781972532464 7324001343321 -15691283458397 -25558378012196 8428997044299 -8090130205213 16513107122177 -15647950422723 14894943699432 56675921830885 -10318705525256 18362124821443 -3177563277308"
+noncomputable def matrixRow10 : List Int := integerRow% "-3817497084446 832631130981 2241004292883 6662120504725 -6135518671791 -652156026011 -9948595342910 8312063813278 -4132057768835 -10318705525256 22490970040561 503185009330 2159307242456"
+noncomputable def matrixRow11 : List Int := integerRow% "-7973453749371 -3073157426902 896527092759 -9826751057006 10724887504112 -2355670406832 10961503923297 -9327379537576 3721132784634 18362124821443 503185009330 29891218300407 -21029728097032"
+noncomputable def matrixRow12 : List Int := integerRow% "-1523199420241 -7330885645875 -14502364780613 7510212892691 -24765507859853 -6500327842534 -14575549948455 7092741228239 3193766287151 -3177563277308 2159307242456 -21029728097032 52878712212268"
+
+noncomputable def matrixPart8 : List (List Int) := [matrixRow8, matrixRow9, matrixRow10, matrixRow11, matrixRow12]
+
+theorem matrixPartOK8 : ∀ row ∈ matrixPart8, row.length = 13 ∧
+    ∀ d ∈ row, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+  have h : matrixPart8.all (fun row => decide (row.length = 13) &&
+      row.all (fun d => decide (d.natAbs ≤ 3121149832259703))) = true := by
+    decide +kernel
+  intro row hr
+  obtain ⟨hlen, hbound⟩ := Bool.and_eq_true_iff.mp (List.all_eq_true.mp h row hr)
+  exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
+    of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
+
+end EN.Certificate.ReplaySquareRows.Block305
+end
+
+section
+namespace EN.Certificate.ReplaySquareRows.Block305
+
+set_option maxRecDepth 500000
+set_option maxHeartbeats 120000000
+
+noncomputable def matrixParts : List (List (List Int)) := [matrixPart0, matrixPart8]
+
+noncomputable def matrixRows : List (List Int) := matrixParts.flatten
+
+theorem matrixCheck :
+    packRow (6242299664519407 ^ 13) (matrixRows.map (packRow 6242299664519407)) =
+      packSparseMatrix block 6242299664519407 13 4503599627370496 := by
+  decide +kernel
+
+theorem checkedNumerators : matrixRows = List.ofFn (fun i : Fin 13 =>
+    List.ofFn fun j : Fin 13 => replaySquareNumerator block 4503599627370496 i.val j.val) := by
+  refine packedSparseMatrix_sound block 13 4503599627370496 matrixRows (by decide +kernel) ?_ ?_
+  · intro row hr
+    have checks : ∀ l ∈ matrixParts, ∀ z ∈ l, z.length = 13 ∧
+        ∀ d ∈ z, d.natAbs ≤ sparseSquareBound block 4503599627370496 := by
+      intro l hl
+      simp only [matrixParts, List.mem_cons, List.mem_nil_iff, or_false] at hl
+      rcases hl with rfl | rfl
+      · exact matrixPartOK0
+      · exact matrixPartOK8
+    obtain ⟨part, hpart, hrow⟩ := List.mem_flatten.mp hr
+    exact checks part hpart row hrow
+  · rw [baseOK]
+    exact matrixCheck
+
+noncomputable def matrixQ (i j : Fin 13) : ℚ :=
+  (((matrixRows[i.val]?.getD [])[j.val]?.getD 0 : Int) : ℚ) / 4503599627370496
+
+theorem matrixQ_eq (i j : Fin 13) : matrixQ i j = replaySquareCoefficient block i.val j.val := by
+  have hr : matrixRows[i.val]?.getD [] =
+      List.ofFn (fun h : Fin 13 => replaySquareNumerator block 4503599627370496 i.val h.val) := by
+    rw [checkedNumerators, List.getElem?_ofFn, dif_pos i.isLt, Option.getD_some]
+  exact replaySquareCoefficient_of_row block 13 4503599627370496 i.val _ hr denOK (by decide) j
+
+
+end EN.Certificate.ReplaySquareRows.Block305
+end
 end
 end

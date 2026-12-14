@@ -102,17 +102,17 @@ noncomputable def source : ReplayTerms := EN.Certificate.ReplayResidualRows.Bloc
 
 noncomputable def rows : ReplayTerms := patternRows% "6453564924905 1125899906842624 6 8191 2 12 0 0 0 0 0 0;-11616241670329 2251799813685248 6 8191 2 8 0 0 0 0 0 0;27440382381185 2251799813685248 6 8191 2 7 0 0 0 0 0 0;2923344505461 1125899906842624 6 8191 2 6 0 0 0 0 0 0;-14386275861161 2251799813685248 6 8191 2 4 0 0 0 0 0 0;2019443710413 2251799813685248 6 8191 2 3 0 0 0 0 0 0;39367899150033 2251799813685248 6 8191 2 2 0 0 0 0 0 0;2000571299409 281474976710656 6 8191 0 2 0 0 0 0 0 0;6453564924905 1125899906842624 6 8159 2 12 0 0 0 0 0 0;-11616241670329 2251799813685248 6 8159 2 8 0 0 0 0 0 0;27440382381185 2251799813685248 6 8159 2 7 0 0 0 0 0 0;2923344505461 1125899906842624 6 8159 2 6 0 0 0 0 0 0;-14386275861161 2251799813685248 6 8159 2 4 0 0 0 0 0 0;2019443710413 2251799813685248 6 8159 2 3 0 0 0 0 0 0;39367899150033 2251799813685248 6 8159 2 2 0 0 0 0 0 0;2000571299409 281474976710656 6 8159 0 2 0 0 0 0 0 0"
 
-theorem rowsMatch : mergeCollected replayPatternDescending
-    (EN.Certificate.ReplayResidualRows.BlockSource108UpperRows104Count001.rows.length + EN.Certificate.ReplayResidualRows.BlockSource108UpperRows105Count001.rows.length) EN.Certificate.ReplayResidualRows.BlockSource108UpperRows104Count001.rows EN.Certificate.ReplayResidualRows.BlockSource108UpperRows105Count001.rows = rows := by
+theorem rowsMatch : ReplayPlan000_325.merge 30 2729091754
+    EN.Certificate.ReplayResidualRows.BlockSource108UpperRows104Count001.rows EN.Certificate.ReplayResidualRows.BlockSource108UpperRows105Count001.rows = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
   (EN.Certificate.ReplayResidualRows.BlockSource108UpperRows104Count001.checked.append EN.Certificate.ReplayResidualRows.BlockSource108UpperRows105Count001.checked).trans
-    (replayCoefficientsEq_mergeCollected _ EN.Certificate.ReplayResidualRows.BlockSource108UpperRows104Count001.rows EN.Certificate.ReplayResidualRows.BlockSource108UpperRows105Count001.rows rows rowsMatch)
+    (ReplayPlan000_325.coefficients EN.Certificate.ReplayResidualRows.BlockSource108UpperRows104Count001.rows EN.Certificate.ReplayResidualRows.BlockSource108UpperRows105Count001.rows rows rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows :=
   (EN.Certificate.ReplayResidualRows.BlockSource108UpperRows104Count001.keysMatch.append EN.Certificate.ReplayResidualRows.BlockSource108UpperRows105Count001.keysMatch).trans
-    (replaySameKeys_mergeCollected _ EN.Certificate.ReplayResidualRows.BlockSource108UpperRows104Count001.rows EN.Certificate.ReplayResidualRows.BlockSource108UpperRows105Count001.rows rows rowsMatch)
+    (ReplayPlan000_325.keys EN.Certificate.ReplayResidualRows.BlockSource108UpperRows104Count001.rows EN.Certificate.ReplayResidualRows.BlockSource108UpperRows105Count001.rows rows rowsMatch)
 
 
 

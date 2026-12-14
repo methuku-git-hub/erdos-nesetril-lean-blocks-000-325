@@ -1,6 +1,6 @@
 module
 
-public import EN.Certificate.ReplayGluingRows.Block301.Flags
+public import EN.Certificate.ReplayGluingRows.Block257.Flags
 public import EN.Certificate.ReplayGluingRows.Block301.Targets
 
 @[expose] public section

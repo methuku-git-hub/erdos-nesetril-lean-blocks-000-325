@@ -1,5 +1,5 @@
 module
-public import EN.Certificate.ReplayGluingRows.Block005.Flags
+public import EN.Certificate.ReplayGluingRows.Block004.Flags
 public import EN.Certificate.ReplayGluingRows.Block005.Rows024From000.Targets
 public import EN.Certificate.ReplayGluingConnected
 public import EN.Certificate.ReplayFinSlices

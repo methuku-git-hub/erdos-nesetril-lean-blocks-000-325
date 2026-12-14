@@ -1,7 +1,7 @@
 module
 meta import ENReplay.KernelRfl
 public import EN.Certificate.ReplayRepresentativeBuilders
-public import EN.Certificate.ReplayGluingRows.Block221.Flags
+public import EN.Certificate.ReplayGluingRows.Block192.Flags
 public import EN.Certificate.ReplayFlagActions
 public import EN.Certificate.ReplayObjectiveWitness
 public import EN.Certificate.ReplayDirectWitness

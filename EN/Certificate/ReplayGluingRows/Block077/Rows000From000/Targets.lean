@@ -1,4 +1,5 @@
 module
+
 public import EN.Certificate.ReplayObjectiveWitness
 public import EN.Certificate.ReplayDirectWitness
 public import EN.Certificate.ReplayCompactTargets
@@ -18,7 +19,18 @@ public import EN.Certificate.ReplayPreparedTargets
 
 @[expose] public section
 
+/- EN.Certificate.ReplayGluingRows.Block077.Rows000From000.Targets -/
+section
 namespace EN.Certificate.ReplayGluingRows.Block077.Rows000From000
 
 
 end EN.Certificate.ReplayGluingRows.Block077.Rows000From000
+end
+
+/- EN.Certificate.ReplayGluingRows.Block095.Rows000From000.Targets -/
+section
+namespace EN.Certificate.ReplayGluingRows.Block095.Rows000From000
+
+
+end EN.Certificate.ReplayGluingRows.Block095.Rows000From000
+end

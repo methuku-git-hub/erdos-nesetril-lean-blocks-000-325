@@ -1,11 +1,11 @@
 module
-public import EN.Certificate.ReplayGluingRows.Block174.Flags
-public import EN.Certificate.ReplayGluingRows.Block174.Rows000From000.Targets
+public import EN.Certificate.ReplayGluingRows.Block140.Flags
+public import EN.Certificate.ReplayGluingRows.Block123.Rows000From000.Targets
 public import EN.Certificate.ReplayGluingConnected
 public import EN.Certificate.ReplayFinSlices
 public import ENReplay.Keys.P014
 public import ENReplay.Keys.P015
-public import EN.Certificate.ReplayGluingRows.Block174.Rows008From000.Targets
+public import EN.Certificate.ReplayGluingRows.Block123.Rows008From000.Targets
 public import ENReplay.Keys.P016
 
 @[expose] public section

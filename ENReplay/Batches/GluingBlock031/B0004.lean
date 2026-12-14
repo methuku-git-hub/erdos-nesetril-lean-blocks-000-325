@@ -56,7 +56,7 @@ public import ENReplay.RowMoves000325.P019
 public import ENReplay.RowMoves000325.P020
 public import ENReplay.RowCheck000325
 meta import ENReplay.KernelRfl
-public import EN.Certificate.ReplayGluingRows.Block031.Flags
+public import EN.Certificate.ReplayGluingRows.Block023.Flags
 public import EN.Certificate.ReplayGluingMaskMoves
 public import EN.Certificate.ReplayFinSlices
 public import ENReplay.Keys.P001

@@ -1,6 +1,6 @@
 module
-public import EN.Certificate.ReplayGluingRows.Block272.Flags
-public import EN.Certificate.ReplayGluingRows.Block272.Rows024From000.Targets
+public import EN.Certificate.ReplayGluingRows.Block232.Flags
+public import EN.Certificate.ReplayGluingRows.Block183.Rows024From000.Targets
 public import EN.Certificate.ReplayGluingConnected
 public import EN.Certificate.ReplayFinSlices
 public import ENReplay.Keys.P016

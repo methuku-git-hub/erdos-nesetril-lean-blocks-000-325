@@ -1,4 +1,5 @@
 module
+
 public import EN.Certificate.ReplayObjectiveWitness
 public import EN.Certificate.ReplayDirectWitness
 public import EN.Certificate.ReplayMin.Minimum2
@@ -22,6 +23,8 @@ public import EN.Certificate.ReplayCatalogueKeys.Size6Part013
 
 @[expose] public section
 
+/- EN.Certificate.ReplayGluingRows.Block015.Rows000From000.Targets -/
+section
 section
 namespace EN.Certificate.ReplayGluingRows.Block015.Rows000From000
 
@@ -41,4 +44,29 @@ namespace EN.Certificate.ReplayGluingRows.Block015.Rows008From000
 
 
 end EN.Certificate.ReplayGluingRows.Block015.Rows008From000
+end
+end
+
+/- EN.Certificate.ReplayGluingRows.Block015.Rows012From000.Targets -/
+section
+section
+namespace EN.Certificate.ReplayGluingRows.Block015.Rows012From000
+
+
+end EN.Certificate.ReplayGluingRows.Block015.Rows012From000
+end
+
+section
+namespace EN.Certificate.ReplayGluingRows.Block015.Rows016From000
+
+
+end EN.Certificate.ReplayGluingRows.Block015.Rows016From000
+end
+
+section
+namespace EN.Certificate.ReplayGluingRows.Block015.Rows020From000
+
+
+end EN.Certificate.ReplayGluingRows.Block015.Rows020From000
+end
 end

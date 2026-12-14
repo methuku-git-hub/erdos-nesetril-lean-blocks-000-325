@@ -1,7 +1,7 @@
 module
 
 public import EN.Certificate.ReplayBlockSlices
-public import EN.Certificate.ReplaySquareRows.Block140Matrix
+public import EN.Certificate.ReplaySquareRows.Block130Matrix
 public import ENReplay.Batches.GluingBlock140.B0000
 
 

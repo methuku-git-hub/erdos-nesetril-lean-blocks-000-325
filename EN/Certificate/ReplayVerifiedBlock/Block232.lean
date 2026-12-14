@@ -1,7 +1,7 @@
 module
 
 public import EN.Certificate.ReplayBlockSlices
-public import EN.Certificate.ReplaySquareRows.Block232Matrix
+public import EN.Certificate.ReplaySquareRows.Block221Matrix
 public import EN.Certificate.ReplayFlagActions.Block232.Rows
 
 @[expose] public section
