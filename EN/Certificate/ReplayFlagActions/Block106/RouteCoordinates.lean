@@ -1,12 +1,120 @@
 module
+public import ENReplay.Batches.ProofsBlock106.B0000
+public import ENReplay.Batches.ProofsBlock106.B0002
+public import ENReplay.Batches.ProofsBlock106.B0004
+public import ENReplay.Batches.ProofsBlock106.B0006
+public import ENReplay.Batches.ProofsBlock106.B0008
+public import EN.Certificate.ReplayGluingRows.Block105.Flags
+public import EN.Certificate.ReplayFlagActions
+public import EN.Certificate.ReplayFinSlices
 meta import ENReplay.KernelRfl
 public import EN.Certificate.ReplayPackedRoutes
-
-public import EN.Certificate.ReplayFlagActions.Block106.Representatives
-public import EN.Certificate.ReplayFlagActions.Block106.Actions
 public import EN.Certificate.ReplayNumericRoutes
 
 @[expose] public section
+
+/- EN.Certificate.ReplayFlagActions.Block106.Representatives -/
+section
+noncomputable section
+
+namespace EN.Certificate.ReplayFlagActions.Block106
+
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block106 VerifiedFlagAction
+
+def representatives : Array (Representative block root flagsPresent) :=
+  (#[Representatives0000.representativesPart, Representatives0032.representativesPart, Representatives0064.representativesPart, Representatives0096.representativesPart, Representatives0128.representativesPart, Representatives0160.representativesPart, Representatives0192.representativesPart, Representatives0224.representativesPart, Representatives0256.representativesPart, Representatives0288.representativesPart, Representatives0320.representativesPart, Representatives0352.representativesPart, Representatives0384.representativesPart, Representatives0416.representativesPart, Representatives0448.representativesPart, Representatives0480.representativesPart, Representatives0512.representativesPart, Representatives0544.representativesPart, Representatives0576.representativesPart, Representatives0608.representativesPart, Representatives0640.representativesPart, Representatives0672.representativesPart, Representatives0704.representativesPart, Representatives0736.representativesPart, Representatives0768.representativesPart, Representatives0800.representativesPart, Representatives0832.representativesPart, Representatives0864.representativesPart, Representatives0896.representativesPart, Representatives0928.representativesPart, Representatives0960.representativesPart, Representatives0992.representativesPart, Representatives1024.representativesPart, Representatives1056.representativesPart, Representatives1088.representativesPart, Representatives1120.representativesPart, Representatives1152.representativesPart, Representatives1184.representativesPart, Representatives1216.representativesPart, Representatives1248.representativesPart, Representatives1280.representativesPart, Representatives1312.representativesPart, Representatives1344.representativesPart, Representatives1376.representativesPart, Representatives1408.representativesPart, Representatives1440.representativesPart, Representatives1472.representativesPart, Representatives1504.representativesPart, Representatives1536.representativesPart, Representatives1568.representativesPart, Representatives1600.representativesPart, Representatives1632.representativesPart, Representatives1664.representativesPart, Representatives1696.representativesPart, Representatives1728.representativesPart, Representatives1760.representativesPart, Representatives1792.representativesPart, Representatives1824.representativesPart, Representatives1856.representativesPart, Representatives1888.representativesPart, Representatives1920.representativesPart, Representatives1952.representativesPart, Representatives1984.representativesPart, Representatives2016.representativesPart, Representatives2048.representativesPart, Representatives2080.representativesPart, Representatives2112.representativesPart, Representatives2144.representativesPart, Representatives2176.representativesPart, Representatives2208.representativesPart, Representatives2240.representativesPart, Representatives2272.representativesPart, Representatives2304.representativesPart, Representatives2336.representativesPart, Representatives2368.representativesPart, Representatives2400.representativesPart, Representatives2432.representativesPart, Representatives2464.representativesPart, Representatives2496.representativesPart]).flatten
+
+def fallbackRepresentative : Representative block root flagsPresent := Representatives0000.representative0
+
+end EN.Certificate.ReplayFlagActions.Block106
+end
+end
+
+/- EN.Certificate.ReplayFlagActions.Block106.Actions -/
+section
+namespace EN.Certificate.ReplayFlagActions.Block106
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block106
+
+def action0Witness : ReplayPermutation :=
+  ⟨#[1, 0, 3, 2], #[1, 0, 3, 2]⟩
+
+def action0Perm : Equiv.Perm (Fin root.size) := replayRootPerm _ action0Witness (by decide +kernel)
+
+def action0Images : Array ℕ := #[0, 2, 1, 10, 11, 14, 15, 16, 12, 13, 3, 4, 8, 9, 5, 6, 7, 17, 20, 21, 18, 19, 45, 46, 49, 50, 47, 48, 51, 57, 59, 60, 58, 61, 52, 55, 53, 54, 56, 62, 65, 66, 63, 64, 67, 22, 23, 26, 27, 24, 25, 28, 34, 36, 37, 35, 38, 29, 32, 30, 31, 33, 39, 42, 43, 40, 41, 44, 68, 70, 69, 72, 71, 79, 81, 82, 80, 84, 83, 73, 76, 74, 75, 78, 77, 85, 88, 89, 86, 87, 91, 90]
+
+abbrev action0Check (i : Fin block.flags.size) : Prop :=
+  flagRootMoveOK root action0Perm block.flags[i.val]
+    block.flags[(replayFinImage action0Images i).val] (flagsPresent i)
+    (flagsPresent (replayFinImage action0Images i)) = true
+
+theorem action0Part0 (i : Fin (indexSliceWidth 92 (0 : Fin ((92 + 15) / 16)))) :
+    action0Check (indexFromSlice (0 : Fin ((92 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 92 (0 : Fin ((92 + 15) / 16))),
+      action0Check (indexFromSlice (0 : Fin ((92 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+theorem action0Part1 (i : Fin (indexSliceWidth 92 (1 : Fin ((92 + 15) / 16)))) :
+    action0Check (indexFromSlice (1 : Fin ((92 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 92 (1 : Fin ((92 + 15) / 16))),
+      action0Check (indexFromSlice (1 : Fin ((92 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+theorem action0Part2 (i : Fin (indexSliceWidth 92 (2 : Fin ((92 + 15) / 16)))) :
+    action0Check (indexFromSlice (2 : Fin ((92 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 92 (2 : Fin ((92 + 15) / 16))),
+      action0Check (indexFromSlice (2 : Fin ((92 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+theorem action0Part3 (i : Fin (indexSliceWidth 92 (3 : Fin ((92 + 15) / 16)))) :
+    action0Check (indexFromSlice (3 : Fin ((92 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 92 (3 : Fin ((92 + 15) / 16))),
+      action0Check (indexFromSlice (3 : Fin ((92 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+theorem action0Part4 (i : Fin (indexSliceWidth 92 (4 : Fin ((92 + 15) / 16)))) :
+    action0Check (indexFromSlice (4 : Fin ((92 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 92 (4 : Fin ((92 + 15) / 16))),
+      action0Check (indexFromSlice (4 : Fin ((92 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+theorem action0Part5 (i : Fin (indexSliceWidth 92 (5 : Fin ((92 + 15) / 16)))) :
+    action0Check (indexFromSlice (5 : Fin ((92 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 92 (5 : Fin ((92 + 15) / 16))),
+      action0Check (indexFromSlice (5 : Fin ((92 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+def action0 : VerifiedFlagAction block root flagsPresent where
+  perm := action0Perm
+  status := by decide +kernel
+  adj := by decide +kernel
+  images := action0Images
+  valid := by
+    change ∀ i : Fin 92, action0Check i
+    apply forallFin_of_slices
+    intro i
+    fin_cases i
+    · exact action0Part0
+    · exact action0Part1
+    · exact action0Part2
+    · exact action0Part3
+    · exact action0Part4
+    · exact action0Part5
+
+def actions : Fin 1 → VerifiedFlagAction block root flagsPresent := ![action0]
+
+end EN.Certificate.ReplayFlagActions.Block106
+end
+
+/- EN.Certificate.ReplayFlagActions.Block106.RouteCoordinates -/
+section
 noncomputable section
 
 namespace EN.Certificate.ReplayFlagActions.Block106
@@ -517,3 +625,5 @@ theorem packedImages_eq : ∀ (g : Fin 1) (i : Fin 92),
     packedImage 7 (packedImages g) i.val = (imageTable g)[i.val]! := by decide +kernel
 
 end EN.Certificate.ReplayFlagActions.Block106
+end
+end

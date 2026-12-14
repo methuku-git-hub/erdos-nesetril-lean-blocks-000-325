@@ -1,10 +1,72 @@
 module
-
+public import EN.Certificate.ReplayGluingRows.Block096.Targets00
+public import EN.Certificate.ReplayGluingRows.Block257.Flags
 public import EN.Certificate.ReplayBlockSlices
 public import EN.Certificate.ReplaySquareRows.Block292Matrix
-public import EN.Certificate.ReplayGluingRows.Block301.Row000From000
 
 @[expose] public section
+
+/- EN.Certificate.ReplayGluingRows.Block301.Targets -/
+section
+namespace EN.Certificate.ReplayGluingRows.Block301
+
+def targetParts :
+    List {l : List PatternKey // ∀ k ∈ l, ∃ K, serialize K = k} := [certifiedPart0, certifiedPart1]
+
+def targets : Array PatternKey := #[
+  ⟨3, 3, 0, 1, #[3, 0, 0]⟩,
+  ⟨3, 7, 0, 1, #[3, 0, 0]⟩
+]
+
+theorem targetsMatch : targets.toList = targetParts.flatMap Subtype.val := by
+  decide +kernel
+
+theorem targetsValid : ∀ k ∈ targets.toList, ∃ K, serialize K = k := by
+  intro k hk
+  have hmem := List.mem_flatMap.mp (targetsMatch ▸ hk)
+  obtain ⟨part, _, hpart⟩ := hmem
+  exact part.property k hpart
+
+end EN.Certificate.ReplayGluingRows.Block301
+end
+
+/- EN.Certificate.ReplayGluingRows.Block301.Row000From000 -/
+section
+namespace EN.Certificate.ReplayGluingRows.Block301
+
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 25000000
+
+def Row000From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
+  ([⟨3, 3, 0, 1, #[3, 0, 0]⟩, ⟨3, 7, 0, 1, #[3, 0, 0]⟩], [(0, ⟨#[0, 1, 2], #[0, 1, 2]⟩), (1, ⟨#[0, 1, 2], #[0, 1, 2]⟩)])
+]
+
+
+
+def Row000From000Column (j : Fin 1) : Fin block.flags.size :=
+  ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
+
+theorem Row000From000Check : ∀ j : Fin 1,
+    0 ≤ j.val + 0 → listGluingCellOK block root targets (blockIndex 0) (Row000From000Column j)
+      (flagsPresent _) (flagsPresent _)
+      (Row000From000[j.val]?.getD ([], [])).2 (Row000From000[j.val]?.getD ([], [])).1 = true := by
+  decide +kernel
+
+
+theorem Row000From000OK (j : Fin 1) (hupper : 0 ≤ j.val + 0) :
+    ∃ F G, decodeFlag root block.flags[(blockIndex 0).val] = some F ∧
+      decodeFlag root block.flags[(Row000From000Column j).val] = some G ∧
+      RootedFlag.replayGluing F G = some (Row000From000[j.val]?.getD ([], [])).1 :=
+  replayGluingCellOK_sound block root targets targetsValid _ _ _ _
+    ((listGluingCellOK_eq block root targets (blockIndex 0) (Row000From000Column j)
+      (flagsPresent _) (flagsPresent _) _ _).symm.trans (Row000From000Check j hupper))
+
+end EN.Certificate.ReplayGluingRows.Block301
+end
+
+/- EN.Certificate.ReplayVerifiedBlock.Block301 -/
+section
 noncomputable section
 
 namespace EN.Certificate.ReplayVerifiedBlock.Block301
@@ -88,3 +150,5 @@ theorem terms_nonneg {V : Type*} [Fintype V] [DecidableEq V]
 
 
 end EN.Certificate.ReplayVerifiedBlock.Block301
+end
+end
