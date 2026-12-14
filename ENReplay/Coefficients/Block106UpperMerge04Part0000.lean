@@ -6,6 +6,8 @@ public import ENReplay.Coefficients.Block106UpperMerge02Part0002
 public import ENReplay.Coefficients.Block106UpperMerge03Part0001
 public import EN.Certificate.ReplayMergePageWindow
 
+public import ENReplay.PrefixCheck000_325
+
 @[expose] public section
 
 section
@@ -60,12 +62,9 @@ private theorem rightWindowLength1 : EN.Certificate.ReplayResidualRows.Block106U
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0001.rows.drop 778).take 88) =
       ((EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0001Slice001.rows).drop 266).take 88 := by
-  have hbefore : (EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0001Slice000.rows).length = 512 := by
-    simp only [List.length_append, Nat.reduceAdd, rightWindowLength0]
-  have hpage : 266 + 88 ≤ (EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0001Slice001.rows).length := by
-    simp only [List.length_append, Nat.reduceAdd, rightWindowLength1] <;> decide
-  simpa only [EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0001.rows, List.append_assoc, List.nil_append, List.append_nil, Nat.reduceAdd] using
-    replayTakeDrop_from_window (EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0001Slice000.rows) (EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0001Slice001.rows) ([]) 512 266 88 hbefore hpage
+  have h := PrefixCheck000_325.one 266 88 EN.Certificate.ReplayResidualRows.Block106UpperMerge04Part0000Slice002.rightWindowLength0
+    EN.Certificate.ReplayResidualRows.Block106UpperMerge04Part0000Slice002.rightWindowLength1 (by decide)
+  exact PrefixCheck000_325.finish h
 
 theorem checked : ReplayPlan000_325.merge 264 63933620662668954893765509247156221538898689670568534305136065622800063201817308817557097531973442609646696024859720809649797659464553402598144611333
     ((EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0000.rows.drop 439).take 176) ((EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0001.rows.drop 778).take 88) = rows := by

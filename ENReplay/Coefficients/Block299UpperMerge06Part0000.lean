@@ -6,6 +6,8 @@ public import ENReplay.Coefficients.Block299UpperMerge05Part0000
 public import ENReplay.Coefficients.Block299UpperMerge03Part0000
 public import EN.Certificate.ReplayMergePageWindow
 
+public import ENReplay.PrefixCheck000_325
+
 @[expose] public section
 
 section
@@ -61,12 +63,9 @@ private theorem leftWindowLength2 : EN.Certificate.ReplayResidualRows.Block299Up
 private theorem leftWindow :
     ((EN.Certificate.ReplayResidualRows.Block299UpperMerge05Part0000.rows.drop 974).take 78) =
       ((EN.Certificate.ReplayResidualRows.Block299UpperMerge05Part0000Slice001.rows ++ EN.Certificate.ReplayResidualRows.Block299UpperMerge05Part0000Slice002.rows).drop 462).take 78 := by
-  have hbefore : (EN.Certificate.ReplayResidualRows.Block299UpperMerge05Part0000Slice000.rows).length = 512 := by
-    simp only [List.length_append, Nat.reduceAdd, leftWindowLength0]
-  have hpage : 462 + 78 ≤ (EN.Certificate.ReplayResidualRows.Block299UpperMerge05Part0000Slice001.rows ++ EN.Certificate.ReplayResidualRows.Block299UpperMerge05Part0000Slice002.rows).length := by
-    simp only [List.length_append, Nat.reduceAdd, leftWindowLength1, leftWindowLength2] <;> decide
-  simpa only [EN.Certificate.ReplayResidualRows.Block299UpperMerge05Part0000.rows, List.append_assoc, List.nil_append, List.append_nil, Nat.reduceAdd] using
-    replayTakeDrop_from_window (EN.Certificate.ReplayResidualRows.Block299UpperMerge05Part0000Slice000.rows) (EN.Certificate.ReplayResidualRows.Block299UpperMerge05Part0000Slice001.rows ++ EN.Certificate.ReplayResidualRows.Block299UpperMerge05Part0000Slice002.rows) ([]) 512 462 78 hbefore hpage
+  have h := PrefixCheck000_325.two 462 78 EN.Certificate.ReplayResidualRows.Block299UpperMerge06Part0000Slice002.leftWindowLength0
+    EN.Certificate.ReplayResidualRows.Block299UpperMerge06Part0000Slice002.leftWindowLength1 EN.Certificate.ReplayResidualRows.Block299UpperMerge06Part0000Slice002.leftWindowLength2 (by decide)
+  exact PrefixCheck000_325.finish h
 
 theorem checked : ReplayPlan000_325.merge 80 45671937055626457663895981850371282180830658560
     ((EN.Certificate.ReplayResidualRows.Block299UpperMerge05Part0000.rows.drop 974).take 78) ((EN.Certificate.ReplayResidualRows.Block299UpperMerge04Part0002.rows.drop 370).take 2) = rows := by

@@ -5,6 +5,8 @@ meta import ENReplay.KernelRfl
 public import ENReplay.Coefficients.Block100UpperMerge04Part0000
 public import EN.Certificate.ReplayMergePageWindow
 
+public import ENReplay.PrefixCheck000_325
+
 @[expose] public section
 
 section
@@ -41,12 +43,9 @@ private theorem rightWindowLength1 : EN.Certificate.ReplayResidualRows.Block100U
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block100UpperMerge04Part0001.rows.drop 512).take 255) =
       ((EN.Certificate.ReplayResidualRows.Block100UpperMerge04Part0001Slice001.rows).drop 0).take 255 := by
-  have hbefore : (EN.Certificate.ReplayResidualRows.Block100UpperMerge04Part0001Slice000.rows).length = 512 := by
-    simp only [List.length_append, Nat.reduceAdd, rightWindowLength0]
-  have hpage : 0 + 255 ≤ (EN.Certificate.ReplayResidualRows.Block100UpperMerge04Part0001Slice001.rows).length := by
-    simp only [List.length_append, Nat.reduceAdd, rightWindowLength1] <;> decide
-  simpa only [EN.Certificate.ReplayResidualRows.Block100UpperMerge04Part0001.rows, List.append_assoc, List.nil_append, List.append_nil, Nat.reduceAdd] using
-    replayTakeDrop_from_window (EN.Certificate.ReplayResidualRows.Block100UpperMerge04Part0001Slice000.rows) (EN.Certificate.ReplayResidualRows.Block100UpperMerge04Part0001Slice001.rows) ([]) 512 0 255 hbefore hpage
+  have h := PrefixCheck000_325.one 0 255 EN.Certificate.ReplayResidualRows.Block100UpperMerge05Part0000Slice001.rightWindowLength0
+    EN.Certificate.ReplayResidualRows.Block100UpperMerge05Part0000Slice001.rightWindowLength1 (by decide)
+  exact PrefixCheck000_325.finish h
 
 theorem checked : ReplayPlan000_325.merge 700 258964018345310493770132918957851382021485722670137334474759407936504977594684249834614281368750644513532949393136934260278008919477333348555825570614252352219048044679871846187199178642804986404366734102463277677018853783493090013142084413610418379778207836338301610
     ((EN.Certificate.ReplayResidualRows.Block100UpperMerge04Part0000.rows.drop 226).take 445) ((EN.Certificate.ReplayResidualRows.Block100UpperMerge04Part0001.rows.drop 512).take 255) = rows := by
