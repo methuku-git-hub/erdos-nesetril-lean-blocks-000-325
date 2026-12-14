@@ -3,9 +3,7 @@ module
 public import EN.Certificate.ReplayContributionSupport
 public import EN.Certificate.ReplayVerifiedBlock.Block032
 public import EN.Certificate.ReplayVerifiedBlock.Block033
-public import EN.Certificate.ReplayVerifiedBlock.Block034
-public import EN.Certificate.ReplayVerifiedBlock.Block035
-public import EN.Certificate.ReplayVerifiedBlock.Block036
+public import EN.Certificate.ReplayVerifiedBlock.Block007
 public import EN.Certificate.ReplayVerifiedBlock.Block037
 public import EN.Certificate.ReplayVerifiedBlock.Block038
 public import EN.Certificate.ReplayVerifiedBlock.Block039

@@ -1,8 +1,11 @@
 module
+
+meta import ENReplay.RouteLiteral
 public import EN.Certificate.ReplayFlagActions.Block198.Representatives
 
 @[expose] public section
 
+section
 section
 noncomputable section
 
@@ -13,7 +16,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block198 VerifiedFlagAction
 
-def RouteRow000 : Array (Route 1) := #[⟨0, []⟩, ⟨1, []⟩, ⟨2, []⟩, ⟨3, []⟩, ⟨4, []⟩, ⟨5, []⟩, ⟨6, []⟩, ⟨7, []⟩, ⟨8, []⟩, ⟨9, []⟩]
+def RouteRow000 : Array (Route 1) := singleRoutes% "0:;1:;2:;3:;4:;5:;6:;7:;8:;9:"
 
 abbrev RouteRow000Check (j : Fin 10) : Prop :=
   let route := (RouteRow000[j.val]?).getD default
@@ -42,7 +45,7 @@ theorem RouteRow000Valid (j : Fin 10) (h : 0 ≤ j.val) :
   rw [he] at hk
   exact hk
 
-def RouteRow001 : Array (Route 1) := #[⟨10, []⟩, ⟨11, []⟩, ⟨12, []⟩, ⟨13, []⟩, ⟨14, []⟩, ⟨15, []⟩, ⟨16, []⟩, ⟨17, []⟩, ⟨18, []⟩]
+def RouteRow001 : Array (Route 1) := singleRoutes% "10:;11:;12:;13:;14:;15:;16:;17:;18:"
 
 abbrev RouteRow001Check (j : Fin 9) : Prop :=
   let route := (RouteRow001[j.val]?).getD default
@@ -71,7 +74,7 @@ theorem RouteRow001Valid (j : Fin 10) (h : 1 ≤ j.val) :
   rw [he] at hk
   exact hk
 
-def RouteRow002 : Array (Route 1) := #[⟨19, []⟩, ⟨20, []⟩, ⟨21, []⟩, ⟨22, []⟩, ⟨23, []⟩, ⟨24, []⟩, ⟨25, []⟩, ⟨26, []⟩]
+def RouteRow002 : Array (Route 1) := singleRoutes% "19:;20:;21:;22:;23:;24:;25:;26:"
 
 abbrev RouteRow002Check (j : Fin 8) : Prop :=
   let route := (RouteRow002[j.val]?).getD default
@@ -100,7 +103,7 @@ theorem RouteRow002Valid (j : Fin 10) (h : 2 ≤ j.val) :
   rw [he] at hk
   exact hk
 
-def RouteRow003 : Array (Route 1) := #[⟨0, [0]⟩, ⟨1, [0]⟩, ⟨2, [0]⟩, ⟨6, [0]⟩, ⟨7, [0]⟩, ⟨9, [0]⟩, ⟨8, [0]⟩]
+def RouteRow003 : Array (Route 1) := singleRoutes% "0:0;1:0;2:0;6:0;7:0;9:0;8:0"
 
 abbrev RouteRow003Check (j : Fin 7) : Prop :=
   let route := (RouteRow003[j.val]?).getD default
@@ -143,7 +146,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block198 VerifiedFlagAction
 
-def RouteRow004 : Array (Route 1) := #[⟨10, [0]⟩, ⟨11, [0]⟩, ⟨15, [0]⟩, ⟨16, [0]⟩, ⟨18, [0]⟩, ⟨17, [0]⟩]
+def RouteRow004 : Array (Route 1) := singleRoutes% "10:0;11:0;15:0;16:0;18:0;17:0"
 
 abbrev RouteRow004Check (j : Fin 6) : Prop :=
   let route := (RouteRow004[j.val]?).getD default
@@ -172,7 +175,7 @@ theorem RouteRow004Valid (j : Fin 10) (h : 4 ≤ j.val) :
   rw [he] at hk
   exact hk
 
-def RouteRow005 : Array (Route 1) := #[⟨19, [0]⟩, ⟨23, [0]⟩, ⟨24, [0]⟩, ⟨26, [0]⟩, ⟨25, [0]⟩]
+def RouteRow005 : Array (Route 1) := singleRoutes% "19:0;23:0;24:0;26:0;25:0"
 
 abbrev RouteRow005Check (j : Fin 5) : Prop :=
   let route := (RouteRow005[j.val]?).getD default
@@ -201,7 +204,7 @@ theorem RouteRow005Valid (j : Fin 10) (h : 5 ≤ j.val) :
   rw [he] at hk
   exact hk
 
-def RouteRow006 : Array (Route 1) := #[⟨27, []⟩, ⟨28, []⟩, ⟨29, []⟩, ⟨29, [0]⟩]
+def RouteRow006 : Array (Route 1) := singleRoutes% "27:;28:;29:;29:0"
 
 abbrev RouteRow006Check (j : Fin 4) : Prop :=
   let route := (RouteRow006[j.val]?).getD default
@@ -230,7 +233,7 @@ theorem RouteRow006Valid (j : Fin 10) (h : 6 ≤ j.val) :
   rw [he] at hk
   exact hk
 
-def RouteRow007 : Array (Route 1) := #[⟨30, []⟩, ⟨31, []⟩, ⟨31, [0]⟩]
+def RouteRow007 : Array (Route 1) := singleRoutes% "30:;31:;31:0"
 
 abbrev RouteRow007Check (j : Fin 3) : Prop :=
   let route := (RouteRow007[j.val]?).getD default
@@ -273,7 +276,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block198 VerifiedFlagAction
 
-def RouteRow008 : Array (Route 1) := #[⟨32, []⟩, ⟨33, []⟩]
+def RouteRow008 : Array (Route 1) := singleRoutes% "32:;33:"
 
 abbrev RouteRow008Check (j : Fin 2) : Prop :=
   let route := (RouteRow008[j.val]?).getD default
@@ -302,7 +305,7 @@ theorem RouteRow008Valid (j : Fin 10) (h : 8 ≤ j.val) :
   rw [he] at hk
   exact hk
 
-def RouteRow009 : Array (Route 1) := #[⟨32, [0]⟩]
+def RouteRow009 : Array (Route 1) := singleRoutes% "32:0"
 
 abbrev RouteRow009Check (j : Fin 1) : Prop :=
   let route := (RouteRow009[j.val]?).getD default
@@ -332,5 +335,6 @@ theorem RouteRow009Valid (j : Fin 10) (h : 9 ≤ j.val) :
   exact hk
 
 end EN.Certificate.ReplayFlagActions.Block198
+end
 end
 end

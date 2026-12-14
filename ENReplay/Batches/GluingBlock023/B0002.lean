@@ -49,12 +49,8 @@ public import EN.Certificate.ReplayCompact.Counts7Part069
 public import EN.Certificate.ReplayCompact.Counts7Part070
 public import EN.Certificate.ReplayCompactTargets
 public import EN.Certificate.ReplayDirectWitness
-public import EN.Certificate.ReplayFastImages.Mask0048048
-public import EN.Certificate.ReplayFastImages.Mask0048049
-public import EN.Certificate.ReplayFastImages.Mask0048052
-public import EN.Certificate.ReplayFastImages.Mask0048112
-public import EN.Certificate.ReplayFastImages.Mask0048113
-public import EN.Certificate.ReplayFastImages.Mask0048116
+public import EN.Certificate.ReplayFastImages.Mask0045055
+public import EN.Certificate.ReplayFastImages.Mask0048115
 public import EN.Certificate.ReplayFastTargetImages
 public import EN.Certificate.ReplayMaskMoves
 public import EN.Certificate.ReplayMin.Minimum3

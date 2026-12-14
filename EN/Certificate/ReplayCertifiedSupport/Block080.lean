@@ -1,14 +1,9 @@
 module
 
 public import EN.Certificate.ReplayContributionSupport
-public import EN.Certificate.ReplayVerifiedBlock.Block080
+public import EN.Certificate.ReplayVerifiedBlock.Block078
 public import EN.Certificate.ReplayVerifiedBlock.Block081
-public import EN.Certificate.ReplayVerifiedBlock.Block082
-public import EN.Certificate.ReplayVerifiedBlock.Block083
-public import EN.Certificate.ReplayVerifiedBlock.Block084
 public import EN.Certificate.ReplayVerifiedBlock.Block085
-public import EN.Certificate.ReplayVerifiedBlock.Block086
-public import EN.Certificate.ReplayVerifiedBlock.Block087
 
 @[expose] public section
 

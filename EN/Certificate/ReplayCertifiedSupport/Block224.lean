@@ -2,13 +2,10 @@ module
 
 public import EN.Certificate.ReplayContributionSupport
 public import EN.Certificate.ReplayVerifiedBlock.Block224
-public import EN.Certificate.ReplayVerifiedBlock.Block225
-public import EN.Certificate.ReplayVerifiedBlock.Block226
-public import EN.Certificate.ReplayVerifiedBlock.Block227
+public import EN.Certificate.ReplayVerifiedBlock.Block223
 public import EN.Certificate.ReplayVerifiedBlock.Block228
 public import EN.Certificate.ReplayVerifiedBlock.Block229
 public import EN.Certificate.ReplayVerifiedBlock.Block230
-public import EN.Certificate.ReplayVerifiedBlock.Block231
 
 @[expose] public section
 

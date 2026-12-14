@@ -2,8 +2,6 @@ module
 
 public import EN.Certificate.ReplayContributionSupport
 public import EN.Certificate.ReplayVerifiedBlock.Block048
-public import EN.Certificate.ReplayVerifiedBlock.Block049
-public import EN.Certificate.ReplayVerifiedBlock.Block050
 public import EN.Certificate.ReplayVerifiedBlock.Block051
 public import EN.Certificate.ReplayVerifiedBlock.Block052
 public import EN.Certificate.ReplayVerifiedBlock.Block053

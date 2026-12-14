@@ -22,7 +22,7 @@ public import EN.Certificate.ReplayCompact.Counts7Part070
 public import EN.Certificate.ReplayCompact.Counts7Part071
 public import EN.Certificate.ReplayCompactTargets
 public import EN.Certificate.ReplayDirectWitness
-public import EN.Certificate.ReplayFastImages.Mask0111595
+public import EN.Certificate.ReplayFastImages.Mask0065468
 public import EN.Certificate.ReplayFastTargetImages
 public import EN.Certificate.ReplayMaskMoves
 public import EN.Certificate.ReplayMin.Minimum3
