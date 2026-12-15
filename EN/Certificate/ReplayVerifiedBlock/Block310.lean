@@ -1,4 +1,5 @@
 module
+public import ENReplay.GluingTables.Block309
 meta import ENReplay.RowLiteral
 public import EN.Certificate.ReplayCatalogueKeys.Size4Part000
 public import EN.Certificate.ReplayCatalogueKeys.Size5Part001
@@ -74,12 +75,14 @@ noncomputable def Row000From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row000From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% "v00167/m10074;v00200/m10073;v00190/m10074;v00173/m10074;v00760/m10097;v00210/m10073;v00780/m10097;v00780/m10098;v00196/m10074;v00797/m10097;v00177/m10074;v00756/m10099;v00206/m10073;v00793/m10099;v00206/m10074;v00775/m10099;v00775/m10100;v01114/m10102;v01156/m10101;v01135/m10101;v01151/m10102;v01130/m10102;v00168/m10074;v01012/m10103;v00203/m10073;v01033/m10103;v00191/m10074;v01046/m10104;v01067/m10103;v01287/m10105;v01324/m10105;v01304/m10105;v01345/m10105;v01366/m10105;v01843/m10107;v01859/m10107;v01879/m10107;v01879/m10108;v01896/m10107;v02043/m10109;v02080/m10109;v02060/m10109;v02122/m10109;v02101/m10109;v02143/m10109;v00170/m10074;v01003/m10287;v00201/m10073;v01043/m10287;v00193/m10074;v01024/m10287;v01058/m10287;v01839/m10111;v01874/m10111;v01874/m10112;v01855/m10111;v01892/m10111;v01278/m10113;v01336/m10113;v01315/m10113;v01296/m10114;v01357/m10113;v02038/m10115;v02117/m10115;v02096/m10115;v02075/m10115;v02055/m10116;v02138/m10115;v02516/m10121;v02535/m10117;v02527/m10123;v02546/m10118;v02542/m10121;v02635/m10124;v02656/m10124;v02580/m10124;v02711/m10124;v02669/m10125;v02690/m10124;v02623/m10127;v02699/m10127;v02644/m10127;v02568/m10127;v02678/m10127;v02665/m10127;v03025/m10129;v03044/m10128;v02871/m10128;v03040/m10129;v02867/m10129;v02968/m10128;v02964/m10129;v00167/m10074;v00200/m10073;v00190/m10074"
 
+def Row000From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape1, shape2, shape1, shape2, shape2, shape1, shape2, shape3, shape4, shape3, shape4, shape3, shape4, shape4, shape5, shape5, shape5, shape5, shape5, shape6, shape7, shape6, shape7, shape6, shape7, shape7, shape8, shape8, shape8, shape8, shape8, shape9, shape9, shape9, shape9, shape9, shape10, shape10, shape10, shape10, shape10, shape10, shape11, shape12, shape11, shape12, shape11, shape12, shape12, shape13, shape13, shape13, shape13, shape13, shape14, shape14, shape14, shape14, shape14, shape15, shape15, shape15, shape15, shape15, shape15, shape16, shape16, shape16, shape16, shape16, shape17, shape17, shape17, shape17, shape17, shape17, shape18, shape18, shape18, shape18, shape18, shape18, shape19, shape19, shape19, shape19, shape19, shape19, shape19, shape20, shape20, shape20]
+
 noncomputable def Row000From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row000From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 0) (Row000From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 0) (Row000From000Column j)
+      (stored _) (stored _) (Row000From000Shapes[j.val]?.getD shape0)
       (Row000From000Witnesses[j.val]?.getD []) (Row000From000[j.val]?.getD ([], [])).1
 
 abbrev Row000From000Claim (j : Fin 95) : Prop := Row000From000Test j = true
@@ -96,7 +99,8 @@ theorem Row000From000OK (j : Fin 95) (hupper : 0 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 0).val] = some F ∧
       decodeFlag root block.flags[(Row000From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row000From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row000From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 0) (Row000From000Column j) (stored _) (stored _) (Row000From000Shapes[j.val]?.getD shape0) _ _ (Row000From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -106,12 +110,14 @@ noncomputable def Row001From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row001From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";v00235/m10073;v00256/m10074;v00210/m10073;v00780/m10097;v00245/m10073;v00817/m10097;v00834/m10097;v00262/m10074;v00854/m10097;v00206/m10073;v00793/m10099;v00241/m10073;v00867/m10099;v00266/m10074;v00849/m10099;v00849/m10100;v01156/m10101;v01253/m10101;v01198/m10101;v01266/m10102;v01227/m10102;v00203/m10073;v01033/m10103;v00238/m10073;v01088/m10103;v00257/m10074;v01062/m10104;v01101/m10104;v01324/m10105;v01383/m10105;v01324/m10106;v01403/m10105;v01403/m10106;v01859/m10107;v01912/m10107;v01932/m10107;v01932/m10108;v01949/m10107;v02080/m10109;v02160/m10109;v02080/m10110;v02196/m10109;v02176/m10109;v02196/m10110;v00201/m10073;v01043/m10287;v00236/m10073;v01003/m10288;v00259/m10074;v01058/m10288;v01024/m10288;v01874/m10111;v01964/m10111;v01982/m10111;v01927/m10111;v02001/m10111;v01336/m10113;v01415/m10113;v01394/m10113;v01354/m10114;v01433/m10114;v02117/m10115;v02249/m10115;v02228/m10115;v02191/m10115;v02134/m10116;v02266/m10116;v02535/m10117;v02516/m10122;v02542/m10122;v02546/m10119;v02527/m10289;v02656/m10124;v02732/m10124;v02601/m10124;v02766/m10124;v02685/m10125;v02745/m10125;v02699/m10127;v02775/m10127;v02754/m10127;v02610/m10127;v02757/m10126;v02702/m10126;v03044/m10128;v03065/m10128;v02892/m10128;v03080/m10129;v02909/m10129;v02989/m10128;v03006/m10129;v00200/m10073;v00235/m10073;v00256/m10074"
 
+def Row001From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape1, shape2, shape1, shape2, shape2, shape1, shape2, shape3, shape4, shape3, shape4, shape3, shape4, shape4, shape5, shape5, shape5, shape5, shape5, shape6, shape7, shape6, shape7, shape6, shape7, shape7, shape8, shape8, shape8, shape8, shape8, shape9, shape9, shape9, shape9, shape9, shape10, shape10, shape10, shape10, shape10, shape10, shape11, shape12, shape11, shape12, shape11, shape12, shape12, shape13, shape13, shape13, shape13, shape13, shape14, shape14, shape14, shape14, shape14, shape15, shape15, shape15, shape15, shape15, shape15, shape16, shape16, shape16, shape16, shape16, shape17, shape17, shape17, shape17, shape17, shape17, shape18, shape18, shape18, shape18, shape18, shape18, shape19, shape19, shape19, shape19, shape19, shape19, shape19, shape20, shape20, shape20]
+
 noncomputable def Row001From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row001From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 1) (Row001From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 1) (Row001From000Column j)
+      (stored _) (stored _) (Row001From000Shapes[j.val]?.getD shape0)
       (Row001From000Witnesses[j.val]?.getD []) (Row001From000[j.val]?.getD ([], [])).1
 
 abbrev Row001From000Claim (j : Fin 95) : Prop := Row001From000Test j = true
@@ -128,7 +134,8 @@ theorem Row001From000OK (j : Fin 95) (hupper : 1 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 1).val] = some F ∧
       decodeFlag root block.flags[(Row001From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row001From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row001From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 1) (Row001From000Column j) (stored _) (stored _) (Row001From000Shapes[j.val]?.getD shape0) _ _ (Row001From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block310.Rows000From000
 end
@@ -146,12 +153,14 @@ noncomputable def Row002From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row002From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;v00225/m10074;v00196/m10074;v00797/m10097;v00262/m10074;v00854/m10097;v00854/m10098;v00231/m10074;v00871/m10097;v00206/m10074;v00775/m10099;v00266/m10074;v00849/m10099;v00241/m10074;v00812/m10099;v00830/m10099;v01151/m10102;v01266/m10102;v01232/m10101;v01248/m10102;v01193/m10102;v00191/m10074;v01046/m10104;v00257/m10074;v01062/m10104;v00226/m10074;v01007/m10104;v01028/m10104;v01345/m10105;v01403/m10105;v01366/m10106;v01424/m10105;v01441/m10105;v01879/m10107;v01932/m10107;v01969/m10107;v01986/m10107;v02006/m10107;v02122/m10109;v02196/m10109;v02143/m10110;v02254/m10109;v02233/m10109;v02271/m10109;v00193/m10074;v01024/m10287;v00259/m10074;v01058/m10288;v00228/m10074;v01079/m10287;v01098/m10287;v01855/m10111;v01927/m10111;v01927/m10112;v01908/m10111;v01945/m10111;v01315/m10113;v01394/m10113;v01375/m10114;v01312/m10114;v01391/m10114;v02075/m10115;v02191/m10115;v02171/m10116;v02155/m10116;v02071/m10116;v02187/m10116;v02527/m10123;v02542/m10122;v02514/m10123;v02530/m10120;v02540/m10289;v02711/m10124;v02766/m10124;v02614/m10125;v02779/m10125;v02706/m10125;v02761/m10125;v02644/m10127;v02754/m10127;v02720/m10127;v02589/m10127;v02741/m10127;v02681/m10126;v03040/m10129;v03080/m10129;v02913/m10128;v03061/m10129;v02888/m10129;v03010/m10128;v02985/m10129;v00190/m10074;v00256/m10074;v00225/m10074"
 
+def Row002From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape1, shape2, shape1, shape2, shape2, shape1, shape2, shape3, shape4, shape3, shape4, shape3, shape4, shape4, shape5, shape5, shape5, shape5, shape5, shape6, shape7, shape6, shape7, shape6, shape7, shape7, shape8, shape8, shape8, shape8, shape8, shape9, shape9, shape9, shape9, shape9, shape10, shape10, shape10, shape10, shape10, shape10, shape11, shape12, shape11, shape12, shape11, shape12, shape12, shape13, shape13, shape13, shape13, shape13, shape14, shape14, shape14, shape14, shape14, shape15, shape15, shape15, shape15, shape15, shape15, shape16, shape16, shape16, shape16, shape16, shape17, shape17, shape17, shape17, shape17, shape17, shape18, shape18, shape18, shape18, shape18, shape18, shape19, shape19, shape19, shape19, shape19, shape19, shape19, shape20, shape20, shape20]
+
 noncomputable def Row002From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row002From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 2) (Row002From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 2) (Row002From000Column j)
+      (stored _) (stored _) (Row002From000Shapes[j.val]?.getD shape0)
       (Row002From000Witnesses[j.val]?.getD []) (Row002From000[j.val]?.getD ([], [])).1
 
 abbrev Row002From000Claim (j : Fin 95) : Prop := Row002From000Test j = true
@@ -168,7 +177,8 @@ theorem Row002From000OK (j : Fin 95) (hupper : 2 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 2).val] = some F ∧
       decodeFlag root block.flags[(Row002From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row002From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row002From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 2) (Row002From000Column j) (stored _) (stored _) (Row002From000Shapes[j.val]?.getD shape0) _ _ (Row002From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -178,12 +188,14 @@ noncomputable def Row003From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row003From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;v00176/m10074;v00764/m10097;v00214/m10073;v00785/m10097;v00785/m10098;v00199/m10074;v00801/m10097;v00179/m10074;v00759/m10099;v00213/m10073;v00796/m10099;v00209/m10074;v00779/m10099;v00779/m10100;v01118/m10102;v01161/m10101;v01140/m10101;v01155/m10102;v01134/m10102;v00174/m10074;v01017/m10103;v00212/m10073;v01038/m10103;v00197/m10074;v01050/m10104;v01072/m10103;v01292/m10105;v01329/m10105;v01308/m10105;v01350/m10105;v01371/m10105;v01847/m10107;v01863/m10107;v01884/m10107;v01884/m10108;v01900/m10107;v02048/m10109;v02085/m10109;v02064/m10109;v02127/m10109;v02106/m10109;v02148/m10109;v00175/m10074;v01006/m10287;v00211/m10073;v01045/m10287;v00198/m10074;v01027/m10287;v01061/m10287;v01842/m10111;v01878/m10111;v01878/m10112;v01858/m10111;v01895/m10111;v01281/m10113;v01339/m10113;v01318/m10113;v01298/m10114;v01360/m10113;v02042/m10115;v02121/m10115;v02100/m10115;v02079/m10115;v02058/m10116;v02142/m10115;v02518/m10121;v02538/m10117;v02528/m10123;v02550/m10118;v02544/m10121;v02640/m10124;v02661/m10124;v02585/m10124;v02716/m10124;v02673/m10125;v02695/m10124;v02625/m10127;v02701/m10127;v02646/m10127;v02570/m10127;v02680/m10127;v02667/m10127;v03028/m10129;v03048/m10128;v02875/m10128;v03043/m10129;v02870/m10129;v02972/m10128;v02967/m10129;v00173/m10074;v00210/m10073;v00196/m10074"
 
+def Row003From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape21, shape22, shape21, shape22, shape22, shape21, shape22, shape23, shape24, shape23, shape24, shape23, shape24, shape24, shape25, shape25, shape25, shape25, shape25, shape26, shape27, shape26, shape27, shape26, shape27, shape27, shape28, shape28, shape28, shape28, shape28, shape29, shape29, shape29, shape29, shape29, shape30, shape30, shape30, shape30, shape30, shape30, shape31, shape32, shape31, shape32, shape31, shape32, shape32, shape33, shape33, shape33, shape33, shape33, shape34, shape34, shape34, shape34, shape34, shape35, shape35, shape35, shape35, shape35, shape35, shape36, shape36, shape36, shape36, shape36, shape37, shape37, shape37, shape37, shape37, shape37, shape38, shape38, shape38, shape38, shape38, shape38, shape39, shape39, shape39, shape39, shape39, shape39, shape39, shape40, shape40, shape40]
+
 noncomputable def Row003From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row003From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 3) (Row003From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 3) (Row003From000Column j)
+      (stored _) (stored _) (Row003From000Shapes[j.val]?.getD shape0)
       (Row003From000Witnesses[j.val]?.getD []) (Row003From000[j.val]?.getD ([], [])).1
 
 abbrev Row003From000Claim (j : Fin 95) : Prop := Row003From000Test j = true
@@ -200,7 +212,8 @@ theorem Row003From000OK (j : Fin 95) (hupper : 3 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 3).val] = some F ∧
       decodeFlag root block.flags[(Row003From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row003From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row003From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 3) (Row003From000Column j) (stored _) (stored _) (Row003From000Shapes[j.val]?.getD shape0) _ _ (Row003From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block310.Rows000From000
 end
@@ -218,12 +231,14 @@ noncomputable def Row004From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row004From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;v03799/m10290 v04756/m10329;v00785/m10097;v03805/m10290 v04769/m10329;v03805/m10293 v04763/m10330;v00801/m10097;v03810/m10290 v04775/m10329;v00763/m10097;v03875/m10297 v04993/m10332;v00784/m10097;v03881/m10295 v05007/m10331;v00800/m10097;v03880/m10297 v05006/m10332;v03880/m10300 v04999/m10332;v03972/m10301 v05219/m10333;v03985/m10301 v05240/m10333;v03978/m10301 v05226/m10333;v03997/m10301 v05254/m10333;v03991/m10301 v05247/m10333;v00762/m10097;v03902/m10303 v05415/m10334;v00783/m10097;v03909/m10303 v05427/m10334;v00799/m10097;v03915/m10303 v05448/m10334;v03921/m10303 v05434/m10334;v04073/m10305 v05545/m10336;v04085/m10305 v05559/m10336;v04078/m10305 v05503/m10336;v04091/m10305 v05580/m10336;v04097/m10305 v05566/m10336;v04496/m10309 v06213/m10337;v04502/m10309 v06227/m10337;v04508/m10309 v06255/m10337;v04508/m10311 v06234/m10337;v04513/m10309 v06241/m10337;v04565/m10313 v06465/m10338;v04577/m10313 v06479/m10338;v04570/m10313 v06416/m10338;v04589/m10313 v06507/m10338;v04583/m10313 v06486/m10338;v04595/m10313 v06493/m10338;v00761/m10098;v04700/m10317 v07016/m10339;v00782/m10097;v04705/m10317 v07023/m10339;v00798/m10098;v04719/m10317 v07036/m10339;v04726/m10317 v07030/m10339;v04756/m10319 v07134/m10341;v04763/m10319 v07141/m10341;v04763/m10320 v07108/m10341;v04775/m10319 v07154/m10341;v04781/m10319 v07148/m10341;v04993/m10322 v07412/m10343;v05000/m10321 v07419/m10343;v05006/m10322 v07437/m10343;v04999/m10322 v07424/m10345;v05011/m10322 v07431/m10343;v05219/m10323 v07502/m10347;v05233/m10323 v07509/m10347;v05226/m10323 v07484/m10347;v05254/m10323 v07527/m10347;v05247/m10323 v07514/m10349;v05261/m10323 v07521/m10347;v05415/m10324 v07569/m10351;v05420/m10325 v07576/m10351;v05448/m10324 v07593/m10351;v05434/m10324 v07580/m10353;v05441/m10324 v07587/m10351;v05545/m10326 v07653/m10355;v05552/m10326 v07660/m10355;v05503/m10326 v07636/m10355;v05580/m10326 v07677/m10355;v05566/m10326 v07664/m10357;v05573/m10326 v07671/m10355;v06213/m10327 v07826/m10359;v06220/m10327 v07833/m10359;v06255/m10327 v07839/m10359;v06234/m10327 v07734/m10359;v06241/m10327 v07766/m10359;v06248/m10327 v07799/m10359;v06465/m10328 v08026/m10361;v06472/m10328 v08033/m10361;v06416/m10328 v07896/m10361;v06507/m10328 v08039/m10361;v06486/m10328 v07934/m10361;v06493/m10328 v07966/m10361;v06500/m10328 v07999/m10361;v00760/m10097;v00780/m10097;v00797/m10097"
 
+def Row004From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape41, shape42, shape41, shape41, shape42, shape41, shape43, shape44, shape43, shape44, shape43, shape44, shape44, shape45, shape45, shape45, shape45, shape45, shape46, shape47, shape46, shape47, shape46, shape47, shape47, shape48, shape48, shape48, shape48, shape48, shape49, shape49, shape49, shape49, shape49, shape50, shape50, shape50, shape50, shape50, shape50, shape51, shape52, shape51, shape52, shape51, shape52, shape52, shape53, shape53, shape53, shape53, shape53, shape54, shape54, shape54, shape54, shape54, shape55, shape55, shape55, shape55, shape55, shape55, shape56, shape56, shape56, shape56, shape56, shape57, shape57, shape57, shape57, shape57, shape57, shape58, shape58, shape58, shape58, shape58, shape58, shape59, shape59, shape59, shape59, shape59, shape59, shape59, shape60, shape60, shape60]
+
 noncomputable def Row004From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row004From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 4) (Row004From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 4) (Row004From000Column j)
+      (stored _) (stored _) (Row004From000Shapes[j.val]?.getD shape0)
       (Row004From000Witnesses[j.val]?.getD []) (Row004From000[j.val]?.getD ([], [])).1
 
 abbrev Row004From000Claim (j : Fin 95) : Prop := Row004From000Test j = true
@@ -240,7 +255,8 @@ theorem Row004From000OK (j : Fin 95) (hupper : 4 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 4).val] = some F ∧
       decodeFlag root block.flags[(Row004From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row004From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row004From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 4) (Row004From000Column j) (stored _) (stored _) (Row004From000Shapes[j.val]?.getD shape0) _ _ (Row004From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -250,12 +266,14 @@ noncomputable def Row005From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row005From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;v00249/m10073;v00822/m10097;v00838/m10097;v00265/m10074;v00859/m10097;v00213/m10073;v00796/m10099;v00248/m10073;v00870/m10099;v00268/m10074;v00853/m10099;v00853/m10100;v01161/m10101;v01258/m10101;v01203/m10101;v01270/m10102;v01231/m10102;v00212/m10073;v01038/m10103;v00247/m10073;v01093/m10103;v00263/m10074;v01066/m10104;v01105/m10104;v01329/m10105;v01387/m10105;v01329/m10106;v01408/m10105;v01408/m10106;v01863/m10107;v01916/m10107;v01937/m10107;v01937/m10108;v01953/m10107;v02085/m10109;v02164/m10109;v02085/m10110;v02201/m10109;v02180/m10109;v02201/m10110;v00211/m10073;v01045/m10287;v00246/m10073;v01006/m10288;v00264/m10074;v01061/m10288;v01027/m10288;v01878/m10111;v01968/m10111;v01985/m10111;v01931/m10111;v02005/m10111;v01339/m10113;v01418/m10113;v01397/m10113;v01356/m10114;v01435/m10114;v02121/m10115;v02253/m10115;v02232/m10115;v02195/m10115;v02137/m10116;v02269/m10116;v02538/m10117;v02518/m10122;v02544/m10122;v02550/m10119;v02528/m10289;v02661/m10124;v02737/m10124;v02606/m10124;v02771/m10124;v02689/m10125;v02749/m10125;v02701/m10127;v02777/m10127;v02756/m10127;v02612/m10127;v02760/m10126;v02705/m10126;v03048/m10128;v03069/m10128;v02896/m10128;v03083/m10129;v02912/m10129;v02993/m10128;v03009/m10129;v00210/m10073;v00245/m10073;v00262/m10074"
 
+def Row005From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape21, shape22, shape22, shape21, shape22, shape23, shape24, shape23, shape24, shape23, shape24, shape24, shape25, shape25, shape25, shape25, shape25, shape26, shape27, shape26, shape27, shape26, shape27, shape27, shape28, shape28, shape28, shape28, shape28, shape29, shape29, shape29, shape29, shape29, shape30, shape30, shape30, shape30, shape30, shape30, shape31, shape32, shape31, shape32, shape31, shape32, shape32, shape33, shape33, shape33, shape33, shape33, shape34, shape34, shape34, shape34, shape34, shape35, shape35, shape35, shape35, shape35, shape35, shape36, shape36, shape36, shape36, shape36, shape37, shape37, shape37, shape37, shape37, shape37, shape38, shape38, shape38, shape38, shape38, shape38, shape39, shape39, shape39, shape39, shape39, shape39, shape39, shape40, shape40, shape40]
+
 noncomputable def Row005From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row005From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 5) (Row005From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 5) (Row005From000Column j)
+      (stored _) (stored _) (Row005From000Shapes[j.val]?.getD shape0)
       (Row005From000Witnesses[j.val]?.getD []) (Row005From000[j.val]?.getD ([], [])).1
 
 abbrev Row005From000Claim (j : Fin 95) : Prop := Row005From000Test j = true
@@ -272,7 +290,8 @@ theorem Row005From000OK (j : Fin 95) (hupper : 5 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 5).val] = some F ∧
       decodeFlag root block.flags[(Row005From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row005From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row005From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 5) (Row005From000Column j) (stored _) (stored _) (Row005From000Shapes[j.val]?.getD shape0) _ _ (Row005From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block310.Rows000From000
 end
@@ -290,12 +309,14 @@ noncomputable def Row006From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row006From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;v03816/m10290 v04821/m10329;v03822/m10291 v04801/m10330;v00859/m10097;v03828/m10290 v04827/m10329;v00784/m10097;v03881/m10295 v05007/m10331;v00821/m10097;v03887/m10295 v05050/m10331;v00858/m10097;v03896/m10297 v05054/m10332;v03896/m10299 v05035/m10332;v03985/m10301 v05240/m10333;v04029/m10301 v05345/m10333;v04010/m10301 v05282/m10333;v04049/m10301 v05359/m10333;v04042/m10301 v05352/m10333;v00783/m10097;v03909/m10303 v05427/m10334;v00820/m10097;v03928/m10303 v05453/m10335;v00857/m10097;v03941/m10303 v05465/m10335;v03948/m10303 v05458/m10335;v04085/m10305 v05559/m10336;v04103/m10305 v05622/m10336;v04085/m10307 v05517/m10336;v04115/m10305 v05643/m10336;v04115/m10307 v05629/m10336;v04502/m10309 v06227/m10337;v04519/m10309 v06304/m10337;v04531/m10309 v06332/m10337;v04531/m10311 v06311/m10337;v04537/m10309 v06318/m10337;v04577/m10313 v06479/m10338;v04601/m10313 v06556/m10338;v04577/m10315 v06430/m10338;v04619/m10313 v06584/m10338;v04612/m10313 v06563/m10338;v04619/m10315 v06570/m10338;v00782/m10097;v04705/m10317 v07023/m10339;v00819/m10097;v04700/m10318 v07043/m10339;v00856/m10097;v04726/m10318 v07070/m10339;v04719/m10318 v07056/m10339;v04763/m10319 v07141/m10341;v04788/m10319 v07161/m10341;v04794/m10319 v07115/m10341;v04808/m10319 v07188/m10341;v04815/m10319 v07174/m10341;v05000/m10321 v07419/m10343;v05018/m10321 v07444/m10343;v05036/m10321 v07468/m10343;v05029/m10322 v07430/m10345;v05043/m10321 v07456/m10345;v05233/m10323 v07509/m10347;v05310/m10323 v07534/m10347;v05275/m10323 v07491/m10347;v05331/m10323 v07558/m10347;v05324/m10323 v07520/m10349;v05338/m10323 v07546/m10349;v05420/m10325 v07576/m10351;v05415/m10325 v07600/m10351;v05441/m10325 v07622/m10351;v05434/m10325 v07586/m10353;v05448/m10325 v07611/m10353;v05552/m10326 v07660/m10355;v05587/m10326 v07684/m10355;v05510/m10326 v07643/m10355;v05615/m10326 v07706/m10355;v05601/m10326 v07670/m10357;v05608/m10326 v07695/m10357;v06220/m10327 v07833/m10359;v06262/m10327 v07846/m10359;v06297/m10327 v07859/m10359;v06276/m10327 v07741/m10359;v06283/m10327 v07773/m10359;v06290/m10327 v07806/m10359;v06472/m10328 v08033/m10361;v06514/m10328 v08046/m10361;v06423/m10328 v07903/m10361;v06549/m10328 v08059/m10361;v06528/m10328 v07941/m10361;v06535/m10328 v07973/m10361;v06542/m10328 v08006/m10361;v00780/m10097;v00817/m10097;v00854/m10097"
 
+def Row006From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape41, shape41, shape42, shape41, shape43, shape44, shape43, shape44, shape43, shape44, shape44, shape45, shape45, shape45, shape45, shape45, shape46, shape47, shape46, shape47, shape46, shape47, shape47, shape48, shape48, shape48, shape48, shape48, shape49, shape49, shape49, shape49, shape49, shape50, shape50, shape50, shape50, shape50, shape50, shape51, shape52, shape51, shape52, shape51, shape52, shape52, shape53, shape53, shape53, shape53, shape53, shape54, shape54, shape54, shape54, shape54, shape55, shape55, shape55, shape55, shape55, shape55, shape56, shape56, shape56, shape56, shape56, shape57, shape57, shape57, shape57, shape57, shape57, shape58, shape58, shape58, shape58, shape58, shape58, shape59, shape59, shape59, shape59, shape59, shape59, shape59, shape60, shape60, shape60]
+
 noncomputable def Row006From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row006From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 6) (Row006From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 6) (Row006From000Column j)
+      (stored _) (stored _) (Row006From000Shapes[j.val]?.getD shape0)
       (Row006From000Witnesses[j.val]?.getD []) (Row006From000[j.val]?.getD ([], [])).1
 
 abbrev Row006From000Claim (j : Fin 95) : Prop := Row006From000Test j = true
@@ -312,7 +333,8 @@ theorem Row006From000OK (j : Fin 95) (hupper : 6 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 6).val] = some F ∧
       decodeFlag root block.flags[(Row006From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row006From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row006From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 6) (Row006From000Column j) (stored _) (stored _) (Row006From000Shapes[j.val]?.getD shape0) _ _ (Row006From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -322,12 +344,14 @@ noncomputable def Row007From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row007From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;v03822/m10294 v04794/m10329;v00859/m10098;v03828/m10292 v04808/m10329;v00784/m10098;v03881/m10296 v05000/m10331;v00837/m10097;v03892/m10295 v05025/m10331;v00858/m10098;v03896/m10298 v05036/m10331;v03896/m10300 v05029/m10332;v03985/m10302 v05233/m10333;v04035/m10301 v05317/m10333;v04010/m10302 v05275/m10333;v04049/m10302 v05331/m10333;v04042/m10302 v05324/m10333;v00783/m10098;v03909/m10304 v05420/m10335;v00836/m10097;v03934/m10303 v05427/m10335;v00857/m10098;v03941/m10304 v05441/m10335;v03948/m10304 v05434/m10335;v04085/m10306 v05552/m10336;v04108/m10305 v05594/m10336;v04085/m10308 v05510/m10336;v04115/m10306 v05615/m10336;v04115/m10308 v05601/m10336;v04502/m10310 v06220/m10337;v04524/m10309 v06269/m10337;v04531/m10310 v06297/m10337;v04531/m10312 v06276/m10337;v04537/m10310 v06283/m10337;v04577/m10314 v06472/m10338;v04606/m10313 v06521/m10338;v04577/m10316 v06423/m10338;v04619/m10314 v06549/m10338;v04612/m10314 v06528/m10338;v04619/m10316 v06535/m10338;v00781/m10098;v04712/m10317 v07023/m10340;v00835/m10098;v04712/m10318 v07049/m10339;v00855/m10098;v04738/m10317 v07070/m10340;v04738/m10318 v07063/m10340;v04769/m10319 v07141/m10342;v04801/m10319 v07167/m10341;v04801/m10320 v07115/m10342;v04827/m10319 v07188/m10342;v04833/m10319 v07181/m10342;v05007/m10321 v07419/m10344;v05025/m10321 v07450/m10343;v05054/m10322 v07468/m10344;v05035/m10322 v07430/m10346;v05061/m10321 v07461/m10345;v05240/m10323 v07509/m10348;v05317/m10323 v07540/m10347;v05282/m10323 v07491/m10348;v05359/m10323 v07558/m10348;v05352/m10323 v07520/m10350;v05366/m10323 v07551/m10349;v05427/m10324 v07576/m10352;v05427/m10325 v07606/m10351;v05465/m10325 v07622/m10352;v05458/m10325 v07586/m10354;v05465/m10324 v07615/m10353;v05559/m10326 v07660/m10356;v05594/m10326 v07690/m10355;v05517/m10326 v07643/m10356;v05643/m10326 v07706/m10356;v05629/m10326 v07670/m10358;v05636/m10326 v07699/m10357;v06227/m10327 v07833/m10360;v06269/m10327 v07852/m10359;v06332/m10327 v07859/m10360;v06311/m10327 v07741/m10360;v06318/m10327 v07773/m10360;v06325/m10327 v07813/m10359;v06479/m10328 v08033/m10362;v06521/m10328 v08052/m10361;v06430/m10328 v07903/m10362;v06584/m10328 v08059/m10362;v06563/m10328 v07941/m10362;v06570/m10328 v07973/m10362;v06577/m10328 v08013/m10361;v00780/m10098;v00834/m10097;v00854/m10098"
 
+def Row007From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape41, shape42, shape41, shape43, shape44, shape43, shape44, shape43, shape44, shape44, shape45, shape45, shape45, shape45, shape45, shape46, shape47, shape46, shape47, shape46, shape47, shape47, shape48, shape48, shape48, shape48, shape48, shape49, shape49, shape49, shape49, shape49, shape50, shape50, shape50, shape50, shape50, shape50, shape51, shape52, shape51, shape52, shape51, shape52, shape52, shape53, shape53, shape53, shape53, shape53, shape54, shape54, shape54, shape54, shape54, shape55, shape55, shape55, shape55, shape55, shape55, shape56, shape56, shape56, shape56, shape56, shape57, shape57, shape57, shape57, shape57, shape57, shape58, shape58, shape58, shape58, shape58, shape58, shape59, shape59, shape59, shape59, shape59, shape59, shape59, shape60, shape60, shape60]
+
 noncomputable def Row007From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row007From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 7) (Row007From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 7) (Row007From000Column j)
+      (stored _) (stored _) (Row007From000Shapes[j.val]?.getD shape0)
       (Row007From000Witnesses[j.val]?.getD []) (Row007From000[j.val]?.getD ([], [])).1
 
 abbrev Row007From000Claim (j : Fin 95) : Prop := Row007From000Test j = true
@@ -344,7 +368,8 @@ theorem Row007From000OK (j : Fin 95) (hupper : 7 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 7).val] = some F ∧
       decodeFlag root block.flags[(Row007From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row007From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row007From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 7) (Row007From000Column j) (stored _) (stored _) (Row007From000Shapes[j.val]?.getD shape0) _ _ (Row007From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block310.Rows000From000
 end
@@ -362,12 +387,14 @@ noncomputable def Row008From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row008From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;v00234/m10074;v00875/m10097;v00209/m10074;v00779/m10099;v00268/m10074;v00853/m10099;v00244/m10074;v00816/m10099;v00833/m10099;v01155/m10102;v01270/m10102;v01237/m10101;v01252/m10102;v01197/m10102;v00197/m10074;v01050/m10104;v00263/m10074;v01066/m10104;v00232/m10074;v01011/m10104;v01032/m10104;v01350/m10105;v01408/m10105;v01371/m10106;v01429/m10105;v01445/m10105;v01884/m10107;v01937/m10107;v01974/m10107;v01990/m10107;v02011/m10107;v02127/m10109;v02201/m10109;v02148/m10110;v02259/m10109;v02238/m10109;v02275/m10109;v00198/m10074;v01027/m10287;v00264/m10074;v01061/m10288;v00233/m10074;v01082/m10287;v01100/m10287;v01858/m10111;v01931/m10111;v01931/m10112;v01911/m10111;v01948/m10111;v01318/m10113;v01397/m10113;v01377/m10114;v01314/m10114;v01393/m10114;v02079/m10115;v02195/m10115;v02174/m10116;v02158/m10116;v02074/m10116;v02190/m10116;v02528/m10123;v02544/m10122;v02515/m10123;v02533/m10120;v02541/m10289;v02716/m10124;v02771/m10124;v02618/m10125;v02783/m10125;v02710/m10125;v02765/m10125;v02646/m10127;v02756/m10127;v02722/m10127;v02591/m10127;v02743/m10127;v02684/m10126;v03043/m10129;v03083/m10129;v02917/m10128;v03064/m10129;v02891/m10129;v03014/m10128;v02988/m10129;v00196/m10074;v00262/m10074;v00231/m10074"
 
+def Row008From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape21, shape22, shape23, shape24, shape23, shape24, shape23, shape24, shape24, shape25, shape25, shape25, shape25, shape25, shape26, shape27, shape26, shape27, shape26, shape27, shape27, shape28, shape28, shape28, shape28, shape28, shape29, shape29, shape29, shape29, shape29, shape30, shape30, shape30, shape30, shape30, shape30, shape31, shape32, shape31, shape32, shape31, shape32, shape32, shape33, shape33, shape33, shape33, shape33, shape34, shape34, shape34, shape34, shape34, shape35, shape35, shape35, shape35, shape35, shape35, shape36, shape36, shape36, shape36, shape36, shape37, shape37, shape37, shape37, shape37, shape37, shape38, shape38, shape38, shape38, shape38, shape38, shape39, shape39, shape39, shape39, shape39, shape39, shape39, shape40, shape40, shape40]
+
 noncomputable def Row008From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row008From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 8) (Row008From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 8) (Row008From000Column j)
+      (stored _) (stored _) (Row008From000Shapes[j.val]?.getD shape0)
       (Row008From000Witnesses[j.val]?.getD []) (Row008From000[j.val]?.getD ([], [])).1
 
 abbrev Row008From000Claim (j : Fin 95) : Prop := Row008From000Test j = true
@@ -384,7 +411,8 @@ theorem Row008From000OK (j : Fin 95) (hupper : 8 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 8).val] = some F ∧
       decodeFlag root block.flags[(Row008From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row008From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row008From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 8) (Row008From000Column j) (stored _) (stored _) (Row008From000Shapes[j.val]?.getD shape0) _ _ (Row008From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -394,12 +422,14 @@ noncomputable def Row009From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row009From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;v03833/m10290 v04839/m10329;v00800/m10097;v03880/m10297 v05006/m10332;v00858/m10097;v03896/m10297 v05054/m10332;v00874/m10097;v03886/m10297 v05049/m10332;v03891/m10297 v05024/m10332;v03997/m10301 v05254/m10333;v04049/m10301 v05359/m10333;v04022/m10301 v05296/m10333;v04067/m10301 v05394/m10333;v04061/m10301 v05380/m10333;v00799/m10097;v03915/m10303 v05448/m10334;v00857/m10097;v03941/m10303 v05465/m10335;v00873/m10097;v03954/m10303 v05484/m10335;v03960/m10303 v05477/m10335;v04091/m10305 v05580/m10336;v04115/m10305 v05643/m10336;v04097/m10307 v05538/m10336;v04121/m10305 v05685/m10336;v04126/m10305 v05664/m10336;v04508/m10309 v06255/m10337;v04531/m10309 v06332/m10337;v04543/m10309 v06402/m10337;v04548/m10309 v06360/m10337;v04554/m10309 v06381/m10337;v04589/m10313 v06507/m10338;v04619/m10313 v06584/m10338;v04595/m10315 v06458/m10338;v04636/m10313 v06654/m10338;v04630/m10313 v06612/m10338;v04641/m10313 v06633/m10338;v00798/m10098;v04719/m10317 v07036/m10339;v00856/m10097;v04726/m10318 v07070/m10339;v00872/m10098;v04745/m10317 v07096/m10339;v04750/m10317 v07090/m10339;v04775/m10319 v07154/m10341;v04808/m10319 v07188/m10341;v04808/m10320 v07128/m10341;v04839/m10319 v07214/m10341;v04845/m10319 v07208/m10341;v05006/m10322 v07437/m10343;v05036/m10321 v07468/m10343;v05049/m10322 v07473/m10345;v05024/m10322 v07436/m10345;v05060/m10322 v07467/m10345;v05254/m10323 v07527/m10347;v05331/m10323 v07558/m10347;v05296/m10323 v07496/m10349;v05394/m10323 v07563/m10349;v05380/m10323 v07526/m10349;v05401/m10323 v07557/m10349;v05448/m10324 v07593/m10351;v05441/m10325 v07622/m10351;v05484/m10325 v07626/m10353;v05477/m10325 v07592/m10353;v05489/m10325 v07621/m10353;v05580/m10326 v07677/m10355;v05615/m10326 v07706/m10355;v05538/m10326 v07647/m10357;v05685/m10326 v07710/m10357;v05664/m10326 v07676/m10357;v05678/m10326 v07705/m10357;v06255/m10327 v07839/m10359;v06297/m10327 v07859/m10359;v06402/m10327 v07865/m10359;v06360/m10327 v07747/m10359;v06381/m10327 v07779/m10359;v06395/m10327 v07820/m10359;v06507/m10328 v08039/m10361;v06549/m10328 v08059/m10361;v06458/m10328 v07909/m10361;v06654/m10328 v08065/m10361;v06612/m10328 v07947/m10361;v06633/m10328 v07979/m10361;v06647/m10328 v08020/m10361;v00797/m10097;v00854/m10097;v00871/m10097"
 
+def Row009From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape41, shape43, shape44, shape43, shape44, shape43, shape44, shape44, shape45, shape45, shape45, shape45, shape45, shape46, shape47, shape46, shape47, shape46, shape47, shape47, shape48, shape48, shape48, shape48, shape48, shape49, shape49, shape49, shape49, shape49, shape50, shape50, shape50, shape50, shape50, shape50, shape51, shape52, shape51, shape52, shape51, shape52, shape52, shape53, shape53, shape53, shape53, shape53, shape54, shape54, shape54, shape54, shape54, shape55, shape55, shape55, shape55, shape55, shape55, shape56, shape56, shape56, shape56, shape56, shape57, shape57, shape57, shape57, shape57, shape57, shape58, shape58, shape58, shape58, shape58, shape58, shape59, shape59, shape59, shape59, shape59, shape59, shape59, shape60, shape60, shape60]
+
 noncomputable def Row009From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row009From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 9) (Row009From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 9) (Row009From000Column j)
+      (stored _) (stored _) (Row009From000Shapes[j.val]?.getD shape0)
       (Row009From000Witnesses[j.val]?.getD []) (Row009From000[j.val]?.getD ([], [])).1
 
 abbrev Row009From000Claim (j : Fin 95) : Prop := Row009From000Test j = true
@@ -416,7 +446,8 @@ theorem Row009From000OK (j : Fin 95) (hupper : 9 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 9).val] = some F ∧
       decodeFlag root block.flags[(Row009From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row009From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row009From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 9) (Row009From000Column j) (stored _) (stored _) (Row009From000Shapes[j.val]?.getD shape0) _ _ (Row009From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block310.Rows008From000
 end
@@ -434,12 +465,14 @@ noncomputable def Row010From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row010From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;v00179/m10073;v00763/m10099;v00209/m10073;v00800/m10099;v00213/m10074;v00784/m10099;v00784/m10100;v01119/m10101;v01160/m10101;v01139/m10101;v01160/m10102;v01139/m10102;v00178/m10074;v01015/m10103;v00208/m10073;v01036/m10103;v00207/m10074;v01049/m10104;v01070/m10103;v01290/m10105;v01327/m10105;v01306/m10106;v01348/m10105;v01369/m10105;v01846/m10107;v01862/m10107;v01883/m10107;v01883/m10108;v01899/m10107;v02047/m10109;v02084/m10109;v02063/m10110;v02126/m10109;v02105/m10109;v02147/m10109;v00178/m10073;v01015/m10287;v00207/m10073;v01049/m10288;v00208/m10074;v01036/m10287;v01070/m10287;v01846/m10111;v01883/m10111;v01883/m10112;v01862/m10111;v01899/m10111;v01290/m10113;v01348/m10113;v01327/m10113;v01306/m10114;v01369/m10113;v02047/m10115;v02126/m10115;v02105/m10115;v02084/m10115;v02063/m10116;v02147/m10115;v02525/m10363;v02536/m10117;v02536/m10123;v02549/m10118;v02549/m10364;v02637/m10124;v02658/m10124;v02582/m10124;v02713/m10124;v02672/m10125;v02692/m10124;v02637/m10127;v02713/m10127;v02658/m10127;v02582/m10127;v02692/m10127;v02672/m10126;v03029/m10128;v03047/m10128;v02874/m10128;v03047/m10129;v02874/m10129;v02971/m10128;v02971/m10129;v00177/m10074;v00206/m10073;v00206/m10074"
 
+def Row010From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape61, shape62, shape61, shape62, shape61, shape62, shape62, shape63, shape63, shape63, shape63, shape63, shape64, shape65, shape64, shape65, shape64, shape65, shape65, shape66, shape66, shape66, shape66, shape66, shape67, shape67, shape67, shape67, shape67, shape68, shape68, shape68, shape68, shape68, shape68, shape69, shape70, shape69, shape70, shape69, shape70, shape70, shape71, shape71, shape71, shape71, shape71, shape72, shape72, shape72, shape72, shape72, shape73, shape73, shape73, shape73, shape73, shape73, shape74, shape74, shape74, shape74, shape74, shape75, shape75, shape75, shape75, shape75, shape75, shape76, shape76, shape76, shape76, shape76, shape76, shape77, shape77, shape77, shape77, shape77, shape77, shape77, shape78, shape78, shape78]
+
 noncomputable def Row010From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row010From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 10) (Row010From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 10) (Row010From000Column j)
+      (stored _) (stored _) (Row010From000Shapes[j.val]?.getD shape0)
       (Row010From000Witnesses[j.val]?.getD []) (Row010From000[j.val]?.getD ([], [])).1
 
 abbrev Row010From000Claim (j : Fin 95) : Prop := Row010From000Test j = true
@@ -456,7 +489,8 @@ theorem Row010From000OK (j : Fin 95) (hupper : 10 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 10).val] = some F ∧
       decodeFlag root block.flags[(Row010From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row010From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row010From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 10) (Row010From000Column j) (stored _) (stored _) (Row010From000Shapes[j.val]?.getD shape0) _ _ (Row010From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -466,12 +500,14 @@ noncomputable def Row011From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row011From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;v03798/m10365 v04755/m10388;v00800/m10099;v03809/m10365 v04774/m10388;v00784/m10099;v03804/m10365 v04768/m10388;v03804/m10367 v04762/m10389;v03971/m10368 v05218/m10390;v03996/m10368 v05253/m10390;v03990/m10368 v05246/m10390;v03984/m10368 v05239/m10390;v03977/m10368 v05225/m10390;v00757/m10100;v04699/m10369 v07014/m10391;v00794/m10100;v04718/m10369 v07034/m10391;v00777/m10099;v04704/m10370 v07021/m10391;v04725/m10369 v07028/m10391;v04993/m10372 v07410/m10392;v05007/m10371 v07435/m10392;v05000/m10371 v07423/m10392;v04999/m10372 v07417/m10392;v05011/m10372 v07429/m10392;v04755/m10373 v07132/m10394;v04774/m10373 v07152/m10394;v04762/m10373 v07139/m10394;v04762/m10374 v07106/m10394;v04780/m10373 v07146/m10394;v05218/m10375 v07500/m10395;v05253/m10375 v07525/m10395;v05246/m10375 v07513/m10395;v05232/m10375 v07507/m10395;v05225/m10375 v07482/m10395;v05260/m10375 v07519/m10395;v00758/m10099;v03900/m10376 v05412/m10397;v00795/m10099;v03913/m10376 v05445/m10397;v00778/m10099;v03907/m10376 v05424/m10397;v03919/m10376 v05431/m10397;v04495/m10377 v06211/m10399;v04507/m10377 v06253/m10399;v04507/m10378 v06232/m10399;v04501/m10377 v06225/m10399;v04512/m10377 v06239/m10399;v04071/m10379 v05542/m10400;v04089/m10379 v05577/m10400;v04083/m10379 v05556/m10400;v04076/m10380 v05500/m10400;v04095/m10379 v05563/m10400;v04564/m10381 v06463/m10401;v04588/m10381 v06505/m10401;v04582/m10381 v06484/m10401;v04576/m10381 v06477/m10401;v04569/m10382 v06414/m10401;v04594/m10381 v06491/m10401;v05412/m10383 v07566/m10403;v05445/m10383 v07590/m10403;v05418/m10384 v07573/m10403;v05438/m10383 v07584/m10403;v05431/m10383 v07579/m10403;v06211/m10385 v07825/m10404;v06253/m10385 v07838/m10404;v06232/m10385 v07733/m10404;v06218/m10385 v07832/m10404;v06246/m10385 v07798/m10404;v06239/m10385 v07765/m10404;v05542/m10386 v07650/m10406;v05577/m10386 v07674/m10406;v05549/m10386 v07657/m10406;v05500/m10386 v07633/m10406;v05570/m10386 v07668/m10406;v05563/m10386 v07663/m10406;v06463/m10387 v08025/m10407;v06505/m10387 v08038/m10407;v06484/m10387 v07933/m10407;v06470/m10387 v08032/m10407;v06414/m10387 v07895/m10407;v06498/m10387 v07998/m10407;v06491/m10387 v07965/m10407;v00756/m10099;v00793/m10099;v00775/m10099"
 
+def Row011From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape79, shape80, shape79, shape80, shape79, shape79, shape81, shape81, shape81, shape81, shape81, shape82, shape83, shape82, shape83, shape82, shape83, shape83, shape84, shape84, shape84, shape84, shape84, shape85, shape85, shape85, shape85, shape85, shape86, shape86, shape86, shape86, shape86, shape86, shape87, shape88, shape87, shape88, shape87, shape88, shape88, shape89, shape89, shape89, shape89, shape89, shape90, shape90, shape90, shape90, shape90, shape91, shape91, shape91, shape91, shape91, shape91, shape92, shape92, shape92, shape92, shape92, shape93, shape93, shape93, shape93, shape93, shape93, shape94, shape94, shape94, shape94, shape94, shape94, shape95, shape95, shape95, shape95, shape95, shape95, shape95, shape96, shape96, shape96]
+
 noncomputable def Row011From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row011From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 11) (Row011From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 11) (Row011From000Column j)
+      (stored _) (stored _) (Row011From000Shapes[j.val]?.getD shape0)
       (Row011From000Witnesses[j.val]?.getD []) (Row011From000[j.val]?.getD ([], [])).1
 
 abbrev Row011From000Claim (j : Fin 95) : Prop := Row011From000Test j = true
@@ -488,7 +524,8 @@ theorem Row011From000OK (j : Fin 95) (hupper : 11 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 11).val] = some F ∧
       decodeFlag root block.flags[(Row011From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row011From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row011From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 11) (Row011From000Column j) (stored _) (stored _) (Row011From000Shapes[j.val]?.getD shape0) _ _ (Row011From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block310.Rows008From000
 end
@@ -512,12 +549,14 @@ noncomputable def Row012From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row012From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;v00244/m10073;v00874/m10099;v00268/m10073;v00858/m10099;v00858/m10100;v01160/m10101;v01257/m10101;v01202/m10101;v01271/m10101;v01236/m10102;v00208/m10073;v01036/m10103;v00243/m10073;v01091/m10103;v00267/m10074;v01065/m10104;v01104/m10104;v01327/m10105;v01385/m10106;v01326/m10106;v01406/m10105;v01405/m10106;v01862/m10107;v01915/m10107;v01936/m10107;v01936/m10108;v01952/m10107;v02084/m10109;v02163/m10110;v02083/m10110;v02200/m10109;v02179/m10110;v02199/m10110;v00207/m10073;v01049/m10288;v00242/m10073;v01010/m10288;v00267/m10073;v01065/m10288;v01031/m10288;v01883/m10111;v01973/m10111;v01989/m10111;v01936/m10111;v02010/m10111;v01348/m10113;v01427/m10113;v01406/m10113;v01368/m10114;v01443/m10114;v02126/m10115;v02258/m10115;v02237/m10115;v02200/m10115;v02146/m10116;v02274/m10116;v02536/m10117;v02520/m10122;v02545/m10120;v02547/m10119;v02532/m10122;v02658/m10124;v02734/m10124;v02603/m10124;v02768/m10124;v02688/m10125;v02748/m10125;v02713/m10127;v02782/m10126;v02768/m10127;v02617/m10126;v02764/m10126;v02709/m10126;v03047/m10128;v03068/m10128;v02895/m10128;v03084/m10128;v02916/m10129;v02992/m10128;v03013/m10129;v00206/m10073;v00241/m10073;v00266/m10074"
 
+def Row012From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape61, shape62, shape61, shape62, shape62, shape63, shape63, shape63, shape63, shape63, shape64, shape65, shape64, shape65, shape64, shape65, shape65, shape66, shape66, shape66, shape66, shape66, shape67, shape67, shape67, shape67, shape67, shape68, shape68, shape68, shape68, shape68, shape68, shape69, shape70, shape69, shape70, shape69, shape70, shape70, shape71, shape71, shape71, shape71, shape71, shape72, shape72, shape72, shape72, shape72, shape73, shape73, shape73, shape73, shape73, shape73, shape74, shape74, shape74, shape74, shape74, shape75, shape75, shape75, shape75, shape75, shape75, shape76, shape76, shape76, shape76, shape76, shape76, shape77, shape77, shape77, shape77, shape77, shape77, shape77, shape78, shape78, shape78]
+
 noncomputable def Row012From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row012From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 12) (Row012From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 12) (Row012From000Column j)
+      (stored _) (stored _) (Row012From000Shapes[j.val]?.getD shape0)
       (Row012From000Witnesses[j.val]?.getD []) (Row012From000[j.val]?.getD ([], [])).1
 
 abbrev Row012From000Claim (j : Fin 95) : Prop := Row012From000Test j = true
@@ -534,7 +573,8 @@ theorem Row012From000OK (j : Fin 95) (hupper : 12 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 12).val] = some F ∧
       decodeFlag root block.flags[(Row012From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row012From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row012From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 12) (Row012From000Column j) (stored _) (stored _) (Row012From000Shapes[j.val]?.getD shape0) _ _ (Row012From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -544,12 +584,14 @@ noncomputable def Row013From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row013From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;v03832/m10365 v04838/m10388;v00858/m10099;v03827/m10365 v04826/m10388;v03827/m10367 v04807/m10389;v03996/m10368 v05253/m10390;v04066/m10368 v05393/m10390;v04060/m10368 v05379/m10390;v04048/m10368 v05358/m10390;v04021/m10368 v05295/m10390;v00794/m10100;v04718/m10369 v07034/m10391;v00868/m10100;v04744/m10369 v07094/m10391;v00851/m10099;v04724/m10370 v07068/m10391;v04749/m10370 v07088/m10391;v05007/m10371 v07435/m10392;v05050/m10371 v07472/m10392;v05025/m10371 v07435/m10393;v05035/m10372 v07466/m10392;v05061/m10371 v07466/m10393;v04774/m10373 v07152/m10394;v04838/m10373 v07212/m10394;v04807/m10373 v07186/m10394;v04807/m10374 v07126/m10394;v04844/m10373 v07206/m10394;v05253/m10375 v07525/m10395;v05393/m10375 v07562/m10395;v05379/m10375 v07525/m10396;v05330/m10375 v07556/m10395;v05295/m10375 v07495/m10395;v05400/m10375 v07556/m10396;v00795/m10099;v03913/m10376 v05445/m10397;v00869/m10099;v03952/m10376 v05480/m10398;v00852/m10099;v03939/m10376 v05461/m10398;v03958/m10376 v05473/m10398;v04507/m10377 v06253/m10399;v04542/m10377 v06400/m10399;v04547/m10377 v06358/m10399;v04530/m10377 v06330/m10399;v04553/m10377 v06379/m10399;v04089/m10379 v05577/m10400;v04119/m10379 v05682/m10400;v04113/m10379 v05640/m10400;v04094/m10380 v05535/m10400;v04124/m10380 v05661/m10400;v04588/m10381 v06505/m10401;v04635/m10381 v06652/m10401;v04629/m10381 v06610/m10401;v04618/m10381 v06582/m10401;v04593/m10382 v06456/m10401;v04640/m10382 v06631/m10401;v05445/m10383 v07590/m10403;v05480/m10384 v07625/m10403;v05437/m10384 v07619/m10403;v05487/m10384 v07620/m10402;v05473/m10384 v07591/m10402;v06253/m10385 v07838/m10404;v06400/m10385 v07864/m10404;v06358/m10385 v07746/m10404;v06295/m10385 v07858/m10404;v06393/m10385 v07819/m10404;v06379/m10385 v07778/m10404;v05577/m10386 v07674/m10406;v05682/m10386 v07709/m10406;v05612/m10386 v07703/m10406;v05535/m10386 v07646/m10406;v05675/m10386 v07704/m10405;v05661/m10386 v07675/m10405;v06505/m10387 v08038/m10407;v06652/m10387 v08064/m10407;v06610/m10387 v07946/m10407;v06547/m10387 v08058/m10407;v06456/m10387 v07908/m10407;v06645/m10387 v08019/m10407;v06631/m10387 v07978/m10407;v00793/m10099;v00867/m10099;v00849/m10099"
 
+def Row013From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape79, shape80, shape79, shape79, shape81, shape81, shape81, shape81, shape81, shape82, shape83, shape82, shape83, shape82, shape83, shape83, shape84, shape84, shape84, shape84, shape84, shape85, shape85, shape85, shape85, shape85, shape86, shape86, shape86, shape86, shape86, shape86, shape87, shape88, shape87, shape88, shape87, shape88, shape88, shape89, shape89, shape89, shape89, shape89, shape90, shape90, shape90, shape90, shape90, shape91, shape91, shape91, shape91, shape91, shape91, shape92, shape92, shape92, shape92, shape92, shape93, shape93, shape93, shape93, shape93, shape93, shape94, shape94, shape94, shape94, shape94, shape94, shape95, shape95, shape95, shape95, shape95, shape95, shape95, shape96, shape96, shape96]
+
 noncomputable def Row013From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row013From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 13) (Row013From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 13) (Row013From000Column j)
+      (stored _) (stored _) (Row013From000Shapes[j.val]?.getD shape0)
       (Row013From000Witnesses[j.val]?.getD []) (Row013From000[j.val]?.getD ([], [])).1
 
 abbrev Row013From000Claim (j : Fin 95) : Prop := Row013From000Test j = true
@@ -566,7 +608,8 @@ theorem Row013From000OK (j : Fin 95) (hupper : 13 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 13).val] = some F ∧
       decodeFlag root block.flags[(Row013From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row013From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row013From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 13) (Row013From000Column j) (stored _) (stored _) (Row013From000Shapes[j.val]?.getD shape0) _ _ (Row013From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block310.Rows008From000
 end
@@ -584,12 +627,14 @@ noncomputable def Row014From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row014From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;v00248/m10074;v00821/m10099;v00837/m10099;v01160/m10102;v01271/m10101;v01236/m10101;v01257/m10102;v01202/m10102;v00207/m10074;v01049/m10104;v00267/m10074;v01065/m10104;v00242/m10074;v01010/m10104;v01031/m10104;v01348/m10105;v01406/m10105;v01368/m10106;v01427/m10105;v01443/m10106;v01883/m10107;v01936/m10107;v01973/m10107;v01989/m10107;v02010/m10107;v02126/m10109;v02200/m10109;v02146/m10110;v02258/m10109;v02237/m10109;v02274/m10110;v00208/m10074;v01036/m10287;v00267/m10073;v01065/m10288;v00243/m10074;v01091/m10287;v01104/m10288;v01862/m10111;v01936/m10111;v01936/m10112;v01915/m10111;v01952/m10111;v01327/m10113;v01406/m10113;v01385/m10114;v01326/m10114;v01405/m10114;v02084/m10115;v02200/m10115;v02179/m10116;v02163/m10116;v02083/m10116;v02199/m10116;v02536/m10123;v02545/m10120;v02520/m10120;v02532/m10120;v02547/m10289;v02713/m10124;v02768/m10124;v02617/m10125;v02782/m10125;v02709/m10125;v02764/m10125;v02658/m10127;v02768/m10127;v02734/m10127;v02603/m10127;v02748/m10126;v02688/m10126;v03047/m10129;v03084/m10128;v02916/m10128;v03068/m10129;v02895/m10129;v03013/m10128;v02992/m10129;v00206/m10074;v00266/m10074;v00241/m10074"
 
+def Row014From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape61, shape62, shape62, shape63, shape63, shape63, shape63, shape63, shape64, shape65, shape64, shape65, shape64, shape65, shape65, shape66, shape66, shape66, shape66, shape66, shape67, shape67, shape67, shape67, shape67, shape68, shape68, shape68, shape68, shape68, shape68, shape69, shape70, shape69, shape70, shape69, shape70, shape70, shape71, shape71, shape71, shape71, shape71, shape72, shape72, shape72, shape72, shape72, shape73, shape73, shape73, shape73, shape73, shape73, shape74, shape74, shape74, shape74, shape74, shape75, shape75, shape75, shape75, shape75, shape75, shape76, shape76, shape76, shape76, shape76, shape76, shape77, shape77, shape77, shape77, shape77, shape77, shape77, shape78, shape78, shape78]
+
 noncomputable def Row014From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row014From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 14) (Row014From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 14) (Row014From000Column j)
+      (stored _) (stored _) (Row014From000Shapes[j.val]?.getD shape0)
       (Row014From000Witnesses[j.val]?.getD []) (Row014From000[j.val]?.getD ([], [])).1
 
 abbrev Row014From000Claim (j : Fin 95) : Prop := Row014From000Test j = true
@@ -606,7 +651,8 @@ theorem Row014From000OK (j : Fin 95) (hupper : 14 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 14).val] = some F ∧
       decodeFlag root block.flags[(Row014From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row014From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row014From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 14) (Row014From000Column j) (stored _) (stored _) (Row014From000Shapes[j.val]?.getD shape0) _ _ (Row014From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -616,12 +662,14 @@ noncomputable def Row015From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row015From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;v03815/m10365 v04820/m10388;v03821/m10366 v04800/m10389;v03984/m10368 v05239/m10390;v04048/m10368 v05358/m10390;v04041/m10368 v05351/m10390;v04028/m10368 v05344/m10390;v04009/m10368 v05281/m10390;v00777/m10099;v04704/m10370 v07021/m10391;v00851/m10099;v04724/m10370 v07068/m10391;v00814/m10099;v04698/m10370 v07041/m10391;v04717/m10370 v07054/m10391;v04999/m10372 v07417/m10392;v05035/m10372 v07466/m10392;v05029/m10372 v07429/m10393;v05017/m10372 v07442/m10392;v05042/m10372 v07455/m10392;v04762/m10373 v07139/m10394;v04807/m10373 v07186/m10394;v04787/m10373 v07159/m10394;v04793/m10373 v07113/m10394;v04814/m10373 v07172/m10394;v05232/m10375 v07507/m10395;v05330/m10375 v07556/m10395;v05323/m10375 v07519/m10396;v05309/m10375 v07532/m10395;v05274/m10375 v07489/m10395;v05337/m10375 v07545/m10395;v00778/m10099;v03907/m10376 v05424/m10397;v00852/m10099;v03939/m10376 v05461/m10398;v00815/m10099;v03926/m10376 v05451/m10398;v03946/m10376 v05456/m10398;v04501/m10377 v06225/m10399;v04530/m10377 v06330/m10399;v04530/m10378 v06309/m10399;v04518/m10377 v06302/m10399;v04536/m10377 v06316/m10399;v04083/m10379 v05556/m10400;v04113/m10379 v05640/m10400;v04101/m10380 v05619/m10400;v04082/m10380 v05514/m10400;v04112/m10380 v05626/m10400;v04576/m10381 v06477/m10401;v04618/m10381 v06582/m10401;v04611/m10382 v06561/m10401;v04600/m10382 v06554/m10401;v04575/m10382 v06428/m10401;v04617/m10382 v06568/m10401;v05418/m10384 v07573/m10403;v05437/m10384 v07619/m10403;v05411/m10384 v07597/m10403;v05444/m10384 v07610/m10403;v05430/m10384 v07585/m10402;v06218/m10385 v07832/m10404;v06295/m10385 v07858/m10404;v06274/m10385 v07740/m10404;v06260/m10385 v07845/m10404;v06288/m10385 v07805/m10404;v06281/m10385 v07772/m10404;v05549/m10386 v07657/m10406;v05612/m10386 v07703/m10406;v05584/m10386 v07681/m10406;v05507/m10386 v07640/m10406;v05605/m10386 v07694/m10406;v05598/m10386 v07669/m10405;v06470/m10387 v08032/m10407;v06547/m10387 v08058/m10407;v06526/m10387 v07940/m10407;v06512/m10387 v08045/m10407;v06421/m10387 v07902/m10407;v06540/m10387 v08005/m10407;v06533/m10387 v07972/m10407;v00775/m10099;v00849/m10099;v00812/m10099"
 
+def Row015From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape79, shape79, shape81, shape81, shape81, shape81, shape81, shape82, shape83, shape82, shape83, shape82, shape83, shape83, shape84, shape84, shape84, shape84, shape84, shape85, shape85, shape85, shape85, shape85, shape86, shape86, shape86, shape86, shape86, shape86, shape87, shape88, shape87, shape88, shape87, shape88, shape88, shape89, shape89, shape89, shape89, shape89, shape90, shape90, shape90, shape90, shape90, shape91, shape91, shape91, shape91, shape91, shape91, shape92, shape92, shape92, shape92, shape92, shape93, shape93, shape93, shape93, shape93, shape93, shape94, shape94, shape94, shape94, shape94, shape94, shape95, shape95, shape95, shape95, shape95, shape95, shape95, shape96, shape96, shape96]
+
 noncomputable def Row015From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row015From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 15) (Row015From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 15) (Row015From000Column j)
+      (stored _) (stored _) (Row015From000Shapes[j.val]?.getD shape0)
       (Row015From000Witnesses[j.val]?.getD []) (Row015From000[j.val]?.getD ([], [])).1
 
 abbrev Row015From000Claim (j : Fin 95) : Prop := Row015From000Test j = true
@@ -638,7 +686,8 @@ theorem Row015From000OK (j : Fin 95) (hupper : 15 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 15).val] = some F ∧
       decodeFlag root block.flags[(Row015From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row015From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row015From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 15) (Row015From000Column j) (stored _) (stored _) (Row015From000Shapes[j.val]?.getD shape0) _ _ (Row015From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block310.Rows008From000
 end
@@ -656,12 +705,14 @@ noncomputable def Row016From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row016From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;v03821/m10408 v04793/m10388;v03984/m10409 v05232/m10390;v04048/m10409 v05330/m10390;v04041/m10409 v05323/m10390;v04034/m10368 v05316/m10390;v04009/m10409 v05274/m10390;v00776/m10100;v04711/m10369 v07021/m10470;v00850/m10100;v04737/m10369 v07068/m10470;v00831/m10100;v04710/m10370 v07047/m10391;v04736/m10370 v07061/m10470;v05006/m10372 v07417/m10473;v05054/m10372 v07466/m10473;v05036/m10371 v07429/m10474;v05024/m10372 v07448/m10392;v05060/m10372 v07460/m10473;v04768/m10373 v07139/m10477;v04826/m10373 v07186/m10477;v04800/m10373 v07165/m10394;v04800/m10374 v07113/m10477;v04832/m10373 v07179/m10477;v05239/m10375 v07507/m10479;v05358/m10375 v07556/m10479;v05351/m10375 v07519/m10480;v05316/m10375 v07538/m10395;v05281/m10375 v07489/m10479;v05365/m10375 v07550/m10479;v00778/m10100;v03907/m10428 v05418/m10398;v00852/m10100;v03939/m10428 v05437/m10398;v00832/m10099;v03932/m10376 v05423/m10398;v03946/m10428 v05430/m10398;v04501/m10430 v06218/m10399;v04530/m10430 v06295/m10399;v04530/m10431 v06274/m10399;v04523/m10377 v06267/m10399;v04536/m10430 v06281/m10399;v04083/m10434 v05549/m10400;v04113/m10434 v05612/m10400;v04106/m10380 v05591/m10400;v04082/m10435 v05507/m10400;v04112/m10435 v05598/m10400;v04576/m10437 v06470/m10401;v04618/m10437 v06547/m10401;v04611/m10438 v06526/m10401;v04605/m10382 v06519/m10401;v04575/m10438 v06421/m10401;v04617/m10438 v06533/m10401;v05424/m10383 v07573/m10505;v05461/m10384 v07619/m10505;v05423/m10384 v07603/m10403;v05462/m10383 v07614/m10505;v05456/m10384 v07585/m10504;v06225/m10385 v07832/m10508;v06330/m10385 v07858/m10508;v06309/m10385 v07740/m10508;v06267/m10385 v07851/m10404;v06323/m10385 v07812/m10404;v06316/m10385 v07772/m10508;v05556/m10386 v07657/m10511;v05640/m10386 v07703/m10511;v05591/m10386 v07687/m10406;v05514/m10386 v07640/m10511;v05633/m10386 v07698/m10511;v05626/m10386 v07669/m10510;v06477/m10387 v08032/m10513;v06582/m10387 v08058/m10513;v06561/m10387 v07940/m10513;v06519/m10387 v08051/m10407;v06428/m10387 v07902/m10513;v06575/m10387 v08012/m10407;v06568/m10387 v07972/m10513;v00775/m10100;v00849/m10100;v00830/m10099"
 
+def Row016From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape79, shape81, shape81, shape81, shape81, shape81, shape82, shape83, shape82, shape83, shape82, shape83, shape83, shape84, shape84, shape84, shape84, shape84, shape85, shape85, shape85, shape85, shape85, shape86, shape86, shape86, shape86, shape86, shape86, shape87, shape88, shape87, shape88, shape87, shape88, shape88, shape89, shape89, shape89, shape89, shape89, shape90, shape90, shape90, shape90, shape90, shape91, shape91, shape91, shape91, shape91, shape91, shape92, shape92, shape92, shape92, shape92, shape93, shape93, shape93, shape93, shape93, shape93, shape94, shape94, shape94, shape94, shape94, shape94, shape95, shape95, shape95, shape95, shape95, shape95, shape95, shape96, shape96, shape96]
+
 noncomputable def Row016From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row016From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 16) (Row016From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 16) (Row016From000Column j)
+      (stored _) (stored _) (Row016From000Shapes[j.val]?.getD shape0)
       (Row016From000Witnesses[j.val]?.getD []) (Row016From000[j.val]?.getD ([], [])).1
 
 abbrev Row016From000Claim (j : Fin 95) : Prop := Row016From000Test j = true
@@ -678,7 +729,8 @@ theorem Row016From000OK (j : Fin 95) (hupper : 16 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 16).val] = some F ∧
       decodeFlag root block.flags[(Row016From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row016From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row016From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 16) (Row016From000Column j) (stored _) (stored _) (Row016From000Shapes[j.val]?.getD shape0) _ _ (Row016From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -688,12 +740,14 @@ noncomputable def Row017From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row017From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;v04258/m10412 v05887/m10468;v04271/m10410 v05900/m10466;v04265/m10411 v05894/m10467;v04270/m10412 v05899/m10468;v04264/m10413 v05893/m10469;v01115/m10102;v05072/m10414 v08233/m10471;v01158/m10101;v05086/m10414 v08245/m10471;v01152/m10102;v05093/m10414 v08259/m10471;v05100/m10414 v08273/m10471;v05496/m10415 v08343/m10475;v05517/m10415 v08363/m10475;v05503/m10415 v08349/m10475;v05524/m10415 v08377/m10475;v05538/m10415 v08391/m10475;v06074/m10416 v08662/m10478;v06086/m10416 v08676/m10478;v06093/m10416 v08697/m10478;v06093/m10417 v08683/m10478;v06105/m10416 v08711/m10478;v06409/m10418 v08914/m10481;v06430/m10418 v08934/m10481;v06416/m10418 v08920/m10481;v06444/m10418 v08955/m10481;v06437/m10418 v08941/m10481;v06458/m10418 v08969/m10481;v01116/m10102;v05070/m10429 v08232/m10489;v01157/m10101;v05091/m10429 v08258/m10489;v01153/m10102;v05084/m10429 v08244/m10489;v05098/m10429 v08272/m10489;v06073/m10432 v08661/m10491;v06092/m10432 v08696/m10491;v06092/m10433 v08682/m10491;v06085/m10432 v08675/m10491;v06104/m10432 v08710/m10491;v05495/m10436 v08342/m10492;v05523/m10436 v08376/m10492;v05516/m10436 v08362/m10492;v05502/m10436 v08348/m10493;v05537/m10436 v08390/m10492;v06408/m10439 v08913/m10494;v06443/m10439 v08954/m10494;v06436/m10439 v08940/m10494;v06429/m10439 v08933/m10494;v06415/m10439 v08919/m10495;v06457/m10439 v08968/m10494;v09512/m10449 v10357/m10507;v09519/m10448 v10371/m10506;v09518/m10449 v10370/m10507;v09533/m10448 v10324/m10506;v09532/m10449 v10323/m10507;v09618/m10450 v10626/m10509;v09630/m10450 v10640/m10509;v09623/m10450 v10444/m10509;v09644/m10450 v10654/m10509;v09658/m10450 v10549/m10509;v09665/m10450 v10591/m10509;v09617/m10452 v10625/m10512;v09643/m10452 v10653/m10512;v09629/m10452 v10639/m10512;v09622/m10453 v10443/m10512;v09664/m10452 v10590/m10512;v09657/m10452 v10548/m10512;v10220/m10456 v10875/m10515;v10232/m10454 v10889/m10514;v10225/m10454 v10764/m10514;v10231/m10456 v10888/m10515;v10224/m10458 v10763/m10515;v10246/m10454 v10842/m10514;v10245/m10456 v10841/m10515;v01114/m10102;v01156/m10101;v01151/m10102"
 
+def Row017From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape97, shape97, shape97, shape97, shape97, shape98, shape99, shape98, shape99, shape98, shape99, shape99, shape100, shape100, shape100, shape100, shape100, shape101, shape101, shape101, shape101, shape101, shape102, shape102, shape102, shape102, shape102, shape102, shape103, shape104, shape103, shape104, shape103, shape104, shape104, shape105, shape105, shape105, shape105, shape105, shape106, shape106, shape106, shape106, shape106, shape107, shape107, shape107, shape107, shape107, shape107, shape108, shape108, shape108, shape108, shape108, shape109, shape109, shape109, shape109, shape109, shape109, shape110, shape110, shape110, shape110, shape110, shape110, shape111, shape111, shape111, shape111, shape111, shape111, shape111, shape112, shape112, shape112]
+
 noncomputable def Row017From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row017From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 17) (Row017From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 17) (Row017From000Column j)
+      (stored _) (stored _) (Row017From000Shapes[j.val]?.getD shape0)
       (Row017From000Witnesses[j.val]?.getD []) (Row017From000[j.val]?.getD ([], [])).1
 
 abbrev Row017From000Claim (j : Fin 95) : Prop := Row017From000Test j = true
@@ -710,7 +764,8 @@ theorem Row017From000OK (j : Fin 95) (hupper : 17 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 17).val] = some F ∧
       decodeFlag root block.flags[(Row017From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row017From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row017From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 17) (Row017From000Column j) (stored _) (stored _) (Row017From000Shapes[j.val]?.getD shape0) _ _ (Row017From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block310.Rows016From000
 end
@@ -728,12 +783,14 @@ noncomputable def Row018From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row018From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;v04313/m10410 v05953/m10466;v04291/m10411 v05924/m10467;v04317/m10412 v05957/m10468;v04306/m10413 v05939/m10469;v01158/m10101;v05086/m10414 v08245/m10471;v01255/m10101;v05149/m10414 v08278/m10471;v01267/m10102;v05156/m10414 v08290/m10471;v05163/m10414 v08295/m10471;v05517/m10415 v08363/m10475;v05622/m10415 v08423/m10475;v05559/m10415 v08363/m10476;v05629/m10415 v08437/m10475;v05643/m10415 v08437/m10476;v06086/m10416 v08676/m10478;v06142/m10416 v08767/m10478;v06149/m10416 v08788/m10478;v06149/m10417 v08774/m10478;v06161/m10416 v08802/m10478;v06430/m10418 v08934/m10481;v06556/m10418 v09007/m10481;v06479/m10418 v08934/m10482;v06570/m10418 v09027/m10481;v06563/m10418 v09013/m10481;v06584/m10418 v09027/m10482;v01157/m10101;v05091/m10429 v08258/m10489;v01254/m10101;v05175/m10429 v08318/m10489;v01268/m10102;v05154/m10429 v08289/m10489;v05182/m10429 v08330/m10489;v06092/m10432 v08696/m10491;v06167/m10432 v08871/m10491;v06173/m10432 v08822/m10491;v06148/m10432 v08787/m10491;v06187/m10432 v08885/m10491;v05523/m10436 v08376/m10492;v05649/m10436 v08470/m10492;v05628/m10436 v08436/m10492;v05565/m10436 v08389/m10493;v05663/m10436 v08476/m10493;v06443/m10439 v08954/m10494;v06618/m10439 v09080/m10494;v06597/m10439 v09046/m10494;v06569/m10439 v09026/m10494;v06492/m10439 v08967/m10495;v06632/m10439 v09086/m10495;v09519/m10448 v10371/m10506;v09540/m10448 v10404/m10506;v09552/m10449 v10409/m10507;v09566/m10448 v10338/m10506;v09573/m10448 v10351/m10507;v09630/m10450 v10640/m10509;v09672/m10450 v10689/m10509;v09637/m10451 v10458/m10509;v09684/m10450 v10703/m10509;v09698/m10450 v10563/m10509;v09705/m10450 v10605/m10509;v09643/m10452 v10653/m10512;v09711/m10452 v10723/m10512;v09683/m10452 v10702/m10512;v09656/m10453 v10471/m10512;v09730/m10452 v10618/m10512;v09723/m10453 v10576/m10512;v10232/m10454 v10889/m10514;v10253/m10454 v10922/m10514;v10239/m10455 v10778/m10514;v10263/m10456 v10927/m10515;v10244/m10458 v10791/m10515;v10269/m10457 v10856/m10514;v10274/m10459 v10869/m10515;v01156/m10101;v01253/m10101;v01266/m10102"
 
+def Row018From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape97, shape97, shape97, shape97, shape98, shape99, shape98, shape99, shape98, shape99, shape99, shape100, shape100, shape100, shape100, shape100, shape101, shape101, shape101, shape101, shape101, shape102, shape102, shape102, shape102, shape102, shape102, shape103, shape104, shape103, shape104, shape103, shape104, shape104, shape105, shape105, shape105, shape105, shape105, shape106, shape106, shape106, shape106, shape106, shape107, shape107, shape107, shape107, shape107, shape107, shape108, shape108, shape108, shape108, shape108, shape109, shape109, shape109, shape109, shape109, shape109, shape110, shape110, shape110, shape110, shape110, shape110, shape111, shape111, shape111, shape111, shape111, shape111, shape111, shape112, shape112, shape112]
+
 noncomputable def Row018From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row018From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 18) (Row018From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 18) (Row018From000Column j)
+      (stored _) (stored _) (Row018From000Shapes[j.val]?.getD shape0)
       (Row018From000Witnesses[j.val]?.getD []) (Row018From000[j.val]?.getD ([], [])).1
 
 abbrev Row018From000Claim (j : Fin 95) : Prop := Row018From000Test j = true
@@ -750,7 +807,8 @@ theorem Row018From000OK (j : Fin 95) (hupper : 18 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 18).val] = some F ∧
       decodeFlag root block.flags[(Row018From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row018From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row018From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 18) (Row018From000Column j) (stored _) (stored _) (Row018From000Shapes[j.val]?.getD shape0) _ _ (Row018From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -760,12 +818,14 @@ noncomputable def Row019From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row019From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;v04284/m10410 v05917/m10466;v04307/m10410 v05940/m10466;v04300/m10413 v05933/m10469;v01137/m10101;v05079/m10414 v08238/m10471;v01200/m10101;v05121/m10414 v08245/m10472;v01234/m10101;v05128/m10414 v08266/m10472;v05135/m10414 v08273/m10472;v05510/m10415 v08356/m10475;v05594/m10415 v08403/m10475;v05552/m10415 v08356/m10476;v05601/m10415 v08417/m10475;v05615/m10415 v08417/m10476;v06080/m10416 v08669/m10478;v06117/m10416 v08725/m10478;v06124/m10416 v08746/m10478;v06124/m10417 v08732/m10478;v06136/m10416 v08760/m10478;v06423/m10418 v08927/m10481;v06521/m10418 v08981/m10481;v06472/m10418 v08927/m10482;v06535/m10418 v09001/m10481;v06528/m10418 v08987/m10481;v06549/m10418 v09001/m10482;v01136/m10101;v05105/m10429 v08251/m10489;v01199/m10101;v05189/m10429 v08306/m10489;v01233/m10101;v05168/m10429 v08282/m10490;v05203/m10429 v08311/m10490;v06098/m10432 v08689/m10491;v06180/m10432 v08850/m10491;v06180/m10433 v08815/m10491;v06154/m10432 v08780/m10491;v06199/m10432 v08864/m10491;v05530/m10436 v08369/m10492;v05656/m10436 v08450/m10492;v05635/m10436 v08429/m10492;v05572/m10436 v08382/m10493;v05677/m10436 v08463/m10492;v06450/m10439 v08947/m10494;v06625/m10439 v09060/m10494;v06604/m10439 v09039/m10494;v06576/m10439 v09019/m10494;v06499/m10439 v08960/m10495;v06646/m10439 v09073/m10494;v09526/m10448 v10364/m10506;v09547/m10448 v10385/m10506;v09558/m10449 v10397/m10506;v09592/m10448 v10331/m10506;v09599/m10448 v10344/m10507;v09637/m10450 v10633/m10509;v09677/m10450 v10668/m10509;v09630/m10451 v10451/m10509;v09698/m10451 v10682/m10509;v09684/m10451 v10556/m10509;v09691/m10451 v10598/m10509;v09650/m10452 v10646/m10512;v09718/m10452 v10716/m10512;v09690/m10452 v10695/m10512;v09663/m10453 v10464/m10512;v09742/m10453 v10611/m10512;v09729/m10453 v10569/m10512;v10239/m10454 v10882/m10514;v10258/m10454 v10903/m10514;v10232/m10455 v10771/m10514;v10269/m10456 v10915/m10514;v10244/m10459 v10784/m10515;v10263/m10457 v10849/m10514;v10270/m10455 v10862/m10515;v01135/m10101;v01198/m10101;v01232/m10101"
 
+def Row019From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape97, shape97, shape97, shape98, shape99, shape98, shape99, shape98, shape99, shape99, shape100, shape100, shape100, shape100, shape100, shape101, shape101, shape101, shape101, shape101, shape102, shape102, shape102, shape102, shape102, shape102, shape103, shape104, shape103, shape104, shape103, shape104, shape104, shape105, shape105, shape105, shape105, shape105, shape106, shape106, shape106, shape106, shape106, shape107, shape107, shape107, shape107, shape107, shape107, shape108, shape108, shape108, shape108, shape108, shape109, shape109, shape109, shape109, shape109, shape109, shape110, shape110, shape110, shape110, shape110, shape110, shape111, shape111, shape111, shape111, shape111, shape111, shape111, shape112, shape112, shape112]
+
 noncomputable def Row019From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row019From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 19) (Row019From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 19) (Row019From000Column j)
+      (stored _) (stored _) (Row019From000Shapes[j.val]?.getD shape0)
       (Row019From000Witnesses[j.val]?.getD []) (Row019From000[j.val]?.getD ([], [])).1
 
 abbrev Row019From000Claim (j : Fin 95) : Prop := Row019From000Test j = true
@@ -782,7 +842,8 @@ theorem Row019From000OK (j : Fin 95) (hupper : 19 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 19).val] = some F ∧
       decodeFlag root block.flags[(Row019From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row019From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row019From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 19) (Row019From000Column j) (stored _) (stored _) (Row019From000Shapes[j.val]?.getD shape0) _ _ (Row019From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block310.Rows016From000
 end
@@ -800,12 +861,14 @@ noncomputable def Row020From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row020From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;v04312/m10412 v05952/m10468;v04290/m10413 v05923/m10469;v01152/m10102;v05093/m10414 v08259/m10471;v01267/m10102;v05156/m10414 v08290/m10471;v01249/m10102;v05177/m10414 v08319/m10471;v05184/m10414 v08331/m10471;v05524/m10415 v08377/m10475;v05629/m10415 v08437/m10475;v05566/m10415 v08391/m10476;v05650/m10415 v08471/m10475;v05664/m10415 v08477/m10475;v06093/m10416 v08697/m10478;v06149/m10416 v08788/m10478;v06168/m10416 v08872/m10478;v06174/m10416 v08823/m10478;v06188/m10416 v08886/m10478;v06444/m10418 v08955/m10481;v06570/m10418 v09027/m10481;v06493/m10418 v08969/m10482;v06619/m10418 v09081/m10481;v06598/m10418 v09047/m10481;v06633/m10418 v09087/m10481;v01153/m10102;v05084/m10429 v08244/m10489;v01268/m10102;v05154/m10429 v08289/m10489;v01250/m10102;v05147/m10429 v08277/m10490;v05161/m10429 v08294/m10490;v06085/m10432 v08675/m10491;v06148/m10432 v08787/m10491;v06148/m10433 v08773/m10491;v06141/m10432 v08766/m10491;v06160/m10432 v08801/m10491;v05516/m10436 v08362/m10492;v05628/m10436 v08436/m10492;v05621/m10436 v08422/m10493;v05558/m10436 v08361/m10493;v05642/m10436 v08435/m10493;v06429/m10439 v08933/m10494;v06569/m10439 v09026/m10494;v06562/m10439 v09012/m10495;v06555/m10439 v09006/m10495;v06478/m10439 v08932/m10495;v06583/m10439 v09025/m10495;v09518/m10449 v10370/m10507;v09552/m10449 v10409/m10507;v09539/m10449 v10403/m10507;v09572/m10449 v10352/m10506;v09565/m10449 v10337/m10507;v09644/m10450 v10654/m10509;v09684/m10450 v10703/m10509;v09658/m10451 v10472/m10509;v09712/m10450 v10724/m10509;v09724/m10450 v10577/m10509;v09731/m10450 v10619/m10509;v09629/m10452 v10639/m10512;v09683/m10452 v10702/m10512;v09671/m10452 v10688/m10512;v09635/m10453 v10457/m10512;v09704/m10452 v10604/m10512;v09697/m10452 v10562/m10512;v10231/m10456 v10888/m10515;v10263/m10456 v10927/m10515;v10246/m10455 v10792/m10514;v10252/m10456 v10921/m10515;v10237/m10458 v10777/m10515;v10275/m10456 v10870/m10514;v10268/m10459 v10855/m10515;v01151/m10102;v01266/m10102;v01248/m10102"
 
+def Row020From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape97, shape97, shape98, shape99, shape98, shape99, shape98, shape99, shape99, shape100, shape100, shape100, shape100, shape100, shape101, shape101, shape101, shape101, shape101, shape102, shape102, shape102, shape102, shape102, shape102, shape103, shape104, shape103, shape104, shape103, shape104, shape104, shape105, shape105, shape105, shape105, shape105, shape106, shape106, shape106, shape106, shape106, shape107, shape107, shape107, shape107, shape107, shape107, shape108, shape108, shape108, shape108, shape108, shape109, shape109, shape109, shape109, shape109, shape109, shape110, shape110, shape110, shape110, shape110, shape110, shape111, shape111, shape111, shape111, shape111, shape111, shape111, shape112, shape112, shape112]
+
 noncomputable def Row020From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row020From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 20) (Row020From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 20) (Row020From000Column j)
+      (stored _) (stored _) (Row020From000Shapes[j.val]?.getD shape0)
       (Row020From000Witnesses[j.val]?.getD []) (Row020From000[j.val]?.getD ([], [])).1
 
 abbrev Row020From000Claim (j : Fin 95) : Prop := Row020From000Test j = true
@@ -822,7 +885,8 @@ theorem Row020From000OK (j : Fin 95) (hupper : 20 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 20).val] = some F ∧
       decodeFlag root block.flags[(Row020From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row020From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row020From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 20) (Row020From000Column j) (stored _) (stored _) (Row020From000Shapes[j.val]?.getD shape0) _ _ (Row020From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -832,12 +896,14 @@ noncomputable def Row021From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row021From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;v04283/m10412 v05916/m10468;v01131/m10102;v05107/m10414 v08252/m10471;v01228/m10102;v05170/m10414 v08283/m10471;v01194/m10102;v05191/m10414 v08307/m10471;v05205/m10414 v08312/m10471;v05531/m10415 v08370/m10475;v05636/m10415 v08430/m10475;v05573/m10415 v08384/m10476;v05657/m10415 v08451/m10475;v05678/m10415 v08464/m10475;v06099/m10416 v08690/m10478;v06155/m10416 v08781/m10478;v06181/m10416 v08851/m10478;v06181/m10417 v08816/m10478;v06200/m10416 v08865/m10478;v06451/m10418 v08948/m10481;v06577/m10418 v09020/m10481;v06500/m10418 v08962/m10482;v06626/m10418 v09061/m10481;v06605/m10418 v09040/m10481;v06647/m10418 v09074/m10481;v01132/m10102;v05077/m10429 v08237/m10490;v01229/m10102;v05126/m10429 v08263/m10490;v01195/m10102;v05119/m10429 v08242/m10490;v05133/m10429 v08270/m10490;v06079/m10432 v08668/m10491;v06123/m10432 v08745/m10491;v06123/m10433 v08731/m10491;v06116/m10432 v08724/m10491;v06135/m10432 v08759/m10491;v05509/m10436 v08355/m10492;v05600/m10436 v08416/m10492;v05593/m10436 v08402/m10493;v05551/m10436 v08354/m10493;v05614/m10436 v08415/m10493;v06422/m10439 v08926/m10494;v06534/m10439 v09000/m10494;v06527/m10439 v08986/m10495;v06520/m10439 v08980/m10495;v06471/m10439 v08925/m10495;v06548/m10439 v08999/m10495;v09525/m10449 v10363/m10507;v09559/m10448 v10396/m10507;v09546/m10449 v10384/m10507;v09598/m10449 v10345/m10506;v09591/m10449 v10330/m10507;v09651/m10450 v10647/m10509;v09691/m10450 v10696/m10509;v09665/m10451 v10465/m10509;v09719/m10450 v10717/m10509;v09731/m10451 v10570/m10509;v09743/m10450 v10612/m10509;v09636/m10452 v10632/m10512;v09696/m10453 v10681/m10512;v09676/m10453 v10667/m10512;v09628/m10453 v10450/m10512;v09689/m10453 v10597/m10512;v09682/m10453 v10555/m10512;v10238/m10456 v10881/m10515;v10270/m10454 v10914/m10515;v10245/m10457 v10785/m10514;v10257/m10458 v10902/m10515;v10230/m10458 v10770/m10515;v10268/m10458 v10863/m10514;v10262/m10459 v10848/m10515;v01130/m10102;v01227/m10102;v01193/m10102"
 
+def Row021From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape97, shape98, shape99, shape98, shape99, shape98, shape99, shape99, shape100, shape100, shape100, shape100, shape100, shape101, shape101, shape101, shape101, shape101, shape102, shape102, shape102, shape102, shape102, shape102, shape103, shape104, shape103, shape104, shape103, shape104, shape104, shape105, shape105, shape105, shape105, shape105, shape106, shape106, shape106, shape106, shape106, shape107, shape107, shape107, shape107, shape107, shape107, shape108, shape108, shape108, shape108, shape108, shape109, shape109, shape109, shape109, shape109, shape109, shape110, shape110, shape110, shape110, shape110, shape110, shape111, shape111, shape111, shape111, shape111, shape111, shape111, shape112, shape112, shape112]
+
 noncomputable def Row021From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row021From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 21) (Row021From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 21) (Row021From000Column j)
+      (stored _) (stored _) (Row021From000Shapes[j.val]?.getD shape0)
       (Row021From000Witnesses[j.val]?.getD []) (Row021From000[j.val]?.getD ([], [])).1
 
 abbrev Row021From000Claim (j : Fin 95) : Prop := Row021From000Test j = true
@@ -854,7 +920,8 @@ theorem Row021From000OK (j : Fin 95) (hupper : 21 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 21).val] = some F ∧
       decodeFlag root block.flags[(Row021From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row021From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row021From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 21) (Row021From000Column j) (stored _) (stored _) (Row021From000Shapes[j.val]?.getD shape0) _ _ (Row021From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block310.Rows016From000
 end
@@ -872,12 +939,14 @@ noncomputable def Row022From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row022From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;v00169/m10074;v01016/m10103;v00205/m10073;v01037/m10103;v00192/m10074;v01051/m10103;v01071/m10103;v01291/m10105;v01328/m10105;v01307/m10105;v01349/m10105;v01370/m10105;v01845/m10108;v01861/m10108;v01882/m10107;v01881/m10108;v01898/m10108;v02045/m10109;v02082/m10109;v02062/m10109;v02124/m10109;v02103/m10109;v02145/m10109;v00171/m10074;v01004/m10287;v00204/m10073;v01044/m10287;v00194/m10074;v01025/m10287;v01059/m10287;v01840/m10111;v01875/m10111;v01875/m10112;v01856/m10111;v01893/m10111;v01279/m10113;v01337/m10113;v01316/m10113;v01297/m10114;v01358/m10113;v02039/m10115;v02118/m10115;v02097/m10115;v02076/m10115;v02056/m10116;v02139/m10115;v02517/m10121;v02537/m10363;v02529/m10123;v02548/m10118;v02543/m10121;v02638/m10124;v02659/m10124;v02583/m10124;v02714/m10124;v02671/m10125;v02693/m10124;v02624/m10127;v02700/m10127;v02645/m10127;v02569/m10127;v02679/m10127;v02666/m10127;v03026/m10129;v03046/m10128;v02873/m10128;v03041/m10129;v02868/m10129;v02970/m10128;v02965/m10129;v00168/m10074;v00203/m10073;v00191/m10074"
 
+def Row022From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape113, shape114, shape113, shape114, shape113, shape114, shape114, shape115, shape115, shape115, shape115, shape115, shape116, shape116, shape116, shape116, shape116, shape117, shape117, shape117, shape117, shape117, shape117, shape118, shape119, shape118, shape119, shape118, shape119, shape119, shape120, shape120, shape120, shape120, shape120, shape121, shape121, shape121, shape121, shape121, shape122, shape122, shape122, shape122, shape122, shape122, shape123, shape123, shape123, shape123, shape123, shape124, shape124, shape124, shape124, shape124, shape124, shape125, shape125, shape125, shape125, shape125, shape125, shape126, shape126, shape126, shape126, shape126, shape126, shape126, shape127, shape127, shape127]
+
 noncomputable def Row022From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row022From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 22) (Row022From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 22) (Row022From000Column j)
+      (stored _) (stored _) (Row022From000Shapes[j.val]?.getD shape0)
       (Row022From000Witnesses[j.val]?.getD []) (Row022From000[j.val]?.getD ([], [])).1
 
 abbrev Row022From000Claim (j : Fin 95) : Prop := Row022From000Test j = true
@@ -894,7 +963,8 @@ theorem Row022From000OK (j : Fin 95) (hupper : 22 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 22).val] = some F ∧
       decodeFlag root block.flags[(Row022From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row022From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row022From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 22) (Row022From000Column j) (stored _) (stored _) (Row022From000Shapes[j.val]?.getD shape0) _ _ (Row022From000Check j hupper))
 
 
 set_option maxRecDepth 50000
@@ -904,12 +974,14 @@ noncomputable def Row023From000 : Array (List PatternKey × List (ℕ × ReplayP
 
 noncomputable def Row023From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;v03953/m10419 v05973/m10483;v01037/m10103;v03959/m10419 v05979/m10483;v01051/m10103;v03914/m10419 v05992/m10483;v03940/m10420 v05986/m10484;v04215/m10421 v06262/m10485;v04228/m10421 v06269/m10485;v04221/m10421 v06220/m10485;v04233/m10422 v06290/m10485;v04237/m10423 v06276/m10485;v05176/m10424 v08543/m10486;v05183/m10424 v08549/m10486;v05092/m10424 v08562/m10486;v05190/m10424 v08562/m10487;v05127/m10424 v08555/m10486;v05827/m10425 v08718/m10488;v05840/m10425 v08725/m10488;v05833/m10425 v08669/m10488;v05845/m10426 v08753/m10488;v05863/m10425 v08739/m10488;v05849/m10427 v08732/m10488;v01013/m10103;v04988/m10441 v09494/m10497;v01034/m10103;v04964/m10441 v09500/m10496;v01048/m10104;v04965/m10440 v09497/m10498;v04982/m10441 v09505/m10499;v06055/m10442 v09540/m10500;v06042/m10442 v09547/m10500;v06042/m10443 v09519/m10500;v05991/m10442 v09573/m10500;v06061/m10442 v09559/m10500;v07039/m10444 v09760/m10501;v07052/m10444 v09787/m10501;v07019/m10444 v09766/m10502;v07045/m10445 v09749/m10501;v07059/m10444 v09783/m10501;v08621/m10446 v09986/m10503;v08628/m10446 v09993/m10503;v08607/m10446 v09832/m10503;v08561/m10446 v10000/m10503;v08634/m10447 v09881/m10503;v08641/m10446 v09958/m10503;v05483/m10460 v09604/m10516;v05476/m10460 v09610/m10517;v05446/m10461 v09571/m10517;v05440/m10460 v09531/m10516;v05488/m10461 v09564/m10516;v06387/m10462 v09711/m10518;v06373/m10462 v09718/m10518;v06352/m10462 v09643/m10518;v06289/m10462 v09723/m10519;v06247/m10462 v09656/m10519;v06394/m10462 v09696/m10519;v08315/m10464 v10034/m10520;v08327/m10464 v10041/m10520;v08255/m10464 v09999/m10520;v08303/m10464 v09894/m10520;v08264/m10463 v09845/m10520;v08322/m10464 v09936/m10520;v08891/m10465 v10183/m10521;v08898/m10465 v10190/m10521;v08828/m10465 v10089/m10521;v08751/m10465 v10195/m10522;v08856/m10465 v10129/m10521;v08702/m10465 v10102/m10522;v08877/m10465 v10168/m10522;v01012/m10103;v01033/m10103;v01046/m10104"
 
+def Row023From000Shapes : Array (CheckedGluingTemplate root) := #[shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape0, shape128, shape129, shape128, shape129, shape128, shape128, shape130, shape130, shape130, shape130, shape130, shape131, shape131, shape131, shape131, shape131, shape132, shape132, shape132, shape132, shape132, shape132, shape133, shape134, shape133, shape134, shape133, shape134, shape134, shape135, shape135, shape135, shape135, shape135, shape136, shape136, shape136, shape136, shape136, shape137, shape137, shape137, shape137, shape137, shape137, shape138, shape138, shape138, shape138, shape138, shape139, shape139, shape139, shape139, shape139, shape139, shape140, shape140, shape140, shape140, shape140, shape140, shape141, shape141, shape141, shape141, shape141, shape141, shape141, shape142, shape142, shape142]
+
 noncomputable def Row023From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
 def Row023From000Test (j : Fin 95) : Bool :=
-    treeMaskGluingCellOK block root (blockIndex 23) (Row023From000Column j)
-      (flagsPresent _) (flagsPresent _)
+    checkedMarkGluingCellOK block root (blockIndex 23) (Row023From000Column j)
+      (stored _) (stored _) (Row023From000Shapes[j.val]?.getD shape0)
       (Row023From000Witnesses[j.val]?.getD []) (Row023From000[j.val]?.getD ([], [])).1
 
 abbrev Row023From000Claim (j : Fin 95) : Prop := Row023From000Test j = true
@@ -926,7 +998,8 @@ theorem Row023From000OK (j : Fin 95) (hupper : 23 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 23).val] = some F ∧
       decodeFlag root block.flags[(Row023From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row023From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row023From000Check j hupper)
+  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _
+    (treeMaskGluingCellOK_of_checkedMarks block root (blockIndex 23) (Row023From000Column j) (stored _) (stored _) (Row023From000Shapes[j.val]?.getD shape0) _ _ (Row023From000Check j hupper))
 
 end EN.Certificate.ReplayGluingRows.Block310.Rows016From000
 end

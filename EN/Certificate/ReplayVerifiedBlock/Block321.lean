@@ -1,4 +1,5 @@
 module
+public import ENReplay.Keys.P001
 public import EN.Certificate.ReplayObjectiveWitness
 public import EN.Certificate.ReplayMin.Minimum3
 public import EN.Certificate.ReplayGluingRows.Block304.Flags
@@ -16,21 +17,31 @@ set_option maxHeartbeats 15000000
 
 def targetPart0 : List PatternKey := [⟨3, 3, 0, 1, #[1, 0, 0]⟩]
 
-theorem targetsMatch0 : canonicalTargetsOK (3 : ActiveMask 1) targetPart0 = true := by
+noncomputable def sources0 : List VerifiedReplayKey := [SharedKeys.v00056]
+
+theorem targetsMatch0 : targetPart0 = sources0.map VerifiedReplayKey.key := by
   decide +kernel
 
-def certifiedPart0 : {l : List PatternKey // ∀ k ∈ l, ∃ K, serialize K = k} :=
-  ⟨targetPart0, canonicalTargetsOK_sound (3 : ActiveMask 1)
-    (ReplayMin.Minimum3.minimum _ (by decide +kernel)) _ targetsMatch0⟩
+def certifiedPart0 : {l : List PatternKey // ∀ k ∈ l, ∃ K, serialize K = k} := by
+  refine ⟨targetPart0, ?_⟩
+  intro k hk
+  rw [targetsMatch0] at hk
+  obtain ⟨entry, _, he⟩ := List.mem_map.mp hk
+  exact he ▸ entry.canonical
 
 def targetPart1 : List PatternKey := [⟨3, 7, 0, 1, #[1, 0, 0]⟩]
 
-theorem targetsMatch1 : canonicalTargetsOK (7 : ActiveMask 1) targetPart1 = true := by
+noncomputable def sources1 : List VerifiedReplayKey := [SharedKeys.v00100]
+
+theorem targetsMatch1 : targetPart1 = sources1.map VerifiedReplayKey.key := by
   decide +kernel
 
-def certifiedPart1 : {l : List PatternKey // ∀ k ∈ l, ∃ K, serialize K = k} :=
-  ⟨targetPart1, canonicalTargetsOK_sound (7 : ActiveMask 1)
-    (ReplayMin.Minimum3.minimum _ (by decide +kernel)) _ targetsMatch1⟩
+def certifiedPart1 : {l : List PatternKey // ∀ k ∈ l, ∃ K, serialize K = k} := by
+  refine ⟨targetPart1, ?_⟩
+  intro k hk
+  rw [targetsMatch1] at hk
+  obtain ⟨entry, _, he⟩ := List.mem_map.mp hk
+  exact he ▸ entry.canonical
 
 end EN.Certificate.ReplayGluingRows.Block321
 end
