@@ -97,8 +97,7 @@ theorem Row001From000Tail : ∀ j : Fin 1, Row001From000Claim (indexAfter (n := 
 
 theorem Row001From000Check : ∀ j : Fin 2, 1 ≤ j.val + 0 → Row001From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 1) Row001From000Tail j (by omega)
+  exact forallFin_of_offset (start := 1) Row001From000Tail j hupper
 
 
 theorem Row001From000OK (j : Fin 2) (hupper : 1 ≤ j.val + 0) :

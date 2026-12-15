@@ -1,4 +1,5 @@
 module
+meta import ENReplay.RowLiteral
 public import EN.Certificate.ReplayCatalogueKeys.Size4Part000
 public import EN.Certificate.ReplayCatalogueKeys.Size4Part001
 public import EN.Certificate.ReplayCatalogueKeys.Size5Part000
@@ -51,87 +52,9 @@ open EN.Certificate.ReplayGluingRows.Block323
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row000From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([⟨3, 3, 0, 0, #[0, 1, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 1, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 0, #[1, 1, 0]⟩], []),
-  ([⟨4, 7, 0, 0, #[0, 1, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[1, 0, 1]⟩], []),
-  ([⟨4, 7, 0, 1, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 7, 0, 1, #[0, 0, 1, 0]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 2, 0]⟩], []),
-  ([⟨4, 13, 0, 0, #[0, 1, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 0, 2]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 1, 0, 0]⟩], []),
-  ([⟨4, 13, 0, 2, #[1, 0, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 0, #[0, 1, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 1, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 1, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 15, 0, 3, #[0, 1, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 1, 1]⟩], []),
-  ([⟨4, 13, 2, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 1, 1]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 13, 2, 3, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 2, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 2, 3, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 30, 1, 1, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 30, 1, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 30, 1, 2, #[1, 0, 0, 0]⟩], []),
-  ([⟨4, 30, 1, 4, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 1, 1, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 31, 1, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 0, 1, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 31, 1, 3, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 31, 1, 4, #[0, 0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 1, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 0, 1]⟩], [])
-]
+noncomputable def Row000From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% "v00017;v00048;v00017;v00048;v00031;v00119;v00057;v00141;v00141;v00021;v00167;v00049;v00190;v00200;v00279;v00338;v00308;v00373;v00018;v00216;v00052;v00181;v00251;v00399;v00329;v00329;v00423;v00474;v00490;v00502;v00514;v00579;v00611;v00544;v00638;v00659;v00017;v00048"
 
-noncomputable def Row000From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [(EN.Certificate.SharedKeys.v00017, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00048, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00017, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00048, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00031, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00119, EN.Certificate.RowMoves000325.m2)],
-  [(EN.Certificate.SharedKeys.v00057, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00141, EN.Certificate.RowMoves000325.m4)],
-  [(EN.Certificate.SharedKeys.v00141, EN.Certificate.RowMoves000325.m5)],
-  [(EN.Certificate.SharedKeys.v00021, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00167, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00049, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00190, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00200, EN.Certificate.RowMoves000325.m9)],
-  [(EN.Certificate.SharedKeys.v00279, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v00338, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v00308, EN.Certificate.RowMoves000325.m11)],
-  [(EN.Certificate.SharedKeys.v00373, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v00018, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00216, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00052, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00181, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00251, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00399, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00329, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00329, EN.Certificate.RowMoves000325.m15)],
-  [(EN.Certificate.SharedKeys.v00423, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00474, EN.Certificate.RowMoves000325.m16)],
-  [(EN.Certificate.SharedKeys.v00490, EN.Certificate.RowMoves000325.m17)],
-  [(EN.Certificate.SharedKeys.v00502, EN.Certificate.RowMoves000325.m19)],
-  [(EN.Certificate.SharedKeys.v00514, EN.Certificate.RowMoves000325.m18)],
-  [(EN.Certificate.SharedKeys.v00579, EN.Certificate.RowMoves000325.m23)],
-  [(EN.Certificate.SharedKeys.v00611, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00544, EN.Certificate.RowMoves000325.m23)],
-  [(EN.Certificate.SharedKeys.v00638, EN.Certificate.RowMoves000325.m23)],
-  [(EN.Certificate.SharedKeys.v00659, EN.Certificate.RowMoves000325.m26)],
-  [(EN.Certificate.SharedKeys.v00017, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00048, EN.Certificate.RowMoves000325.m1)]
-]
+noncomputable def Row000From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% "v00017/m0;v00048/m1;v00017/m0;v00048/m1;v00031/m0;v00119/m2;v00057/m1;v00141/m4;v00141/m5;v00021/m0;v00167/m8;v00049/m1;v00190/m8;v00200/m9;v00279/m10;v00338/m10;v00308/m11;v00373/m10;v00018/m0;v00216/m12;v00052/m0;v00181/m12;v00251/m12;v00399/m14;v00329/m14;v00329/m15;v00423/m14;v00474/m16;v00490/m17;v00502/m19;v00514/m18;v00579/m23;v00611/m24;v00544/m23;v00638/m23;v00659/m26;v00017/m0;v00048/m1"
 
 noncomputable def Row000From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -161,87 +84,9 @@ theorem Row000From000OK (j : Fin 38) (hupper : 0 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row001From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([⟨3, 3, 0, 0, #[0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 1, #[1, 0, 1]⟩], []),
-  ([⟨4, 7, 0, 1, #[0, 0, 1, 0]⟩], []),
-  ([⟨3, 3, 0, 0, #[1, 0, 1]⟩], []),
-  ([⟨4, 7, 0, 0, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 7, 0, 1, #[0, 0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 0, 2]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 1, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 0, 2]⟩], []),
-  ([⟨4, 13, 2, 2, #[0, 1, 0, 0]⟩], []),
-  ([⟨4, 13, 2, 3, #[0, 1, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 1, 0, 0]⟩], []),
-  ([⟨4, 15, 2, 2, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 15, 2, 3, #[0, 0, 1, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 1, 1]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 1, 1]⟩], []),
-  ([⟨4, 13, 0, 0, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 0, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 1, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 3, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 30, 1, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 30, 1, 1, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 30, 1, 4, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 30, 1, 2, #[0, 1, 0, 0]⟩], []),
-  ([⟨4, 31, 1, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 1, 1, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 0, 1, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 1, 4, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 1, 3, #[0, 0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 0, 1]⟩], [])
-]
+noncomputable def Row001From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";v00013;v00048;v00013;v00057;v00141;v00028;v00114;v00138;v00049;v00190;v00014;v00225;v00256;v00338;v00402;v00332;v00426;v00052;v00181;v00018;v00162;v00184;v00329;v00270;v00305;v00364;v00490;v00471;v00514;v00495;v00611;v00576;v00541;v00659;v00635;v00048;v00013"
 
-noncomputable def Row001From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [(EN.Certificate.SharedKeys.v00013, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00048, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00013, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00057, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00141, EN.Certificate.RowMoves000325.m4)],
-  [(EN.Certificate.SharedKeys.v00028, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00114, EN.Certificate.RowMoves000325.m6)],
-  [(EN.Certificate.SharedKeys.v00138, EN.Certificate.RowMoves000325.m7)],
-  [(EN.Certificate.SharedKeys.v00049, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00190, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00014, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00225, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00256, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00338, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v00402, EN.Certificate.RowMoves000325.m11)],
-  [(EN.Certificate.SharedKeys.v00332, EN.Certificate.RowMoves000325.m11)],
-  [(EN.Certificate.SharedKeys.v00426, EN.Certificate.RowMoves000325.m11)],
-  [(EN.Certificate.SharedKeys.v00052, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00181, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00018, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00162, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00184, EN.Certificate.RowMoves000325.m13)],
-  [(EN.Certificate.SharedKeys.v00329, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00270, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00305, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00364, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00490, EN.Certificate.RowMoves000325.m17)],
-  [(EN.Certificate.SharedKeys.v00471, EN.Certificate.RowMoves000325.m17)],
-  [(EN.Certificate.SharedKeys.v00514, EN.Certificate.RowMoves000325.m17)],
-  [(EN.Certificate.SharedKeys.v00495, EN.Certificate.RowMoves000325.m20)],
-  [(EN.Certificate.SharedKeys.v00611, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00576, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00541, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00659, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00635, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00048, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00013, EN.Certificate.RowMoves000325.m1)]
-]
+noncomputable def Row001From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";v00013/m1;v00048/m1;v00013/m1;v00057/m1;v00141/m4;v00028/m1;v00114/m6;v00138/m7;v00049/m1;v00190/m8;v00014/m1;v00225/m8;v00256/m8;v00338/m10;v00402/m11;v00332/m11;v00426/m11;v00052/m0;v00181/m12;v00018/m1;v00162/m12;v00184/m13;v00329/m14;v00270/m14;v00305/m14;v00364/m14;v00490/m17;v00471/m17;v00514/m17;v00495/m20;v00611/m24;v00576/m24;v00541/m24;v00659/m24;v00635/m24;v00048/m1;v00013/m1"
 
 noncomputable def Row001From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -258,8 +103,7 @@ theorem Row001From000Tail : ∀ j : Fin 37, Row001From000Claim (indexAfter (n :=
 
 theorem Row001From000Check : ∀ j : Fin 38, 1 ≤ j.val + 0 → Row001From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 1) Row001From000Tail j (by omega)
+  exact forallFin_of_offset (start := 1) Row001From000Tail j hupper
 
 
 theorem Row001From000OK (j : Fin 38) (hupper : 1 ≤ j.val + 0) :
@@ -280,87 +124,9 @@ open EN.Certificate.ReplayGluingRows.Block323
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row002From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([⟨3, 3, 0, 0, #[0, 1, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 0, #[1, 1, 0]⟩], []),
-  ([⟨4, 7, 0, 0, #[0, 1, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[1, 0, 1]⟩], []),
-  ([⟨4, 7, 0, 1, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 7, 0, 1, #[0, 0, 1, 0]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 2, 0]⟩], []),
-  ([⟨4, 13, 0, 0, #[0, 1, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 0, 2]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 1, 0, 0]⟩], []),
-  ([⟨4, 13, 0, 2, #[1, 0, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 0, #[0, 1, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 1, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 1, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 15, 0, 3, #[0, 1, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 1, 1]⟩], []),
-  ([⟨4, 13, 2, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 1, 1]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 13, 2, 3, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 2, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 2, 3, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 30, 1, 1, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 30, 1, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 30, 1, 2, #[1, 0, 0, 0]⟩], []),
-  ([⟨4, 30, 1, 4, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 1, 1, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 31, 1, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 0, 1, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 31, 1, 3, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 31, 1, 4, #[0, 0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 1, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 0, 1]⟩], [])
-]
+noncomputable def Row002From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;v00017;v00048;v00031;v00119;v00057;v00141;v00141;v00021;v00167;v00049;v00190;v00200;v00279;v00338;v00308;v00373;v00018;v00216;v00052;v00181;v00251;v00399;v00329;v00329;v00423;v00474;v00490;v00502;v00514;v00579;v00611;v00544;v00638;v00659;v00017;v00048"
 
-noncomputable def Row002From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00017, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00048, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00031, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00119, EN.Certificate.RowMoves000325.m2)],
-  [(EN.Certificate.SharedKeys.v00057, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00141, EN.Certificate.RowMoves000325.m4)],
-  [(EN.Certificate.SharedKeys.v00141, EN.Certificate.RowMoves000325.m5)],
-  [(EN.Certificate.SharedKeys.v00021, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00167, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00049, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00190, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00200, EN.Certificate.RowMoves000325.m9)],
-  [(EN.Certificate.SharedKeys.v00279, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v00338, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v00308, EN.Certificate.RowMoves000325.m11)],
-  [(EN.Certificate.SharedKeys.v00373, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v00018, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00216, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00052, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00181, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00251, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00399, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00329, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00329, EN.Certificate.RowMoves000325.m15)],
-  [(EN.Certificate.SharedKeys.v00423, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00474, EN.Certificate.RowMoves000325.m16)],
-  [(EN.Certificate.SharedKeys.v00490, EN.Certificate.RowMoves000325.m17)],
-  [(EN.Certificate.SharedKeys.v00502, EN.Certificate.RowMoves000325.m19)],
-  [(EN.Certificate.SharedKeys.v00514, EN.Certificate.RowMoves000325.m18)],
-  [(EN.Certificate.SharedKeys.v00579, EN.Certificate.RowMoves000325.m23)],
-  [(EN.Certificate.SharedKeys.v00611, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00544, EN.Certificate.RowMoves000325.m23)],
-  [(EN.Certificate.SharedKeys.v00638, EN.Certificate.RowMoves000325.m23)],
-  [(EN.Certificate.SharedKeys.v00659, EN.Certificate.RowMoves000325.m26)],
-  [(EN.Certificate.SharedKeys.v00017, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00048, EN.Certificate.RowMoves000325.m1)]
-]
+noncomputable def Row002From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;v00017/m0;v00048/m1;v00031/m0;v00119/m2;v00057/m1;v00141/m4;v00141/m5;v00021/m0;v00167/m8;v00049/m1;v00190/m8;v00200/m9;v00279/m10;v00338/m10;v00308/m11;v00373/m10;v00018/m0;v00216/m12;v00052/m0;v00181/m12;v00251/m12;v00399/m14;v00329/m14;v00329/m15;v00423/m14;v00474/m16;v00490/m17;v00502/m19;v00514/m18;v00579/m23;v00611/m24;v00544/m23;v00638/m23;v00659/m26;v00017/m0;v00048/m1"
 
 noncomputable def Row002From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -377,8 +143,7 @@ theorem Row002From000Tail : ∀ j : Fin 36, Row002From000Claim (indexAfter (n :=
 
 theorem Row002From000Check : ∀ j : Fin 38, 2 ≤ j.val + 0 → Row002From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 2) Row002From000Tail j (by omega)
+  exact forallFin_of_offset (start := 2) Row002From000Tail j hupper
 
 
 theorem Row002From000OK (j : Fin 38) (hupper : 2 ≤ j.val + 0) :
@@ -391,87 +156,9 @@ theorem Row002From000OK (j : Fin 38) (hupper : 2 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row003From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨3, 3, 0, 0, #[0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 1, #[1, 0, 1]⟩], []),
-  ([⟨4, 7, 0, 1, #[0, 0, 1, 0]⟩], []),
-  ([⟨3, 3, 0, 0, #[1, 0, 1]⟩], []),
-  ([⟨4, 7, 0, 0, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 7, 0, 1, #[0, 0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 0, 2]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 1, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 0, 2]⟩], []),
-  ([⟨4, 13, 2, 2, #[0, 1, 0, 0]⟩], []),
-  ([⟨4, 13, 2, 3, #[0, 1, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 1, 0, 0]⟩], []),
-  ([⟨4, 15, 2, 2, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 15, 2, 3, #[0, 0, 1, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 1, 1]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 1, 1]⟩], []),
-  ([⟨4, 13, 0, 0, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 0, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 1, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 3, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 30, 1, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 30, 1, 1, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 30, 1, 4, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 30, 1, 2, #[0, 1, 0, 0]⟩], []),
-  ([⟨4, 31, 1, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 1, 1, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 0, 1, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 1, 4, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 1, 3, #[0, 0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 0, 1]⟩], [])
-]
+noncomputable def Row003From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;v00013;v00057;v00141;v00028;v00114;v00138;v00049;v00190;v00014;v00225;v00256;v00338;v00402;v00332;v00426;v00052;v00181;v00018;v00162;v00184;v00329;v00270;v00305;v00364;v00490;v00471;v00514;v00495;v00611;v00576;v00541;v00659;v00635;v00048;v00013"
 
-noncomputable def Row003From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00013, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00057, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00141, EN.Certificate.RowMoves000325.m4)],
-  [(EN.Certificate.SharedKeys.v00028, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00114, EN.Certificate.RowMoves000325.m6)],
-  [(EN.Certificate.SharedKeys.v00138, EN.Certificate.RowMoves000325.m7)],
-  [(EN.Certificate.SharedKeys.v00049, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00190, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00014, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00225, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00256, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00338, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v00402, EN.Certificate.RowMoves000325.m11)],
-  [(EN.Certificate.SharedKeys.v00332, EN.Certificate.RowMoves000325.m11)],
-  [(EN.Certificate.SharedKeys.v00426, EN.Certificate.RowMoves000325.m11)],
-  [(EN.Certificate.SharedKeys.v00052, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00181, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00018, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00162, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00184, EN.Certificate.RowMoves000325.m13)],
-  [(EN.Certificate.SharedKeys.v00329, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00270, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00305, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00364, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00490, EN.Certificate.RowMoves000325.m17)],
-  [(EN.Certificate.SharedKeys.v00471, EN.Certificate.RowMoves000325.m17)],
-  [(EN.Certificate.SharedKeys.v00514, EN.Certificate.RowMoves000325.m17)],
-  [(EN.Certificate.SharedKeys.v00495, EN.Certificate.RowMoves000325.m20)],
-  [(EN.Certificate.SharedKeys.v00611, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00576, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00541, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00659, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00635, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00048, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00013, EN.Certificate.RowMoves000325.m1)]
-]
+noncomputable def Row003From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;v00013/m1;v00057/m1;v00141/m4;v00028/m1;v00114/m6;v00138/m7;v00049/m1;v00190/m8;v00014/m1;v00225/m8;v00256/m8;v00338/m10;v00402/m11;v00332/m11;v00426/m11;v00052/m0;v00181/m12;v00018/m1;v00162/m12;v00184/m13;v00329/m14;v00270/m14;v00305/m14;v00364/m14;v00490/m17;v00471/m17;v00514/m17;v00495/m20;v00611/m24;v00576/m24;v00541/m24;v00659/m24;v00635/m24;v00048/m1;v00013/m1"
 
 noncomputable def Row003From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -488,8 +175,7 @@ theorem Row003From000Tail : ∀ j : Fin 35, Row003From000Claim (indexAfter (n :=
 
 theorem Row003From000Check : ∀ j : Fin 38, 3 ≤ j.val + 0 → Row003From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 3) Row003From000Tail j (by omega)
+  exact forallFin_of_offset (start := 3) Row003From000Tail j hupper
 
 
 theorem Row003From000OK (j : Fin 38) (hupper : 3 ≤ j.val + 0) :
@@ -510,87 +196,9 @@ open EN.Certificate.ReplayGluingRows.Block323
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row004From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨3, 3, 0, 0, #[2, 1, 0]⟩], []),
-  ([⟨4, 7, 0, 0, #[1, 1, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[2, 0, 1]⟩], []),
-  ([⟨4, 7, 0, 1, #[1, 0, 1, 0]⟩], []),
-  ([⟨4, 7, 0, 1, #[1, 0, 1, 0]⟩], []),
-  ([⟨3, 3, 0, 0, #[1, 2, 0]⟩], []),
-  ([⟨4, 13, 0, 0, #[1, 1, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[1, 0, 2]⟩], []),
-  ([⟨4, 13, 0, 2, #[1, 1, 0, 0]⟩], []),
-  ([⟨4, 13, 0, 2, #[1, 1, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 0, #[1, 1, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[1, 1, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 1, #[1, 0, 1, 0]⟩], []),
-  ([⟨4, 15, 0, 3, #[1, 1, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 0, #[1, 1, 1]⟩], []),
-  ([⟨4, 13, 2, 2, #[1, 0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 1, #[1, 1, 1]⟩], []),
-  ([⟨4, 13, 0, 2, #[1, 0, 0, 1]⟩], []),
-  ([⟨4, 13, 2, 3, #[0, 1, 1, 0]⟩], []),
-  ([⟨4, 15, 2, 2, #[1, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 2, #[1, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 2, #[1, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 2, 3, #[1, 0, 0, 1]⟩], []),
-  ([⟨4, 30, 1, 1, #[1, 0, 1, 0]⟩], []),
-  ([⟨4, 30, 1, 2, #[1, 0, 0, 1]⟩], []),
-  ([⟨4, 30, 1, 2, #[1, 0, 0, 1]⟩], []),
-  ([⟨4, 30, 1, 4, #[0, 1, 0, 1]⟩], []),
-  ([⟨4, 31, 1, 1, #[1, 0, 1, 0]⟩], []),
-  ([⟨4, 31, 1, 2, #[1, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 0, 1, #[1, 0, 1, 0]⟩], []),
-  ([⟨4, 31, 1, 3, #[0, 1, 1, 0]⟩], []),
-  ([⟨4, 31, 1, 4, #[0, 1, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 0, #[1, 1, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[1, 0, 1]⟩], [])
-]
+noncomputable def Row004From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;v00040;v00130;v00063;v00153;v00153;v00034;v00177;v00058;v00206;v00206;v00295;v00354;v00320;v00389;v00032;v00236;v00060;v00201;v00259;v00412;v00349;v00349;v00436;v00486;v00503;v00503;v00519;v00598;v00624;v00563;v00647;v00665;v00031;v00057"
 
-noncomputable def Row004From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00040, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00130, EN.Certificate.RowMoves000325.m2)],
-  [(EN.Certificate.SharedKeys.v00063, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00153, EN.Certificate.RowMoves000325.m4)],
-  [(EN.Certificate.SharedKeys.v00153, EN.Certificate.RowMoves000325.m5)],
-  [(EN.Certificate.SharedKeys.v00034, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00177, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00058, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00206, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00206, EN.Certificate.RowMoves000325.m9)],
-  [(EN.Certificate.SharedKeys.v00295, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v00354, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v00320, EN.Certificate.RowMoves000325.m11)],
-  [(EN.Certificate.SharedKeys.v00389, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v00032, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00236, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00060, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00201, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00259, EN.Certificate.RowMoves000325.m13)],
-  [(EN.Certificate.SharedKeys.v00412, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00349, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00349, EN.Certificate.RowMoves000325.m15)],
-  [(EN.Certificate.SharedKeys.v00436, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00486, EN.Certificate.RowMoves000325.m19)],
-  [(EN.Certificate.SharedKeys.v00503, EN.Certificate.RowMoves000325.m17)],
-  [(EN.Certificate.SharedKeys.v00503, EN.Certificate.RowMoves000325.m21)],
-  [(EN.Certificate.SharedKeys.v00519, EN.Certificate.RowMoves000325.m22)],
-  [(EN.Certificate.SharedKeys.v00598, EN.Certificate.RowMoves000325.m23)],
-  [(EN.Certificate.SharedKeys.v00624, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00563, EN.Certificate.RowMoves000325.m23)],
-  [(EN.Certificate.SharedKeys.v00647, EN.Certificate.RowMoves000325.m25)],
-  [(EN.Certificate.SharedKeys.v00665, EN.Certificate.RowMoves000325.m26)],
-  [(EN.Certificate.SharedKeys.v00031, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00057, EN.Certificate.RowMoves000325.m1)]
-]
+noncomputable def Row004From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;v00040/m0;v00130/m2;v00063/m1;v00153/m4;v00153/m5;v00034/m0;v00177/m8;v00058/m1;v00206/m8;v00206/m9;v00295/m10;v00354/m10;v00320/m11;v00389/m10;v00032/m0;v00236/m12;v00060/m0;v00201/m12;v00259/m13;v00412/m14;v00349/m14;v00349/m15;v00436/m14;v00486/m19;v00503/m17;v00503/m21;v00519/m22;v00598/m23;v00624/m24;v00563/m23;v00647/m25;v00665/m26;v00031/m0;v00057/m1"
 
 noncomputable def Row004From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -607,8 +215,7 @@ theorem Row004From000Tail : ∀ j : Fin 34, Row004From000Claim (indexAfter (n :=
 
 theorem Row004From000Check : ∀ j : Fin 38, 4 ≤ j.val + 0 → Row004From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 4) Row004From000Tail j (by omega)
+  exact forallFin_of_offset (start := 4) Row004From000Tail j hupper
 
 
 theorem Row004From000OK (j : Fin 38) (hupper : 4 ≤ j.val + 0) :
@@ -621,87 +228,9 @@ theorem Row004From000OK (j : Fin 38) (hupper : 4 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row005From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 15, 0, 0, #[0, 1, 0, 0, 0]⟩, ⟨5, 31, 2, 2, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨4, 7, 0, 1, #[1, 0, 1, 0]⟩], []),
-  ([⟨5, 15, 0, 1, #[0, 0, 1, 0, 0]⟩, ⟨5, 31, 2, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 15, 0, 1, #[0, 0, 1, 0, 0]⟩, ⟨5, 31, 0, 2, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨4, 7, 0, 0, #[0, 2, 0, 0]⟩], []),
-  ([⟨5, 29, 0, 0, #[0, 1, 0, 0, 0]⟩, ⟨5, 62, 1, 1, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨4, 7, 0, 1, #[0, 0, 2, 0]⟩], []),
-  ([⟨5, 29, 0, 2, #[0, 1, 0, 0, 0]⟩, ⟨5, 62, 1, 3, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 29, 0, 4, #[0, 1, 0, 0, 0]⟩, ⟨5, 62, 1, 4, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 31, 0, 0, #[0, 1, 0, 0, 0]⟩, ⟨5, 63, 1, 1, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 31, 0, 2, #[0, 1, 0, 0, 0]⟩, ⟨5, 63, 1, 3, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 31, 0, 1, #[0, 0, 1, 0, 0]⟩, ⟨5, 63, 0, 1, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 31, 0, 4, #[0, 1, 0, 0, 0]⟩, ⟨5, 63, 1, 4, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨4, 7, 0, 0, #[0, 1, 0, 1]⟩], []),
-  ([⟨5, 29, 2, 2, #[0, 0, 0, 1, 0]⟩, ⟨5, 62, 3, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 7, 0, 1, #[0, 1, 1, 0]⟩], []),
-  ([⟨5, 29, 0, 2, #[0, 0, 0, 1, 0]⟩, ⟨5, 62, 1, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 29, 2, 4, #[0, 0, 0, 1, 0]⟩, ⟨5, 62, 3, 4, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 31, 2, 2, #[0, 0, 0, 1, 0]⟩, ⟨5, 63, 3, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 31, 0, 2, #[0, 0, 0, 1, 0]⟩, ⟨5, 63, 1, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 31, 0, 2, #[0, 0, 0, 1, 0]⟩, ⟨5, 63, 0, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 31, 2, 4, #[0, 0, 0, 1, 0]⟩, ⟨5, 63, 3, 4, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 62, 1, 1, #[0, 0, 1, 0, 0]⟩, ⟨5, 126, 1, 1, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 62, 1, 2, #[0, 0, 0, 1, 0]⟩, ⟨5, 126, 1, 2, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 62, 1, 4, #[0, 0, 1, 0, 0]⟩, ⟨5, 126, 1, 4, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 62, 1, 5, #[0, 0, 1, 0, 0]⟩, ⟨5, 126, 1, 5, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 63, 1, 1, #[0, 0, 1, 0, 0]⟩, ⟨5, 127, 1, 1, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 63, 1, 2, #[0, 0, 0, 1, 0]⟩, ⟨5, 127, 1, 2, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 63, 0, 1, #[0, 0, 1, 0, 0]⟩, ⟨5, 127, 0, 1, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 63, 1, 4, #[0, 0, 1, 0, 0]⟩, ⟨5, 127, 1, 4, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 63, 1, 5, #[0, 0, 1, 0, 0]⟩, ⟨5, 127, 1, 5, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨4, 7, 0, 0, #[0, 1, 0, 0]⟩], []),
-  ([⟨4, 7, 0, 1, #[0, 0, 1, 0]⟩], [])
-]
+noncomputable def Row005From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;v00730 v00944;v00153;v00741 v00958;v00741 v00907;v00123;v00756 v01278;v00144;v00775 v01315;v00793 v01336;v00883 v01526;v00914 v01563;v00896 v01468;v00932 v01584;v00120;v00805 v01373;v00147;v00768 v01310;v00842 v01389;v00944 v01621;v00907 v01558;v00907 v01484;v00972 v01637;v01278 v01698;v01296 v01713;v01336 v01730;v01357 v01741;v01526 v01779;v01544 v01794;v01468 v01763;v01584 v01811;v01605 v01822;v00119;v00141"
 
-noncomputable def Row005From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00730, EN.Certificate.RowMoves000325.m27), (EN.Certificate.SharedKeys.v00944, EN.Certificate.RowMoves000325.m59)],
-  [(EN.Certificate.SharedKeys.v00153, EN.Certificate.RowMoves000325.m4)],
-  [(EN.Certificate.SharedKeys.v00741, EN.Certificate.RowMoves000325.m30), (EN.Certificate.SharedKeys.v00958, EN.Certificate.RowMoves000325.m61)],
-  [(EN.Certificate.SharedKeys.v00741, EN.Certificate.RowMoves000325.m32), (EN.Certificate.SharedKeys.v00907, EN.Certificate.RowMoves000325.m60)],
-  [(EN.Certificate.SharedKeys.v00123, EN.Certificate.RowMoves000325.m2)],
-  [(EN.Certificate.SharedKeys.v00756, EN.Certificate.RowMoves000325.m43), (EN.Certificate.SharedKeys.v01278, EN.Certificate.RowMoves000325.m63)],
-  [(EN.Certificate.SharedKeys.v00144, EN.Certificate.RowMoves000325.m4)],
-  [(EN.Certificate.SharedKeys.v00775, EN.Certificate.RowMoves000325.m43), (EN.Certificate.SharedKeys.v01315, EN.Certificate.RowMoves000325.m63)],
-  [(EN.Certificate.SharedKeys.v00793, EN.Certificate.RowMoves000325.m43), (EN.Certificate.SharedKeys.v01336, EN.Certificate.RowMoves000325.m63)],
-  [(EN.Certificate.SharedKeys.v00883, EN.Certificate.RowMoves000325.m45), (EN.Certificate.SharedKeys.v01526, EN.Certificate.RowMoves000325.m65)],
-  [(EN.Certificate.SharedKeys.v00914, EN.Certificate.RowMoves000325.m45), (EN.Certificate.SharedKeys.v01563, EN.Certificate.RowMoves000325.m65)],
-  [(EN.Certificate.SharedKeys.v00896, EN.Certificate.RowMoves000325.m47), (EN.Certificate.SharedKeys.v01468, EN.Certificate.RowMoves000325.m65)],
-  [(EN.Certificate.SharedKeys.v00932, EN.Certificate.RowMoves000325.m45), (EN.Certificate.SharedKeys.v01584, EN.Certificate.RowMoves000325.m65)],
-  [(EN.Certificate.SharedKeys.v00120, EN.Certificate.RowMoves000325.m3)],
-  [(EN.Certificate.SharedKeys.v00805, EN.Certificate.RowMoves000325.m49), (EN.Certificate.SharedKeys.v01373, EN.Certificate.RowMoves000325.m67)],
-  [(EN.Certificate.SharedKeys.v00147, EN.Certificate.RowMoves000325.m2)],
-  [(EN.Certificate.SharedKeys.v00768, EN.Certificate.RowMoves000325.m49), (EN.Certificate.SharedKeys.v01310, EN.Certificate.RowMoves000325.m67)],
-  [(EN.Certificate.SharedKeys.v00842, EN.Certificate.RowMoves000325.m49), (EN.Certificate.SharedKeys.v01389, EN.Certificate.RowMoves000325.m67)],
-  [(EN.Certificate.SharedKeys.v00944, EN.Certificate.RowMoves000325.m51), (EN.Certificate.SharedKeys.v01621, EN.Certificate.RowMoves000325.m69)],
-  [(EN.Certificate.SharedKeys.v00907, EN.Certificate.RowMoves000325.m51), (EN.Certificate.SharedKeys.v01558, EN.Certificate.RowMoves000325.m69)],
-  [(EN.Certificate.SharedKeys.v00907, EN.Certificate.RowMoves000325.m52), (EN.Certificate.SharedKeys.v01484, EN.Certificate.RowMoves000325.m69)],
-  [(EN.Certificate.SharedKeys.v00972, EN.Certificate.RowMoves000325.m51), (EN.Certificate.SharedKeys.v01637, EN.Certificate.RowMoves000325.m69)],
-  [(EN.Certificate.SharedKeys.v01278, EN.Certificate.RowMoves000325.m55), (EN.Certificate.SharedKeys.v01698, EN.Certificate.RowMoves000325.m71)],
-  [(EN.Certificate.SharedKeys.v01296, EN.Certificate.RowMoves000325.m56), (EN.Certificate.SharedKeys.v01713, EN.Certificate.RowMoves000325.m73)],
-  [(EN.Certificate.SharedKeys.v01336, EN.Certificate.RowMoves000325.m55), (EN.Certificate.SharedKeys.v01730, EN.Certificate.RowMoves000325.m71)],
-  [(EN.Certificate.SharedKeys.v01357, EN.Certificate.RowMoves000325.m55), (EN.Certificate.SharedKeys.v01741, EN.Certificate.RowMoves000325.m1649)],
-  [(EN.Certificate.SharedKeys.v01526, EN.Certificate.RowMoves000325.m57), (EN.Certificate.SharedKeys.v01779, EN.Certificate.RowMoves000325.m76)],
-  [(EN.Certificate.SharedKeys.v01544, EN.Certificate.RowMoves000325.m58), (EN.Certificate.SharedKeys.v01794, EN.Certificate.RowMoves000325.m78)],
-  [(EN.Certificate.SharedKeys.v01468, EN.Certificate.RowMoves000325.m57), (EN.Certificate.SharedKeys.v01763, EN.Certificate.RowMoves000325.m76)],
-  [(EN.Certificate.SharedKeys.v01584, EN.Certificate.RowMoves000325.m57), (EN.Certificate.SharedKeys.v01811, EN.Certificate.RowMoves000325.m76)],
-  [(EN.Certificate.SharedKeys.v01605, EN.Certificate.RowMoves000325.m57), (EN.Certificate.SharedKeys.v01822, EN.Certificate.RowMoves000325.m10278)],
-  [(EN.Certificate.SharedKeys.v00119, EN.Certificate.RowMoves000325.m2)],
-  [(EN.Certificate.SharedKeys.v00141, EN.Certificate.RowMoves000325.m4)]
-]
+noncomputable def Row005From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;v00730/m27 v00944/m59;v00153/m4;v00741/m30 v00958/m61;v00741/m32 v00907/m60;v00123/m2;v00756/m43 v01278/m63;v00144/m4;v00775/m43 v01315/m63;v00793/m43 v01336/m63;v00883/m45 v01526/m65;v00914/m45 v01563/m65;v00896/m47 v01468/m65;v00932/m45 v01584/m65;v00120/m3;v00805/m49 v01373/m67;v00147/m2;v00768/m49 v01310/m67;v00842/m49 v01389/m67;v00944/m51 v01621/m69;v00907/m51 v01558/m69;v00907/m52 v01484/m69;v00972/m51 v01637/m69;v01278/m55 v01698/m71;v01296/m56 v01713/m73;v01336/m55 v01730/m71;v01357/m55 v01741/m1649;v01526/m57 v01779/m76;v01544/m58 v01794/m78;v01468/m57 v01763/m76;v01584/m57 v01811/m76;v01605/m57 v01822/m10278;v00119/m2;v00141/m4"
 
 noncomputable def Row005From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -718,8 +247,7 @@ theorem Row005From000Tail : ∀ j : Fin 33, Row005From000Claim (indexAfter (n :=
 
 theorem Row005From000Check : ∀ j : Fin 38, 5 ≤ j.val + 0 → Row005From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 5) Row005From000Tail j (by omega)
+  exact forallFin_of_offset (start := 5) Row005From000Tail j hupper
 
 
 theorem Row005From000OK (j : Fin 38) (hupper : 5 ≤ j.val + 0) :
@@ -740,87 +268,9 @@ open EN.Certificate.ReplayGluingRows.Block323
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row006From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨3, 3, 0, 0, #[2, 0, 1]⟩], []),
-  ([⟨4, 7, 0, 0, #[1, 0, 0, 1]⟩], []),
-  ([⟨4, 7, 0, 1, #[1, 0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 1, #[1, 0, 2]⟩], []),
-  ([⟨4, 13, 0, 2, #[1, 1, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 0, #[1, 0, 2]⟩], []),
-  ([⟨4, 13, 2, 2, #[1, 1, 0, 0]⟩], []),
-  ([⟨4, 13, 2, 3, #[1, 1, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[1, 1, 0, 0]⟩], []),
-  ([⟨4, 15, 2, 2, #[1, 0, 1, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[1, 0, 1, 0]⟩], []),
-  ([⟨4, 15, 2, 3, #[1, 0, 1, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[1, 1, 1]⟩], []),
-  ([⟨4, 13, 0, 2, #[1, 0, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 0, #[1, 1, 1]⟩], []),
-  ([⟨4, 13, 0, 0, #[0, 1, 1, 0]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 1, 1, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[1, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 0, #[1, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 1, #[1, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 3, #[1, 0, 0, 1]⟩], []),
-  ([⟨4, 30, 1, 2, #[1, 0, 0, 1]⟩], []),
-  ([⟨4, 30, 1, 1, #[0, 1, 1, 0]⟩], []),
-  ([⟨4, 30, 1, 4, #[0, 1, 1, 0]⟩], []),
-  ([⟨4, 30, 1, 2, #[0, 1, 0, 1]⟩], []),
-  ([⟨4, 31, 1, 2, #[1, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 1, 1, #[1, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 0, 1, #[1, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 1, 4, #[0, 1, 1, 0]⟩], []),
-  ([⟨4, 31, 1, 3, #[0, 1, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 1, #[1, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 0, #[1, 0, 1]⟩], [])
-]
+noncomputable def Row006From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;v00038;v00127;v00151;v00058;v00206;v00029;v00241;v00266;v00354;v00414;v00351;v00438;v00060;v00201;v00032;v00170;v00193;v00349;v00290;v00318;v00384;v00503;v00482;v00521;v00496;v00624;v00596;v00561;v00667;v00645;v00057;v00028"
 
-noncomputable def Row006From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00038, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00127, EN.Certificate.RowMoves000325.m6)],
-  [(EN.Certificate.SharedKeys.v00151, EN.Certificate.RowMoves000325.m7)],
-  [(EN.Certificate.SharedKeys.v00058, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00206, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00029, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00241, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00266, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00354, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v00414, EN.Certificate.RowMoves000325.m11)],
-  [(EN.Certificate.SharedKeys.v00351, EN.Certificate.RowMoves000325.m11)],
-  [(EN.Certificate.SharedKeys.v00438, EN.Certificate.RowMoves000325.m11)],
-  [(EN.Certificate.SharedKeys.v00060, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00201, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00032, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00170, EN.Certificate.RowMoves000325.m13)],
-  [(EN.Certificate.SharedKeys.v00193, EN.Certificate.RowMoves000325.m13)],
-  [(EN.Certificate.SharedKeys.v00349, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00290, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00318, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00384, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00503, EN.Certificate.RowMoves000325.m17)],
-  [(EN.Certificate.SharedKeys.v00482, EN.Certificate.RowMoves000325.m20)],
-  [(EN.Certificate.SharedKeys.v00521, EN.Certificate.RowMoves000325.m20)],
-  [(EN.Certificate.SharedKeys.v00496, EN.Certificate.RowMoves000325.m22)],
-  [(EN.Certificate.SharedKeys.v00624, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00596, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00561, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00667, EN.Certificate.RowMoves000325.m25)],
-  [(EN.Certificate.SharedKeys.v00645, EN.Certificate.RowMoves000325.m26)],
-  [(EN.Certificate.SharedKeys.v00057, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00028, EN.Certificate.RowMoves000325.m1)]
-]
+noncomputable def Row006From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;v00038/m1;v00127/m6;v00151/m7;v00058/m1;v00206/m8;v00029/m1;v00241/m8;v00266/m8;v00354/m10;v00414/m11;v00351/m11;v00438/m11;v00060/m0;v00201/m12;v00032/m1;v00170/m13;v00193/m13;v00349/m14;v00290/m14;v00318/m14;v00384/m14;v00503/m17;v00482/m20;v00521/m20;v00496/m22;v00624/m24;v00596/m24;v00561/m24;v00667/m25;v00645/m26;v00057/m1;v00028/m1"
 
 noncomputable def Row006From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -837,8 +287,7 @@ theorem Row006From000Tail : ∀ j : Fin 32, Row006From000Claim (indexAfter (n :=
 
 theorem Row006From000Check : ∀ j : Fin 38, 6 ≤ j.val + 0 → Row006From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 6) Row006From000Tail j (by omega)
+  exact forallFin_of_offset (start := 6) Row006From000Tail j hupper
 
 
 theorem Row006From000OK (j : Fin 38) (hupper : 6 ≤ j.val + 0) :
@@ -851,87 +300,9 @@ theorem Row006From000OK (j : Fin 38) (hupper : 6 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row007From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 15, 0, 0, #[0, 0, 0, 0, 1]⟩, ⟨5, 31, 2, 2, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 15, 0, 1, #[0, 0, 0, 0, 1]⟩, ⟨5, 31, 0, 2, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 7, 0, 1, #[0, 0, 2, 0]⟩], []),
-  ([⟨5, 29, 0, 2, #[0, 1, 0, 0, 0]⟩, ⟨5, 62, 1, 3, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨4, 7, 0, 0, #[0, 0, 0, 2]⟩], []),
-  ([⟨5, 29, 2, 2, #[0, 1, 0, 0, 0]⟩, ⟨5, 62, 3, 3, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 29, 2, 4, #[0, 1, 0, 0, 0]⟩, ⟨5, 62, 3, 4, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 31, 0, 2, #[0, 1, 0, 0, 0]⟩, ⟨5, 63, 1, 3, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 31, 2, 2, #[0, 0, 1, 0, 0]⟩, ⟨5, 63, 3, 3, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 31, 0, 2, #[0, 0, 1, 0, 0]⟩, ⟨5, 63, 0, 3, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 31, 2, 4, #[0, 0, 1, 0, 0]⟩, ⟨5, 63, 3, 4, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨4, 7, 0, 1, #[0, 1, 1, 0]⟩], []),
-  ([⟨5, 29, 0, 2, #[0, 0, 0, 1, 0]⟩, ⟨5, 62, 1, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 7, 0, 0, #[0, 1, 0, 1]⟩], []),
-  ([⟨5, 29, 0, 0, #[0, 0, 0, 0, 1]⟩, ⟨5, 62, 1, 1, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 29, 0, 4, #[0, 0, 0, 0, 1]⟩, ⟨5, 62, 1, 4, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 31, 0, 2, #[0, 0, 0, 1, 0]⟩, ⟨5, 63, 1, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 31, 0, 0, #[0, 0, 0, 0, 1]⟩, ⟨5, 63, 1, 1, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 31, 0, 1, #[0, 0, 0, 0, 1]⟩, ⟨5, 63, 0, 1, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 31, 0, 4, #[0, 0, 0, 0, 1]⟩, ⟨5, 63, 1, 4, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 62, 1, 2, #[0, 0, 0, 1, 0]⟩, ⟨5, 126, 1, 2, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 62, 1, 1, #[0, 0, 0, 1, 0]⟩, ⟨5, 126, 1, 1, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 62, 1, 5, #[0, 0, 0, 1, 0]⟩, ⟨5, 126, 1, 5, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 62, 1, 4, #[0, 0, 0, 1, 0]⟩, ⟨5, 126, 1, 4, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 63, 1, 2, #[0, 0, 0, 1, 0]⟩, ⟨5, 127, 1, 2, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 63, 1, 1, #[0, 0, 0, 1, 0]⟩, ⟨5, 127, 1, 1, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 63, 0, 1, #[0, 0, 0, 1, 0]⟩, ⟨5, 127, 0, 1, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 63, 1, 5, #[0, 0, 0, 1, 0]⟩, ⟨5, 127, 1, 5, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 63, 1, 4, #[0, 0, 0, 1, 0]⟩, ⟨5, 127, 1, 4, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 7, 0, 1, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 7, 0, 0, #[0, 0, 0, 1]⟩], [])
-]
+noncomputable def Row007From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;v00727 v00942;v00738 v00905;v00144;v00775 v01315;v00115;v00812 v01375;v00849 v01394;v00914 v01563;v00947 v01623;v00910 v01486;v00975 v01642;v00147;v00768 v01310;v00120;v00750 v01273;v00787 v01331;v00907 v01558;v00877 v01521;v00893 v01463;v00926 v01579;v01296 v01713;v01275 v01695;v01354 v01741;v01333 v01727;v01544 v01794;v01523 v01776;v01465 v01760;v01602 v01822;v01581 v01808;v00141;v00114"
 
-noncomputable def Row007From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00727, EN.Certificate.RowMoves000325.m36), (EN.Certificate.SharedKeys.v00942, EN.Certificate.RowMoves000325.m61)],
-  [(EN.Certificate.SharedKeys.v00738, EN.Certificate.RowMoves000325.m38), (EN.Certificate.SharedKeys.v00905, EN.Certificate.RowMoves000325.m62)],
-  [(EN.Certificate.SharedKeys.v00144, EN.Certificate.RowMoves000325.m4)],
-  [(EN.Certificate.SharedKeys.v00775, EN.Certificate.RowMoves000325.m43), (EN.Certificate.SharedKeys.v01315, EN.Certificate.RowMoves000325.m63)],
-  [(EN.Certificate.SharedKeys.v00115, EN.Certificate.RowMoves000325.m6)],
-  [(EN.Certificate.SharedKeys.v00812, EN.Certificate.RowMoves000325.m43), (EN.Certificate.SharedKeys.v01375, EN.Certificate.RowMoves000325.m64)],
-  [(EN.Certificate.SharedKeys.v00849, EN.Certificate.RowMoves000325.m43), (EN.Certificate.SharedKeys.v01394, EN.Certificate.RowMoves000325.m63)],
-  [(EN.Certificate.SharedKeys.v00914, EN.Certificate.RowMoves000325.m45), (EN.Certificate.SharedKeys.v01563, EN.Certificate.RowMoves000325.m65)],
-  [(EN.Certificate.SharedKeys.v00947, EN.Certificate.RowMoves000325.m47), (EN.Certificate.SharedKeys.v01623, EN.Certificate.RowMoves000325.m66)],
-  [(EN.Certificate.SharedKeys.v00910, EN.Certificate.RowMoves000325.m47), (EN.Certificate.SharedKeys.v01486, EN.Certificate.RowMoves000325.m66)],
-  [(EN.Certificate.SharedKeys.v00975, EN.Certificate.RowMoves000325.m47), (EN.Certificate.SharedKeys.v01642, EN.Certificate.RowMoves000325.m65)],
-  [(EN.Certificate.SharedKeys.v00147, EN.Certificate.RowMoves000325.m2)],
-  [(EN.Certificate.SharedKeys.v00768, EN.Certificate.RowMoves000325.m49), (EN.Certificate.SharedKeys.v01310, EN.Certificate.RowMoves000325.m67)],
-  [(EN.Certificate.SharedKeys.v00120, EN.Certificate.RowMoves000325.m6)],
-  [(EN.Certificate.SharedKeys.v00750, EN.Certificate.RowMoves000325.m50), (EN.Certificate.SharedKeys.v01273, EN.Certificate.RowMoves000325.m67)],
-  [(EN.Certificate.SharedKeys.v00787, EN.Certificate.RowMoves000325.m50), (EN.Certificate.SharedKeys.v01331, EN.Certificate.RowMoves000325.m67)],
-  [(EN.Certificate.SharedKeys.v00907, EN.Certificate.RowMoves000325.m51), (EN.Certificate.SharedKeys.v01558, EN.Certificate.RowMoves000325.m69)],
-  [(EN.Certificate.SharedKeys.v00877, EN.Certificate.RowMoves000325.m53), (EN.Certificate.SharedKeys.v01521, EN.Certificate.RowMoves000325.m69)],
-  [(EN.Certificate.SharedKeys.v00893, EN.Certificate.RowMoves000325.m53), (EN.Certificate.SharedKeys.v01463, EN.Certificate.RowMoves000325.m69)],
-  [(EN.Certificate.SharedKeys.v00926, EN.Certificate.RowMoves000325.m53), (EN.Certificate.SharedKeys.v01579, EN.Certificate.RowMoves000325.m69)],
-  [(EN.Certificate.SharedKeys.v01296, EN.Certificate.RowMoves000325.m56), (EN.Certificate.SharedKeys.v01713, EN.Certificate.RowMoves000325.m73)],
-  [(EN.Certificate.SharedKeys.v01275, EN.Certificate.RowMoves000325.m56), (EN.Certificate.SharedKeys.v01695, EN.Certificate.RowMoves000325.m2031)],
-  [(EN.Certificate.SharedKeys.v01354, EN.Certificate.RowMoves000325.m56), (EN.Certificate.SharedKeys.v01741, EN.Certificate.RowMoves000325.m73)],
-  [(EN.Certificate.SharedKeys.v01333, EN.Certificate.RowMoves000325.m56), (EN.Certificate.SharedKeys.v01727, EN.Certificate.RowMoves000325.m2031)],
-  [(EN.Certificate.SharedKeys.v01544, EN.Certificate.RowMoves000325.m58), (EN.Certificate.SharedKeys.v01794, EN.Certificate.RowMoves000325.m78)],
-  [(EN.Certificate.SharedKeys.v01523, EN.Certificate.RowMoves000325.m58), (EN.Certificate.SharedKeys.v01776, EN.Certificate.RowMoves000325.m10275)],
-  [(EN.Certificate.SharedKeys.v01465, EN.Certificate.RowMoves000325.m58), (EN.Certificate.SharedKeys.v01760, EN.Certificate.RowMoves000325.m10275)],
-  [(EN.Certificate.SharedKeys.v01602, EN.Certificate.RowMoves000325.m58), (EN.Certificate.SharedKeys.v01822, EN.Certificate.RowMoves000325.m78)],
-  [(EN.Certificate.SharedKeys.v01581, EN.Certificate.RowMoves000325.m58), (EN.Certificate.SharedKeys.v01808, EN.Certificate.RowMoves000325.m10275)],
-  [(EN.Certificate.SharedKeys.v00141, EN.Certificate.RowMoves000325.m4)],
-  [(EN.Certificate.SharedKeys.v00114, EN.Certificate.RowMoves000325.m6)]
-]
+noncomputable def Row007From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;v00727/m36 v00942/m61;v00738/m38 v00905/m62;v00144/m4;v00775/m43 v01315/m63;v00115/m6;v00812/m43 v01375/m64;v00849/m43 v01394/m63;v00914/m45 v01563/m65;v00947/m47 v01623/m66;v00910/m47 v01486/m66;v00975/m47 v01642/m65;v00147/m2;v00768/m49 v01310/m67;v00120/m6;v00750/m50 v01273/m67;v00787/m50 v01331/m67;v00907/m51 v01558/m69;v00877/m53 v01521/m69;v00893/m53 v01463/m69;v00926/m53 v01579/m69;v01296/m56 v01713/m73;v01275/m56 v01695/m2031;v01354/m56 v01741/m73;v01333/m56 v01727/m2031;v01544/m58 v01794/m78;v01523/m58 v01776/m10275;v01465/m58 v01760/m10275;v01602/m58 v01822/m78;v01581/m58 v01808/m10275;v00141/m4;v00114/m6"
 
 noncomputable def Row007From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -948,8 +319,7 @@ theorem Row007From000Tail : ∀ j : Fin 31, Row007From000Claim (indexAfter (n :=
 
 theorem Row007From000Check : ∀ j : Fin 38, 7 ≤ j.val + 0 → Row007From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 7) Row007From000Tail j (by omega)
+  exact forallFin_of_offset (start := 7) Row007From000Tail j hupper
 
 
 theorem Row007From000OK (j : Fin 38) (hupper : 7 ≤ j.val + 0) :
@@ -970,87 +340,9 @@ open EN.Certificate.ReplayGluingRows.Block323
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row008From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 15, 0, 1, #[0, 0, 0, 0, 1]⟩, ⟨5, 31, 0, 1, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 7, 0, 1, #[0, 0, 2, 0]⟩], []),
-  ([⟨5, 29, 0, 2, #[0, 1, 0, 0, 0]⟩, ⟨5, 62, 1, 2, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨4, 7, 0, 1, #[0, 0, 0, 2]⟩], []),
-  ([⟨5, 29, 2, 3, #[0, 1, 0, 0, 0]⟩, ⟨5, 62, 1, 3, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 29, 2, 4, #[0, 1, 0, 0, 0]⟩, ⟨5, 62, 1, 5, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 31, 0, 2, #[0, 1, 0, 0, 0]⟩, ⟨5, 63, 1, 2, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 31, 2, 3, #[0, 0, 1, 0, 0]⟩, ⟨5, 63, 1, 3, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 31, 0, 2, #[0, 0, 1, 0, 0]⟩, ⟨5, 63, 0, 1, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 31, 2, 4, #[0, 0, 1, 0, 0]⟩, ⟨5, 63, 1, 5, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨4, 7, 0, 1, #[0, 0, 1, 1]⟩], []),
-  ([⟨5, 29, 2, 3, #[0, 0, 0, 0, 1]⟩, ⟨5, 62, 1, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 7, 0, 1, #[0, 0, 1, 1]⟩], []),
-  ([⟨5, 29, 0, 2, #[0, 0, 0, 0, 1]⟩, ⟨5, 62, 1, 2, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 29, 2, 4, #[0, 0, 0, 0, 1]⟩, ⟨5, 62, 1, 5, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 31, 2, 3, #[0, 0, 0, 0, 1]⟩, ⟨5, 63, 1, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 31, 0, 2, #[0, 0, 0, 0, 1]⟩, ⟨5, 63, 1, 2, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 31, 0, 2, #[0, 0, 0, 0, 1]⟩, ⟨5, 63, 0, 1, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 31, 2, 4, #[0, 0, 0, 0, 1]⟩, ⟨5, 63, 1, 5, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 62, 1, 3, #[0, 0, 1, 0, 0]⟩, ⟨5, 126, 1, 2, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 62, 1, 3, #[0, 0, 0, 1, 0]⟩, ⟨5, 126, 1, 2, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 62, 3, 4, #[0, 0, 1, 0, 0]⟩, ⟨5, 126, 1, 5, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 62, 3, 4, #[0, 0, 0, 1, 0]⟩, ⟨5, 126, 1, 5, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 63, 1, 3, #[0, 0, 1, 0, 0]⟩, ⟨5, 127, 1, 2, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 63, 1, 3, #[0, 0, 0, 1, 0]⟩, ⟨5, 127, 1, 2, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 63, 0, 3, #[0, 0, 0, 1, 0]⟩, ⟨5, 127, 0, 1, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 63, 3, 4, #[0, 0, 1, 0, 0]⟩, ⟨5, 127, 1, 5, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 63, 3, 4, #[0, 0, 0, 1, 0]⟩, ⟨5, 127, 1, 5, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 7, 0, 1, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 7, 0, 1, #[0, 0, 0, 1]⟩], [])
-]
+noncomputable def Row008From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;v00738 v00893;v00144;v00775 v01296;v00139;v00830 v01312;v00849 v01354;v00914 v01544;v00961 v01560;v00910 v01465;v00975 v01602;v00142;v00824 v01310;v00142;v00766 v01294;v00840 v01352;v00958 v01558;v00905 v01542;v00905 v01463;v00970 v01600;v01315 v01713;v01312 v01711;v01394 v01741;v01391 v01739;v01563 v01794;v01560 v01792;v01486 v01760;v01642 v01822;v01639 v01820;v00141;v00138"
 
-noncomputable def Row008From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00738, EN.Certificate.RowMoves000325.m39), (EN.Certificate.SharedKeys.v00893, EN.Certificate.RowMoves000325.m61)],
-  [(EN.Certificate.SharedKeys.v00144, EN.Certificate.RowMoves000325.m5)],
-  [(EN.Certificate.SharedKeys.v00775, EN.Certificate.RowMoves000325.m44), (EN.Certificate.SharedKeys.v01296, EN.Certificate.RowMoves000325.m64)],
-  [(EN.Certificate.SharedKeys.v00139, EN.Certificate.RowMoves000325.m7)],
-  [(EN.Certificate.SharedKeys.v00830, EN.Certificate.RowMoves000325.m43), (EN.Certificate.SharedKeys.v01312, EN.Certificate.RowMoves000325.m64)],
-  [(EN.Certificate.SharedKeys.v00849, EN.Certificate.RowMoves000325.m44), (EN.Certificate.SharedKeys.v01354, EN.Certificate.RowMoves000325.m64)],
-  [(EN.Certificate.SharedKeys.v00914, EN.Certificate.RowMoves000325.m46), (EN.Certificate.SharedKeys.v01544, EN.Certificate.RowMoves000325.m66)],
-  [(EN.Certificate.SharedKeys.v00961, EN.Certificate.RowMoves000325.m47), (EN.Certificate.SharedKeys.v01560, EN.Certificate.RowMoves000325.m66)],
-  [(EN.Certificate.SharedKeys.v00910, EN.Certificate.RowMoves000325.m48), (EN.Certificate.SharedKeys.v01465, EN.Certificate.RowMoves000325.m66)],
-  [(EN.Certificate.SharedKeys.v00975, EN.Certificate.RowMoves000325.m48), (EN.Certificate.SharedKeys.v01602, EN.Certificate.RowMoves000325.m66)],
-  [(EN.Certificate.SharedKeys.v00142, EN.Certificate.RowMoves000325.m5)],
-  [(EN.Certificate.SharedKeys.v00824, EN.Certificate.RowMoves000325.m50), (EN.Certificate.SharedKeys.v01310, EN.Certificate.RowMoves000325.m68)],
-  [(EN.Certificate.SharedKeys.v00142, EN.Certificate.RowMoves000325.m7)],
-  [(EN.Certificate.SharedKeys.v00766, EN.Certificate.RowMoves000325.m50), (EN.Certificate.SharedKeys.v01294, EN.Certificate.RowMoves000325.m67)],
-  [(EN.Certificate.SharedKeys.v00840, EN.Certificate.RowMoves000325.m50), (EN.Certificate.SharedKeys.v01352, EN.Certificate.RowMoves000325.m68)],
-  [(EN.Certificate.SharedKeys.v00958, EN.Certificate.RowMoves000325.m53), (EN.Certificate.SharedKeys.v01558, EN.Certificate.RowMoves000325.m70)],
-  [(EN.Certificate.SharedKeys.v00905, EN.Certificate.RowMoves000325.m53), (EN.Certificate.SharedKeys.v01542, EN.Certificate.RowMoves000325.m69)],
-  [(EN.Certificate.SharedKeys.v00905, EN.Certificate.RowMoves000325.m54), (EN.Certificate.SharedKeys.v01463, EN.Certificate.RowMoves000325.m70)],
-  [(EN.Certificate.SharedKeys.v00970, EN.Certificate.RowMoves000325.m53), (EN.Certificate.SharedKeys.v01600, EN.Certificate.RowMoves000325.m70)],
-  [(EN.Certificate.SharedKeys.v01315, EN.Certificate.RowMoves000325.m55), (EN.Certificate.SharedKeys.v01713, EN.Certificate.RowMoves000325.m74)],
-  [(EN.Certificate.SharedKeys.v01312, EN.Certificate.RowMoves000325.m56), (EN.Certificate.SharedKeys.v01711, EN.Certificate.RowMoves000325.m75)],
-  [(EN.Certificate.SharedKeys.v01394, EN.Certificate.RowMoves000325.m55), (EN.Certificate.SharedKeys.v01741, EN.Certificate.RowMoves000325.m74)],
-  [(EN.Certificate.SharedKeys.v01391, EN.Certificate.RowMoves000325.m56), (EN.Certificate.SharedKeys.v01739, EN.Certificate.RowMoves000325.m75)],
-  [(EN.Certificate.SharedKeys.v01563, EN.Certificate.RowMoves000325.m57), (EN.Certificate.SharedKeys.v01794, EN.Certificate.RowMoves000325.m79)],
-  [(EN.Certificate.SharedKeys.v01560, EN.Certificate.RowMoves000325.m58), (EN.Certificate.SharedKeys.v01792, EN.Certificate.RowMoves000325.m80)],
-  [(EN.Certificate.SharedKeys.v01486, EN.Certificate.RowMoves000325.m58), (EN.Certificate.SharedKeys.v01760, EN.Certificate.RowMoves000325.m80)],
-  [(EN.Certificate.SharedKeys.v01642, EN.Certificate.RowMoves000325.m57), (EN.Certificate.SharedKeys.v01822, EN.Certificate.RowMoves000325.m79)],
-  [(EN.Certificate.SharedKeys.v01639, EN.Certificate.RowMoves000325.m58), (EN.Certificate.SharedKeys.v01820, EN.Certificate.RowMoves000325.m80)],
-  [(EN.Certificate.SharedKeys.v00141, EN.Certificate.RowMoves000325.m5)],
-  [(EN.Certificate.SharedKeys.v00138, EN.Certificate.RowMoves000325.m7)]
-]
+noncomputable def Row008From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;v00738/m39 v00893/m61;v00144/m5;v00775/m44 v01296/m64;v00139/m7;v00830/m43 v01312/m64;v00849/m44 v01354/m64;v00914/m46 v01544/m66;v00961/m47 v01560/m66;v00910/m48 v01465/m66;v00975/m48 v01602/m66;v00142/m5;v00824/m50 v01310/m68;v00142/m7;v00766/m50 v01294/m67;v00840/m50 v01352/m68;v00958/m53 v01558/m70;v00905/m53 v01542/m69;v00905/m54 v01463/m70;v00970/m53 v01600/m70;v01315/m55 v01713/m74;v01312/m56 v01711/m75;v01394/m55 v01741/m74;v01391/m56 v01739/m75;v01563/m57 v01794/m79;v01560/m58 v01792/m80;v01486/m58 v01760/m80;v01642/m57 v01822/m79;v01639/m58 v01820/m80;v00141/m5;v00138/m7"
 
 noncomputable def Row008From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -1067,8 +359,7 @@ theorem Row008From000Tail : ∀ j : Fin 30, Row008From000Claim (indexAfter (n :=
 
 theorem Row008From000Check : ∀ j : Fin 38, 8 ≤ j.val + 0 → Row008From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 8) Row008From000Tail j (by omega)
+  exact forallFin_of_offset (start := 8) Row008From000Tail j hupper
 
 
 theorem Row008From000OK (j : Fin 38) (hupper : 8 ≤ j.val + 0) :
@@ -1081,87 +372,9 @@ theorem Row008From000OK (j : Fin 38) (hupper : 8 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row009From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨3, 3, 0, 0, #[0, 3, 0]⟩], []),
-  ([⟨4, 13, 0, 0, #[0, 2, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 0, 3]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 2, 0, 0]⟩], []),
-  ([⟨4, 13, 0, 2, #[2, 0, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 0, #[0, 2, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 2, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 1, #[0, 0, 2, 0]⟩], []),
-  ([⟨4, 15, 0, 3, #[0, 2, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 2, 1]⟩], []),
-  ([⟨4, 13, 2, 2, #[0, 0, 0, 2]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 1, 2]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 0, 0, 2]⟩], []),
-  ([⟨4, 13, 2, 3, #[0, 0, 0, 2]⟩], []),
-  ([⟨4, 15, 2, 2, #[0, 0, 0, 2]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 0, 0, 2]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 0, 0, 2]⟩], []),
-  ([⟨4, 15, 2, 3, #[0, 0, 0, 2]⟩], []),
-  ([⟨4, 30, 1, 1, #[0, 0, 2, 0]⟩], []),
-  ([⟨4, 30, 1, 2, #[0, 0, 0, 2]⟩], []),
-  ([⟨4, 30, 1, 2, #[2, 0, 0, 0]⟩], []),
-  ([⟨4, 30, 1, 4, #[0, 0, 0, 2]⟩], []),
-  ([⟨4, 31, 1, 1, #[0, 0, 2, 0]⟩], []),
-  ([⟨4, 31, 1, 2, #[0, 0, 0, 2]⟩], []),
-  ([⟨4, 31, 0, 1, #[0, 0, 2, 0]⟩], []),
-  ([⟨4, 31, 1, 3, #[0, 0, 2, 0]⟩], []),
-  ([⟨4, 31, 1, 4, #[0, 0, 0, 2]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 2, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 0, 2]⟩], [])
-]
+noncomputable def Row009From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;v00024;v00173;v00050;v00196;v00210;v00285;v00344;v00311;v00379;v00022;v00217;v00053;v00182;v00252;v00400;v00330;v00330;v00424;v00477;v00491;v00509;v00515;v00582;v00612;v00547;v00641;v00660;v00021;v00049"
 
-noncomputable def Row009From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00024, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00173, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00050, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00196, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00210, EN.Certificate.RowMoves000325.m9)],
-  [(EN.Certificate.SharedKeys.v00285, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v00344, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v00311, EN.Certificate.RowMoves000325.m11)],
-  [(EN.Certificate.SharedKeys.v00379, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v00022, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00217, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00053, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00182, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00252, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00400, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00330, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00330, EN.Certificate.RowMoves000325.m15)],
-  [(EN.Certificate.SharedKeys.v00424, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00477, EN.Certificate.RowMoves000325.m16)],
-  [(EN.Certificate.SharedKeys.v00491, EN.Certificate.RowMoves000325.m17)],
-  [(EN.Certificate.SharedKeys.v00509, EN.Certificate.RowMoves000325.m19)],
-  [(EN.Certificate.SharedKeys.v00515, EN.Certificate.RowMoves000325.m18)],
-  [(EN.Certificate.SharedKeys.v00582, EN.Certificate.RowMoves000325.m23)],
-  [(EN.Certificate.SharedKeys.v00612, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00547, EN.Certificate.RowMoves000325.m23)],
-  [(EN.Certificate.SharedKeys.v00641, EN.Certificate.RowMoves000325.m23)],
-  [(EN.Certificate.SharedKeys.v00660, EN.Certificate.RowMoves000325.m26)],
-  [(EN.Certificate.SharedKeys.v00021, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00049, EN.Certificate.RowMoves000325.m1)]
-]
+noncomputable def Row009From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;v00024/m0;v00173/m8;v00050/m1;v00196/m8;v00210/m9;v00285/m10;v00344/m10;v00311/m11;v00379/m10;v00022/m0;v00217/m12;v00053/m1;v00182/m12;v00252/m12;v00400/m14;v00330/m14;v00330/m15;v00424/m14;v00477/m16;v00491/m17;v00509/m19;v00515/m18;v00582/m23;v00612/m24;v00547/m23;v00641/m23;v00660/m26;v00021/m0;v00049/m1"
 
 noncomputable def Row009From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -1178,8 +391,7 @@ theorem Row009From000Tail : ∀ j : Fin 29, Row009From000Claim (indexAfter (n :=
 
 theorem Row009From000Check : ∀ j : Fin 38, 9 ≤ j.val + 0 → Row009From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 9) Row009From000Tail j (by omega)
+  exact forallFin_of_offset (start := 9) Row009From000Tail j hupper
 
 
 theorem Row009From000OK (j : Fin 38) (hupper : 9 ≤ j.val + 0) :
@@ -1200,87 +412,9 @@ open EN.Certificate.ReplayGluingRows.Block323
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row010From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 29, 0, 0, #[1, 0, 0, 0, 0]⟩, ⟨5, 185, 0, 0, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 2, 0, 0]⟩], []),
-  ([⟨5, 29, 0, 4, #[1, 0, 0, 0, 0]⟩, ⟨5, 185, 0, 3, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 29, 0, 2, #[1, 0, 0, 0, 0]⟩, ⟨5, 185, 0, 4, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 59, 0, 0, #[0, 1, 0, 0, 0]⟩, ⟨5, 187, 0, 0, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 59, 0, 3, #[0, 1, 0, 0, 0]⟩, ⟨5, 187, 0, 3, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 59, 0, 1, #[0, 1, 0, 0, 0]⟩, ⟨5, 187, 0, 1, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 59, 0, 1, #[1, 0, 0, 0, 0]⟩, ⟨5, 187, 0, 4, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨4, 13, 0, 0, #[0, 1, 0, 1]⟩], []),
-  ([⟨5, 58, 1, 1, #[1, 0, 0, 0, 0]⟩, ⟨5, 220, 2, 2, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 1, 0, 1]⟩], []),
-  ([⟨5, 58, 1, 4, #[0, 1, 0, 0, 0]⟩, ⟨5, 220, 2, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 58, 1, 5, #[1, 0, 0, 0, 0]⟩, ⟨5, 220, 2, 4, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 185, 0, 0, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 2, 2, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 185, 0, 4, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 2, 3, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 185, 0, 4, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 0, 2, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 185, 0, 7, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 2, 6, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 62, 1, 1, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 2, 2, #[1, 0, 0, 0, 0]⟩], []),
-  ([⟨5, 62, 1, 4, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 2, 7, #[1, 0, 0, 0, 0]⟩], []),
-  ([⟨5, 62, 1, 2, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 0, 2, #[1, 0, 0, 0, 0]⟩], []),
-  ([⟨5, 62, 1, 5, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 2, 4, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 187, 0, 0, #[1, 0, 0, 0, 0]⟩, ⟨5, 223, 4, 4, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 187, 0, 5, #[1, 0, 0, 0, 0]⟩, ⟨5, 223, 4, 6, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 187, 0, 4, #[1, 0, 0, 0, 0]⟩, ⟨5, 223, 0, 4, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 187, 0, 1, #[1, 0, 0, 0, 0]⟩, ⟨5, 223, 0, 4, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 187, 0, 7, #[1, 0, 0, 0, 0]⟩, ⟨5, 223, 2, 4, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨4, 13, 0, 0, #[0, 1, 0, 0]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 1, 0, 0]⟩], [])
-]
+noncomputable def Row010From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;v00760 v01839;v00196;v00797 v01855;v00780 v01874;v01114 v02038;v01151 v02075;v01130 v02055;v01135 v02096;v00168;v01012 v02516;v00191;v01046 v02527;v01067 v02546;v01843 v02623;v01879 v02644;v01879 v02568;v01896 v02678;v01287 v02635;v01345 v02711;v01304 v02580;v01366 v02669;v02043 v03025;v02122 v03040;v02101 v02867;v02060 v02871;v02143 v02968;v00167;v00190"
 
-noncomputable def Row010From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00760, EN.Certificate.RowMoves000325.m122), (EN.Certificate.SharedKeys.v01839, EN.Certificate.RowMoves000325.m155)],
-  [(EN.Certificate.SharedKeys.v00196, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00797, EN.Certificate.RowMoves000325.m122), (EN.Certificate.SharedKeys.v01855, EN.Certificate.RowMoves000325.m155)],
-  [(EN.Certificate.SharedKeys.v00780, EN.Certificate.RowMoves000325.m123), (EN.Certificate.SharedKeys.v01874, EN.Certificate.RowMoves000325.m156)],
-  [(EN.Certificate.SharedKeys.v01114, EN.Certificate.RowMoves000325.m126), (EN.Certificate.SharedKeys.v02038, EN.Certificate.RowMoves000325.m159)],
-  [(EN.Certificate.SharedKeys.v01151, EN.Certificate.RowMoves000325.m126), (EN.Certificate.SharedKeys.v02075, EN.Certificate.RowMoves000325.m159)],
-  [(EN.Certificate.SharedKeys.v01130, EN.Certificate.RowMoves000325.m126), (EN.Certificate.SharedKeys.v02055, EN.Certificate.RowMoves000325.m160)],
-  [(EN.Certificate.SharedKeys.v01135, EN.Certificate.RowMoves000325.m127), (EN.Certificate.SharedKeys.v02096, EN.Certificate.RowMoves000325.m159)],
-  [(EN.Certificate.SharedKeys.v00168, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v01012, EN.Certificate.RowMoves000325.m130), (EN.Certificate.SharedKeys.v02516, EN.Certificate.RowMoves000325.m166)],
-  [(EN.Certificate.SharedKeys.v00191, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v01046, EN.Certificate.RowMoves000325.m131), (EN.Certificate.SharedKeys.v02527, EN.Certificate.RowMoves000325.m167)],
-  [(EN.Certificate.SharedKeys.v01067, EN.Certificate.RowMoves000325.m130), (EN.Certificate.SharedKeys.v02546, EN.Certificate.RowMoves000325.m1671)],
-  [(EN.Certificate.SharedKeys.v01843, EN.Certificate.RowMoves000325.m134), (EN.Certificate.SharedKeys.v02623, EN.Certificate.RowMoves000325.m175)],
-  [(EN.Certificate.SharedKeys.v01879, EN.Certificate.RowMoves000325.m134), (EN.Certificate.SharedKeys.v02644, EN.Certificate.RowMoves000325.m175)],
-  [(EN.Certificate.SharedKeys.v01879, EN.Certificate.RowMoves000325.m135), (EN.Certificate.SharedKeys.v02568, EN.Certificate.RowMoves000325.m175)],
-  [(EN.Certificate.SharedKeys.v01896, EN.Certificate.RowMoves000325.m134), (EN.Certificate.SharedKeys.v02678, EN.Certificate.RowMoves000325.m175)],
-  [(EN.Certificate.SharedKeys.v01287, EN.Certificate.RowMoves000325.m143), (EN.Certificate.SharedKeys.v02635, EN.Certificate.RowMoves000325.m180)],
-  [(EN.Certificate.SharedKeys.v01345, EN.Certificate.RowMoves000325.m143), (EN.Certificate.SharedKeys.v02711, EN.Certificate.RowMoves000325.m180)],
-  [(EN.Certificate.SharedKeys.v01304, EN.Certificate.RowMoves000325.m143), (EN.Certificate.SharedKeys.v02580, EN.Certificate.RowMoves000325.m180)],
-  [(EN.Certificate.SharedKeys.v01366, EN.Certificate.RowMoves000325.m143), (EN.Certificate.SharedKeys.v02669, EN.Certificate.RowMoves000325.m179)],
-  [(EN.Certificate.SharedKeys.v02043, EN.Certificate.RowMoves000325.m147), (EN.Certificate.SharedKeys.v03025, EN.Certificate.RowMoves000325.m184)],
-  [(EN.Certificate.SharedKeys.v02122, EN.Certificate.RowMoves000325.m147), (EN.Certificate.SharedKeys.v03040, EN.Certificate.RowMoves000325.m184)],
-  [(EN.Certificate.SharedKeys.v02101, EN.Certificate.RowMoves000325.m147), (EN.Certificate.SharedKeys.v02867, EN.Certificate.RowMoves000325.m184)],
-  [(EN.Certificate.SharedKeys.v02060, EN.Certificate.RowMoves000325.m147), (EN.Certificate.SharedKeys.v02871, EN.Certificate.RowMoves000325.m185)],
-  [(EN.Certificate.SharedKeys.v02143, EN.Certificate.RowMoves000325.m147), (EN.Certificate.SharedKeys.v02968, EN.Certificate.RowMoves000325.m185)],
-  [(EN.Certificate.SharedKeys.v00167, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00190, EN.Certificate.RowMoves000325.m8)]
-]
+noncomputable def Row010From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;v00760/m122 v01839/m155;v00196/m8;v00797/m122 v01855/m155;v00780/m123 v01874/m156;v01114/m126 v02038/m159;v01151/m126 v02075/m159;v01130/m126 v02055/m160;v01135/m127 v02096/m159;v00168/m8;v01012/m130 v02516/m166;v00191/m8;v01046/m131 v02527/m167;v01067/m130 v02546/m1671;v01843/m134 v02623/m175;v01879/m134 v02644/m175;v01879/m135 v02568/m175;v01896/m134 v02678/m175;v01287/m143 v02635/m180;v01345/m143 v02711/m180;v01304/m143 v02580/m180;v01366/m143 v02669/m179;v02043/m147 v03025/m184;v02122/m147 v03040/m184;v02101/m147 v02867/m184;v02060/m147 v02871/m185;v02143/m147 v02968/m185;v00167/m8;v00190/m8"
 
 noncomputable def Row010From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -1297,8 +431,7 @@ theorem Row010From000Tail : ∀ j : Fin 28, Row010From000Claim (indexAfter (n :=
 
 theorem Row010From000Check : ∀ j : Fin 38, 10 ≤ j.val + 0 → Row010From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 10) Row010From000Tail j (by omega)
+  exact forallFin_of_offset (start := 10) Row010From000Tail j hupper
 
 
 theorem Row010From000OK (j : Fin 38) (hupper : 10 ≤ j.val + 0) :
@@ -1311,87 +444,9 @@ theorem Row010From000OK (j : Fin 38) (hupper : 10 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row011From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨3, 3, 0, 0, #[0, 0, 3]⟩], []),
-  ([⟨4, 13, 2, 2, #[0, 2, 0, 0]⟩], []),
-  ([⟨4, 13, 2, 3, #[0, 2, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 2, 0, 0]⟩], []),
-  ([⟨4, 15, 2, 2, #[0, 0, 2, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 0, 2, 0]⟩], []),
-  ([⟨4, 15, 2, 3, #[0, 0, 2, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 1, 2]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 0, 0, 2]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 1, 2]⟩], []),
-  ([⟨4, 13, 0, 0, #[0, 0, 0, 2]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 0, 2, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 0, 0, 2]⟩], []),
-  ([⟨4, 15, 0, 0, #[0, 0, 0, 2]⟩], []),
-  ([⟨4, 15, 0, 1, #[0, 0, 0, 2]⟩], []),
-  ([⟨4, 15, 0, 3, #[0, 0, 0, 2]⟩], []),
-  ([⟨4, 30, 1, 2, #[0, 0, 0, 2]⟩], []),
-  ([⟨4, 30, 1, 1, #[0, 0, 0, 2]⟩], []),
-  ([⟨4, 30, 1, 4, #[0, 0, 0, 2]⟩], []),
-  ([⟨4, 30, 1, 2, #[0, 2, 0, 0]⟩], []),
-  ([⟨4, 31, 1, 2, #[0, 0, 0, 2]⟩], []),
-  ([⟨4, 31, 1, 1, #[0, 0, 0, 2]⟩], []),
-  ([⟨4, 31, 0, 1, #[0, 0, 0, 2]⟩], []),
-  ([⟨4, 31, 1, 4, #[0, 0, 0, 2]⟩], []),
-  ([⟨4, 31, 1, 3, #[0, 0, 0, 2]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 0, 2]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 0, 2]⟩], [])
-]
+noncomputable def Row011From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;v00015;v00231;v00262;v00344;v00405;v00335;v00429;v00053;v00182;v00019;v00163;v00187;v00330;v00271;v00306;v00365;v00491;v00472;v00515;v00499;v00612;v00577;v00542;v00660;v00636;v00049;v00014"
 
-noncomputable def Row011From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00015, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00231, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00262, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00344, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v00405, EN.Certificate.RowMoves000325.m11)],
-  [(EN.Certificate.SharedKeys.v00335, EN.Certificate.RowMoves000325.m11)],
-  [(EN.Certificate.SharedKeys.v00429, EN.Certificate.RowMoves000325.m11)],
-  [(EN.Certificate.SharedKeys.v00053, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00182, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00019, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00163, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00187, EN.Certificate.RowMoves000325.m13)],
-  [(EN.Certificate.SharedKeys.v00330, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00271, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00306, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00365, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00491, EN.Certificate.RowMoves000325.m17)],
-  [(EN.Certificate.SharedKeys.v00472, EN.Certificate.RowMoves000325.m17)],
-  [(EN.Certificate.SharedKeys.v00515, EN.Certificate.RowMoves000325.m17)],
-  [(EN.Certificate.SharedKeys.v00499, EN.Certificate.RowMoves000325.m20)],
-  [(EN.Certificate.SharedKeys.v00612, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00577, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00542, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00660, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00636, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00049, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00014, EN.Certificate.RowMoves000325.m1)]
-]
+noncomputable def Row011From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;v00015/m1;v00231/m8;v00262/m8;v00344/m10;v00405/m11;v00335/m11;v00429/m11;v00053/m1;v00182/m12;v00019/m1;v00163/m12;v00187/m13;v00330/m14;v00271/m14;v00306/m14;v00365/m14;v00491/m17;v00472/m17;v00515/m17;v00499/m20;v00612/m24;v00577/m24;v00542/m24;v00660/m24;v00636/m24;v00049/m1;v00014/m1"
 
 noncomputable def Row011From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -1408,8 +463,7 @@ theorem Row011From000Tail : ∀ j : Fin 27, Row011From000Claim (indexAfter (n :=
 
 theorem Row011From000Check : ∀ j : Fin 38, 11 ≤ j.val + 0 → Row011From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 11) Row011From000Tail j (by omega)
+  exact forallFin_of_offset (start := 11) Row011From000Tail j hupper
 
 
 theorem Row011From000OK (j : Fin 38) (hupper : 11 ≤ j.val + 0) :
@@ -1436,87 +490,9 @@ open EN.Certificate.ReplayGluingRows.Block323
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row012From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 29, 4, 4, #[1, 0, 0, 0, 0]⟩, ⟨5, 185, 3, 3, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 29, 2, 4, #[1, 0, 0, 0, 0]⟩, ⟨5, 185, 3, 4, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 59, 0, 3, #[0, 1, 0, 0, 0]⟩, ⟨5, 187, 0, 3, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 59, 3, 3, #[0, 1, 0, 0, 0]⟩, ⟨5, 187, 3, 3, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 59, 1, 3, #[0, 1, 0, 0, 0]⟩, ⟨5, 187, 0, 3, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 59, 1, 5, #[1, 0, 0, 0, 0]⟩, ⟨5, 187, 3, 4, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 1, 0, 1]⟩], []),
-  ([⟨5, 58, 1, 4, #[0, 1, 0, 0, 0]⟩, ⟨5, 220, 2, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 13, 2, 2, #[0, 1, 0, 1]⟩], []),
-  ([⟨5, 58, 1, 1, #[0, 1, 0, 0, 0]⟩, ⟨5, 220, 2, 2, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 58, 1, 3, #[0, 1, 0, 0, 0]⟩, ⟨5, 220, 2, 3, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 185, 0, 4, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 2, 3, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 185, 4, 4, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 3, 3, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 185, 4, 5, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 0, 3, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 185, 4, 7, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 3, 6, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 62, 1, 4, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 2, 7, #[1, 0, 0, 0, 0]⟩], []),
-  ([⟨5, 62, 4, 4, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 7, 7, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 62, 1, 5, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 0, 7, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 62, 4, 5, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 2, 7, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 187, 0, 5, #[1, 0, 0, 0, 0]⟩, ⟨5, 223, 4, 6, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 187, 5, 5, #[1, 0, 0, 0, 0]⟩, ⟨5, 223, 6, 6, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 187, 4, 5, #[1, 0, 0, 0, 0]⟩, ⟨5, 223, 0, 6, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 187, 0, 7, #[1, 0, 0, 0, 0]⟩, ⟨5, 223, 0, 7, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 187, 5, 7, #[1, 0, 0, 0, 0]⟩, ⟨5, 223, 2, 7, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 1, 0, 0]⟩], []),
-  ([⟨4, 13, 2, 2, #[0, 1, 0, 0]⟩], [])
-]
+noncomputable def Row012From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;v00871 v01908;v00854 v01927;v01151 v02075;v01248 v02155;v01193 v02071;v01232 v02171;v00191;v01046 v02527;v00226;v01007 v02514;v01028 v02530;v01879 v02644;v01969 v02720;v01986 v02589;v02006 v02741;v01345 v02711;v01424 v02779;v01366 v02614;v01441 v02706;v02122 v03040;v02254 v03061;v02233 v02888;v02143 v02913;v02271 v03010;v00190;v00225"
 
-noncomputable def Row012From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00871, EN.Certificate.RowMoves000325.m122), (EN.Certificate.SharedKeys.v01908, EN.Certificate.RowMoves000325.m155)],
-  [(EN.Certificate.SharedKeys.v00854, EN.Certificate.RowMoves000325.m123), (EN.Certificate.SharedKeys.v01927, EN.Certificate.RowMoves000325.m156)],
-  [(EN.Certificate.SharedKeys.v01151, EN.Certificate.RowMoves000325.m126), (EN.Certificate.SharedKeys.v02075, EN.Certificate.RowMoves000325.m159)],
-  [(EN.Certificate.SharedKeys.v01248, EN.Certificate.RowMoves000325.m126), (EN.Certificate.SharedKeys.v02155, EN.Certificate.RowMoves000325.m160)],
-  [(EN.Certificate.SharedKeys.v01193, EN.Certificate.RowMoves000325.m126), (EN.Certificate.SharedKeys.v02071, EN.Certificate.RowMoves000325.m160)],
-  [(EN.Certificate.SharedKeys.v01232, EN.Certificate.RowMoves000325.m127), (EN.Certificate.SharedKeys.v02171, EN.Certificate.RowMoves000325.m160)],
-  [(EN.Certificate.SharedKeys.v00191, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v01046, EN.Certificate.RowMoves000325.m131), (EN.Certificate.SharedKeys.v02527, EN.Certificate.RowMoves000325.m167)],
-  [(EN.Certificate.SharedKeys.v00226, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v01007, EN.Certificate.RowMoves000325.m131), (EN.Certificate.SharedKeys.v02514, EN.Certificate.RowMoves000325.m167)],
-  [(EN.Certificate.SharedKeys.v01028, EN.Certificate.RowMoves000325.m131), (EN.Certificate.SharedKeys.v02530, EN.Certificate.RowMoves000325.m170)],
-  [(EN.Certificate.SharedKeys.v01879, EN.Certificate.RowMoves000325.m134), (EN.Certificate.SharedKeys.v02644, EN.Certificate.RowMoves000325.m175)],
-  [(EN.Certificate.SharedKeys.v01969, EN.Certificate.RowMoves000325.m134), (EN.Certificate.SharedKeys.v02720, EN.Certificate.RowMoves000325.m175)],
-  [(EN.Certificate.SharedKeys.v01986, EN.Certificate.RowMoves000325.m134), (EN.Certificate.SharedKeys.v02589, EN.Certificate.RowMoves000325.m175)],
-  [(EN.Certificate.SharedKeys.v02006, EN.Certificate.RowMoves000325.m134), (EN.Certificate.SharedKeys.v02741, EN.Certificate.RowMoves000325.m175)],
-  [(EN.Certificate.SharedKeys.v01345, EN.Certificate.RowMoves000325.m143), (EN.Certificate.SharedKeys.v02711, EN.Certificate.RowMoves000325.m180)],
-  [(EN.Certificate.SharedKeys.v01424, EN.Certificate.RowMoves000325.m143), (EN.Certificate.SharedKeys.v02779, EN.Certificate.RowMoves000325.m179)],
-  [(EN.Certificate.SharedKeys.v01366, EN.Certificate.RowMoves000325.m144), (EN.Certificate.SharedKeys.v02614, EN.Certificate.RowMoves000325.m179)],
-  [(EN.Certificate.SharedKeys.v01441, EN.Certificate.RowMoves000325.m143), (EN.Certificate.SharedKeys.v02706, EN.Certificate.RowMoves000325.m179)],
-  [(EN.Certificate.SharedKeys.v02122, EN.Certificate.RowMoves000325.m147), (EN.Certificate.SharedKeys.v03040, EN.Certificate.RowMoves000325.m184)],
-  [(EN.Certificate.SharedKeys.v02254, EN.Certificate.RowMoves000325.m147), (EN.Certificate.SharedKeys.v03061, EN.Certificate.RowMoves000325.m184)],
-  [(EN.Certificate.SharedKeys.v02233, EN.Certificate.RowMoves000325.m147), (EN.Certificate.SharedKeys.v02888, EN.Certificate.RowMoves000325.m184)],
-  [(EN.Certificate.SharedKeys.v02143, EN.Certificate.RowMoves000325.m148), (EN.Certificate.SharedKeys.v02913, EN.Certificate.RowMoves000325.m185)],
-  [(EN.Certificate.SharedKeys.v02271, EN.Certificate.RowMoves000325.m147), (EN.Certificate.SharedKeys.v03010, EN.Certificate.RowMoves000325.m185)],
-  [(EN.Certificate.SharedKeys.v00190, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v00225, EN.Certificate.RowMoves000325.m8)]
-]
+noncomputable def Row012From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;v00871/m122 v01908/m155;v00854/m123 v01927/m156;v01151/m126 v02075/m159;v01248/m126 v02155/m160;v01193/m126 v02071/m160;v01232/m127 v02171/m160;v00191/m8;v01046/m131 v02527/m167;v00226/m8;v01007/m131 v02514/m167;v01028/m131 v02530/m170;v01879/m134 v02644/m175;v01969/m134 v02720/m175;v01986/m134 v02589/m175;v02006/m134 v02741/m175;v01345/m143 v02711/m180;v01424/m143 v02779/m179;v01366/m144 v02614/m179;v01441/m143 v02706/m179;v02122/m147 v03040/m184;v02254/m147 v03061/m184;v02233/m147 v02888/m184;v02143/m148 v02913/m185;v02271/m147 v03010/m185;v00190/m8;v00225/m8"
 
 noncomputable def Row012From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -1533,8 +509,7 @@ theorem Row012From000Tail : ∀ j : Fin 26, Row012From000Claim (indexAfter (n :=
 
 theorem Row012From000Check : ∀ j : Fin 38, 12 ≤ j.val + 0 → Row012From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 12) Row012From000Tail j (by omega)
+  exact forallFin_of_offset (start := 12) Row012From000Tail j hupper
 
 
 theorem Row012From000OK (j : Fin 38) (hupper : 12 ≤ j.val + 0) :
@@ -1547,87 +522,9 @@ theorem Row012From000OK (j : Fin 38) (hupper : 12 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row013From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 29, 2, 3, #[1, 0, 0, 0, 0]⟩, ⟨5, 185, 4, 5, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 59, 0, 3, #[1, 0, 0, 0, 0]⟩, ⟨5, 187, 0, 5, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 59, 3, 5, #[0, 1, 0, 0, 0]⟩, ⟨5, 187, 3, 5, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 59, 1, 5, #[0, 1, 0, 0, 0]⟩, ⟨5, 187, 0, 7, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 59, 1, 3, #[1, 0, 0, 0, 0]⟩, ⟨5, 187, 4, 5, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨4, 13, 0, 2, #[1, 0, 1, 0]⟩], []),
-  ([⟨5, 58, 1, 3, #[1, 0, 0, 0, 0]⟩, ⟨5, 220, 2, 3, #[1, 0, 0, 0, 0]⟩], []),
-  ([⟨4, 13, 2, 3, #[0, 1, 0, 1]⟩], []),
-  ([⟨5, 58, 1, 5, #[0, 1, 0, 0, 0]⟩, ⟨5, 220, 2, 4, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 58, 3, 5, #[0, 1, 0, 0, 0]⟩, ⟨5, 220, 2, 4, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 185, 0, 3, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 2, 7, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 185, 3, 4, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 3, 7, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 185, 3, 4, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 0, 7, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 185, 3, 7, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 3, 7, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 62, 1, 3, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 2, 3, #[1, 0, 0, 0, 0]⟩], []),
-  ([⟨5, 62, 3, 4, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 3, 7, #[1, 0, 0, 0, 0]⟩], []),
-  ([⟨5, 62, 1, 3, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 0, 3, #[1, 0, 0, 0, 0]⟩], []),
-  ([⟨5, 62, 3, 4, #[1, 0, 0, 0, 0]⟩, ⟨5, 221, 2, 6, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 187, 0, 3, #[1, 0, 0, 0, 0]⟩, ⟨5, 223, 4, 6, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 187, 3, 5, #[1, 0, 0, 0, 0]⟩, ⟨5, 223, 6, 7, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 187, 3, 4, #[1, 0, 0, 0, 0]⟩, ⟨5, 223, 0, 7, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 187, 0, 3, #[1, 0, 0, 0, 0]⟩, ⟨5, 223, 0, 6, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 187, 3, 5, #[1, 0, 0, 0, 0]⟩, ⟨5, 223, 2, 6, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨4, 13, 0, 2, #[1, 0, 0, 0]⟩], []),
-  ([⟨4, 13, 2, 3, #[0, 1, 0, 0]⟩], [])
-]
+noncomputable def Row013From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;v00834 v01982;v01156 v02117;v01266 v02191;v01227 v02134;v01198 v02228;v00203;v01033 v02535;v00257;v01062 v02542;v01101 v02546;v01859 v02699;v01932 v02754;v01932 v02610;v01949 v02757;v01324 v02656;v01403 v02766;v01324 v02601;v01403 v02685;v02080 v03044;v02196 v03080;v02176 v02909;v02080 v02892;v02196 v02989;v00200;v00256"
 
-noncomputable def Row013From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00834, EN.Certificate.RowMoves000325.m122), (EN.Certificate.SharedKeys.v01982, EN.Certificate.RowMoves000325.m155)],
-  [(EN.Certificate.SharedKeys.v01156, EN.Certificate.RowMoves000325.m127), (EN.Certificate.SharedKeys.v02117, EN.Certificate.RowMoves000325.m159)],
-  [(EN.Certificate.SharedKeys.v01266, EN.Certificate.RowMoves000325.m126), (EN.Certificate.SharedKeys.v02191, EN.Certificate.RowMoves000325.m159)],
-  [(EN.Certificate.SharedKeys.v01227, EN.Certificate.RowMoves000325.m126), (EN.Certificate.SharedKeys.v02134, EN.Certificate.RowMoves000325.m160)],
-  [(EN.Certificate.SharedKeys.v01198, EN.Certificate.RowMoves000325.m127), (EN.Certificate.SharedKeys.v02228, EN.Certificate.RowMoves000325.m159)],
-  [(EN.Certificate.SharedKeys.v00203, EN.Certificate.RowMoves000325.m9)],
-  [(EN.Certificate.SharedKeys.v01033, EN.Certificate.RowMoves000325.m130), (EN.Certificate.SharedKeys.v02535, EN.Certificate.RowMoves000325.m171)],
-  [(EN.Certificate.SharedKeys.v00257, EN.Certificate.RowMoves000325.m8)],
-  [(EN.Certificate.SharedKeys.v01062, EN.Certificate.RowMoves000325.m131), (EN.Certificate.SharedKeys.v02542, EN.Certificate.RowMoves000325.m168)],
-  [(EN.Certificate.SharedKeys.v01101, EN.Certificate.RowMoves000325.m131), (EN.Certificate.SharedKeys.v02546, EN.Certificate.RowMoves000325.m172)],
-  [(EN.Certificate.SharedKeys.v01859, EN.Certificate.RowMoves000325.m134), (EN.Certificate.SharedKeys.v02699, EN.Certificate.RowMoves000325.m175)],
-  [(EN.Certificate.SharedKeys.v01932, EN.Certificate.RowMoves000325.m134), (EN.Certificate.SharedKeys.v02754, EN.Certificate.RowMoves000325.m175)],
-  [(EN.Certificate.SharedKeys.v01932, EN.Certificate.RowMoves000325.m135), (EN.Certificate.SharedKeys.v02610, EN.Certificate.RowMoves000325.m175)],
-  [(EN.Certificate.SharedKeys.v01949, EN.Certificate.RowMoves000325.m134), (EN.Certificate.SharedKeys.v02757, EN.Certificate.RowMoves000325.m176)],
-  [(EN.Certificate.SharedKeys.v01324, EN.Certificate.RowMoves000325.m143), (EN.Certificate.SharedKeys.v02656, EN.Certificate.RowMoves000325.m180)],
-  [(EN.Certificate.SharedKeys.v01403, EN.Certificate.RowMoves000325.m143), (EN.Certificate.SharedKeys.v02766, EN.Certificate.RowMoves000325.m180)],
-  [(EN.Certificate.SharedKeys.v01324, EN.Certificate.RowMoves000325.m144), (EN.Certificate.SharedKeys.v02601, EN.Certificate.RowMoves000325.m180)],
-  [(EN.Certificate.SharedKeys.v01403, EN.Certificate.RowMoves000325.m144), (EN.Certificate.SharedKeys.v02685, EN.Certificate.RowMoves000325.m179)],
-  [(EN.Certificate.SharedKeys.v02080, EN.Certificate.RowMoves000325.m147), (EN.Certificate.SharedKeys.v03044, EN.Certificate.RowMoves000325.m185)],
-  [(EN.Certificate.SharedKeys.v02196, EN.Certificate.RowMoves000325.m147), (EN.Certificate.SharedKeys.v03080, EN.Certificate.RowMoves000325.m184)],
-  [(EN.Certificate.SharedKeys.v02176, EN.Certificate.RowMoves000325.m147), (EN.Certificate.SharedKeys.v02909, EN.Certificate.RowMoves000325.m184)],
-  [(EN.Certificate.SharedKeys.v02080, EN.Certificate.RowMoves000325.m148), (EN.Certificate.SharedKeys.v02892, EN.Certificate.RowMoves000325.m185)],
-  [(EN.Certificate.SharedKeys.v02196, EN.Certificate.RowMoves000325.m148), (EN.Certificate.SharedKeys.v02989, EN.Certificate.RowMoves000325.m185)],
-  [(EN.Certificate.SharedKeys.v00200, EN.Certificate.RowMoves000325.m9)],
-  [(EN.Certificate.SharedKeys.v00256, EN.Certificate.RowMoves000325.m8)]
-]
+noncomputable def Row013From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;v00834/m122 v01982/m155;v01156/m127 v02117/m159;v01266/m126 v02191/m159;v01227/m126 v02134/m160;v01198/m127 v02228/m159;v00203/m9;v01033/m130 v02535/m171;v00257/m8;v01062/m131 v02542/m168;v01101/m131 v02546/m172;v01859/m134 v02699/m175;v01932/m134 v02754/m175;v01932/m135 v02610/m175;v01949/m134 v02757/m176;v01324/m143 v02656/m180;v01403/m143 v02766/m180;v01324/m144 v02601/m180;v01403/m144 v02685/m179;v02080/m147 v03044/m185;v02196/m147 v03080/m184;v02176/m147 v02909/m184;v02080/m148 v02892/m185;v02196/m148 v02989/m185;v00200/m9;v00256/m8"
 
 noncomputable def Row013From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -1644,8 +541,7 @@ theorem Row013From000Tail : ∀ j : Fin 25, Row013From000Claim (indexAfter (n :=
 
 theorem Row013From000Check : ∀ j : Fin 38, 13 ≤ j.val + 0 → Row013From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 13) Row013From000Tail j (by omega)
+  exact forallFin_of_offset (start := 13) Row013From000Tail j hupper
 
 
 theorem Row013From000OK (j : Fin 38) (hupper : 13 ≤ j.val + 0) :
@@ -1666,87 +562,9 @@ open EN.Certificate.ReplayGluingRows.Block323
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row014From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 63, 0, 0, #[0, 1, 0, 0, 0]⟩, ⟨5, 191, 0, 0, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 63, 0, 3, #[0, 1, 0, 0, 0]⟩, ⟨5, 191, 0, 3, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 63, 0, 1, #[0, 1, 0, 0, 0]⟩, ⟨5, 191, 0, 1, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 63, 0, 4, #[0, 1, 0, 0, 0]⟩, ⟨5, 191, 0, 4, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 0, #[0, 1, 0, 1]⟩], []),
-  ([⟨5, 185, 4, 4, #[0, 0, 1, 0, 0]⟩, ⟨5, 221, 3, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 1, 0, 1]⟩], []),
-  ([⟨5, 185, 0, 4, #[0, 0, 1, 0, 0]⟩, ⟨5, 221, 2, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 185, 3, 4, #[0, 0, 1, 0, 0]⟩, ⟨5, 221, 3, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 207, 0, 0, #[0, 1, 0, 0, 0]⟩, ⟨5, 223, 2, 2, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 207, 0, 1, #[0, 0, 1, 0, 0]⟩, ⟨5, 223, 2, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 207, 0, 1, #[0, 0, 1, 0, 0]⟩, ⟨5, 223, 0, 2, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 207, 0, 7, #[0, 1, 0, 0, 0]⟩, ⟨5, 223, 2, 6, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 221, 0, 0, #[0, 1, 0, 0, 0]⟩, ⟨5, 254, 1, 1, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 221, 0, 2, #[0, 1, 0, 0, 0]⟩, ⟨5, 254, 1, 3, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 221, 0, 2, #[1, 0, 0, 0, 0]⟩, ⟨5, 254, 1, 4, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 221, 0, 7, #[0, 1, 0, 0, 0]⟩, ⟨5, 254, 1, 6, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 223, 0, 0, #[0, 1, 0, 0, 0]⟩, ⟨5, 255, 1, 1, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 223, 0, 2, #[0, 1, 0, 0, 0]⟩, ⟨5, 255, 1, 3, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 223, 0, 1, #[0, 0, 1, 0, 0]⟩, ⟨5, 255, 0, 1, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 223, 0, 4, #[0, 1, 0, 0, 0]⟩, ⟨5, 255, 1, 4, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 223, 0, 7, #[0, 1, 0, 0, 0]⟩, ⟨5, 255, 1, 6, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 0, #[0, 1, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 1, 0, 0]⟩], [])
-]
+noncomputable def Row014From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;v01453 v02283;v01490 v02315;v01472 v02298;v01509 v02334;v00280;v01960 v02718;v00339;v01870 v02642;v01923 v02752;v02427 v02927;v02440 v02946;v02440 v02822;v02484 v02982;v02559 v03095;v02575 v03132;v02580 v03153;v02614 v03182;v02795 v03341;v02829 v03378;v02810 v03292;v02871 v03399;v02913 v03428;v00279;v00338"
 
-noncomputable def Row014From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v01453, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02283, EN.Certificate.RowMoves000325.m161)],
-  [(EN.Certificate.SharedKeys.v01490, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02315, EN.Certificate.RowMoves000325.m161)],
-  [(EN.Certificate.SharedKeys.v01472, EN.Certificate.RowMoves000325.m129), (EN.Certificate.SharedKeys.v02298, EN.Certificate.RowMoves000325.m164)],
-  [(EN.Certificate.SharedKeys.v01509, EN.Certificate.RowMoves000325.m129), (EN.Certificate.SharedKeys.v02334, EN.Certificate.RowMoves000325.m162)],
-  [(EN.Certificate.SharedKeys.v00280, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v01960, EN.Certificate.RowMoves000325.m132), (EN.Certificate.SharedKeys.v02718, EN.Certificate.RowMoves000325.m173)],
-  [(EN.Certificate.SharedKeys.v00339, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v01870, EN.Certificate.RowMoves000325.m132), (EN.Certificate.SharedKeys.v02642, EN.Certificate.RowMoves000325.m173)],
-  [(EN.Certificate.SharedKeys.v01923, EN.Certificate.RowMoves000325.m132), (EN.Certificate.SharedKeys.v02752, EN.Certificate.RowMoves000325.m173)],
-  [(EN.Certificate.SharedKeys.v02427, EN.Certificate.RowMoves000325.m136), (EN.Certificate.SharedKeys.v02927, EN.Certificate.RowMoves000325.m177)],
-  [(EN.Certificate.SharedKeys.v02440, EN.Certificate.RowMoves000325.m138), (EN.Certificate.SharedKeys.v02946, EN.Certificate.RowMoves000325.m178)],
-  [(EN.Certificate.SharedKeys.v02440, EN.Certificate.RowMoves000325.m139), (EN.Certificate.SharedKeys.v02822, EN.Certificate.RowMoves000325.m177)],
-  [(EN.Certificate.SharedKeys.v02484, EN.Certificate.RowMoves000325.m136), (EN.Certificate.SharedKeys.v02982, EN.Certificate.RowMoves000325.m177)],
-  [(EN.Certificate.SharedKeys.v02559, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03095, EN.Certificate.RowMoves000325.m181)],
-  [(EN.Certificate.SharedKeys.v02575, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03132, EN.Certificate.RowMoves000325.m181)],
-  [(EN.Certificate.SharedKeys.v02580, EN.Certificate.RowMoves000325.m146), (EN.Certificate.SharedKeys.v03153, EN.Certificate.RowMoves000325.m181)],
-  [(EN.Certificate.SharedKeys.v02614, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03182, EN.Certificate.RowMoves000325.m181)],
-  [(EN.Certificate.SharedKeys.v02795, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03341, EN.Certificate.RowMoves000325.m186)],
-  [(EN.Certificate.SharedKeys.v02829, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03378, EN.Certificate.RowMoves000325.m186)],
-  [(EN.Certificate.SharedKeys.v02810, EN.Certificate.RowMoves000325.m150), (EN.Certificate.SharedKeys.v03292, EN.Certificate.RowMoves000325.m186)],
-  [(EN.Certificate.SharedKeys.v02871, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03399, EN.Certificate.RowMoves000325.m186)],
-  [(EN.Certificate.SharedKeys.v02913, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03428, EN.Certificate.RowMoves000325.m186)],
-  [(EN.Certificate.SharedKeys.v00279, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v00338, EN.Certificate.RowMoves000325.m10)]
-]
+noncomputable def Row014From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;v01453/m128 v02283/m161;v01490/m128 v02315/m161;v01472/m129 v02298/m164;v01509/m129 v02334/m162;v00280/m10;v01960/m132 v02718/m173;v00339/m10;v01870/m132 v02642/m173;v01923/m132 v02752/m173;v02427/m136 v02927/m177;v02440/m138 v02946/m178;v02440/m139 v02822/m177;v02484/m136 v02982/m177;v02559/m145 v03095/m181;v02575/m145 v03132/m181;v02580/m146 v03153/m181;v02614/m145 v03182/m181;v02795/m149 v03341/m186;v02829/m149 v03378/m186;v02810/m150 v03292/m186;v02871/m149 v03399/m186;v02913/m149 v03428/m186;v00279/m10;v00338/m10"
 
 noncomputable def Row014From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -1763,8 +581,7 @@ theorem Row014From000Tail : ∀ j : Fin 24, Row014From000Claim (indexAfter (n :=
 
 theorem Row014From000Check : ∀ j : Fin 38, 14 ≤ j.val + 0 → Row014From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 14) Row014From000Tail j (by omega)
+  exact forallFin_of_offset (start := 14) Row014From000Tail j hupper
 
 
 theorem Row014From000OK (j : Fin 38) (hupper : 14 ≤ j.val + 0) :
@@ -1777,87 +594,9 @@ theorem Row014From000OK (j : Fin 38) (hupper : 14 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row015From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 63, 3, 3, #[0, 1, 0, 0, 0]⟩, ⟨5, 191, 3, 3, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 63, 1, 3, #[0, 1, 0, 0, 0]⟩, ⟨5, 191, 0, 3, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 63, 3, 4, #[0, 1, 0, 0, 0]⟩, ⟨5, 191, 3, 4, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 1, 0, 1]⟩], []),
-  ([⟨5, 185, 0, 4, #[0, 0, 1, 0, 0]⟩, ⟨5, 221, 2, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 2, 2, #[0, 0, 1, 1]⟩], []),
-  ([⟨5, 185, 0, 0, #[0, 0, 0, 1, 0]⟩, ⟨5, 221, 2, 2, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 185, 0, 3, #[0, 0, 0, 1, 0]⟩, ⟨5, 221, 2, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 207, 0, 1, #[0, 0, 1, 0, 0]⟩, ⟨5, 223, 2, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 207, 0, 0, #[0, 0, 0, 1, 0]⟩, ⟨5, 223, 2, 2, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 207, 0, 3, #[0, 0, 0, 1, 0]⟩, ⟨5, 223, 0, 3, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 207, 0, 6, #[0, 0, 0, 1, 0]⟩, ⟨5, 223, 2, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 221, 0, 2, #[0, 1, 0, 0, 0]⟩, ⟨5, 254, 1, 3, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 221, 2, 2, #[0, 1, 0, 0, 0]⟩, ⟨5, 254, 3, 3, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 221, 2, 4, #[0, 1, 0, 0, 0]⟩, ⟨5, 254, 1, 6, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 221, 2, 7, #[0, 1, 0, 0, 0]⟩, ⟨5, 254, 3, 6, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 223, 0, 2, #[0, 1, 0, 0, 0]⟩, ⟨5, 255, 1, 3, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 223, 2, 2, #[0, 1, 0, 0, 0]⟩, ⟨5, 255, 3, 3, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 223, 0, 3, #[0, 0, 1, 0, 0]⟩, ⟨5, 255, 0, 3, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 223, 2, 4, #[0, 1, 0, 0, 0]⟩, ⟨5, 255, 1, 6, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 223, 2, 7, #[0, 1, 0, 0, 0]⟩, ⟨5, 255, 3, 6, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 1, 0, 0]⟩], []),
-  ([⟨4, 15, 2, 2, #[0, 0, 1, 0]⟩], [])
-]
+noncomputable def Row015From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;v01627 v02364;v01567 v02311;v01646 v02378;v00339;v01870 v02642;v00403;v01835 v02621;v01851 v02697;v02440 v02946;v02423 v02925;v02452 v02843;v02464 v03001;v02575 v03132;v02630 v03221;v02669 v03182;v02706 v03237;v02829 v03378;v02934 v03467;v02846 v03310;v02968 v03428;v03010 v03483;v00338;v00402"
 
-noncomputable def Row015From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v01627, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02364, EN.Certificate.RowMoves000325.m165)],
-  [(EN.Certificate.SharedKeys.v01567, EN.Certificate.RowMoves000325.m129), (EN.Certificate.SharedKeys.v02311, EN.Certificate.RowMoves000325.m165)],
-  [(EN.Certificate.SharedKeys.v01646, EN.Certificate.RowMoves000325.m129), (EN.Certificate.SharedKeys.v02378, EN.Certificate.RowMoves000325.m164)],
-  [(EN.Certificate.SharedKeys.v00339, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v01870, EN.Certificate.RowMoves000325.m132), (EN.Certificate.SharedKeys.v02642, EN.Certificate.RowMoves000325.m173)],
-  [(EN.Certificate.SharedKeys.v00403, EN.Certificate.RowMoves000325.m11)],
-  [(EN.Certificate.SharedKeys.v01835, EN.Certificate.RowMoves000325.m133), (EN.Certificate.SharedKeys.v02621, EN.Certificate.RowMoves000325.m173)],
-  [(EN.Certificate.SharedKeys.v01851, EN.Certificate.RowMoves000325.m133), (EN.Certificate.SharedKeys.v02697, EN.Certificate.RowMoves000325.m173)],
-  [(EN.Certificate.SharedKeys.v02440, EN.Certificate.RowMoves000325.m138), (EN.Certificate.SharedKeys.v02946, EN.Certificate.RowMoves000325.m178)],
-  [(EN.Certificate.SharedKeys.v02423, EN.Certificate.RowMoves000325.m140), (EN.Certificate.SharedKeys.v02925, EN.Certificate.RowMoves000325.m178)],
-  [(EN.Certificate.SharedKeys.v02452, EN.Certificate.RowMoves000325.m140), (EN.Certificate.SharedKeys.v02843, EN.Certificate.RowMoves000325.m177)],
-  [(EN.Certificate.SharedKeys.v02464, EN.Certificate.RowMoves000325.m140), (EN.Certificate.SharedKeys.v03001, EN.Certificate.RowMoves000325.m178)],
-  [(EN.Certificate.SharedKeys.v02575, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03132, EN.Certificate.RowMoves000325.m181)],
-  [(EN.Certificate.SharedKeys.v02630, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03221, EN.Certificate.RowMoves000325.m182)],
-  [(EN.Certificate.SharedKeys.v02669, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03182, EN.Certificate.RowMoves000325.m183)],
-  [(EN.Certificate.SharedKeys.v02706, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03237, EN.Certificate.RowMoves000325.m182)],
-  [(EN.Certificate.SharedKeys.v02829, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03378, EN.Certificate.RowMoves000325.m186)],
-  [(EN.Certificate.SharedKeys.v02934, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03467, EN.Certificate.RowMoves000325.m187)],
-  [(EN.Certificate.SharedKeys.v02846, EN.Certificate.RowMoves000325.m150), (EN.Certificate.SharedKeys.v03310, EN.Certificate.RowMoves000325.m187)],
-  [(EN.Certificate.SharedKeys.v02968, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03428, EN.Certificate.RowMoves000325.m188)],
-  [(EN.Certificate.SharedKeys.v03010, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03483, EN.Certificate.RowMoves000325.m187)],
-  [(EN.Certificate.SharedKeys.v00338, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v00402, EN.Certificate.RowMoves000325.m11)]
-]
+noncomputable def Row015From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;v01627/m128 v02364/m165;v01567/m129 v02311/m165;v01646/m129 v02378/m164;v00339/m10;v01870/m132 v02642/m173;v00403/m11;v01835/m133 v02621/m173;v01851/m133 v02697/m173;v02440/m138 v02946/m178;v02423/m140 v02925/m178;v02452/m140 v02843/m177;v02464/m140 v03001/m178;v02575/m145 v03132/m181;v02630/m145 v03221/m182;v02669/m145 v03182/m183;v02706/m145 v03237/m182;v02829/m149 v03378/m186;v02934/m149 v03467/m187;v02846/m150 v03310/m187;v02968/m149 v03428/m188;v03010/m149 v03483/m187;v00338/m10;v00402/m11"
 
 noncomputable def Row015From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -1874,8 +613,7 @@ theorem Row015From000Tail : ∀ j : Fin 23, Row015From000Claim (indexAfter (n :=
 
 theorem Row015From000Check : ∀ j : Fin 38, 15 ≤ j.val + 0 → Row015From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 15) Row015From000Tail j (by omega)
+  exact forallFin_of_offset (start := 15) Row015From000Tail j hupper
 
 
 theorem Row015From000OK (j : Fin 38) (hupper : 15 ≤ j.val + 0) :
@@ -1896,87 +634,9 @@ open EN.Certificate.ReplayGluingRows.Block323
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row016From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 63, 1, 2, #[0, 1, 0, 0, 0]⟩, ⟨5, 191, 0, 1, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 63, 1, 5, #[0, 1, 0, 0, 0]⟩, ⟨5, 191, 0, 7, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨4, 15, 0, 1, #[0, 0, 1, 1]⟩], []),
-  ([⟨5, 185, 4, 5, #[0, 0, 0, 1, 0]⟩, ⟨5, 221, 0, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 0, 1, 1]⟩], []),
-  ([⟨5, 185, 0, 4, #[0, 0, 0, 1, 0]⟩, ⟨5, 221, 0, 2, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 185, 3, 4, #[0, 0, 0, 1, 0]⟩, ⟨5, 221, 0, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 207, 0, 3, #[0, 0, 0, 0, 1]⟩, ⟨5, 223, 0, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 207, 0, 1, #[0, 0, 0, 0, 1]⟩, ⟨5, 223, 0, 2, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 207, 0, 1, #[0, 0, 0, 0, 1]⟩, ⟨5, 223, 0, 1, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 207, 0, 7, #[0, 0, 0, 0, 1]⟩, ⟨5, 223, 0, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 221, 0, 3, #[0, 1, 0, 0, 0]⟩, ⟨5, 254, 1, 2, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 221, 2, 3, #[0, 1, 0, 0, 0]⟩, ⟨5, 254, 1, 3, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 221, 2, 6, #[1, 0, 0, 0, 0]⟩, ⟨5, 254, 1, 5, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 221, 3, 7, #[0, 1, 0, 0, 0]⟩, ⟨5, 254, 1, 6, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 223, 0, 3, #[0, 1, 0, 0, 0]⟩, ⟨5, 255, 1, 2, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 223, 2, 3, #[0, 0, 1, 0, 0]⟩, ⟨5, 255, 1, 3, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 223, 0, 2, #[0, 0, 1, 0, 0]⟩, ⟨5, 255, 0, 1, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 223, 2, 4, #[0, 0, 1, 0, 0]⟩, ⟨5, 255, 1, 5, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 223, 2, 6, #[0, 0, 1, 0, 0]⟩, ⟨5, 255, 1, 6, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨4, 15, 0, 1, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 0, 1, 0]⟩], [])
-]
+noncomputable def Row016From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;v01548 v02295;v01609 v02348;v00309;v01978 v02587;v00333;v01867 v02566;v01920 v02608;v02450 v02841;v02437 v02820;v02437 v02807;v02478 v02904;v02596 v03113;v02651 v03129;v02690 v03166;v02761 v03179;v02850 v03359;v02949 v03375;v02825 v03289;v02964 v03412;v02985 v03425;v00308;v00332"
 
-noncomputable def Row016From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v01548, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02295, EN.Certificate.RowMoves000325.m165)],
-  [(EN.Certificate.SharedKeys.v01609, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02348, EN.Certificate.RowMoves000325.m773)],
-  [(EN.Certificate.SharedKeys.v00309, EN.Certificate.RowMoves000325.m11)],
-  [(EN.Certificate.SharedKeys.v01978, EN.Certificate.RowMoves000325.m133), (EN.Certificate.SharedKeys.v02587, EN.Certificate.RowMoves000325.m173)],
-  [(EN.Certificate.SharedKeys.v00333, EN.Certificate.RowMoves000325.m11)],
-  [(EN.Certificate.SharedKeys.v01867, EN.Certificate.RowMoves000325.m133), (EN.Certificate.SharedKeys.v02566, EN.Certificate.RowMoves000325.m173)],
-  [(EN.Certificate.SharedKeys.v01920, EN.Certificate.RowMoves000325.m133), (EN.Certificate.SharedKeys.v02608, EN.Certificate.RowMoves000325.m173)],
-  [(EN.Certificate.SharedKeys.v02450, EN.Certificate.RowMoves000325.m141), (EN.Certificate.SharedKeys.v02841, EN.Certificate.RowMoves000325.m178)],
-  [(EN.Certificate.SharedKeys.v02437, EN.Certificate.RowMoves000325.m141), (EN.Certificate.SharedKeys.v02820, EN.Certificate.RowMoves000325.m178)],
-  [(EN.Certificate.SharedKeys.v02437, EN.Certificate.RowMoves000325.m142), (EN.Certificate.SharedKeys.v02807, EN.Certificate.RowMoves000325.m178)],
-  [(EN.Certificate.SharedKeys.v02478, EN.Certificate.RowMoves000325.m141), (EN.Certificate.SharedKeys.v02904, EN.Certificate.RowMoves000325.m178)],
-  [(EN.Certificate.SharedKeys.v02596, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03113, EN.Certificate.RowMoves000325.m182)],
-  [(EN.Certificate.SharedKeys.v02651, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03129, EN.Certificate.RowMoves000325.m182)],
-  [(EN.Certificate.SharedKeys.v02690, EN.Certificate.RowMoves000325.m146), (EN.Certificate.SharedKeys.v03166, EN.Certificate.RowMoves000325.m182)],
-  [(EN.Certificate.SharedKeys.v02761, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03179, EN.Certificate.RowMoves000325.m182)],
-  [(EN.Certificate.SharedKeys.v02850, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03359, EN.Certificate.RowMoves000325.m187)],
-  [(EN.Certificate.SharedKeys.v02949, EN.Certificate.RowMoves000325.m150), (EN.Certificate.SharedKeys.v03375, EN.Certificate.RowMoves000325.m187)],
-  [(EN.Certificate.SharedKeys.v02825, EN.Certificate.RowMoves000325.m150), (EN.Certificate.SharedKeys.v03289, EN.Certificate.RowMoves000325.m187)],
-  [(EN.Certificate.SharedKeys.v02964, EN.Certificate.RowMoves000325.m150), (EN.Certificate.SharedKeys.v03412, EN.Certificate.RowMoves000325.m187)],
-  [(EN.Certificate.SharedKeys.v02985, EN.Certificate.RowMoves000325.m150), (EN.Certificate.SharedKeys.v03425, EN.Certificate.RowMoves000325.m187)],
-  [(EN.Certificate.SharedKeys.v00308, EN.Certificate.RowMoves000325.m11)],
-  [(EN.Certificate.SharedKeys.v00332, EN.Certificate.RowMoves000325.m11)]
-]
+noncomputable def Row016From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;v01548/m128 v02295/m165;v01609/m128 v02348/m773;v00309/m11;v01978/m133 v02587/m173;v00333/m11;v01867/m133 v02566/m173;v01920/m133 v02608/m173;v02450/m141 v02841/m178;v02437/m141 v02820/m178;v02437/m142 v02807/m178;v02478/m141 v02904/m178;v02596/m145 v03113/m182;v02651/m145 v03129/m182;v02690/m146 v03166/m182;v02761/m145 v03179/m182;v02850/m149 v03359/m187;v02949/m150 v03375/m187;v02825/m150 v03289/m187;v02964/m150 v03412/m187;v02985/m150 v03425/m187;v00308/m11;v00332/m11"
 
 noncomputable def Row016From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -1993,8 +653,7 @@ theorem Row016From000Tail : ∀ j : Fin 22, Row016From000Claim (indexAfter (n :=
 
 theorem Row016From000Check : ∀ j : Fin 38, 16 ≤ j.val + 0 → Row016From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 16) Row016From000Tail j (by omega)
+  exact forallFin_of_offset (start := 16) Row016From000Tail j hupper
 
 
 theorem Row016From000OK (j : Fin 38) (hupper : 16 ≤ j.val + 0) :
@@ -2007,87 +666,9 @@ theorem Row016From000OK (j : Fin 38) (hupper : 16 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row017From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 63, 4, 5, #[0, 1, 0, 0, 0]⟩, ⟨5, 191, 4, 5, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 3, #[0, 1, 0, 1]⟩], []),
-  ([⟨5, 185, 4, 7, #[0, 0, 1, 0, 0]⟩, ⟨5, 221, 3, 6, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 2, 3, #[0, 0, 1, 1]⟩], []),
-  ([⟨5, 185, 0, 7, #[0, 0, 0, 1, 0]⟩, ⟨5, 221, 2, 6, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 185, 3, 7, #[0, 0, 0, 1, 0]⟩, ⟨5, 221, 3, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 207, 0, 6, #[0, 1, 0, 0, 0]⟩, ⟨5, 223, 2, 7, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 207, 0, 7, #[0, 0, 0, 1, 0]⟩, ⟨5, 223, 2, 6, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 207, 0, 7, #[0, 0, 0, 1, 0]⟩, ⟨5, 223, 0, 7, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 207, 6, 7, #[0, 0, 0, 0, 1]⟩, ⟨5, 223, 6, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 221, 0, 3, #[1, 0, 0, 0, 0]⟩, ⟨5, 254, 1, 7, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 221, 2, 6, #[0, 1, 0, 0, 0]⟩, ⟨5, 254, 3, 7, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 221, 2, 3, #[1, 0, 0, 0, 0]⟩, ⟨5, 254, 1, 7, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 221, 3, 7, #[1, 0, 0, 0, 0]⟩, ⟨5, 254, 3, 7, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 223, 0, 6, #[0, 1, 0, 0, 0]⟩, ⟨5, 255, 1, 7, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 223, 2, 6, #[0, 1, 0, 0, 0]⟩, ⟨5, 255, 3, 7, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 223, 0, 7, #[0, 0, 1, 0, 0]⟩, ⟨5, 255, 0, 7, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 223, 4, 6, #[0, 1, 0, 0, 0]⟩, ⟨5, 255, 1, 7, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 223, 6, 7, #[0, 0, 1, 0, 0]⟩, ⟨5, 255, 3, 7, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨4, 15, 0, 3, #[0, 1, 0, 0]⟩], []),
-  ([⟨4, 15, 2, 3, #[0, 0, 1, 0]⟩], [])
-]
+noncomputable def Row017From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;;v01685 v02411;v00374;v01997 v02739;v00427;v01888 v02676;v01941 v02752;v02468 v03003;v02480 v02980;v02480 v02906;v02506 v03077;v02601 v03203;v02685 v03249;v02656 v03203;v02766 v03249;v02892 v03449;v02989 v03495;v02909 v03326;v03044 v03449;v03080 v03495;v00373;v00426"
 
-noncomputable def Row017From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v01685, EN.Certificate.RowMoves000325.m128), (EN.Certificate.SharedKeys.v02411, EN.Certificate.RowMoves000325.m161)],
-  [(EN.Certificate.SharedKeys.v00374, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v01997, EN.Certificate.RowMoves000325.m132), (EN.Certificate.SharedKeys.v02739, EN.Certificate.RowMoves000325.m173)],
-  [(EN.Certificate.SharedKeys.v00427, EN.Certificate.RowMoves000325.m11)],
-  [(EN.Certificate.SharedKeys.v01888, EN.Certificate.RowMoves000325.m133), (EN.Certificate.SharedKeys.v02676, EN.Certificate.RowMoves000325.m173)],
-  [(EN.Certificate.SharedKeys.v01941, EN.Certificate.RowMoves000325.m133), (EN.Certificate.SharedKeys.v02752, EN.Certificate.RowMoves000325.m174)],
-  [(EN.Certificate.SharedKeys.v02468, EN.Certificate.RowMoves000325.m136), (EN.Certificate.SharedKeys.v03003, EN.Certificate.RowMoves000325.m177)],
-  [(EN.Certificate.SharedKeys.v02480, EN.Certificate.RowMoves000325.m140), (EN.Certificate.SharedKeys.v02980, EN.Certificate.RowMoves000325.m178)],
-  [(EN.Certificate.SharedKeys.v02480, EN.Certificate.RowMoves000325.m1670), (EN.Certificate.SharedKeys.v02906, EN.Certificate.RowMoves000325.m177)],
-  [(EN.Certificate.SharedKeys.v02506, EN.Certificate.RowMoves000325.m141), (EN.Certificate.SharedKeys.v03077, EN.Certificate.RowMoves000325.m178)],
-  [(EN.Certificate.SharedKeys.v02601, EN.Certificate.RowMoves000325.m146), (EN.Certificate.SharedKeys.v03203, EN.Certificate.RowMoves000325.m181)],
-  [(EN.Certificate.SharedKeys.v02685, EN.Certificate.RowMoves000325.m145), (EN.Certificate.SharedKeys.v03249, EN.Certificate.RowMoves000325.m182)],
-  [(EN.Certificate.SharedKeys.v02656, EN.Certificate.RowMoves000325.m146), (EN.Certificate.SharedKeys.v03203, EN.Certificate.RowMoves000325.m183)],
-  [(EN.Certificate.SharedKeys.v02766, EN.Certificate.RowMoves000325.m146), (EN.Certificate.SharedKeys.v03249, EN.Certificate.RowMoves000325.m2062)],
-  [(EN.Certificate.SharedKeys.v02892, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03449, EN.Certificate.RowMoves000325.m186)],
-  [(EN.Certificate.SharedKeys.v02989, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03495, EN.Certificate.RowMoves000325.m187)],
-  [(EN.Certificate.SharedKeys.v02909, EN.Certificate.RowMoves000325.m150), (EN.Certificate.SharedKeys.v03326, EN.Certificate.RowMoves000325.m187)],
-  [(EN.Certificate.SharedKeys.v03044, EN.Certificate.RowMoves000325.m149), (EN.Certificate.SharedKeys.v03449, EN.Certificate.RowMoves000325.m188)],
-  [(EN.Certificate.SharedKeys.v03080, EN.Certificate.RowMoves000325.m150), (EN.Certificate.SharedKeys.v03495, EN.Certificate.RowMoves000325.m10280)],
-  [(EN.Certificate.SharedKeys.v00373, EN.Certificate.RowMoves000325.m10)],
-  [(EN.Certificate.SharedKeys.v00426, EN.Certificate.RowMoves000325.m11)]
-]
+noncomputable def Row017From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;v01685/m128 v02411/m161;v00374/m10;v01997/m132 v02739/m173;v00427/m11;v01888/m133 v02676/m173;v01941/m133 v02752/m174;v02468/m136 v03003/m177;v02480/m140 v02980/m178;v02480/m1670 v02906/m177;v02506/m141 v03077/m178;v02601/m146 v03203/m181;v02685/m145 v03249/m182;v02656/m146 v03203/m183;v02766/m146 v03249/m2062;v02892/m149 v03449/m186;v02989/m149 v03495/m187;v02909/m150 v03326/m187;v03044/m149 v03449/m188;v03080/m150 v03495/m10280;v00373/m10;v00426/m11"
 
 noncomputable def Row017From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -2104,8 +685,7 @@ theorem Row017From000Tail : ∀ j : Fin 21, Row017From000Claim (indexAfter (n :=
 
 theorem Row017From000Check : ∀ j : Fin 38, 17 ≤ j.val + 0 → Row017From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 17) Row017From000Tail j (by omega)
+  exact forallFin_of_offset (start := 17) Row017From000Tail j hupper
 
 
 theorem Row017From000OK (j : Fin 38) (hupper : 17 ≤ j.val + 0) :
@@ -2126,87 +706,9 @@ open EN.Certificate.ReplayGluingRows.Block323
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row018From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨3, 3, 0, 0, #[0, 1, 2]⟩], []),
-  ([⟨4, 13, 2, 2, #[0, 1, 0, 1]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 1, 2]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 1, 0, 1]⟩], []),
-  ([⟨4, 13, 2, 3, #[0, 1, 0, 1]⟩], []),
-  ([⟨4, 15, 2, 2, #[0, 0, 1, 1]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 1, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 0, 1, 1]⟩], []),
-  ([⟨4, 15, 2, 3, #[0, 0, 1, 1]⟩], []),
-  ([⟨4, 30, 1, 1, #[0, 0, 1, 1]⟩], []),
-  ([⟨4, 30, 1, 2, #[0, 0, 1, 1]⟩], []),
-  ([⟨4, 30, 1, 2, #[1, 1, 0, 0]⟩], []),
-  ([⟨4, 30, 1, 4, #[0, 0, 1, 1]⟩], []),
-  ([⟨4, 31, 1, 1, #[0, 0, 1, 1]⟩], []),
-  ([⟨4, 31, 1, 2, #[0, 0, 1, 1]⟩], []),
-  ([⟨4, 31, 0, 1, #[0, 0, 1, 1]⟩], []),
-  ([⟨4, 31, 1, 3, #[0, 0, 1, 1]⟩], []),
-  ([⟨4, 31, 1, 4, #[0, 0, 1, 1]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 1, 1]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 1, 1]⟩], [])
-]
+noncomputable def Row018From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;;;v00019;v00226;v00053;v00191;v00257;v00403;v00339;v00333;v00427;v00475;v00493;v00506;v00517;v00580;v00614;v00545;v00639;v00662;v00018;v00052"
 
-noncomputable def Row018From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00019, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00226, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00053, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00191, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00257, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00403, EN.Certificate.RowMoves000325.m15)],
-  [(EN.Certificate.SharedKeys.v00339, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00333, EN.Certificate.RowMoves000325.m15)],
-  [(EN.Certificate.SharedKeys.v00427, EN.Certificate.RowMoves000325.m15)],
-  [(EN.Certificate.SharedKeys.v00475, EN.Certificate.RowMoves000325.m16)],
-  [(EN.Certificate.SharedKeys.v00493, EN.Certificate.RowMoves000325.m16)],
-  [(EN.Certificate.SharedKeys.v00506, EN.Certificate.RowMoves000325.m19)],
-  [(EN.Certificate.SharedKeys.v00517, EN.Certificate.RowMoves000325.m16)],
-  [(EN.Certificate.SharedKeys.v00580, EN.Certificate.RowMoves000325.m23)],
-  [(EN.Certificate.SharedKeys.v00614, EN.Certificate.RowMoves000325.m23)],
-  [(EN.Certificate.SharedKeys.v00545, EN.Certificate.RowMoves000325.m23)],
-  [(EN.Certificate.SharedKeys.v00639, EN.Certificate.RowMoves000325.m23)],
-  [(EN.Certificate.SharedKeys.v00662, EN.Certificate.RowMoves000325.m23)],
-  [(EN.Certificate.SharedKeys.v00018, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00052, EN.Certificate.RowMoves000325.m0)]
-]
+noncomputable def Row018From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;v00019/m0;v00226/m12;v00053/m0;v00191/m12;v00257/m12;v00403/m15;v00339/m14;v00333/m15;v00427/m15;v00475/m16;v00493/m16;v00506/m19;v00517/m16;v00580/m23;v00614/m23;v00545/m23;v00639/m23;v00662/m23;v00018/m0;v00052/m0"
 
 noncomputable def Row018From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -2223,8 +725,7 @@ theorem Row018From000Tail : ∀ j : Fin 20, Row018From000Claim (indexAfter (n :=
 
 theorem Row018From000Check : ∀ j : Fin 38, 18 ≤ j.val + 0 → Row018From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 18) Row018From000Tail j (by omega)
+  exact forallFin_of_offset (start := 18) Row018From000Tail j hupper
 
 
 theorem Row018From000OK (j : Fin 38) (hupper : 18 ≤ j.val + 0) :
@@ -2237,87 +738,9 @@ theorem Row018From000OK (j : Fin 38) (hupper : 18 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row019From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 29, 4, 4, #[0, 0, 1, 0, 0]⟩, ⟨5, 185, 3, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 1, 0, 1]⟩], []),
-  ([⟨5, 29, 0, 4, #[0, 0, 1, 0, 0]⟩, ⟨5, 185, 0, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 29, 2, 4, #[0, 0, 1, 0, 0]⟩, ⟨5, 185, 3, 4, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 59, 3, 3, #[0, 0, 0, 0, 1]⟩, ⟨5, 187, 3, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 59, 0, 3, #[0, 0, 0, 0, 1]⟩, ⟨5, 187, 0, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 59, 1, 3, #[0, 0, 0, 0, 1]⟩, ⟨5, 187, 0, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 59, 1, 5, #[0, 0, 0, 1, 0]⟩, ⟨5, 187, 3, 4, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 62, 4, 4, #[0, 1, 0, 0, 0]⟩, ⟨5, 221, 7, 7, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 62, 1, 4, #[0, 1, 0, 0, 0]⟩, ⟨5, 221, 2, 7, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 62, 4, 5, #[0, 1, 0, 0, 0]⟩, ⟨5, 221, 2, 7, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 62, 1, 5, #[0, 1, 0, 0, 0]⟩, ⟨5, 221, 0, 7, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 187, 5, 5, #[0, 0, 0, 1, 0]⟩, ⟨5, 223, 6, 6, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 187, 0, 5, #[0, 0, 0, 1, 0]⟩, ⟨5, 223, 4, 6, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 187, 4, 5, #[0, 0, 0, 1, 0]⟩, ⟨5, 223, 0, 6, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 187, 5, 7, #[0, 0, 0, 1, 0]⟩, ⟨5, 223, 2, 7, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 187, 0, 7, #[0, 0, 0, 1, 0]⟩, ⟨5, 223, 0, 7, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨4, 13, 2, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 0, 0, 1]⟩], [])
-]
+noncomputable def Row019From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;;;;v00864 v01902;v00191;v00790 v01849;v00845 v01918;v01239 v02150;v01142 v02066;v01184 v02066;v01220 v02166;v01419 v02775;v01340 v02702;v01437 v02699;v01361 v02610;v02242 v03056;v02110 v03035;v02221 v02883;v02263 v03003;v02131 v02906;v00216;v00181"
 
-noncomputable def Row019From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00864, EN.Certificate.RowMoves000325.m253), (EN.Certificate.SharedKeys.v01902, EN.Certificate.RowMoves000325.m281)],
-  [(EN.Certificate.SharedKeys.v00191, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00790, EN.Certificate.RowMoves000325.m253), (EN.Certificate.SharedKeys.v01849, EN.Certificate.RowMoves000325.m281)],
-  [(EN.Certificate.SharedKeys.v00845, EN.Certificate.RowMoves000325.m254), (EN.Certificate.SharedKeys.v01918, EN.Certificate.RowMoves000325.m282)],
-  [(EN.Certificate.SharedKeys.v01239, EN.Certificate.RowMoves000325.m255), (EN.Certificate.SharedKeys.v02150, EN.Certificate.RowMoves000325.m283)],
-  [(EN.Certificate.SharedKeys.v01142, EN.Certificate.RowMoves000325.m255), (EN.Certificate.SharedKeys.v02066, EN.Certificate.RowMoves000325.m283)],
-  [(EN.Certificate.SharedKeys.v01184, EN.Certificate.RowMoves000325.m255), (EN.Certificate.SharedKeys.v02066, EN.Certificate.RowMoves000325.m284)],
-  [(EN.Certificate.SharedKeys.v01220, EN.Certificate.RowMoves000325.m256), (EN.Certificate.SharedKeys.v02166, EN.Certificate.RowMoves000325.m283)],
-  [(EN.Certificate.SharedKeys.v01419, EN.Certificate.RowMoves000325.m259), (EN.Certificate.SharedKeys.v02775, EN.Certificate.RowMoves000325.m290)],
-  [(EN.Certificate.SharedKeys.v01340, EN.Certificate.RowMoves000325.m259), (EN.Certificate.SharedKeys.v02702, EN.Certificate.RowMoves000325.m291)],
-  [(EN.Certificate.SharedKeys.v01437, EN.Certificate.RowMoves000325.m259), (EN.Certificate.SharedKeys.v02699, EN.Certificate.RowMoves000325.m290)],
-  [(EN.Certificate.SharedKeys.v01361, EN.Certificate.RowMoves000325.m260), (EN.Certificate.SharedKeys.v02610, EN.Certificate.RowMoves000325.m290)],
-  [(EN.Certificate.SharedKeys.v02242, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v03056, EN.Certificate.RowMoves000325.m295)],
-  [(EN.Certificate.SharedKeys.v02110, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v03035, EN.Certificate.RowMoves000325.m295)],
-  [(EN.Certificate.SharedKeys.v02221, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v02883, EN.Certificate.RowMoves000325.m295)],
-  [(EN.Certificate.SharedKeys.v02263, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v03003, EN.Certificate.RowMoves000325.m296)],
-  [(EN.Certificate.SharedKeys.v02131, EN.Certificate.RowMoves000325.m264), (EN.Certificate.SharedKeys.v02906, EN.Certificate.RowMoves000325.m296)],
-  [(EN.Certificate.SharedKeys.v00216, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00181, EN.Certificate.RowMoves000325.m12)]
-]
+noncomputable def Row019From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;v00864/m253 v01902/m281;v00191/m12;v00790/m253 v01849/m281;v00845/m254 v01918/m282;v01239/m255 v02150/m283;v01142/m255 v02066/m283;v01184/m255 v02066/m284;v01220/m256 v02166/m283;v01419/m259 v02775/m290;v01340/m259 v02702/m291;v01437/m259 v02699/m290;v01361/m260 v02610/m290;v02242/m263 v03056/m295;v02110/m263 v03035/m295;v02221/m263 v02883/m295;v02263/m263 v03003/m296;v02131/m264 v02906/m296;v00216/m12;v00181/m12"
 
 noncomputable def Row019From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -2334,8 +757,7 @@ theorem Row019From000Tail : ∀ j : Fin 19, Row019From000Claim (indexAfter (n :=
 
 theorem Row019From000Check : ∀ j : Fin 38, 19 ≤ j.val + 0 → Row019From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 19) Row019From000Tail j (by omega)
+  exact forallFin_of_offset (start := 19) Row019From000Tail j hupper
 
 
 theorem Row019From000OK (j : Fin 38) (hupper : 19 ≤ j.val + 0) :
@@ -2356,87 +778,9 @@ open EN.Certificate.ReplayGluingRows.Block323
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row020From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨3, 3, 0, 0, #[0, 2, 1]⟩], []),
-  ([⟨4, 13, 0, 0, #[0, 1, 0, 1]⟩], []),
-  ([⟨4, 13, 0, 2, #[1, 0, 1, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 1, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 0, #[0, 1, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 1, #[0, 0, 1, 1]⟩], []),
-  ([⟨4, 15, 0, 3, #[0, 1, 0, 1]⟩], []),
-  ([⟨4, 30, 1, 2, #[0, 0, 1, 1]⟩], []),
-  ([⟨4, 30, 1, 1, #[0, 0, 1, 1]⟩], []),
-  ([⟨4, 30, 1, 4, #[0, 0, 1, 1]⟩], []),
-  ([⟨4, 30, 1, 2, #[1, 1, 0, 0]⟩], []),
-  ([⟨4, 31, 1, 2, #[0, 0, 1, 1]⟩], []),
-  ([⟨4, 31, 1, 1, #[0, 0, 1, 1]⟩], []),
-  ([⟨4, 31, 0, 1, #[0, 0, 1, 1]⟩], []),
-  ([⟨4, 31, 1, 4, #[0, 0, 1, 1]⟩], []),
-  ([⟨4, 31, 1, 3, #[0, 0, 1, 1]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 1, 1]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 1, 1]⟩], [])
-]
+noncomputable def Row020From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;;;;;v00022;v00168;v00203;v00339;v00280;v00309;v00374;v00493;v00475;v00517;v00506;v00614;v00580;v00545;v00662;v00639;v00052;v00018"
 
-noncomputable def Row020From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00022, EN.Certificate.RowMoves000325.m1)],
-  [(EN.Certificate.SharedKeys.v00168, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00203, EN.Certificate.RowMoves000325.m13)],
-  [(EN.Certificate.SharedKeys.v00339, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00280, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00309, EN.Certificate.RowMoves000325.m15)],
-  [(EN.Certificate.SharedKeys.v00374, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00493, EN.Certificate.RowMoves000325.m16)],
-  [(EN.Certificate.SharedKeys.v00475, EN.Certificate.RowMoves000325.m17)],
-  [(EN.Certificate.SharedKeys.v00517, EN.Certificate.RowMoves000325.m236)],
-  [(EN.Certificate.SharedKeys.v00506, EN.Certificate.RowMoves000325.m20)],
-  [(EN.Certificate.SharedKeys.v00614, EN.Certificate.RowMoves000325.m23)],
-  [(EN.Certificate.SharedKeys.v00580, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00545, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00662, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00639, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00052, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00018, EN.Certificate.RowMoves000325.m1)]
-]
+noncomputable def Row020From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;v00022/m1;v00168/m12;v00203/m13;v00339/m14;v00280/m14;v00309/m15;v00374/m14;v00493/m16;v00475/m17;v00517/m236;v00506/m20;v00614/m23;v00580/m24;v00545/m24;v00662/m24;v00639/m24;v00052/m0;v00018/m1"
 
 noncomputable def Row020From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -2453,8 +797,7 @@ theorem Row020From000Tail : ∀ j : Fin 18, Row020From000Claim (indexAfter (n :=
 
 theorem Row020From000Check : ∀ j : Fin 38, 20 ≤ j.val + 0 → Row020From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 20) Row020From000Tail j (by omega)
+  exact forallFin_of_offset (start := 20) Row020From000Tail j hupper
 
 
 theorem Row020From000OK (j : Fin 38) (hupper : 20 ≤ j.val + 0) :
@@ -2467,87 +810,9 @@ theorem Row020From000OK (j : Fin 38) (hupper : 20 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row021From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 29, 0, 0, #[0, 0, 1, 0, 0]⟩, ⟨5, 185, 0, 0, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 29, 0, 2, #[0, 0, 1, 0, 0]⟩, ⟨5, 185, 0, 4, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 59, 0, 3, #[0, 0, 0, 0, 1]⟩, ⟨5, 187, 0, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 59, 0, 0, #[0, 0, 0, 0, 1]⟩, ⟨5, 187, 0, 0, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 59, 0, 1, #[0, 0, 0, 0, 1]⟩, ⟨5, 187, 0, 1, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 59, 0, 1, #[0, 0, 0, 1, 0]⟩, ⟨5, 187, 0, 4, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 62, 1, 4, #[0, 1, 0, 0, 0]⟩, ⟨5, 221, 2, 7, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 62, 1, 1, #[0, 1, 0, 0, 0]⟩, ⟨5, 221, 2, 2, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 62, 1, 5, #[0, 1, 0, 0, 0]⟩, ⟨5, 221, 2, 4, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 62, 1, 2, #[0, 1, 0, 0, 0]⟩, ⟨5, 221, 0, 2, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 187, 0, 5, #[0, 0, 0, 1, 0]⟩, ⟨5, 223, 4, 6, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 187, 0, 0, #[0, 0, 0, 1, 0]⟩, ⟨5, 223, 4, 4, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 187, 0, 4, #[0, 0, 0, 1, 0]⟩, ⟨5, 223, 0, 4, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 187, 0, 7, #[0, 0, 0, 1, 0]⟩, ⟨5, 223, 2, 4, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 187, 0, 1, #[0, 0, 0, 1, 0]⟩, ⟨5, 223, 0, 4, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 13, 0, 0, #[0, 0, 0, 1]⟩], [])
-]
+noncomputable def Row021From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;;;;;;v00753 v01833;v00771 v01865;v01142 v02066;v01108 v02029;v01121 v02050;v01123 v02087;v01340 v02702;v01282 v02626;v01361 v02665;v01300 v02571;v02110 v03035;v02031 v03022;v02089 v02862;v02131 v02961;v02052 v02864;v00181;v00162"
 
-noncomputable def Row021From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00753, EN.Certificate.RowMoves000325.m253), (EN.Certificate.SharedKeys.v01833, EN.Certificate.RowMoves000325.m281)],
-  [(EN.Certificate.SharedKeys.v00771, EN.Certificate.RowMoves000325.m254), (EN.Certificate.SharedKeys.v01865, EN.Certificate.RowMoves000325.m282)],
-  [(EN.Certificate.SharedKeys.v01142, EN.Certificate.RowMoves000325.m255), (EN.Certificate.SharedKeys.v02066, EN.Certificate.RowMoves000325.m283)],
-  [(EN.Certificate.SharedKeys.v01108, EN.Certificate.RowMoves000325.m255), (EN.Certificate.SharedKeys.v02029, EN.Certificate.RowMoves000325.m283)],
-  [(EN.Certificate.SharedKeys.v01121, EN.Certificate.RowMoves000325.m255), (EN.Certificate.SharedKeys.v02050, EN.Certificate.RowMoves000325.m283)],
-  [(EN.Certificate.SharedKeys.v01123, EN.Certificate.RowMoves000325.m256), (EN.Certificate.SharedKeys.v02087, EN.Certificate.RowMoves000325.m283)],
-  [(EN.Certificate.SharedKeys.v01340, EN.Certificate.RowMoves000325.m259), (EN.Certificate.SharedKeys.v02702, EN.Certificate.RowMoves000325.m291)],
-  [(EN.Certificate.SharedKeys.v01282, EN.Certificate.RowMoves000325.m259), (EN.Certificate.SharedKeys.v02626, EN.Certificate.RowMoves000325.m291)],
-  [(EN.Certificate.SharedKeys.v01361, EN.Certificate.RowMoves000325.m259), (EN.Certificate.SharedKeys.v02665, EN.Certificate.RowMoves000325.m290)],
-  [(EN.Certificate.SharedKeys.v01300, EN.Certificate.RowMoves000325.m259), (EN.Certificate.SharedKeys.v02571, EN.Certificate.RowMoves000325.m291)],
-  [(EN.Certificate.SharedKeys.v02110, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v03035, EN.Certificate.RowMoves000325.m295)],
-  [(EN.Certificate.SharedKeys.v02031, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v03022, EN.Certificate.RowMoves000325.m295)],
-  [(EN.Certificate.SharedKeys.v02089, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v02862, EN.Certificate.RowMoves000325.m295)],
-  [(EN.Certificate.SharedKeys.v02131, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v02961, EN.Certificate.RowMoves000325.m296)],
-  [(EN.Certificate.SharedKeys.v02052, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v02864, EN.Certificate.RowMoves000325.m296)],
-  [(EN.Certificate.SharedKeys.v00181, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00162, EN.Certificate.RowMoves000325.m12)]
-]
+noncomputable def Row021From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;v00753/m253 v01833/m281;v00771/m254 v01865/m282;v01142/m255 v02066/m283;v01108/m255 v02029/m283;v01121/m255 v02050/m283;v01123/m256 v02087/m283;v01340/m259 v02702/m291;v01282/m259 v02626/m291;v01361/m259 v02665/m290;v01300/m259 v02571/m291;v02110/m263 v03035/m295;v02031/m263 v03022/m295;v02089/m263 v02862/m295;v02131/m263 v02961/m296;v02052/m263 v02864/m296;v00181/m12;v00162/m12"
 
 noncomputable def Row021From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -2564,8 +829,7 @@ theorem Row021From000Tail : ∀ j : Fin 17, Row021From000Claim (indexAfter (n :=
 
 theorem Row021From000Check : ∀ j : Fin 38, 21 ≤ j.val + 0 → Row021From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 21) Row021From000Tail j (by omega)
+  exact forallFin_of_offset (start := 21) Row021From000Tail j hupper
 
 
 theorem Row021From000OK (j : Fin 38) (hupper : 21 ≤ j.val + 0) :
@@ -2586,87 +850,9 @@ open EN.Certificate.ReplayGluingRows.Block323
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row022From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 29, 2, 3, #[0, 0, 1, 0, 0]⟩, ⟨5, 185, 4, 5, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 59, 3, 5, #[0, 0, 0, 0, 1]⟩, ⟨5, 187, 3, 5, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 59, 0, 3, #[0, 0, 0, 1, 0]⟩, ⟨5, 187, 0, 5, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 59, 1, 5, #[0, 0, 0, 0, 1]⟩, ⟨5, 187, 0, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 59, 1, 3, #[0, 0, 0, 1, 0]⟩, ⟨5, 187, 4, 5, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 62, 3, 4, #[0, 1, 0, 0, 0]⟩, ⟨5, 221, 3, 7, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 62, 1, 3, #[0, 1, 0, 0, 0]⟩, ⟨5, 221, 2, 3, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 62, 3, 4, #[0, 1, 0, 0, 0]⟩, ⟨5, 221, 2, 6, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 62, 1, 3, #[0, 1, 0, 0, 0]⟩, ⟨5, 221, 0, 3, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 187, 3, 5, #[0, 0, 0, 1, 0]⟩, ⟨5, 223, 6, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 187, 0, 3, #[0, 0, 0, 1, 0]⟩, ⟨5, 223, 4, 6, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 187, 3, 4, #[0, 0, 0, 1, 0]⟩, ⟨5, 223, 0, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 187, 3, 5, #[0, 0, 0, 1, 0]⟩, ⟨5, 223, 2, 6, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 187, 0, 3, #[0, 0, 0, 1, 0]⟩, ⟨5, 223, 0, 6, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨4, 13, 2, 3, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 0, 1, 0]⟩], [])
-]
+noncomputable def Row022From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;;;;;;;v00827 v01976;v01260 v02182;v01144 v02108;v01218 v02129;v01186 v02219;v01398 v02757;v01319 v02647;v01398 v02678;v01319 v02592;v02184 v03077;v02068 v03037;v02168 v02904;v02184 v02982;v02068 v02885;v00251;v00184"
 
-noncomputable def Row022From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00827, EN.Certificate.RowMoves000325.m253), (EN.Certificate.SharedKeys.v01976, EN.Certificate.RowMoves000325.m281)],
-  [(EN.Certificate.SharedKeys.v01260, EN.Certificate.RowMoves000325.m255), (EN.Certificate.SharedKeys.v02182, EN.Certificate.RowMoves000325.m283)],
-  [(EN.Certificate.SharedKeys.v01144, EN.Certificate.RowMoves000325.m256), (EN.Certificate.SharedKeys.v02108, EN.Certificate.RowMoves000325.m283)],
-  [(EN.Certificate.SharedKeys.v01218, EN.Certificate.RowMoves000325.m255), (EN.Certificate.SharedKeys.v02129, EN.Certificate.RowMoves000325.m284)],
-  [(EN.Certificate.SharedKeys.v01186, EN.Certificate.RowMoves000325.m256), (EN.Certificate.SharedKeys.v02219, EN.Certificate.RowMoves000325.m283)],
-  [(EN.Certificate.SharedKeys.v01398, EN.Certificate.RowMoves000325.m259), (EN.Certificate.SharedKeys.v02757, EN.Certificate.RowMoves000325.m291)],
-  [(EN.Certificate.SharedKeys.v01319, EN.Certificate.RowMoves000325.m259), (EN.Certificate.SharedKeys.v02647, EN.Certificate.RowMoves000325.m291)],
-  [(EN.Certificate.SharedKeys.v01398, EN.Certificate.RowMoves000325.m260), (EN.Certificate.SharedKeys.v02678, EN.Certificate.RowMoves000325.m290)],
-  [(EN.Certificate.SharedKeys.v01319, EN.Certificate.RowMoves000325.m260), (EN.Certificate.SharedKeys.v02592, EN.Certificate.RowMoves000325.m291)],
-  [(EN.Certificate.SharedKeys.v02184, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v03077, EN.Certificate.RowMoves000325.m295)],
-  [(EN.Certificate.SharedKeys.v02068, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v03037, EN.Certificate.RowMoves000325.m296)],
-  [(EN.Certificate.SharedKeys.v02168, EN.Certificate.RowMoves000325.m263), (EN.Certificate.SharedKeys.v02904, EN.Certificate.RowMoves000325.m295)],
-  [(EN.Certificate.SharedKeys.v02184, EN.Certificate.RowMoves000325.m264), (EN.Certificate.SharedKeys.v02982, EN.Certificate.RowMoves000325.m296)],
-  [(EN.Certificate.SharedKeys.v02068, EN.Certificate.RowMoves000325.m264), (EN.Certificate.SharedKeys.v02885, EN.Certificate.RowMoves000325.m296)],
-  [(EN.Certificate.SharedKeys.v00251, EN.Certificate.RowMoves000325.m12)],
-  [(EN.Certificate.SharedKeys.v00184, EN.Certificate.RowMoves000325.m13)]
-]
+noncomputable def Row022From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;v00827/m253 v01976/m281;v01260/m255 v02182/m283;v01144/m256 v02108/m283;v01218/m255 v02129/m284;v01186/m256 v02219/m283;v01398/m259 v02757/m291;v01319/m259 v02647/m291;v01398/m260 v02678/m290;v01319/m260 v02592/m291;v02184/m263 v03077/m295;v02068/m263 v03037/m296;v02168/m263 v02904/m295;v02184/m264 v02982/m296;v02068/m264 v02885/m296;v00251/m12;v00184/m13"
 
 noncomputable def Row022From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -2683,8 +869,7 @@ theorem Row022From000Tail : ∀ j : Fin 16, Row022From000Claim (indexAfter (n :=
 
 theorem Row022From000Check : ∀ j : Fin 38, 22 ≤ j.val + 0 → Row022From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 22) Row022From000Tail j (by omega)
+  exact forallFin_of_offset (start := 22) Row022From000Tail j hupper
 
 
 theorem Row022From000OK (j : Fin 38) (hupper : 22 ≤ j.val + 0) :
@@ -2697,87 +882,9 @@ theorem Row022From000OK (j : Fin 38) (hupper : 22 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row023From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 63, 3, 3, #[0, 0, 0, 0, 1]⟩, ⟨5, 191, 3, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 63, 0, 3, #[0, 0, 0, 0, 1]⟩, ⟨5, 191, 0, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 63, 1, 3, #[0, 0, 0, 0, 1]⟩, ⟨5, 191, 0, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 63, 3, 4, #[0, 0, 0, 0, 1]⟩, ⟨5, 191, 3, 4, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 221, 2, 2, #[0, 0, 0, 1, 0]⟩, ⟨5, 254, 3, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 221, 0, 2, #[0, 0, 0, 1, 0]⟩, ⟨5, 254, 1, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 221, 2, 7, #[0, 0, 0, 1, 0]⟩, ⟨5, 254, 3, 6, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 221, 2, 4, #[0, 0, 0, 1, 0]⟩, ⟨5, 254, 1, 6, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 223, 2, 2, #[0, 0, 0, 1, 0]⟩, ⟨5, 255, 3, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 223, 0, 2, #[0, 0, 0, 1, 0]⟩, ⟨5, 255, 1, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 223, 0, 3, #[0, 0, 0, 0, 1]⟩, ⟨5, 255, 0, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 223, 2, 7, #[0, 0, 0, 1, 0]⟩, ⟨5, 255, 3, 6, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 223, 2, 4, #[0, 0, 0, 1, 0]⟩, ⟨5, 255, 1, 6, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 2, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 0, 0, 1]⟩], [])
-]
+noncomputable def Row023From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;;;;;;;;v01621 v02362;v01484 v02309;v01558 v02309;v01637 v02373;v02623 v03219;v02568 v03127;v02699 v03235;v02665 v03177;v02927 v03465;v02822 v03373;v02841 v03308;v03003 v03481;v02961 v03423;v00399;v00329"
 
-noncomputable def Row023From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v01621, EN.Certificate.RowMoves000325.m257), (EN.Certificate.SharedKeys.v02362, EN.Certificate.RowMoves000325.m285)],
-  [(EN.Certificate.SharedKeys.v01484, EN.Certificate.RowMoves000325.m257), (EN.Certificate.SharedKeys.v02309, EN.Certificate.RowMoves000325.m285)],
-  [(EN.Certificate.SharedKeys.v01558, EN.Certificate.RowMoves000325.m258), (EN.Certificate.SharedKeys.v02309, EN.Certificate.RowMoves000325.m288)],
-  [(EN.Certificate.SharedKeys.v01637, EN.Certificate.RowMoves000325.m258), (EN.Certificate.SharedKeys.v02373, EN.Certificate.RowMoves000325.m286)],
-  [(EN.Certificate.SharedKeys.v02623, EN.Certificate.RowMoves000325.m261), (EN.Certificate.SharedKeys.v03219, EN.Certificate.RowMoves000325.m292)],
-  [(EN.Certificate.SharedKeys.v02568, EN.Certificate.RowMoves000325.m261), (EN.Certificate.SharedKeys.v03127, EN.Certificate.RowMoves000325.m292)],
-  [(EN.Certificate.SharedKeys.v02699, EN.Certificate.RowMoves000325.m261), (EN.Certificate.SharedKeys.v03235, EN.Certificate.RowMoves000325.m292)],
-  [(EN.Certificate.SharedKeys.v02665, EN.Certificate.RowMoves000325.m261), (EN.Certificate.SharedKeys.v03177, EN.Certificate.RowMoves000325.m294)],
-  [(EN.Certificate.SharedKeys.v02927, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03465, EN.Certificate.RowMoves000325.m297)],
-  [(EN.Certificate.SharedKeys.v02822, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03373, EN.Certificate.RowMoves000325.m297)],
-  [(EN.Certificate.SharedKeys.v02841, EN.Certificate.RowMoves000325.m266), (EN.Certificate.SharedKeys.v03308, EN.Certificate.RowMoves000325.m297)],
-  [(EN.Certificate.SharedKeys.v03003, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03481, EN.Certificate.RowMoves000325.m297)],
-  [(EN.Certificate.SharedKeys.v02961, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03423, EN.Certificate.RowMoves000325.m299)],
-  [(EN.Certificate.SharedKeys.v00399, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00329, EN.Certificate.RowMoves000325.m14)]
-]
+noncomputable def Row023From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;v01621/m257 v02362/m285;v01484/m257 v02309/m285;v01558/m258 v02309/m288;v01637/m258 v02373/m286;v02623/m261 v03219/m292;v02568/m261 v03127/m292;v02699/m261 v03235/m292;v02665/m261 v03177/m294;v02927/m265 v03465/m297;v02822/m265 v03373/m297;v02841/m266 v03308/m297;v03003/m265 v03481/m297;v02961/m265 v03423/m299;v00399/m14;v00329/m14"
 
 noncomputable def Row023From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -2794,8 +901,7 @@ theorem Row023From000Tail : ∀ j : Fin 15, Row023From000Claim (indexAfter (n :=
 
 theorem Row023From000Check : ∀ j : Fin 38, 23 ≤ j.val + 0 → Row023From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 23) Row023From000Tail j (by omega)
+  exact forallFin_of_offset (start := 23) Row023From000Tail j hupper
 
 
 theorem Row023From000OK (j : Fin 38) (hupper : 23 ≤ j.val + 0) :
@@ -2822,87 +928,9 @@ open EN.Certificate.ReplayGluingRows.Block323
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row024From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 63, 0, 0, #[0, 0, 0, 0, 1]⟩, ⟨5, 191, 0, 0, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 63, 0, 1, #[0, 0, 0, 0, 1]⟩, ⟨5, 191, 0, 1, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 63, 0, 4, #[0, 0, 0, 0, 1]⟩, ⟨5, 191, 0, 4, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 221, 0, 2, #[0, 0, 0, 1, 0]⟩, ⟨5, 254, 1, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 221, 0, 0, #[0, 0, 0, 1, 0]⟩, ⟨5, 254, 1, 1, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 221, 0, 7, #[0, 0, 0, 1, 0]⟩, ⟨5, 254, 1, 6, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 221, 0, 2, #[0, 0, 1, 0, 0]⟩, ⟨5, 254, 1, 4, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 223, 0, 2, #[0, 0, 0, 1, 0]⟩, ⟨5, 255, 1, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 223, 0, 0, #[0, 0, 0, 1, 0]⟩, ⟨5, 255, 1, 1, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 223, 0, 1, #[0, 0, 0, 0, 1]⟩, ⟨5, 255, 0, 1, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 223, 0, 7, #[0, 0, 0, 1, 0]⟩, ⟨5, 255, 1, 6, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 223, 0, 4, #[0, 0, 0, 1, 0]⟩, ⟨5, 255, 1, 4, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 0, #[0, 0, 0, 1]⟩], [])
-]
+noncomputable def Row024From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;;;;;;;;;v01447 v02277;v01463 v02293;v01500 v02325;v02568 v03127;v02555 v03090;v02610 v03177;v02571 v03148;v02822 v03373;v02788 v03336;v02807 v03287;v02906 v03423;v02864 v03394;v00329;v00270"
 
-noncomputable def Row024From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v01447, EN.Certificate.RowMoves000325.m257), (EN.Certificate.SharedKeys.v02277, EN.Certificate.RowMoves000325.m285)],
-  [(EN.Certificate.SharedKeys.v01463, EN.Certificate.RowMoves000325.m258), (EN.Certificate.SharedKeys.v02293, EN.Certificate.RowMoves000325.m286)],
-  [(EN.Certificate.SharedKeys.v01500, EN.Certificate.RowMoves000325.m258), (EN.Certificate.SharedKeys.v02325, EN.Certificate.RowMoves000325.m286)],
-  [(EN.Certificate.SharedKeys.v02568, EN.Certificate.RowMoves000325.m261), (EN.Certificate.SharedKeys.v03127, EN.Certificate.RowMoves000325.m292)],
-  [(EN.Certificate.SharedKeys.v02555, EN.Certificate.RowMoves000325.m261), (EN.Certificate.SharedKeys.v03090, EN.Certificate.RowMoves000325.m292)],
-  [(EN.Certificate.SharedKeys.v02610, EN.Certificate.RowMoves000325.m261), (EN.Certificate.SharedKeys.v03177, EN.Certificate.RowMoves000325.m292)],
-  [(EN.Certificate.SharedKeys.v02571, EN.Certificate.RowMoves000325.m262), (EN.Certificate.SharedKeys.v03148, EN.Certificate.RowMoves000325.m292)],
-  [(EN.Certificate.SharedKeys.v02822, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03373, EN.Certificate.RowMoves000325.m297)],
-  [(EN.Certificate.SharedKeys.v02788, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03336, EN.Certificate.RowMoves000325.m297)],
-  [(EN.Certificate.SharedKeys.v02807, EN.Certificate.RowMoves000325.m266), (EN.Certificate.SharedKeys.v03287, EN.Certificate.RowMoves000325.m297)],
-  [(EN.Certificate.SharedKeys.v02906, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03423, EN.Certificate.RowMoves000325.m297)],
-  [(EN.Certificate.SharedKeys.v02864, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03394, EN.Certificate.RowMoves000325.m297)],
-  [(EN.Certificate.SharedKeys.v00329, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00270, EN.Certificate.RowMoves000325.m14)]
-]
+noncomputable def Row024From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;v01447/m257 v02277/m285;v01463/m258 v02293/m286;v01500/m258 v02325/m286;v02568/m261 v03127/m292;v02555/m261 v03090/m292;v02610/m261 v03177/m292;v02571/m262 v03148/m292;v02822/m265 v03373/m297;v02788/m265 v03336/m297;v02807/m266 v03287/m297;v02906/m265 v03423/m297;v02864/m265 v03394/m297;v00329/m14;v00270/m14"
 
 noncomputable def Row024From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -2919,8 +947,7 @@ theorem Row024From000Tail : ∀ j : Fin 14, Row024From000Claim (indexAfter (n :=
 
 theorem Row024From000Check : ∀ j : Fin 38, 24 ≤ j.val + 0 → Row024From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 24) Row024From000Tail j (by omega)
+  exact forallFin_of_offset (start := 24) Row024From000Tail j hupper
 
 
 theorem Row024From000OK (j : Fin 38) (hupper : 24 ≤ j.val + 0) :
@@ -2933,87 +960,9 @@ theorem Row024From000OK (j : Fin 38) (hupper : 24 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row025From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 63, 1, 2, #[0, 0, 0, 0, 1]⟩, ⟨5, 191, 0, 1, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 63, 1, 5, #[0, 0, 0, 0, 1]⟩, ⟨5, 191, 0, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 221, 2, 3, #[0, 0, 0, 1, 0]⟩, ⟨5, 254, 1, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 221, 0, 3, #[0, 0, 0, 1, 0]⟩, ⟨5, 254, 1, 2, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 221, 3, 7, #[0, 0, 0, 1, 0]⟩, ⟨5, 254, 1, 6, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 221, 2, 6, #[0, 0, 1, 0, 0]⟩, ⟨5, 254, 1, 5, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 223, 2, 3, #[0, 0, 0, 0, 1]⟩, ⟨5, 255, 1, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 223, 0, 3, #[0, 0, 0, 1, 0]⟩, ⟨5, 255, 1, 2, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 223, 0, 2, #[0, 0, 0, 0, 1]⟩, ⟨5, 255, 0, 1, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 223, 2, 6, #[0, 0, 0, 0, 1]⟩, ⟨5, 255, 1, 6, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 223, 2, 4, #[0, 0, 0, 0, 1]⟩, ⟨5, 255, 1, 5, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 1, #[0, 0, 0, 1]⟩], [])
-]
+noncomputable def Row025From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;;;;;;;;;;v01542 v02293;v01600 v02346;v02644 v03127;v02589 v03111;v02754 v03177;v02681 v03164;v02946 v03373;v02843 v03357;v02820 v03287;v02980 v03423;v02959 v03410;v00329;v00305"
 
-noncomputable def Row025From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v01542, EN.Certificate.RowMoves000325.m257), (EN.Certificate.SharedKeys.v02293, EN.Certificate.RowMoves000325.m289)],
-  [(EN.Certificate.SharedKeys.v01600, EN.Certificate.RowMoves000325.m257), (EN.Certificate.SharedKeys.v02346, EN.Certificate.RowMoves000325.m287)],
-  [(EN.Certificate.SharedKeys.v02644, EN.Certificate.RowMoves000325.m261), (EN.Certificate.SharedKeys.v03127, EN.Certificate.RowMoves000325.m293)],
-  [(EN.Certificate.SharedKeys.v02589, EN.Certificate.RowMoves000325.m261), (EN.Certificate.SharedKeys.v03111, EN.Certificate.RowMoves000325.m292)],
-  [(EN.Certificate.SharedKeys.v02754, EN.Certificate.RowMoves000325.m261), (EN.Certificate.SharedKeys.v03177, EN.Certificate.RowMoves000325.m293)],
-  [(EN.Certificate.SharedKeys.v02681, EN.Certificate.RowMoves000325.m262), (EN.Certificate.SharedKeys.v03164, EN.Certificate.RowMoves000325.m293)],
-  [(EN.Certificate.SharedKeys.v02946, EN.Certificate.RowMoves000325.m266), (EN.Certificate.SharedKeys.v03373, EN.Certificate.RowMoves000325.m298)],
-  [(EN.Certificate.SharedKeys.v02843, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03357, EN.Certificate.RowMoves000325.m297)],
-  [(EN.Certificate.SharedKeys.v02820, EN.Certificate.RowMoves000325.m266), (EN.Certificate.SharedKeys.v03287, EN.Certificate.RowMoves000325.m298)],
-  [(EN.Certificate.SharedKeys.v02980, EN.Certificate.RowMoves000325.m266), (EN.Certificate.SharedKeys.v03423, EN.Certificate.RowMoves000325.m298)],
-  [(EN.Certificate.SharedKeys.v02959, EN.Certificate.RowMoves000325.m266), (EN.Certificate.SharedKeys.v03410, EN.Certificate.RowMoves000325.m298)],
-  [(EN.Certificate.SharedKeys.v00329, EN.Certificate.RowMoves000325.m15)],
-  [(EN.Certificate.SharedKeys.v00305, EN.Certificate.RowMoves000325.m14)]
-]
+noncomputable def Row025From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;v01542/m257 v02293/m289;v01600/m257 v02346/m287;v02644/m261 v03127/m293;v02589/m261 v03111/m292;v02754/m261 v03177/m293;v02681/m262 v03164/m293;v02946/m266 v03373/m298;v02843/m265 v03357/m297;v02820/m266 v03287/m298;v02980/m266 v03423/m298;v02959/m266 v03410/m298;v00329/m15;v00305/m14"
 
 noncomputable def Row025From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -3030,8 +979,7 @@ theorem Row025From000Tail : ∀ j : Fin 13, Row025From000Claim (indexAfter (n :=
 
 theorem Row025From000Check : ∀ j : Fin 38, 25 ≤ j.val + 0 → Row025From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 25) Row025From000Tail j (by omega)
+  exact forallFin_of_offset (start := 25) Row025From000Tail j hupper
 
 
 theorem Row025From000OK (j : Fin 38) (hupper : 25 ≤ j.val + 0) :
@@ -3052,87 +1000,9 @@ open EN.Certificate.ReplayGluingRows.Block323
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row026From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 63, 4, 5, #[0, 0, 0, 0, 1]⟩, ⟨5, 191, 4, 5, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 221, 2, 6, #[0, 0, 0, 1, 0]⟩, ⟨5, 254, 3, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 221, 0, 3, #[0, 0, 1, 0, 0]⟩, ⟨5, 254, 1, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 221, 3, 7, #[0, 0, 1, 0, 0]⟩, ⟨5, 254, 3, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 221, 2, 3, #[0, 0, 1, 0, 0]⟩, ⟨5, 254, 1, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 223, 2, 6, #[0, 0, 0, 1, 0]⟩, ⟨5, 255, 3, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 223, 0, 6, #[0, 0, 0, 1, 0]⟩, ⟨5, 255, 1, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 223, 0, 7, #[0, 0, 0, 0, 1]⟩, ⟨5, 255, 0, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 223, 6, 7, #[0, 0, 0, 0, 1]⟩, ⟨5, 255, 3, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 223, 4, 6, #[0, 0, 0, 1, 0]⟩, ⟨5, 255, 1, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 2, 3, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 15, 0, 3, #[0, 0, 0, 1]⟩], [])
-]
+noncomputable def Row026From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;;;;;;;;;;;v01679 v02405;v02678 v03247;v02592 v03198;v02757 v03247;v02647 v03198;v02982 v03493;v02885 v03444;v02904 v03324;v03077 v03493;v03037 v03444;v00423;v00364"
 
-noncomputable def Row026From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v01679, EN.Certificate.RowMoves000325.m257), (EN.Certificate.SharedKeys.v02405, EN.Certificate.RowMoves000325.m285)],
-  [(EN.Certificate.SharedKeys.v02678, EN.Certificate.RowMoves000325.m261), (EN.Certificate.SharedKeys.v03247, EN.Certificate.RowMoves000325.m292)],
-  [(EN.Certificate.SharedKeys.v02592, EN.Certificate.RowMoves000325.m262), (EN.Certificate.SharedKeys.v03198, EN.Certificate.RowMoves000325.m292)],
-  [(EN.Certificate.SharedKeys.v02757, EN.Certificate.RowMoves000325.m262), (EN.Certificate.SharedKeys.v03247, EN.Certificate.RowMoves000325.m294)],
-  [(EN.Certificate.SharedKeys.v02647, EN.Certificate.RowMoves000325.m262), (EN.Certificate.SharedKeys.v03198, EN.Certificate.RowMoves000325.m294)],
-  [(EN.Certificate.SharedKeys.v02982, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03493, EN.Certificate.RowMoves000325.m297)],
-  [(EN.Certificate.SharedKeys.v02885, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03444, EN.Certificate.RowMoves000325.m297)],
-  [(EN.Certificate.SharedKeys.v02904, EN.Certificate.RowMoves000325.m266), (EN.Certificate.SharedKeys.v03324, EN.Certificate.RowMoves000325.m297)],
-  [(EN.Certificate.SharedKeys.v03077, EN.Certificate.RowMoves000325.m266), (EN.Certificate.SharedKeys.v03493, EN.Certificate.RowMoves000325.m299)],
-  [(EN.Certificate.SharedKeys.v03037, EN.Certificate.RowMoves000325.m265), (EN.Certificate.SharedKeys.v03444, EN.Certificate.RowMoves000325.m299)],
-  [(EN.Certificate.SharedKeys.v00423, EN.Certificate.RowMoves000325.m14)],
-  [(EN.Certificate.SharedKeys.v00364, EN.Certificate.RowMoves000325.m14)]
-]
+noncomputable def Row026From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;v01679/m257 v02405/m285;v02678/m261 v03247/m292;v02592/m262 v03198/m292;v02757/m262 v03247/m294;v02647/m262 v03198/m294;v02982/m265 v03493/m297;v02885/m265 v03444/m297;v02904/m266 v03324/m297;v03077/m266 v03493/m299;v03037/m265 v03444/m299;v00423/m14;v00364/m14"
 
 noncomputable def Row026From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -3149,8 +1019,7 @@ theorem Row026From000Tail : ∀ j : Fin 12, Row026From000Claim (indexAfter (n :=
 
 theorem Row026From000Check : ∀ j : Fin 38, 26 ≤ j.val + 0 → Row026From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 26) Row026From000Tail j (by omega)
+  exact forallFin_of_offset (start := 26) Row026From000Tail j hupper
 
 
 theorem Row026From000OK (j : Fin 38) (hupper : 26 ≤ j.val + 0) :
@@ -3163,87 +1032,9 @@ theorem Row026From000OK (j : Fin 38) (hupper : 26 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row027From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 126, 1, 1, #[1, 0, 0, 0, 0]⟩, ⟨5, 254, 3, 3, #[1, 0, 0, 0, 0]⟩], []),
-  ([⟨5, 126, 1, 4, #[0, 1, 0, 0, 0]⟩, ⟨5, 254, 3, 6, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 126, 1, 2, #[1, 0, 0, 0, 0]⟩, ⟨5, 254, 1, 3, #[1, 0, 0, 0, 0]⟩], []),
-  ([⟨5, 126, 1, 5, #[0, 1, 0, 0, 0]⟩, ⟨5, 254, 1, 6, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 254, 1, 1, #[1, 0, 0, 0, 0]⟩, ⟨5, 495, 5, 5, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 254, 1, 4, #[0, 1, 0, 0, 0]⟩, ⟨5, 495, 5, 6, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 254, 1, 7, #[1, 0, 0, 0, 0]⟩, ⟨5, 495, 0, 5, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 254, 1, 2, #[1, 0, 0, 0, 0]⟩, ⟨5, 495, 0, 5, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 254, 1, 5, #[0, 1, 0, 0, 0]⟩, ⟨5, 495, 0, 7, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨4, 30, 1, 1, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 30, 1, 2, #[0, 0, 0, 1]⟩], [])
-]
+noncomputable def Row027From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;;;;;;;;;;;;v01705 v03229;v01733 v03241;v01721 v03141;v01745 v03186;v03104 v03606;v03157 v03617;v03212 v03564;v03121 v03571;v03170 v03588;v00474;v00490"
 
-noncomputable def Row027From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v01705, EN.Certificate.RowMoves000325.m357), (EN.Certificate.SharedKeys.v03229, EN.Certificate.RowMoves000325.m398)],
-  [(EN.Certificate.SharedKeys.v01733, EN.Certificate.RowMoves000325.m359), (EN.Certificate.SharedKeys.v03241, EN.Certificate.RowMoves000325.m400)],
-  [(EN.Certificate.SharedKeys.v01721, EN.Certificate.RowMoves000325.m358), (EN.Certificate.SharedKeys.v03141, EN.Certificate.RowMoves000325.m399)],
-  [(EN.Certificate.SharedKeys.v01745, EN.Certificate.RowMoves000325.m1741), (EN.Certificate.SharedKeys.v03186, EN.Certificate.RowMoves000325.m401)],
-  [(EN.Certificate.SharedKeys.v03104, EN.Certificate.RowMoves000325.m365), (EN.Certificate.SharedKeys.v03606, EN.Certificate.RowMoves000325.m402)],
-  [(EN.Certificate.SharedKeys.v03157, EN.Certificate.RowMoves000325.m366), (EN.Certificate.SharedKeys.v03617, EN.Certificate.RowMoves000325.m403)],
-  [(EN.Certificate.SharedKeys.v03212, EN.Certificate.RowMoves000325.m365), (EN.Certificate.SharedKeys.v03564, EN.Certificate.RowMoves000325.m402)],
-  [(EN.Certificate.SharedKeys.v03121, EN.Certificate.RowMoves000325.m365), (EN.Certificate.SharedKeys.v03571, EN.Certificate.RowMoves000325.m404)],
-  [(EN.Certificate.SharedKeys.v03170, EN.Certificate.RowMoves000325.m368), (EN.Certificate.SharedKeys.v03588, EN.Certificate.RowMoves000325.m405)],
-  [(EN.Certificate.SharedKeys.v00474, EN.Certificate.RowMoves000325.m16)],
-  [(EN.Certificate.SharedKeys.v00490, EN.Certificate.RowMoves000325.m17)]
-]
+noncomputable def Row027From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;v01705/m357 v03229/m398;v01733/m359 v03241/m400;v01721/m358 v03141/m399;v01745/m1741 v03186/m401;v03104/m365 v03606/m402;v03157/m366 v03617/m403;v03212/m365 v03564/m402;v03121/m365 v03571/m404;v03170/m368 v03588/m405;v00474/m16;v00490/m17"
 
 noncomputable def Row027From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -3260,8 +1051,7 @@ theorem Row027From000Tail : ∀ j : Fin 11, Row027From000Claim (indexAfter (n :=
 
 theorem Row027From000Check : ∀ j : Fin 38, 27 ≤ j.val + 0 → Row027From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 27) Row027From000Tail j (by omega)
+  exact forallFin_of_offset (start := 27) Row027From000Tail j hupper
 
 
 theorem Row027From000OK (j : Fin 38) (hupper : 27 ≤ j.val + 0) :
@@ -3282,87 +1072,9 @@ open EN.Certificate.ReplayGluingRows.Block323
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row028From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 126, 1, 1, #[0, 1, 0, 0, 0]⟩, ⟨5, 254, 3, 3, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 126, 1, 5, #[0, 1, 0, 0, 0]⟩, ⟨5, 254, 1, 6, #[1, 0, 0, 0, 0]⟩], []),
-  ([⟨5, 126, 1, 2, #[0, 1, 0, 0, 0]⟩, ⟨5, 254, 1, 3, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 254, 1, 4, #[0, 1, 0, 0, 0]⟩, ⟨5, 495, 5, 6, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 254, 1, 1, #[0, 1, 0, 0, 0]⟩, ⟨5, 495, 5, 5, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 254, 1, 7, #[0, 1, 0, 0, 0]⟩, ⟨5, 495, 0, 5, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 254, 1, 5, #[0, 1, 0, 0, 0]⟩, ⟨5, 495, 0, 7, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 254, 1, 2, #[0, 1, 0, 0, 0]⟩, ⟨5, 495, 0, 5, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨4, 30, 1, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 30, 1, 1, #[0, 0, 0, 1]⟩], [])
-]
+noncomputable def Row028From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;v01701 v03225;v01745 v03191;v01717 v03136;v03157 v03617;v03099 v03604;v03207 v03562;v03170 v03592;v03117 v03567;v00490;v00471"
 
-noncomputable def Row028From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v01701, EN.Certificate.RowMoves000325.m359), (EN.Certificate.SharedKeys.v03225, EN.Certificate.RowMoves000325.m400)],
-  [(EN.Certificate.SharedKeys.v01745, EN.Certificate.RowMoves000325.m360), (EN.Certificate.SharedKeys.v03191, EN.Certificate.RowMoves000325.m399)],
-  [(EN.Certificate.SharedKeys.v01717, EN.Certificate.RowMoves000325.m360), (EN.Certificate.SharedKeys.v03136, EN.Certificate.RowMoves000325.m401)],
-  [(EN.Certificate.SharedKeys.v03157, EN.Certificate.RowMoves000325.m366), (EN.Certificate.SharedKeys.v03617, EN.Certificate.RowMoves000325.m403)],
-  [(EN.Certificate.SharedKeys.v03099, EN.Certificate.RowMoves000325.m366), (EN.Certificate.SharedKeys.v03604, EN.Certificate.RowMoves000325.m403)],
-  [(EN.Certificate.SharedKeys.v03207, EN.Certificate.RowMoves000325.m366), (EN.Certificate.SharedKeys.v03562, EN.Certificate.RowMoves000325.m403)],
-  [(EN.Certificate.SharedKeys.v03170, EN.Certificate.RowMoves000325.m366), (EN.Certificate.SharedKeys.v03592, EN.Certificate.RowMoves000325.m404)],
-  [(EN.Certificate.SharedKeys.v03117, EN.Certificate.RowMoves000325.m366), (EN.Certificate.SharedKeys.v03567, EN.Certificate.RowMoves000325.m405)],
-  [(EN.Certificate.SharedKeys.v00490, EN.Certificate.RowMoves000325.m17)],
-  [(EN.Certificate.SharedKeys.v00471, EN.Certificate.RowMoves000325.m17)]
-]
+noncomputable def Row028From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;v01701/m359 v03225/m400;v01745/m360 v03191/m399;v01717/m360 v03136/m401;v03157/m366 v03617/m403;v03099/m366 v03604/m403;v03207/m366 v03562/m403;v03170/m366 v03592/m404;v03117/m366 v03567/m405;v00490/m17;v00471/m17"
 
 noncomputable def Row028From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -3379,8 +1091,7 @@ theorem Row028From000Tail : ∀ j : Fin 10, Row028From000Claim (indexAfter (n :=
 
 theorem Row028From000Check : ∀ j : Fin 38, 28 ≤ j.val + 0 → Row028From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 28) Row028From000Tail j (by omega)
+  exact forallFin_of_offset (start := 28) Row028From000Tail j hupper
 
 
 theorem Row028From000OK (j : Fin 38) (hupper : 28 ≤ j.val + 0) :
@@ -3393,87 +1104,9 @@ theorem Row028From000OK (j : Fin 38) (hupper : 28 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row029From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 126, 1, 2, #[1, 0, 0, 0, 0]⟩, ⟨5, 254, 1, 2, #[1, 0, 0, 0, 0]⟩], []),
-  ([⟨5, 126, 1, 5, #[0, 1, 0, 0, 0]⟩, ⟨5, 254, 1, 5, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 254, 1, 3, #[1, 0, 0, 0, 0]⟩, ⟨5, 495, 5, 6, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 254, 1, 6, #[0, 1, 0, 0, 0]⟩, ⟨5, 495, 5, 8, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 254, 3, 7, #[1, 0, 0, 0, 0]⟩, ⟨5, 495, 0, 7, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 254, 1, 3, #[1, 0, 0, 0, 0]⟩, ⟨5, 495, 0, 5, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 254, 1, 6, #[0, 1, 0, 0, 0]⟩, ⟨5, 495, 0, 7, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨4, 30, 1, 2, #[1, 0, 0, 0]⟩], []),
-  ([⟨4, 30, 1, 4, #[0, 0, 0, 1]⟩], [])
-]
+noncomputable def Row029From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;v01721 v03121;v01745 v03170;v03141 v03623;v03186 v03633;v03257 v03585;v03141 v03571;v03186 v03588;v00502;v00514"
 
-noncomputable def Row029From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v01721, EN.Certificate.RowMoves000325.m363), (EN.Certificate.SharedKeys.v03121, EN.Certificate.RowMoves000325.m398)],
-  [(EN.Certificate.SharedKeys.v01745, EN.Certificate.RowMoves000325.m364), (EN.Certificate.SharedKeys.v03170, EN.Certificate.RowMoves000325.m401)],
-  [(EN.Certificate.SharedKeys.v03141, EN.Certificate.RowMoves000325.m365), (EN.Certificate.SharedKeys.v03623, EN.Certificate.RowMoves000325.m404)],
-  [(EN.Certificate.SharedKeys.v03186, EN.Certificate.RowMoves000325.m366), (EN.Certificate.SharedKeys.v03633, EN.Certificate.RowMoves000325.m403)],
-  [(EN.Certificate.SharedKeys.v03257, EN.Certificate.RowMoves000325.m365), (EN.Certificate.SharedKeys.v03585, EN.Certificate.RowMoves000325.m402)],
-  [(EN.Certificate.SharedKeys.v03141, EN.Certificate.RowMoves000325.m367), (EN.Certificate.SharedKeys.v03571, EN.Certificate.RowMoves000325.m406)],
-  [(EN.Certificate.SharedKeys.v03186, EN.Certificate.RowMoves000325.m368), (EN.Certificate.SharedKeys.v03588, EN.Certificate.RowMoves000325.m407)],
-  [(EN.Certificate.SharedKeys.v00502, EN.Certificate.RowMoves000325.m19)],
-  [(EN.Certificate.SharedKeys.v00514, EN.Certificate.RowMoves000325.m17)]
-]
+noncomputable def Row029From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;v01721/m363 v03121/m398;v01745/m364 v03170/m401;v03141/m365 v03623/m404;v03186/m366 v03633/m403;v03257/m365 v03585/m402;v03141/m367 v03571/m406;v03186/m368 v03588/m407;v00502/m19;v00514/m17"
 
 noncomputable def Row029From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -3490,8 +1123,7 @@ theorem Row029From000Tail : ∀ j : Fin 9, Row029From000Claim (indexAfter (n := 
 
 theorem Row029From000Check : ∀ j : Fin 38, 29 ≤ j.val + 0 → Row029From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 29) Row029From000Tail j (by omega)
+  exact forallFin_of_offset (start := 29) Row029From000Tail j hupper
 
 
 theorem Row029From000OK (j : Fin 38) (hupper : 29 ≤ j.val + 0) :
@@ -3512,87 +1144,9 @@ open EN.Certificate.ReplayGluingRows.Block323
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row030From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 126, 1, 2, #[0, 1, 0, 0, 0]⟩, ⟨5, 254, 1, 2, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 254, 1, 6, #[1, 0, 0, 0, 0]⟩, ⟨5, 495, 5, 8, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 254, 1, 3, #[0, 1, 0, 0, 0]⟩, ⟨5, 495, 5, 6, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨5, 254, 3, 7, #[0, 1, 0, 0, 0]⟩, ⟨5, 495, 0, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 254, 1, 6, #[1, 0, 0, 0, 0]⟩, ⟨5, 495, 0, 7, #[0, 1, 0, 0, 0]⟩], []),
-  ([⟨5, 254, 1, 3, #[0, 1, 0, 0, 0]⟩, ⟨5, 495, 0, 5, #[0, 0, 1, 0, 0]⟩], []),
-  ([⟨4, 30, 1, 4, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 30, 1, 2, #[0, 1, 0, 0]⟩], [])
-]
+noncomputable def Row030From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v01717 v03117;v03191 v03633;v03136 v03620;v03253 v03583;v03191 v03592;v03136 v03567;v00514;v00495"
 
-noncomputable def Row030From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v01717, EN.Certificate.RowMoves000325.m364), (EN.Certificate.SharedKeys.v03117, EN.Certificate.RowMoves000325.m400)],
-  [(EN.Certificate.SharedKeys.v03191, EN.Certificate.RowMoves000325.m365), (EN.Certificate.SharedKeys.v03633, EN.Certificate.RowMoves000325.m10878)],
-  [(EN.Certificate.SharedKeys.v03136, EN.Certificate.RowMoves000325.m366), (EN.Certificate.SharedKeys.v03620, EN.Certificate.RowMoves000325.m405)],
-  [(EN.Certificate.SharedKeys.v03253, EN.Certificate.RowMoves000325.m366), (EN.Certificate.SharedKeys.v03583, EN.Certificate.RowMoves000325.m403)],
-  [(EN.Certificate.SharedKeys.v03191, EN.Certificate.RowMoves000325.m367), (EN.Certificate.SharedKeys.v03592, EN.Certificate.RowMoves000325.m406)],
-  [(EN.Certificate.SharedKeys.v03136, EN.Certificate.RowMoves000325.m368), (EN.Certificate.SharedKeys.v03567, EN.Certificate.RowMoves000325.m407)],
-  [(EN.Certificate.SharedKeys.v00514, EN.Certificate.RowMoves000325.m18)],
-  [(EN.Certificate.SharedKeys.v00495, EN.Certificate.RowMoves000325.m20)]
-]
+noncomputable def Row030From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v01717/m364 v03117/m400;v03191/m365 v03633/m10878;v03136/m366 v03620/m405;v03253/m366 v03583/m403;v03191/m367 v03592/m406;v03136/m368 v03567/m407;v00514/m18;v00495/m20"
 
 noncomputable def Row030From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -3609,8 +1163,7 @@ theorem Row030From000Tail : ∀ j : Fin 8, Row030From000Claim (indexAfter (n := 
 
 theorem Row030From000Check : ∀ j : Fin 38, 30 ≤ j.val + 0 → Row030From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 30) Row030From000Tail j (by omega)
+  exact forallFin_of_offset (start := 30) Row030From000Tail j hupper
 
 
 theorem Row030From000OK (j : Fin 38) (hupper : 30 ≤ j.val + 0) :
@@ -3623,87 +1176,9 @@ theorem Row030From000OK (j : Fin 38) (hupper : 30 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row031From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 495, 0, 0, #[0, 1, 0, 0, 0]⟩, ⟨5, 511, 2, 2, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 495, 0, 1, #[0, 0, 1, 0, 0]⟩, ⟨5, 511, 2, 3, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 495, 0, 2, #[0, 0, 0, 1, 0]⟩, ⟨5, 511, 0, 2, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 495, 0, 5, #[0, 1, 0, 0, 0]⟩, ⟨5, 511, 2, 5, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 495, 0, 7, #[0, 1, 0, 0, 0]⟩, ⟨5, 511, 2, 6, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 1, 1, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 31, 1, 2, #[0, 0, 0, 1]⟩], [])
-]
+noncomputable def Row031From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v03527 v03705;v03540 v03719;v03551 v03668;v03571 v03733;v03592 v03747;v00579;v00611"
 
-noncomputable def Row031From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v03527, EN.Certificate.RowMoves000325.m369), (EN.Certificate.SharedKeys.v03705, EN.Certificate.RowMoves000325.m408)],
-  [(EN.Certificate.SharedKeys.v03540, EN.Certificate.RowMoves000325.m371), (EN.Certificate.SharedKeys.v03719, EN.Certificate.RowMoves000325.m410)],
-  [(EN.Certificate.SharedKeys.v03551, EN.Certificate.RowMoves000325.m10281), (EN.Certificate.SharedKeys.v03668, EN.Certificate.RowMoves000325.m409)],
-  [(EN.Certificate.SharedKeys.v03571, EN.Certificate.RowMoves000325.m370), (EN.Certificate.SharedKeys.v03733, EN.Certificate.RowMoves000325.m409)],
-  [(EN.Certificate.SharedKeys.v03592, EN.Certificate.RowMoves000325.m370), (EN.Certificate.SharedKeys.v03747, EN.Certificate.RowMoves000325.m10283)],
-  [(EN.Certificate.SharedKeys.v00579, EN.Certificate.RowMoves000325.m23)],
-  [(EN.Certificate.SharedKeys.v00611, EN.Certificate.RowMoves000325.m24)]
-]
+noncomputable def Row031From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v03527/m369 v03705/m408;v03540/m371 v03719/m410;v03551/m10281 v03668/m409;v03571/m370 v03733/m409;v03592/m370 v03747/m10283;v00579/m23;v00611/m24"
 
 noncomputable def Row031From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -3720,8 +1195,7 @@ theorem Row031From000Tail : ∀ j : Fin 7, Row031From000Claim (indexAfter (n := 
 
 theorem Row031From000Check : ∀ j : Fin 38, 31 ≤ j.val + 0 → Row031From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 31) Row031From000Tail j (by omega)
+  exact forallFin_of_offset (start := 31) Row031From000Tail j hupper
 
 
 theorem Row031From000OK (j : Fin 38) (hupper : 31 ≤ j.val + 0) :
@@ -3742,87 +1216,9 @@ open EN.Certificate.ReplayGluingRows.Block323
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row032From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 495, 0, 0, #[0, 0, 1, 0, 0]⟩, ⟨5, 511, 2, 2, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 495, 0, 2, #[0, 0, 0, 0, 1]⟩, ⟨5, 511, 0, 2, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 495, 0, 7, #[0, 0, 1, 0, 0]⟩, ⟨5, 511, 2, 6, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 495, 0, 5, #[0, 0, 1, 0, 0]⟩, ⟨5, 511, 2, 5, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 1, 2, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 1, 1, #[0, 0, 0, 1]⟩], [])
-]
+noncomputable def Row032From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v03524 v03703;v03549 v03666;v03588 v03747;v03567 v03731;v00611;v00576"
 
-noncomputable def Row032From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v03524, EN.Certificate.RowMoves000325.m371), (EN.Certificate.SharedKeys.v03703, EN.Certificate.RowMoves000325.m410)],
-  [(EN.Certificate.SharedKeys.v03549, EN.Certificate.RowMoves000325.m10284), (EN.Certificate.SharedKeys.v03666, EN.Certificate.RowMoves000325.m411)],
-  [(EN.Certificate.SharedKeys.v03588, EN.Certificate.RowMoves000325.m372), (EN.Certificate.SharedKeys.v03747, EN.Certificate.RowMoves000325.m411)],
-  [(EN.Certificate.SharedKeys.v03567, EN.Certificate.RowMoves000325.m372), (EN.Certificate.SharedKeys.v03731, EN.Certificate.RowMoves000325.m411)],
-  [(EN.Certificate.SharedKeys.v00611, EN.Certificate.RowMoves000325.m24)],
-  [(EN.Certificate.SharedKeys.v00576, EN.Certificate.RowMoves000325.m24)]
-]
+noncomputable def Row032From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v03524/m371 v03703/m410;v03549/m10284 v03666/m411;v03588/m372 v03747/m411;v03567/m372 v03731/m411;v00611/m24;v00576/m24"
 
 noncomputable def Row032From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -3839,8 +1235,7 @@ theorem Row032From000Tail : ∀ j : Fin 6, Row032From000Claim (indexAfter (n := 
 
 theorem Row032From000Check : ∀ j : Fin 38, 32 ≤ j.val + 0 → Row032From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 32) Row032From000Tail j (by omega)
+  exact forallFin_of_offset (start := 32) Row032From000Tail j hupper
 
 
 theorem Row032From000OK (j : Fin 38) (hupper : 32 ≤ j.val + 0) :
@@ -3853,87 +1248,9 @@ theorem Row032From000OK (j : Fin 38) (hupper : 32 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row033From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 495, 0, 1, #[0, 0, 0, 0, 1]⟩, ⟨5, 511, 0, 1, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨5, 495, 0, 7, #[0, 0, 0, 1, 0]⟩, ⟨5, 511, 0, 7, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 495, 0, 7, #[0, 0, 0, 0, 1]⟩, ⟨5, 511, 0, 7, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 0, 1, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 31, 0, 1, #[0, 0, 0, 1]⟩], [])
-]
+noncomputable def Row033From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v03537 v03654;v03585 v03689;v03583 v03687;v00544;v00541"
 
-noncomputable def Row033From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v03537, EN.Certificate.RowMoves000325.m10284), (EN.Certificate.SharedKeys.v03654, EN.Certificate.RowMoves000325.m410)],
-  [(EN.Certificate.SharedKeys.v03585, EN.Certificate.RowMoves000325.m373), (EN.Certificate.SharedKeys.v03689, EN.Certificate.RowMoves000325.m408)],
-  [(EN.Certificate.SharedKeys.v03583, EN.Certificate.RowMoves000325.m374), (EN.Certificate.SharedKeys.v03687, EN.Certificate.RowMoves000325.m410)],
-  [(EN.Certificate.SharedKeys.v00544, EN.Certificate.RowMoves000325.m23)],
-  [(EN.Certificate.SharedKeys.v00541, EN.Certificate.RowMoves000325.m24)]
-]
+noncomputable def Row033From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v03537/m10284 v03654/m410;v03585/m373 v03689/m408;v03583/m374 v03687/m410;v00544/m23;v00541/m24"
 
 noncomputable def Row033From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -3950,8 +1267,7 @@ theorem Row033From000Tail : ∀ j : Fin 5, Row033From000Claim (indexAfter (n := 
 
 theorem Row033From000Check : ∀ j : Fin 38, 33 ≤ j.val + 0 → Row033From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 33) Row033From000Tail j (by omega)
+  exact forallFin_of_offset (start := 33) Row033From000Tail j hupper
 
 
 theorem Row033From000OK (j : Fin 38) (hupper : 33 ≤ j.val + 0) :
@@ -3972,87 +1288,9 @@ open EN.Certificate.ReplayGluingRows.Block323
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row034From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 495, 5, 6, #[0, 1, 0, 0, 0]⟩, ⟨5, 511, 2, 5, #[0, 0, 0, 1, 0]⟩], []),
-  ([⟨5, 495, 5, 8, #[0, 0, 0, 0, 1]⟩, ⟨5, 511, 2, 6, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 1, 3, #[0, 0, 1, 0]⟩], []),
-  ([⟨4, 31, 1, 4, #[0, 0, 0, 1]⟩], [])
-]
+noncomputable def Row034From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v03623 v03733;v03633 v03747;v00638;v00659"
 
-noncomputable def Row034From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v03623, EN.Certificate.RowMoves000325.m369), (EN.Certificate.SharedKeys.v03733, EN.Certificate.RowMoves000325.m471)],
-  [(EN.Certificate.SharedKeys.v03633, EN.Certificate.RowMoves000325.m10284), (EN.Certificate.SharedKeys.v03747, EN.Certificate.RowMoves000325.m472)],
-  [(EN.Certificate.SharedKeys.v00638, EN.Certificate.RowMoves000325.m23)],
-  [(EN.Certificate.SharedKeys.v00659, EN.Certificate.RowMoves000325.m24)]
-]
+noncomputable def Row034From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v03623/m369 v03733/m471;v03633/m10284 v03747/m472;v00638/m23;v00659/m24"
 
 noncomputable def Row034From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -4069,8 +1307,7 @@ theorem Row034From000Tail : ∀ j : Fin 4, Row034From000Claim (indexAfter (n := 
 
 theorem Row034From000Check : ∀ j : Fin 38, 34 ≤ j.val + 0 → Row034From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 34) Row034From000Tail j (by omega)
+  exact forallFin_of_offset (start := 34) Row034From000Tail j hupper
 
 
 theorem Row034From000OK (j : Fin 38) (hupper : 34 ≤ j.val + 0) :
@@ -4083,87 +1320,9 @@ theorem Row034From000OK (j : Fin 38) (hupper : 34 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row035From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨5, 495, 5, 6, #[0, 0, 1, 0, 0]⟩, ⟨5, 511, 2, 5, #[0, 0, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 1, 4, #[0, 0, 0, 1]⟩], []),
-  ([⟨4, 31, 1, 3, #[0, 0, 0, 1]⟩], [])
-]
+noncomputable def Row035From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v03620 v03731;v00659;v00635"
 
-noncomputable def Row035From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v03620, EN.Certificate.RowMoves000325.m371), (EN.Certificate.SharedKeys.v03731, EN.Certificate.RowMoves000325.m472)],
-  [(EN.Certificate.SharedKeys.v00659, EN.Certificate.RowMoves000325.m26)],
-  [(EN.Certificate.SharedKeys.v00635, EN.Certificate.RowMoves000325.m24)]
-]
+noncomputable def Row035From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v03620/m371 v03731/m472;v00659/m26;v00635/m24"
 
 noncomputable def Row035From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -4180,8 +1339,7 @@ theorem Row035From000Tail : ∀ j : Fin 3, Row035From000Claim (indexAfter (n := 
 
 theorem Row035From000Check : ∀ j : Fin 38, 35 ≤ j.val + 0 → Row035From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 35) Row035From000Tail j (by omega)
+  exact forallFin_of_offset (start := 35) Row035From000Tail j hupper
 
 
 theorem Row035From000OK (j : Fin 38) (hupper : 35 ≤ j.val + 0) :
@@ -4210,87 +1368,9 @@ open EN.Certificate.ReplayGluingRows.Block323
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row036From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨3, 3, 0, 0, #[0, 1, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 0, 1]⟩], [])
-]
+noncomputable def Row036From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v00017;v00048"
 
-noncomputable def Row036From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00017, EN.Certificate.RowMoves000325.m0)],
-  [(EN.Certificate.SharedKeys.v00048, EN.Certificate.RowMoves000325.m1)]
-]
+noncomputable def Row036From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v00017/m0;v00048/m1"
 
 noncomputable def Row036From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -4307,8 +1387,7 @@ theorem Row036From000Tail : ∀ j : Fin 2, Row036From000Claim (indexAfter (n := 
 
 theorem Row036From000Check : ∀ j : Fin 38, 36 ≤ j.val + 0 → Row036From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 36) Row036From000Tail j (by omega)
+  exact forallFin_of_offset (start := 36) Row036From000Tail j hupper
 
 
 theorem Row036From000OK (j : Fin 38) (hupper : 36 ≤ j.val + 0) :
@@ -4321,87 +1400,9 @@ theorem Row036From000OK (j : Fin 38) (hupper : 36 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row037From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨3, 3, 0, 0, #[0, 0, 1]⟩], [])
-]
+noncomputable def Row037From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v00013"
 
-noncomputable def Row037From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00013, EN.Certificate.RowMoves000325.m1)]
-]
+noncomputable def Row037From000Witnesses : Array (List (VerifiedReplayKey × CheckedMaskMove)) := replayRowMoves% ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;v00013/m1"
 
 noncomputable def Row037From000Column (j : Fin 38) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -4418,8 +1419,7 @@ theorem Row037From000Tail : ∀ j : Fin 1, Row037From000Claim (indexAfter (n := 
 
 theorem Row037From000Check : ∀ j : Fin 38, 37 ≤ j.val + 0 → Row037From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 37) Row037From000Tail j (by omega)
+  exact forallFin_of_offset (start := 37) Row037From000Tail j hupper
 
 
 theorem Row037From000OK (j : Fin 38) (hupper : 37 ≤ j.val + 0) :

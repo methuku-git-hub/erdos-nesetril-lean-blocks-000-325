@@ -1,4 +1,5 @@
 module
+meta import ENReplay.RowLiteral
 public import EN.Certificate.ReplayGluingRows.Block281.Flags
 public import EN.Certificate.ReplayGluingRows.Block104.Rows000From000.Targets
 public import EN.Certificate.ReplayGluingConnected
@@ -23,37 +24,9 @@ namespace EN.Certificate.ReplayGluingRows.Block297.Rows000From000
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row000From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([⟨2, 1, 0, 0, #[0, 3]⟩], []),
-  ([⟨2, 1, 0, 0, #[0, 4]⟩], []),
-  ([⟨3, 3, 0, 0, #[3, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[3, 0, 0]⟩], []),
-  ([⟨2, 1, 0, 0, #[1, 3]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 3, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 0, 3]⟩], []),
-  ([⟨3, 7, 0, 0, #[0, 3, 0]⟩], []),
-  ([⟨3, 7, 0, 1, #[3, 0, 0]⟩], []),
-  ([⟨3, 7, 0, 1, #[0, 0, 3]⟩], []),
-  ([⟨2, 1, 0, 0, #[0, 3]⟩], []),
-  ([⟨2, 1, 0, 0, #[0, 3]⟩], []),
-  ([⟨2, 1, 0, 0, #[0, 3]⟩], [])
-]
+noncomputable def Row000From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% "v00003;v00004;v00043;v00066;v00008;v00024;v00050;v00081;v00110;v00094;v00003;v00003;v00003"
 
-noncomputable def Row000From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := #[
-  [(EN.Certificate.SharedKeys.v00003, ⟨#[1, 0], #[1, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00004, ⟨#[1, 0], #[1, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00043, ⟨#[0, 1, 2], #[0, 1, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00066, ⟨#[0, 1, 2], #[0, 1, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00008, ⟨#[1, 0], #[1, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00024, ⟨#[1, 0, 2], #[1, 0, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00050, ⟨#[2, 0, 1], #[1, 2, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00081, ⟨#[1, 0, 2], #[1, 0, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00110, ⟨#[0, 1, 2], #[0, 1, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00094, ⟨#[2, 0, 1], #[1, 2, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00003, ⟨#[1, 0], #[1, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00003, ⟨#[1, 0], #[1, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00003, ⟨#[1, 0], #[1, 0]⟩)]
-]
+noncomputable def Row000From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := replayRowPerms% "v00003/10/10;v00004/10/10;v00043/012/012;v00066/012/012;v00008/10/10;v00024/102/102;v00050/201/120;v00081/102/102;v00110/012/012;v00094/201/120;v00003/10/10;v00003/10/10;v00003/10/10"
 
 noncomputable def Row000From000Column (j : Fin 13) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -75,37 +48,9 @@ theorem Row000From000OK (j : Fin 13) (hupper : 0 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row001From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([⟨2, 1, 0, 0, #[0, 5]⟩], []),
-  ([⟨3, 3, 0, 0, #[4, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[4, 0, 0]⟩], []),
-  ([⟨2, 1, 0, 0, #[1, 4]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 4, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 0, 4]⟩], []),
-  ([⟨3, 7, 0, 0, #[0, 4, 0]⟩], []),
-  ([⟨3, 7, 0, 1, #[4, 0, 0]⟩], []),
-  ([⟨3, 7, 0, 1, #[0, 0, 4]⟩], []),
-  ([⟨2, 1, 0, 0, #[0, 4]⟩], []),
-  ([⟨2, 1, 0, 0, #[0, 4]⟩], []),
-  ([⟨2, 1, 0, 0, #[0, 4]⟩], [])
-]
+noncomputable def Row001From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";v00005;v00046;v00068;v00009;v00026;v00051;v00083;v00112;v00095;v00004;v00004;v00004"
 
-noncomputable def Row001From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := #[
-  [],
-  [(EN.Certificate.SharedKeys.v00005, ⟨#[1, 0], #[1, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00046, ⟨#[0, 1, 2], #[0, 1, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00068, ⟨#[0, 1, 2], #[0, 1, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00009, ⟨#[1, 0], #[1, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00026, ⟨#[1, 0, 2], #[1, 0, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00051, ⟨#[2, 0, 1], #[1, 2, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00083, ⟨#[1, 0, 2], #[1, 0, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00112, ⟨#[0, 1, 2], #[0, 1, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00095, ⟨#[2, 0, 1], #[1, 2, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00004, ⟨#[1, 0], #[1, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00004, ⟨#[1, 0], #[1, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00004, ⟨#[1, 0], #[1, 0]⟩)]
-]
+noncomputable def Row001From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := replayRowPerms% ";v00005/10/10;v00046/012/012;v00068/012/012;v00009/10/10;v00026/102/102;v00051/201/120;v00083/102/102;v00112/012/012;v00095/201/120;v00004/10/10;v00004/10/10;v00004/10/10"
 
 noncomputable def Row001From000Column (j : Fin 13) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -120,8 +65,7 @@ theorem Row001From000Tail : ∀ j : Fin 12, Row001From000Claim (indexAfter (n :=
 
 theorem Row001From000Check : ∀ j : Fin 13, 1 ≤ j.val + 0 → Row001From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 1) Row001From000Tail j (by omega)
+  exact forallFin_of_offset (start := 1) Row001From000Tail j hupper
 
 
 theorem Row001From000OK (j : Fin 13) (hupper : 1 ≤ j.val + 0) :
@@ -140,37 +84,9 @@ namespace EN.Certificate.ReplayGluingRows.Block297.Rows000From000
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row002From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([⟨4, 7, 0, 0, #[3, 0, 0, 0]⟩, ⟨4, 15, 2, 2, #[3, 0, 0, 0]⟩], []),
-  ([⟨4, 7, 0, 1, #[3, 0, 0, 0]⟩, ⟨4, 15, 0, 2, #[3, 0, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 0, #[3, 1, 0]⟩], []),
-  ([⟨4, 13, 0, 0, #[0, 3, 0, 0]⟩, ⟨4, 30, 1, 1, #[0, 0, 3, 0]⟩], []),
-  ([⟨4, 13, 0, 2, #[0, 3, 0, 0]⟩, ⟨4, 30, 1, 2, #[0, 0, 0, 3]⟩], []),
-  ([⟨4, 15, 0, 0, #[3, 0, 0, 0]⟩, ⟨4, 31, 1, 1, #[3, 0, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 1, #[3, 0, 0, 0]⟩, ⟨4, 31, 0, 1, #[3, 0, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 3, #[3, 0, 0, 0]⟩, ⟨4, 31, 1, 3, #[0, 3, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 0, #[3, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 0, #[3, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 0, #[3, 0, 0]⟩], [])
-]
+noncomputable def Row002From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;v00136 v00421;v00160 v00362;v00045;v00176 v00479;v00199 v00492;v00303 v00609;v00327 v00574;v00397 v00653;v00043;v00043;v00043"
 
-noncomputable def Row002From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := #[
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00136, ⟨#[0, 1, 2, 3], #[0, 1, 2, 3]⟩), (EN.Certificate.SharedKeys.v00421, ⟨#[0, 3, 1, 2], #[0, 2, 3, 1]⟩)],
-  [(EN.Certificate.SharedKeys.v00160, ⟨#[0, 1, 3, 2], #[0, 1, 3, 2]⟩), (EN.Certificate.SharedKeys.v00362, ⟨#[0, 3, 2, 1], #[0, 3, 2, 1]⟩)],
-  [(EN.Certificate.SharedKeys.v00045, ⟨#[0, 1, 2], #[0, 1, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00176, ⟨#[1, 0, 2, 3], #[1, 0, 2, 3]⟩), (EN.Certificate.SharedKeys.v00479, ⟨#[2, 0, 1, 3], #[1, 2, 0, 3]⟩)],
-  [(EN.Certificate.SharedKeys.v00199, ⟨#[1, 0, 2, 3], #[1, 0, 2, 3]⟩), (EN.Certificate.SharedKeys.v00492, ⟨#[3, 0, 1, 2], #[1, 2, 3, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00303, ⟨#[0, 1, 3, 2], #[0, 1, 3, 2]⟩), (EN.Certificate.SharedKeys.v00609, ⟨#[0, 2, 3, 1], #[0, 3, 1, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00327, ⟨#[0, 1, 3, 2], #[0, 1, 3, 2]⟩), (EN.Certificate.SharedKeys.v00574, ⟨#[0, 2, 3, 1], #[0, 3, 1, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00397, ⟨#[0, 1, 3, 2], #[0, 1, 3, 2]⟩), (EN.Certificate.SharedKeys.v00653, ⟨#[1, 2, 3, 0], #[3, 0, 1, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00043, ⟨#[0, 1, 2], #[0, 1, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00043, ⟨#[0, 1, 2], #[0, 1, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00043, ⟨#[0, 1, 2], #[0, 1, 2]⟩)]
-]
+noncomputable def Row002From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := replayRowPerms% ";;v00136/0123/0123 v00421/0312/0231;v00160/0132/0132 v00362/0321/0321;v00045/012/012;v00176/1023/1023 v00479/2013/1203;v00199/1023/1023 v00492/3012/1230;v00303/0132/0132 v00609/0231/0312;v00327/0132/0132 v00574/0231/0312;v00397/0132/0132 v00653/1230/3012;v00043/012/012;v00043/012/012;v00043/012/012"
 
 noncomputable def Row002From000Column (j : Fin 13) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -185,8 +101,7 @@ theorem Row002From000Tail : ∀ j : Fin 11, Row002From000Claim (indexAfter (n :=
 
 theorem Row002From000Check : ∀ j : Fin 13, 2 ≤ j.val + 0 → Row002From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 2) Row002From000Tail j (by omega)
+  exact forallFin_of_offset (start := 2) Row002From000Tail j hupper
 
 
 theorem Row002From000OK (j : Fin 13) (hupper : 2 ≤ j.val + 0) :
@@ -199,37 +114,9 @@ theorem Row002From000OK (j : Fin 13) (hupper : 2 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row003From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨4, 7, 0, 1, #[3, 0, 0, 0]⟩, ⟨4, 15, 0, 1, #[3, 0, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[3, 0, 1]⟩], []),
-  ([⟨4, 13, 0, 2, #[3, 0, 0, 0]⟩, ⟨4, 30, 1, 2, #[3, 0, 0, 0]⟩], []),
-  ([⟨4, 13, 2, 3, #[0, 3, 0, 0]⟩, ⟨4, 30, 1, 4, #[0, 0, 0, 3]⟩], []),
-  ([⟨4, 15, 0, 2, #[3, 0, 0, 0]⟩, ⟨4, 31, 1, 2, #[3, 0, 0, 0]⟩], []),
-  ([⟨4, 15, 0, 2, #[3, 0, 0, 0]⟩, ⟨4, 31, 0, 1, #[3, 0, 0, 0]⟩], []),
-  ([⟨4, 15, 2, 3, #[3, 0, 0, 0]⟩, ⟨4, 31, 1, 4, #[0, 3, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[3, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[3, 0, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[3, 0, 0]⟩], [])
-]
+noncomputable def Row003From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;v00160 v00327;v00067;v00214 v00512;v00265 v00516;v00362 v00633;v00362 v00574;v00445 v00673;v00066;v00066;v00066"
 
-noncomputable def Row003From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := #[
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00160, ⟨#[0, 3, 2, 1], #[0, 3, 2, 1]⟩), (EN.Certificate.SharedKeys.v00327, ⟨#[0, 3, 1, 2], #[0, 2, 3, 1]⟩)],
-  [(EN.Certificate.SharedKeys.v00067, ⟨#[0, 2, 1], #[0, 2, 1]⟩)],
-  [(EN.Certificate.SharedKeys.v00214, ⟨#[0, 1, 3, 2], #[0, 1, 3, 2]⟩), (EN.Certificate.SharedKeys.v00512, ⟨#[0, 2, 3, 1], #[0, 3, 1, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00265, ⟨#[1, 0, 2, 3], #[1, 0, 2, 3]⟩), (EN.Certificate.SharedKeys.v00516, ⟨#[3, 0, 1, 2], #[1, 2, 3, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00362, ⟨#[0, 1, 3, 2], #[0, 1, 3, 2]⟩), (EN.Certificate.SharedKeys.v00633, ⟨#[0, 2, 3, 1], #[0, 3, 1, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00362, ⟨#[0, 2, 3, 1], #[0, 3, 1, 2]⟩), (EN.Certificate.SharedKeys.v00574, ⟨#[0, 3, 2, 1], #[0, 3, 2, 1]⟩)],
-  [(EN.Certificate.SharedKeys.v00445, ⟨#[0, 1, 3, 2], #[0, 1, 3, 2]⟩), (EN.Certificate.SharedKeys.v00673, ⟨#[1, 2, 3, 0], #[3, 0, 1, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00066, ⟨#[0, 1, 2], #[0, 1, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00066, ⟨#[0, 1, 2], #[0, 1, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00066, ⟨#[0, 1, 2], #[0, 1, 2]⟩)]
-]
+noncomputable def Row003From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := replayRowPerms% ";;;v00160/0321/0321 v00327/0312/0231;v00067/021/021;v00214/0132/0132 v00512/0231/0312;v00265/1023/1023 v00516/3012/1230;v00362/0132/0132 v00633/0231/0312;v00362/0231/0312 v00574/0321/0321;v00445/0132/0132 v00673/1230/3012;v00066/012/012;v00066/012/012;v00066/012/012"
 
 noncomputable def Row003From000Column (j : Fin 13) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -244,8 +131,7 @@ theorem Row003From000Tail : ∀ j : Fin 10, Row003From000Claim (indexAfter (n :=
 
 theorem Row003From000Check : ∀ j : Fin 13, 3 ≤ j.val + 0 → Row003From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 3) Row003From000Tail j (by omega)
+  exact forallFin_of_offset (start := 3) Row003From000Tail j hupper
 
 
 theorem Row003From000OK (j : Fin 13) (hupper : 3 ≤ j.val + 0) :
@@ -264,37 +150,9 @@ namespace EN.Certificate.ReplayGluingRows.Block297.Rows000From000
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row004From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨2, 1, 0, 0, #[2, 3]⟩], []),
-  ([⟨3, 3, 0, 0, #[1, 3, 0]⟩], []),
-  ([⟨3, 3, 0, 1, #[1, 0, 3]⟩], []),
-  ([⟨3, 7, 0, 0, #[1, 3, 0]⟩], []),
-  ([⟨3, 7, 0, 1, #[3, 0, 1]⟩], []),
-  ([⟨3, 7, 0, 1, #[1, 0, 3]⟩], []),
-  ([⟨2, 1, 0, 0, #[1, 3]⟩], []),
-  ([⟨2, 1, 0, 0, #[1, 3]⟩], []),
-  ([⟨2, 1, 0, 0, #[1, 3]⟩], [])
-]
+noncomputable def Row004From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;v00011;v00036;v00059;v00089;v00111;v00103;v00008;v00008;v00008"
 
-noncomputable def Row004From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := #[
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00011, ⟨#[1, 0], #[1, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00036, ⟨#[1, 0, 2], #[1, 0, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00059, ⟨#[2, 0, 1], #[1, 2, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00089, ⟨#[1, 0, 2], #[1, 0, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00111, ⟨#[0, 2, 1], #[0, 2, 1]⟩)],
-  [(EN.Certificate.SharedKeys.v00103, ⟨#[2, 0, 1], #[1, 2, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00008, ⟨#[1, 0], #[1, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00008, ⟨#[1, 0], #[1, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00008, ⟨#[1, 0], #[1, 0]⟩)]
-]
+noncomputable def Row004From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := replayRowPerms% ";;;;v00011/10/10;v00036/102/102;v00059/201/120;v00089/102/102;v00111/021/021;v00103/201/120;v00008/10/10;v00008/10/10;v00008/10/10"
 
 noncomputable def Row004From000Column (j : Fin 13) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -309,8 +167,7 @@ theorem Row004From000Tail : ∀ j : Fin 9, Row004From000Claim (indexAfter (n := 
 
 theorem Row004From000Check : ∀ j : Fin 13, 4 ≤ j.val + 0 → Row004From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 4) Row004From000Tail j (by omega)
+  exact forallFin_of_offset (start := 4) Row004From000Tail j hupper
 
 
 theorem Row004From000OK (j : Fin 13) (hupper : 4 ≤ j.val + 0) :
@@ -323,37 +180,9 @@ theorem Row004From000OK (j : Fin 13) (hupper : 4 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row005From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨4, 7, 0, 0, #[0, 3, 0, 0]⟩, ⟨4, 15, 2, 2, #[0, 0, 0, 3]⟩], []),
-  ([⟨4, 7, 0, 1, #[0, 0, 3, 0]⟩, ⟨4, 15, 0, 2, #[0, 0, 0, 3]⟩], []),
-  ([⟨4, 15, 0, 0, #[0, 3, 0, 0]⟩, ⟨4, 31, 1, 1, #[0, 0, 3, 0]⟩], []),
-  ([⟨4, 15, 0, 3, #[0, 3, 0, 0]⟩, ⟨4, 31, 1, 3, #[0, 0, 3, 0]⟩], []),
-  ([⟨4, 15, 0, 1, #[0, 0, 3, 0]⟩, ⟨4, 31, 0, 1, #[0, 0, 3, 0]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 3, 0]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 3, 0]⟩], []),
-  ([⟨3, 3, 0, 0, #[0, 3, 0]⟩], [])
-]
+noncomputable def Row005From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;v00125 v00401;v00146 v00331;v00288 v00584;v00382 v00643;v00313 v00549;v00024;v00024;v00024"
 
-noncomputable def Row005From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00125, ⟨#[1, 0, 2, 3], #[1, 0, 2, 3]⟩), (EN.Certificate.SharedKeys.v00401, ⟨#[3, 0, 1, 2], #[1, 2, 3, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00146, ⟨#[2, 0, 3, 1], #[1, 3, 0, 2]⟩), (EN.Certificate.SharedKeys.v00331, ⟨#[3, 0, 2, 1], #[1, 3, 2, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00288, ⟨#[1, 0, 3, 2], #[1, 0, 3, 2]⟩), (EN.Certificate.SharedKeys.v00584, ⟨#[2, 0, 3, 1], #[1, 3, 0, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00382, ⟨#[1, 0, 3, 2], #[1, 0, 3, 2]⟩), (EN.Certificate.SharedKeys.v00643, ⟨#[2, 0, 3, 1], #[1, 3, 0, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00313, ⟨#[2, 0, 3, 1], #[1, 3, 0, 2]⟩), (EN.Certificate.SharedKeys.v00549, ⟨#[2, 0, 3, 1], #[1, 3, 0, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00024, ⟨#[1, 0, 2], #[1, 0, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00024, ⟨#[1, 0, 2], #[1, 0, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00024, ⟨#[1, 0, 2], #[1, 0, 2]⟩)]
-]
+noncomputable def Row005From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := replayRowPerms% ";;;;;v00125/1023/1023 v00401/3012/1230;v00146/2031/1302 v00331/3021/1320;v00288/1032/1032 v00584/2031/1302;v00382/1032/1032 v00643/2031/1302;v00313/2031/1302 v00549/2031/1302;v00024/102/102;v00024/102/102;v00024/102/102"
 
 noncomputable def Row005From000Column (j : Fin 13) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -368,8 +197,7 @@ theorem Row005From000Tail : ∀ j : Fin 8, Row005From000Claim (indexAfter (n := 
 
 theorem Row005From000Check : ∀ j : Fin 13, 5 ≤ j.val + 0 → Row005From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 5) Row005From000Tail j (by omega)
+  exact forallFin_of_offset (start := 5) Row005From000Tail j hupper
 
 
 theorem Row005From000OK (j : Fin 13) (hupper : 5 ≤ j.val + 0) :
@@ -388,37 +216,9 @@ namespace EN.Certificate.ReplayGluingRows.Block297.Rows000From000
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row006From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨4, 7, 0, 1, #[0, 0, 0, 3]⟩, ⟨4, 15, 0, 1, #[0, 0, 0, 3]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 3, 0, 0]⟩, ⟨4, 31, 1, 2, #[0, 0, 0, 3]⟩], []),
-  ([⟨4, 15, 2, 3, #[0, 0, 3, 0]⟩, ⟨4, 31, 1, 4, #[0, 0, 0, 3]⟩], []),
-  ([⟨4, 15, 0, 2, #[0, 0, 3, 0]⟩, ⟨4, 31, 0, 1, #[0, 0, 0, 3]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 0, 3]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 0, 3]⟩], []),
-  ([⟨3, 3, 0, 1, #[0, 0, 3]⟩], [])
-]
+noncomputable def Row006From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;v00140 v00307;v00347 v00613;v00431 v00661;v00337 v00543;v00050;v00050;v00050"
 
-noncomputable def Row006From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00140, ⟨#[3, 0, 2, 1], #[1, 3, 2, 0]⟩), (EN.Certificate.SharedKeys.v00307, ⟨#[3, 0, 1, 2], #[1, 2, 3, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00347, ⟨#[1, 0, 3, 2], #[1, 0, 3, 2]⟩), (EN.Certificate.SharedKeys.v00613, ⟨#[3, 0, 2, 1], #[1, 3, 2, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00431, ⟨#[2, 0, 3, 1], #[1, 3, 0, 2]⟩), (EN.Certificate.SharedKeys.v00661, ⟨#[3, 0, 2, 1], #[1, 3, 2, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00337, ⟨#[2, 0, 3, 1], #[1, 3, 0, 2]⟩), (EN.Certificate.SharedKeys.v00543, ⟨#[3, 0, 2, 1], #[1, 3, 2, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00050, ⟨#[2, 0, 1], #[1, 2, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00050, ⟨#[2, 0, 1], #[1, 2, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00050, ⟨#[2, 0, 1], #[1, 2, 0]⟩)]
-]
+noncomputable def Row006From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := replayRowPerms% ";;;;;;v00140/3021/1320 v00307/3012/1230;v00347/1032/1032 v00613/3021/1320;v00431/2031/1302 v00661/3021/1320;v00337/2031/1302 v00543/3021/1320;v00050/201/120;v00050/201/120;v00050/201/120"
 
 noncomputable def Row006From000Column (j : Fin 13) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -433,8 +233,7 @@ theorem Row006From000Tail : ∀ j : Fin 7, Row006From000Claim (indexAfter (n := 
 
 theorem Row006From000Check : ∀ j : Fin 13, 6 ≤ j.val + 0 → Row006From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 6) Row006From000Tail j (by omega)
+  exact forallFin_of_offset (start := 6) Row006From000Tail j hupper
 
 
 theorem Row006From000OK (j : Fin 13) (hupper : 6 ≤ j.val + 0) :
@@ -447,37 +246,9 @@ theorem Row006From000OK (j : Fin 13) (hupper : 6 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row007From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨4, 31, 0, 0, #[0, 3, 0, 0]⟩, ⟨4, 63, 0, 0, #[0, 3, 0, 0]⟩], []),
-  ([⟨4, 31, 0, 1, #[3, 0, 0, 0]⟩, ⟨4, 63, 0, 1, #[3, 0, 0, 0]⟩], []),
-  ([⟨4, 31, 0, 1, #[0, 3, 0, 0]⟩, ⟨4, 63, 0, 1, #[0, 0, 3, 0]⟩], []),
-  ([⟨3, 7, 0, 0, #[0, 3, 0]⟩], []),
-  ([⟨3, 7, 0, 0, #[0, 3, 0]⟩], []),
-  ([⟨3, 7, 0, 0, #[0, 3, 0]⟩], [])
-]
+noncomputable def Row007From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;v00536 v00689;v00574 v00716;v00559 v00702;v00081;v00081;v00081"
 
-noncomputable def Row007From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00536, ⟨#[1, 0, 2, 3], #[1, 0, 2, 3]⟩), (EN.Certificate.SharedKeys.v00689, ⟨#[1, 0, 2, 3], #[1, 0, 2, 3]⟩)],
-  [(EN.Certificate.SharedKeys.v00574, ⟨#[0, 1, 3, 2], #[0, 1, 3, 2]⟩), (EN.Certificate.SharedKeys.v00716, ⟨#[0, 1, 3, 2], #[0, 1, 3, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00559, ⟨#[1, 0, 3, 2], #[1, 0, 3, 2]⟩), (EN.Certificate.SharedKeys.v00702, ⟨#[2, 0, 3, 1], #[1, 3, 0, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00081, ⟨#[1, 0, 2], #[1, 0, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00081, ⟨#[1, 0, 2], #[1, 0, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00081, ⟨#[1, 0, 2], #[1, 0, 2]⟩)]
-]
+noncomputable def Row007From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := replayRowPerms% ";;;;;;;v00536/1023/1023 v00689/1023/1023;v00574/0132/0132 v00716/0132/0132;v00559/1032/1032 v00702/2031/1302;v00081/102/102;v00081/102/102;v00081/102/102"
 
 noncomputable def Row007From000Column (j : Fin 13) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -492,8 +263,7 @@ theorem Row007From000Tail : ∀ j : Fin 6, Row007From000Claim (indexAfter (n := 
 
 theorem Row007From000Check : ∀ j : Fin 13, 7 ≤ j.val + 0 → Row007From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 7) Row007From000Tail j (by omega)
+  exact forallFin_of_offset (start := 7) Row007From000Tail j hupper
 
 
 theorem Row007From000OK (j : Fin 13) (hupper : 7 ≤ j.val + 0) :
@@ -512,37 +282,9 @@ namespace EN.Certificate.ReplayGluingRows.Block297.Rows008From000
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row008From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨4, 31, 1, 2, #[3, 0, 0, 0]⟩, ⟨4, 63, 0, 1, #[3, 0, 0, 0]⟩], []),
-  ([⟨4, 31, 1, 4, #[0, 3, 0, 0]⟩, ⟨4, 63, 0, 5, #[0, 0, 0, 3]⟩], []),
-  ([⟨3, 7, 0, 1, #[3, 0, 0]⟩], []),
-  ([⟨3, 7, 0, 1, #[3, 0, 0]⟩], []),
-  ([⟨3, 7, 0, 1, #[3, 0, 0]⟩], [])
-]
+noncomputable def Row008From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;v00633 v00716;v00673 v00720;v00110;v00110;v00110"
 
-noncomputable def Row008From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00633, ⟨#[0, 1, 2, 3], #[0, 1, 2, 3]⟩), (EN.Certificate.SharedKeys.v00716, ⟨#[0, 3, 2, 1], #[0, 3, 2, 1]⟩)],
-  [(EN.Certificate.SharedKeys.v00673, ⟨#[1, 0, 3, 2], #[1, 0, 3, 2]⟩), (EN.Certificate.SharedKeys.v00720, ⟨#[3, 1, 2, 0], #[3, 1, 2, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00110, ⟨#[0, 1, 2], #[0, 1, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00110, ⟨#[0, 1, 2], #[0, 1, 2]⟩)],
-  [(EN.Certificate.SharedKeys.v00110, ⟨#[0, 1, 2], #[0, 1, 2]⟩)]
-]
+noncomputable def Row008From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := replayRowPerms% ";;;;;;;;v00633/0123/0123 v00716/0321/0321;v00673/1032/1032 v00720/3120/3120;v00110/012/012;v00110/012/012;v00110/012/012"
 
 noncomputable def Row008From000Column (j : Fin 13) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -557,8 +299,7 @@ theorem Row008From000Tail : ∀ j : Fin 5, Row008From000Claim (indexAfter (n := 
 
 theorem Row008From000Check : ∀ j : Fin 13, 8 ≤ j.val + 0 → Row008From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 8) Row008From000Tail j (by omega)
+  exact forallFin_of_offset (start := 8) Row008From000Tail j hupper
 
 
 theorem Row008From000OK (j : Fin 13) (hupper : 8 ≤ j.val + 0) :
@@ -571,37 +312,9 @@ theorem Row008From000OK (j : Fin 13) (hupper : 8 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row009From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨4, 31, 1, 2, #[0, 3, 0, 0]⟩, ⟨4, 63, 0, 1, #[0, 0, 0, 3]⟩], []),
-  ([⟨3, 7, 0, 1, #[0, 0, 3]⟩], []),
-  ([⟨3, 7, 0, 1, #[0, 0, 3]⟩], []),
-  ([⟨3, 7, 0, 1, #[0, 0, 3]⟩], [])
-]
+noncomputable def Row009From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;v00622 v00696;v00094;v00094;v00094"
 
-noncomputable def Row009From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00622, ⟨#[1, 0, 2, 3], #[1, 0, 2, 3]⟩), (EN.Certificate.SharedKeys.v00696, ⟨#[3, 0, 2, 1], #[1, 3, 2, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00094, ⟨#[2, 0, 1], #[1, 2, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00094, ⟨#[2, 0, 1], #[1, 2, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00094, ⟨#[2, 0, 1], #[1, 2, 0]⟩)]
-]
+noncomputable def Row009From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := replayRowPerms% ";;;;;;;;;v00622/1023/1023 v00696/3021/1320;v00094/201/120;v00094/201/120;v00094/201/120"
 
 noncomputable def Row009From000Column (j : Fin 13) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -616,8 +329,7 @@ theorem Row009From000Tail : ∀ j : Fin 4, Row009From000Claim (indexAfter (n := 
 
 theorem Row009From000Check : ∀ j : Fin 13, 9 ≤ j.val + 0 → Row009From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 9) Row009From000Tail j (by omega)
+  exact forallFin_of_offset (start := 9) Row009From000Tail j hupper
 
 
 theorem Row009From000OK (j : Fin 13) (hupper : 9 ≤ j.val + 0) :
@@ -636,37 +348,9 @@ namespace EN.Certificate.ReplayGluingRows.Block297.Rows008From000
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row010From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨2, 1, 0, 0, #[0, 3]⟩], []),
-  ([⟨2, 1, 0, 0, #[0, 3]⟩], []),
-  ([⟨2, 1, 0, 0, #[0, 3]⟩], [])
-]
+noncomputable def Row010From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;v00003;v00003;v00003"
 
-noncomputable def Row010From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00003, ⟨#[1, 0], #[1, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00003, ⟨#[1, 0], #[1, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00003, ⟨#[1, 0], #[1, 0]⟩)]
-]
+noncomputable def Row010From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := replayRowPerms% ";;;;;;;;;;v00003/10/10;v00003/10/10;v00003/10/10"
 
 noncomputable def Row010From000Column (j : Fin 13) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -681,8 +365,7 @@ theorem Row010From000Tail : ∀ j : Fin 3, Row010From000Claim (indexAfter (n := 
 
 theorem Row010From000Check : ∀ j : Fin 13, 10 ≤ j.val + 0 → Row010From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 10) Row010From000Tail j (by omega)
+  exact forallFin_of_offset (start := 10) Row010From000Tail j hupper
 
 
 theorem Row010From000OK (j : Fin 13) (hupper : 10 ≤ j.val + 0) :
@@ -695,37 +378,9 @@ theorem Row010From000OK (j : Fin 13) (hupper : 10 ≤ j.val + 0) :
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row011From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨2, 1, 0, 0, #[0, 3]⟩], []),
-  ([⟨2, 1, 0, 0, #[0, 3]⟩], [])
-]
+noncomputable def Row011From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;v00003;v00003"
 
-noncomputable def Row011From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00003, ⟨#[1, 0], #[1, 0]⟩)],
-  [(EN.Certificate.SharedKeys.v00003, ⟨#[1, 0], #[1, 0]⟩)]
-]
+noncomputable def Row011From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := replayRowPerms% ";;;;;;;;;;;v00003/10/10;v00003/10/10"
 
 noncomputable def Row011From000Column (j : Fin 13) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -740,8 +395,7 @@ theorem Row011From000Tail : ∀ j : Fin 2, Row011From000Claim (indexAfter (n := 
 
 theorem Row011From000Check : ∀ j : Fin 13, 11 ≤ j.val + 0 → Row011From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 11) Row011From000Tail j (by omega)
+  exact forallFin_of_offset (start := 11) Row011From000Tail j hupper
 
 
 theorem Row011From000OK (j : Fin 13) (hupper : 11 ≤ j.val + 0) :
@@ -767,37 +421,9 @@ namespace EN.Certificate.ReplayGluingRows.Block297.Rows008From000
 set_option maxRecDepth 50000
 set_option maxHeartbeats 25000000
 
-noncomputable def Row012From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := #[
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([], []),
-  ([⟨2, 1, 0, 0, #[0, 3]⟩], [])
-]
+noncomputable def Row012From000 : Array (List PatternKey × List (ℕ × ReplayPermutation)) := replayRowKeys% ";;;;;;;;;;;;v00003"
 
-noncomputable def Row012From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := #[
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [],
-  [(EN.Certificate.SharedKeys.v00003, ⟨#[1, 0], #[1, 0]⟩)]
-]
+noncomputable def Row012From000Witnesses : Array (List (VerifiedReplayKey × ReplayPermutation)) := replayRowPerms% ";;;;;;;;;;;;v00003/10/10"
 
 noncomputable def Row012From000Column (j : Fin 13) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
@@ -812,8 +438,7 @@ theorem Row012From000Tail : ∀ j : Fin 1, Row012From000Claim (indexAfter (n := 
 
 theorem Row012From000Check : ∀ j : Fin 13, 12 ≤ j.val + 0 → Row012From000Claim j := by
   intro j hupper
-  have hj := j.isLt
-  exact forallFin_of_offset (start := 12) Row012From000Tail j (by omega)
+  exact forallFin_of_offset (start := 12) Row012From000Tail j hupper
 
 
 theorem Row012From000OK (j : Fin 13) (hupper : 12 ≤ j.val + 0) :

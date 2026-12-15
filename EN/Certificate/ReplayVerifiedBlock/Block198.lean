@@ -59,7 +59,7 @@ theorem RouteRow000Valid (j : Fin 10) (h : 0 ≤ j.val) :
     let route := (RouteRow000[j.val - 0]?).getD default
     routeOK actions (routeRepresentative representatives fallbackRepresentative route) route.moves
       (blockIndex 0, j) = true := by
-  have hj : j.val - 0 < 10 := by have := j.isLt; omega
+  have hj : j.val - 0 < 10 := @Nat.sub_lt_sub_right j.val 10 0 h j.isLt
   let k : Fin 10 := ⟨j.val - 0, hj⟩
   have he : indexAfter (n := 10) 0 k = j := Fin.ext (by simp only [indexAfter, k]; omega)
   have hk := RouteRow000OK k
@@ -88,7 +88,7 @@ theorem RouteRow001Valid (j : Fin 10) (h : 1 ≤ j.val) :
     let route := (RouteRow001[j.val - 1]?).getD default
     routeOK actions (routeRepresentative representatives fallbackRepresentative route) route.moves
       (blockIndex 1, j) = true := by
-  have hj : j.val - 1 < 9 := by have := j.isLt; omega
+  have hj : j.val - 1 < 9 := @Nat.sub_lt_sub_right j.val 10 1 h j.isLt
   let k : Fin 9 := ⟨j.val - 1, hj⟩
   have he : indexAfter (n := 10) 1 k = j := Fin.ext (by simp only [indexAfter, k]; omega)
   have hk := RouteRow001OK k
@@ -117,7 +117,7 @@ theorem RouteRow002Valid (j : Fin 10) (h : 2 ≤ j.val) :
     let route := (RouteRow002[j.val - 2]?).getD default
     routeOK actions (routeRepresentative representatives fallbackRepresentative route) route.moves
       (blockIndex 2, j) = true := by
-  have hj : j.val - 2 < 8 := by have := j.isLt; omega
+  have hj : j.val - 2 < 8 := @Nat.sub_lt_sub_right j.val 10 2 h j.isLt
   let k : Fin 8 := ⟨j.val - 2, hj⟩
   have he : indexAfter (n := 10) 2 k = j := Fin.ext (by simp only [indexAfter, k]; omega)
   have hk := RouteRow002OK k
@@ -146,7 +146,7 @@ theorem RouteRow003Valid (j : Fin 10) (h : 3 ≤ j.val) :
     let route := (RouteRow003[j.val - 3]?).getD default
     routeOK actions (routeRepresentative representatives fallbackRepresentative route) route.moves
       (blockIndex 3, j) = true := by
-  have hj : j.val - 3 < 7 := by have := j.isLt; omega
+  have hj : j.val - 3 < 7 := @Nat.sub_lt_sub_right j.val 10 3 h j.isLt
   let k : Fin 7 := ⟨j.val - 3, hj⟩
   have he : indexAfter (n := 10) 3 k = j := Fin.ext (by simp only [indexAfter, k]; omega)
   have hk := RouteRow003OK k
@@ -189,7 +189,7 @@ theorem RouteRow004Valid (j : Fin 10) (h : 4 ≤ j.val) :
     let route := (RouteRow004[j.val - 4]?).getD default
     routeOK actions (routeRepresentative representatives fallbackRepresentative route) route.moves
       (blockIndex 4, j) = true := by
-  have hj : j.val - 4 < 6 := by have := j.isLt; omega
+  have hj : j.val - 4 < 6 := @Nat.sub_lt_sub_right j.val 10 4 h j.isLt
   let k : Fin 6 := ⟨j.val - 4, hj⟩
   have he : indexAfter (n := 10) 4 k = j := Fin.ext (by simp only [indexAfter, k]; omega)
   have hk := RouteRow004OK k
@@ -218,7 +218,7 @@ theorem RouteRow005Valid (j : Fin 10) (h : 5 ≤ j.val) :
     let route := (RouteRow005[j.val - 5]?).getD default
     routeOK actions (routeRepresentative representatives fallbackRepresentative route) route.moves
       (blockIndex 5, j) = true := by
-  have hj : j.val - 5 < 5 := by have := j.isLt; omega
+  have hj : j.val - 5 < 5 := @Nat.sub_lt_sub_right j.val 10 5 h j.isLt
   let k : Fin 5 := ⟨j.val - 5, hj⟩
   have he : indexAfter (n := 10) 5 k = j := Fin.ext (by simp only [indexAfter, k]; omega)
   have hk := RouteRow005OK k
@@ -247,7 +247,7 @@ theorem RouteRow006Valid (j : Fin 10) (h : 6 ≤ j.val) :
     let route := (RouteRow006[j.val - 6]?).getD default
     routeOK actions (routeRepresentative representatives fallbackRepresentative route) route.moves
       (blockIndex 6, j) = true := by
-  have hj : j.val - 6 < 4 := by have := j.isLt; omega
+  have hj : j.val - 6 < 4 := @Nat.sub_lt_sub_right j.val 10 6 h j.isLt
   let k : Fin 4 := ⟨j.val - 6, hj⟩
   have he : indexAfter (n := 10) 6 k = j := Fin.ext (by simp only [indexAfter, k]; omega)
   have hk := RouteRow006OK k
@@ -276,7 +276,7 @@ theorem RouteRow007Valid (j : Fin 10) (h : 7 ≤ j.val) :
     let route := (RouteRow007[j.val - 7]?).getD default
     routeOK actions (routeRepresentative representatives fallbackRepresentative route) route.moves
       (blockIndex 7, j) = true := by
-  have hj : j.val - 7 < 3 := by have := j.isLt; omega
+  have hj : j.val - 7 < 3 := @Nat.sub_lt_sub_right j.val 10 7 h j.isLt
   let k : Fin 3 := ⟨j.val - 7, hj⟩
   have he : indexAfter (n := 10) 7 k = j := Fin.ext (by simp only [indexAfter, k]; omega)
   have hk := RouteRow007OK k
@@ -319,7 +319,7 @@ theorem RouteRow008Valid (j : Fin 10) (h : 8 ≤ j.val) :
     let route := (RouteRow008[j.val - 8]?).getD default
     routeOK actions (routeRepresentative representatives fallbackRepresentative route) route.moves
       (blockIndex 8, j) = true := by
-  have hj : j.val - 8 < 2 := by have := j.isLt; omega
+  have hj : j.val - 8 < 2 := @Nat.sub_lt_sub_right j.val 10 8 h j.isLt
   let k : Fin 2 := ⟨j.val - 8, hj⟩
   have he : indexAfter (n := 10) 8 k = j := Fin.ext (by simp only [indexAfter, k]; omega)
   have hk := RouteRow008OK k
@@ -348,7 +348,7 @@ theorem RouteRow009Valid (j : Fin 10) (h : 9 ≤ j.val) :
     let route := (RouteRow009[j.val - 9]?).getD default
     routeOK actions (routeRepresentative representatives fallbackRepresentative route) route.moves
       (blockIndex 9, j) = true := by
-  have hj : j.val - 9 < 1 := by have := j.isLt; omega
+  have hj : j.val - 9 < 1 := @Nat.sub_lt_sub_right j.val 10 9 h j.isLt
   let k : Fin 1 := ⟨j.val - 9, hj⟩
   have he : indexAfter (n := 10) 9 k = j := Fin.ext (by simp only [indexAfter, k]; omega)
   have hk := RouteRow009OK k
