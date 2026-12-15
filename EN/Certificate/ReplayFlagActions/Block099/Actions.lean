@@ -1,11 +1,27 @@
 module
-
 public import EN.Certificate.ReplayGluingRows.Block089.Flags
 public import EN.Certificate.ReplayFlagActions
 public import EN.Certificate.ReplayFinSlices
+public import EN.Certificate.ReplayObjectiveWitness
+public import EN.Certificate.ReplayDirectWitness
+public import EN.Certificate.ReplayCompactTargets
+public import EN.Certificate.ReplayMin.Minimum3
+public import EN.Certificate.ReplayMin.Minimum4
+public import EN.Certificate.ReplayMin.Minimum5
+public import EN.Certificate.ReplayCatalogueKeys.Size4Part000
+public import EN.Certificate.ReplayCatalogueKeys.Size4Part001
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part000
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part001
+public import EN.Certificate.ReplayCompact.Counts2Part000
+public import EN.Certificate.ReplayPreparedTargets
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part002
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part003
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part004
 
 @[expose] public section
 
+/- EN.Certificate.ReplayFlagActions.Block099.Actions -/
+section
 namespace EN.Certificate.ReplayFlagActions.Block099
 
 set_option maxRecDepth 30000
@@ -60,3 +76,12 @@ def action0 : VerifiedFlagAction block root flagsPresent where
 def actions : Fin 1 → VerifiedFlagAction block root flagsPresent := ![action0]
 
 end EN.Certificate.ReplayFlagActions.Block099
+end
+
+/- EN.Certificate.ReplayFlagActions.Block099.Targets -/
+section
+namespace EN.Certificate.ReplayFlagActions.Block099
+
+
+end EN.Certificate.ReplayFlagActions.Block099
+end

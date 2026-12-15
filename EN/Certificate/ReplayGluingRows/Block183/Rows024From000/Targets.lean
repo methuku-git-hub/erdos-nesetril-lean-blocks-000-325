@@ -6,7 +6,7 @@ public import EN.Certificate.ReplayCompactTargets
 public import EN.Certificate.ReplayMin.Minimum6
 public import EN.Certificate.ReplayCatalogueKeys.Size6Part011
 public import EN.Certificate.ReplayCatalogueKeys.Size6Part013
-public import EN.Certificate.ReplayCompact.Counts6Part014
+public import EN.Certificate.ReplayCompact.Counts6Part008
 public import EN.Certificate.ReplayPreparedTargets
 
 @[expose] public section

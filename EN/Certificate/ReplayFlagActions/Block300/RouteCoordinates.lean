@@ -1,6 +1,6 @@
 module
 public import ENReplay.Batches.GroupedProofsBlock300.B0000
-public import ENReplay.Batches.GroupedProofsBlock300.B0003
+
 meta import ENReplay.KernelRfl
 public import EN.Certificate.ReplayFlagActions.Block300.RouteNumerics
 

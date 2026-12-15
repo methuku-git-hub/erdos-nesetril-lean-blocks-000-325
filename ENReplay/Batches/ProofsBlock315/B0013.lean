@@ -15,11 +15,11 @@ public import EN.Certificate.ReplayCatalogueKeys.Size6Part003
 public import EN.Certificate.ReplayCatalogueKeys.Size6Part009
 public import EN.Certificate.ReplayCatalogueKeys.Size6Part010
 public import EN.Certificate.ReplayCatalogueKeys.Size6Part013
-public import EN.Certificate.ReplayCompact.Counts6Part014
+public import EN.Certificate.ReplayCompact.Counts6Part008
 public import EN.Certificate.ReplayPreparedTargets
-public import EN.Certificate.ReplayCompact.Counts6Part016
-public import EN.Certificate.ReplayCompact.Counts6Part017
-public import EN.Certificate.ReplayCompact.Counts6Part018
+
+
+
 public import EN.Certificate.ReplayGluingMaskMoves
 public import ENReplay.Batches.FlagBlock315FlagMarksPart.B0000
 public import ENReplay.Batches.FlagBlock315MaskMovesPart.B0000
@@ -35,7 +35,7 @@ public import ENReplay.Keys.P026
 public import ENReplay.Keys.P027
 public import ENReplay.Gluing
 public import ENReplay.Keys.P028
-public import EN.Certificate.ReplayCompact.Counts6Part015
+
 public import ENReplay.Keys.P007
 public import ENReplay.Keys.P022
 public import EN.Certificate.ReplayMin.Minimum4

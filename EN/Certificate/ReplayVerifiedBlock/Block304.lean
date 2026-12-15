@@ -2,7 +2,7 @@ module
 public import EN.Certificate.ReplayGluingRows.Block096.Targets00
 public import EN.Certificate.ReplayGluingRows.Block304.Flags
 public import EN.Certificate.ReplayBlockSlices
-public import EN.Certificate.ReplaySquareRows.Block292Matrix
+public import EN.Certificate.ReplaySquareRows.Block283Matrix
 
 @[expose] public section
 

@@ -10,10 +10,10 @@ public import EN.Certificate.ReplayMin.Minimum6
 public import EN.Certificate.ReplayCatalogueKeys.Size6Part009
 public import EN.Certificate.ReplayCatalogueKeys.Size6Part012
 public import EN.Certificate.ReplayCatalogueKeys.Size6Part013
-public import EN.Certificate.ReplayCompact.Counts6Part015
-public import EN.Certificate.ReplayCompact.Counts6Part016
+public import EN.Certificate.ReplayCompact.Counts6Part008
+
 public import EN.Certificate.ReplayPreparedTargets
-public import EN.Certificate.ReplayCompact.Counts6Part017
+
 public import EN.Certificate.ReplayGluingConnected
 public import ENReplay.Keys.P014
 public import ENReplay.Keys.P018

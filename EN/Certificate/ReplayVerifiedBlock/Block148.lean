@@ -1,12 +1,12 @@
 module
 public import EN.Certificate.ReplayGluingRows.Block140.Flags
-public import EN.Certificate.ReplayGluingRows.Block123.Rows008From000.Targets
+public import EN.Certificate.ReplayGluingRows.Block123.Rows000From000.Targets
 public import EN.Certificate.ReplayGluingConnected
 public import EN.Certificate.ReplayFinSlices
 public import ENReplay.Keys.P015
 public import ENReplay.Keys.P016
 public import EN.Certificate.ReplayBlockSlices
-public import EN.Certificate.ReplaySquareRows.Block130Matrix
+public import EN.Certificate.ReplaySquareRows.Block095Matrix
 public import ENReplay.Batches.GluingBlock148.B0000
 
 @[expose] public section

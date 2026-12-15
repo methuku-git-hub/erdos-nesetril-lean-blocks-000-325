@@ -12,8 +12,8 @@ public import EN.Certificate.ReplayCatalogueKeys.Size6Part007
 public import EN.Certificate.ReplayCatalogueKeys.Size6Part008
 public import EN.Certificate.ReplayCatalogueKeys.Size6Part011
 public import EN.Certificate.ReplayCatalogueKeys.Size6Part012
-public import EN.Certificate.ReplayCompact.Counts6Part015
-public import EN.Certificate.ReplayCompact.Counts6Part016
+public import EN.Certificate.ReplayCompact.Counts6Part008
+
 public import EN.Certificate.ReplayPreparedTargets
 public import EN.Certificate.ReplayGluingConnected
 public import ENReplay.Keys.P009
@@ -24,7 +24,7 @@ public import ENReplay.Keys.P016
 public import ENReplay.Keys.P017
 public import ENReplay.Keys.P018
 public import ENReplay.Keys.P019
-public import EN.Certificate.ReplayCompact.Counts6Part017
+
 public import ENReplay.Keys.P022
 public import ENReplay.Keys.P023
 public import ENReplay.Keys.P024

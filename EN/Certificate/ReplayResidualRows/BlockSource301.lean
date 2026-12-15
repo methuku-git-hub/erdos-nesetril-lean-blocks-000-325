@@ -16,7 +16,7 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block301.terms
 
-noncomputable def rows : ReplayTerms := patternRows% "137446270497 1125899906842624 3 7 0 1 3 0 0;137446270497 1125899906842624 3 3 0 1 3 0 0"
+noncomputable def rows : ReplayTerms := packedPatterns% "137446270497 -50 13510813916594368;137446270497 -50 13510805326659776"
 
 theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
   checked_eq

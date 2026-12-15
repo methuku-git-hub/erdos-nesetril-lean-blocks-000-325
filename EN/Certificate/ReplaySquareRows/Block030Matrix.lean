@@ -1,5 +1,5 @@
 module
-public import EN.Certificate.ReplaySquareRows.Block030Input
+public import EN.Certificate.ReplaySquareRows.Block028Input
 public import EN.Certificate.ReplayMatrixTiles
 public import ENReplay.Matrix.Block030.B000
 

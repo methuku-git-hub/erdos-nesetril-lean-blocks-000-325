@@ -1,8 +1,8 @@
 module
-public import EN.Certificate.ReplayCompact.Counts7Part063
-public import EN.Certificate.ReplayCompact.Counts7Part071
-public import EN.Certificate.ReplayCompact.Counts7Part073
-public import EN.Certificate.ReplayCompact.Counts7Part074
+public import EN.Certificate.ReplayCompact.Counts7Part060
+public import EN.Certificate.ReplayCompact.Counts7Part067
+
+
 public import EN.Certificate.ReplayCompactTargets
 public import EN.Certificate.ReplayDirectWitness
 public import EN.Certificate.ReplayFastImages.Mask0044539
@@ -19,10 +19,10 @@ public import EN.Certificate.ReplayMaskMoves
 public import EN.Certificate.ReplayMin.Minimum7
 public import EN.Certificate.ReplayObjectiveWitness
 public import EN.Certificate.ReplayPreparedTargets
-public import EN.Certificate.ReplayTargetKeys.Mask0044538
-public import EN.Certificate.ReplayTargetKeys.Mask0111990
+public import EN.Certificate.ReplayTargetKeys.Mask0044536
+public import EN.Certificate.ReplayTargetKeys.Mask0111981
 public import EN.Certificate.ReplayTargetKeys.Mask0120570
-public import ENReplay.RowMoves000325.P021
+public import ENReplay.RowMoves000325.P020
 public import ENReplay.RowCheck000325
 meta import ENReplay.KernelRfl
 public import EN.Certificate.ReplayGluingRows.Block023.Flags

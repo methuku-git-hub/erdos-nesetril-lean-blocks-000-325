@@ -22,8 +22,8 @@ public import EN.Certificate.ReplayCatalogueKeys.Size6Part010
 public import EN.Certificate.ReplayCatalogueKeys.Size6Part011
 public import EN.Certificate.ReplayCatalogueKeys.Size6Part012
 public import EN.Certificate.ReplayCatalogueKeys.Size6Part013
-public import EN.Certificate.ReplayCompact.Counts6Part014
-public import EN.Certificate.ReplayCompact.Counts6Part016
+public import EN.Certificate.ReplayCompact.Counts6Part008
+
 public import EN.Certificate.ReplayPreparedTargets
 public import EN.Certificate.ReplayGluingMaskMoves
 public import ENReplay.Batches.FlagBlock109FlagMarksPart.B0000
@@ -39,8 +39,8 @@ public import ENReplay.Keys.P021
 public import ENReplay.Keys.P024
 public import ENReplay.Keys.P025
 public import ENReplay.Gluing
-public import EN.Certificate.ReplayCompact.Counts6Part017
-public import EN.Certificate.ReplayCompact.Counts6Part018
+
+
 public import ENReplay.Keys.P007
 public import ENReplay.Keys.P020
 public import ENReplay.Keys.P023

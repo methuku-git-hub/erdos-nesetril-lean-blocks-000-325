@@ -8,13 +8,13 @@ public import ENReplay.Batches.GluingBlock037.B0000
 
 
 
-public import ENReplay.Batches.GluingBlock037.B0001
 
 
 
 
 
-public import ENReplay.Batches.GluingBlock037.B0002
+
+
 
 
 @[expose] public section

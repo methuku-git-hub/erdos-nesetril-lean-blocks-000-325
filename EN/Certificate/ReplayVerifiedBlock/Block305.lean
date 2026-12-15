@@ -5,7 +5,7 @@ public import EN.Certificate.ReplayGluingConnected
 public import EN.Certificate.ReplayFinSlices
 public import ENReplay.Keys.P000
 public import EN.Certificate.ReplayBlockSlices
-public import EN.Certificate.ReplaySquareRows.Block292Matrix
+public import EN.Certificate.ReplaySquareRows.Block283Matrix
 public import ENReplay.Batches.GluingBlock305.B0000
 
 @[expose] public section

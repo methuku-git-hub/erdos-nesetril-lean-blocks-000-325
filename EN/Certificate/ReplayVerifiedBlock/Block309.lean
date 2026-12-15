@@ -2,7 +2,7 @@ module
 public import EN.Certificate.ReplayCatalogueKeys.Size4Part001
 public import EN.Certificate.ReplayCatalogueKeys.Size5Part003
 public import EN.Certificate.ReplayCatalogueKeys.Size5Part004
-public import EN.Certificate.ReplayCompact.Counts3Part000
+public import EN.Certificate.ReplayCompact.Counts2Part000
 public import EN.Certificate.ReplayCompactTargets
 public import EN.Certificate.ReplayDirectWitness
 public import EN.Certificate.ReplayMaskMoves
@@ -21,8 +21,8 @@ public import ENReplay.Keys.P001
 public import EN.Certificate.ReplayBlockSlices
 public import EN.Certificate.ReplaySquareRows.Block306Matrix
 public import ENReplay.Batches.GluingBlock309.B0000
-public import ENReplay.Batches.GluingBlock309.B0001
-public import ENReplay.Batches.GluingBlock309.B0002
+
+
 
 @[expose] public section
 
