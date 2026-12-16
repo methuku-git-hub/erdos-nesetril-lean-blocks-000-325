@@ -1,0 +1,1177 @@
+module
+public import ENReplay.ProgramCodes
+meta import ENReplay.ProgramHint
+meta import ENReplay.KernelRfl
+public import ENReplay.Numeric.Blocks000_325.Inputs0Part001
+public import ENReplay.Numeric.Blocks000_325.Inputs0Part002
+public import ENReplay.Numeric.Blocks000_325.Inputs0Part003
+public import ENReplay.Numeric.Blocks000_325.Rows0Part000
+public import ENReplay.Numeric.Blocks000_325.Rows1Part000
+
+@[expose] public section
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0000
+noncomputable def schedule : Program.Plan := packedJoin% "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows000Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows001Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0000
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0001
+noncomputable def schedule : Program.Plan := packedJoin% "rlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrrrlllrrrllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows002Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows003Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0001
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0002
+noncomputable def schedule : Program.Plan := packedJoin% "llllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrbllrlllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows004Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows005Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0002
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0003
+noncomputable def schedule : Program.Plan := packedJoin% "llllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrbllrllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows006Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows007Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0003
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0004
+noncomputable def schedule : Program.Plan := packedJoin% "blblbblblblblbblbbblblbblbblblbblbbbblblbblbbllbblbbllblblbblllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows008Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows009Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0004
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0005
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllllllllllllllllllllllllbbrlrlllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows010Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows011Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0005
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0006
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllllllllllllllllllllllllllllllllllllllllllllbblrblbbllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows012Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows013Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0006
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0007
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllllllllllllllllllllllllllllllllllllllllllllblrblbbllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows014Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows015Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0007
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0008
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrlllrrrlrrrrlrrlllrrrlrrrrllllllllllrrrrrrrlllllllrrrrrrrrrrrlllllllllllrrrrrrrrrrllbrrlrbrrrrlllllllllllllllrrrrllbrrlrllllrrrrlllllrrrrlllllrrrllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows016Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows017Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0008
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0009
+noncomputable def schedule : Program.Plan := packedJoin% "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbblbbblbbbbbbbllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows018Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows019Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0009
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0010
+noncomputable def schedule : Program.Plan := packedJoin% "rrllllrlrrllllrrrrlllrlllrllrrrrlllrlllrrrlllrlrrrlllrrrrrlllllrlrrrrrlllllrrrrblllbrllllrrrlrllrllrlllrrbrlllrrrlllrlrllrllrrrllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows020Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows021Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0010
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0011
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllllllllllllllllllllllllllllllllllllllllbblbbbllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows022Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows023Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0011
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0012
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllllllllllllllllllllllllbbrlrlllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows024Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows025Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0012
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0013
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllllllllllllllllllllllllllllllllllllllllrlrlblllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows026Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows027Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0013
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0014
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrlllrrrrrrlrlrlllrrrrrrlrllllllllllrrrrrrrrrrrlllllllrrrrrrrrrrrrrrrrrrrrlllllllllllrrrrrrrrrrlbrrlrbrrrlrrlllllllllllllllrrrlbrlrlrllllrrrrlllllrrrrrlllllrrrllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows028Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows029Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0014
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0015
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrblblrlrrrrblblrrrrrlblllblrllrrrrrlblllblrrrrlblrlrrrrlblrrrrrrrllbblrrlrrrrrrrllbblrrrrlrbbbllbrbllrrrlllrrrbrllbbllrbrbblllrrbrrrlbllrrrllllrrbllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows030Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows031Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0015
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0016
+noncomputable def schedule : Program.Plan := packedJoin% "rrllllrlrrllllrrrrlllrlllrllrrrrlllrlllrrrlllrlrrrlllrrrrrlllllrlrrrrrlllllrrrrblllbrllllrrrlrllrllrlllrrbrlllrrrlllrlrllrllrrrllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows032Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows033Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0016
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0017
+noncomputable def schedule : Program.Plan := packedJoin% "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbblbbbbbbbbbbbbbbbbbblbbbbbbbbbbbbbllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows034Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows035Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0017
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0018
+noncomputable def schedule : Program.Plan := packedJoin% "rlrrlrlrrlrlrlrrlrlrrlrllrrllrlrllbbrrrrrrlllrrlrrlrrlrrrbbrrllrrlrrrrrrlllrrlrrlrrlrbbrrblrbrrrllrrlrlrrllrrrllrlrrlrrrlrllrlrrrlrllllrrrrrlrlllrrrlrllrlrrlllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows036Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows037Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0018
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0019
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrllllllrrrrrrlrllllllrrrrrrlllllllrrrrrrrrrrllllbbrllrbbrrrlllllllllllrrrrrrrrrrllllbbrllrbbrrrllllllllllrrrrrrlllllllrrrrrrllllllrrrrrlllllrrrrlllllrrrrllllrrrrllllrrrlllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows038Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows039Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0019
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0020
+noncomputable def schedule : Program.Plan := packedJoin% "rrbllbllrlrrbllbllrrrlllbllrlrrrlllbllrrllbbllblrlllllrrbrlllblrrllbbllblrlllllrrbrlllblrrllllrlrrllblllllrbrlrlllrbrlllrbrrlllrbrrbllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows040Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows041Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0020
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0021
+noncomputable def schedule : Program.Plan := packedJoin% "rrrllllrlrrrllllrrrrrrllllrlrrrrrrllllrrrrrrrrrbbllllrrrrrrrrrrlllllrrrrrrrrrbbllllrrrrrrrrrrlllllrrllrrllrrrrrllllrrrrlllrrrrlllrrrrlllrrrllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows042Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows043Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0021
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0022
+noncomputable def schedule : Program.Plan := packedJoin% "lllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrrrrrrrrrrrrrlrrlrllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows044Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows045Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0022
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0023
+noncomputable def schedule : Program.Plan := packedJoin% "lllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlrblll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows046Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows047Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0023
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0024
+noncomputable def schedule : Program.Plan := packedJoin% "lllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrrrrrrlll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows048Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows049Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0024
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0025
+noncomputable def schedule : Program.Plan := packedJoin% "rrllrlrlrlrrllrlrlrrllllrlrrllllrrrrrlllllrlrrrrrlllllrrrrrlrlllllrrrrlbllrrrrllllrllrrrrllllrlll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows050Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows051Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0025
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0026
+noncomputable def schedule : Program.Plan := packedJoin% "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbblbbblbbbllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows052Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows053Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0026
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0027
+noncomputable def schedule : Program.Plan := packedJoin% "brlbrlbbrlbrlrrrlllrlrlrrrlllrlbrlbbrlbbrlbbrlrrrrlllrbllrrrrlllrllrlblrrlllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows054Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows055Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0027
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0028
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrllllllllllllllrrrrrllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows056Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows057Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0028
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0029
+noncomputable def schedule : Program.Plan := packedJoin% "lbrrlrlrrlrlbrrlrlrrllbrrbrrlrllbrbrrllllrrbrrlrllllrrbrllllrrbrrlrllllrbrllrrbrrlrllrrlrlllrrbrrrllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows058Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows059Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0029
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0030
+noncomputable def schedule : Program.Plan := packedJoin% "bbbbbbbbbbbbbbbbbbbblrlrlrlrlrlrlbrlrlrlrlrlrlrlrlrlrllrbrrlrbbbbbblbbbbbbblbllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows060Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows061Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0030
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0031
+noncomputable def schedule : Program.Plan := packedJoin% "rrbllbllrlrrbllbllrrrlllbllrlrrrlllbllrrllbbbrllllrrbrlrrrllbbbrllllrrbrlrrrllbllrlrrllblllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows062Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows063Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0031
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0032
+noncomputable def schedule : Program.Plan := packedJoin% "llllllrrrrlrllllllrrrrllllllrrrrlrllllllrrrrllllrrrrbrlllllrrrrrllllrrrrbrlllllrrrrrlllrlrbllrllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows064Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows065Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0032
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0033
+noncomputable def schedule : Program.Plan := packedJoin% "bbbbbbbbbbbbbbbbbbbblbrlrlrlrlrllrrlrlrlrlbrlrlrlrlrllrrlrlrlrlblbllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows066Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows067Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0033
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0034
+noncomputable def schedule : Program.Plan := packedJoin% "lbrrlrlrrlrlbrrlrlrrllbrrbrrlrllbrbrrllrrbrrlrllrrlrrlllrrbrrrlllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows068Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows069Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0034
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0035
+noncomputable def schedule : Program.Plan := packedJoin% "rrrlllrlrrllrlrrrlllrlrrllrrrllllllrlrblbllrrrrrlllllrlrrlllrrrrrlrlllllrrlllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows070Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows071Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0035
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0036
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrllllrrrllrlrllllrrrllrlllllllrrrrlllllllrrrlllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows072Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows073Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0036
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0037
+noncomputable def schedule : Program.Plan := packedJoin% "bbbbbbbbbbbbbbbbbbbbbbbbbbbblbbbbblbllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows074Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows075Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0037
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0038
+noncomputable def schedule : Program.Plan := packedJoin% "rrrllllrlrrrllllrrrrrrllllrlrrrrrrllllrrllrrll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows076Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows077Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0038
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0039
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows078Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows079Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0039
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0040
+noncomputable def schedule : Program.Plan := packedJoin% "bbbbblbbbbbbbbbbbllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows080Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows081Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0040
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0041
+noncomputable def schedule : Program.Plan := packedJoin% "bbbbbbbbbbbbllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows082Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows083Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0041
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0042
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrllbbrrlrlllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows084Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows085Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0042
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0043
+noncomputable def schedule : Program.Plan := packedJoin% "bblbbbblbbllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows086Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows087Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0043
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0044
+noncomputable def schedule : Program.Plan := packedJoin% "rrllrrll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows088Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows089Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0044
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0045
+noncomputable def schedule : Program.Plan := packedJoin% "lblbll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource100UpperRows090Count001.rows EN.Certificate.ReplayResidualRows.BlockSource100UpperRows091Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0045
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0000
+noncomputable def schedule : Program.Plan := packedJoin% "rbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrbrrrbbblrrrbbbblllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0000.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0000
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0001
+noncomputable def schedule : Program.Plan := packedJoin% "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbblbbbbblllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0002.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0003.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0001
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0002
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllllllllllllllllllllllllllllrrrrrrlllllllllllllllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0004.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0005.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0002
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0003
+noncomputable def schedule : Program.Plan := packedJoin% "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbblbbbbbbblbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbblbbbbbbbbbblbbbllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0006.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0007.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0003
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0004
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrblblrlrrrrblbllllrrrrrlbllllbllrlllllrrrrrlbllllblllllllllllrrrrlblrlrrrrlbllllllllrrrrrrrllbblrrlrrrrrrrllbbllllllllllllrrrrlrbbbllbrblllbrrlblbrrbrllbbllllllllllllllllrrlrbrbblbrlblbrbrllllrrrlblllllllrrrrlllllllllrrrbblllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0008.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0009.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0004
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0005
+noncomputable def schedule : Program.Plan := packedJoin% "lllllllllllllllrrlrlrrlllllblllrlllrrlrlrrlllllbllrrrrrrrrrrrrrrrrrrrrrrrrllllllllllllllrrrrrrrrrrrllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrllllllllllllllllbrlllblrlllbllrrrrrrrrrrrrrrrrrrrrrrrllllllllbrllbllrlrrrlllrrrrrrrrlllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlbrrrrlrrlblllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0010.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0011.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0005
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0006
+noncomputable def schedule : Program.Plan := packedJoin% "rrblrrlrlrlrrblrrlrlrrrrlblrlrrrrlblrrrrblblrlrrrrblblrrrrlblrlrrrrlblrrrrrrrllbblrrlrrrrrrrllbblrrrllblrlrlbbbrrrrrrrrrllbbllrrrrrrrlbblrrrrllbllrbbbrrrlbllrrlllrrrrlbllrrllbrlrbrlrlrbrlrbrlrrrlrllrrlrrbrbbrlrrrllrrrrlrllrrlrrbrbbrlrrrlrlrllrbrbrlrlrrlbrblrlbblbblblblllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0012.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0013.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0006
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0007
+noncomputable def schedule : Program.Plan := packedJoin% "bbbbbrbrbrbbbbbrbrlllbbbbbrbrlrrbrlbrrlllbbbbbrbrlrrbrllllllllllbbbbrbrbrbbbbrbrlllllllbbbbbbbrrbbrbbrbbbbbbbrrbbrlllllllllllbbbbrbbrbrrbbbrrlbbbbbrbbbrbbrbbrlllllllllllllllllrrbrrrlllbbrbbrrllllblbrbrrlllllblbbrbrrlllllbrlrbrllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0014.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0015.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0007
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0008
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrllllllllllllllllllllllllllllllbrrlllbllblrrrrrrrrrlllllllllbrrllblrrrrlllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrlllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0016.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0017.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0008
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0009
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrblbblblbbbrrrrrblrblbblblbbbrrrrrbllbbllblbllbbrrrrrrrrrrbbbbbbllbbbbbbbrrbblbbbbbbbllbblrrrrrrrrrrbbbbbbllbbbbbbbrrbblbbbbbblbbrrrrrrbbbllbblbllbllrrrrrrbbbllblbblrrrrrbbblbllblrrrrbbblblllllbrrrrbbblblllrrrrbbblbllrrrblbbllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0018.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0019.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0009
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0010
+noncomputable def schedule : Program.Plan := packedJoin% "rllrrllllllrrrrrllrrllrrllllllrrrrrrrrlllrrllllllrrrrrllrrrrrlllrrllllllrrrrrrrbbbbllbbllrrbbbrrrrrllrrlllrrllllrrlllrrrrrrrrbbbbllbbllrrbbbrrrrrllrrlllrrllllrrlllrrrrrrrllllllrllrrrllblllrlrlrrlllrllrllrrrrbrrlllrllrrrrlrrlllrlllrrrrlrrlllrllrrrrlrrlllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0020.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0021.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0010
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0011
+noncomputable def schedule : Program.Plan := packedJoin% "lllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrbblbrrrrrrrllllrrrrrrrrrrrrrllllllllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrbbbbbbbbbbbbbbblbblblbbbbbbbbbbbbbbbbbbbbbbbbblblllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0022.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0023.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0011
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0012
+noncomputable def schedule : Program.Plan := packedJoin% "rllrbrrllrrlrrlrrllrbrrllrrlrrllllrbrbrrlrrllllrbrbrrrrlllrllllrrrbbrrllrrrrlllrllllrrrbbrrrlrlllrlllrllrrrbbrrbrllblblrbbrrrlllrrrbrrrllrlrrrlllrlrrbrrlrlbrllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0024.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0025.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0012
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0013
+noncomputable def schedule : Program.Plan := packedJoin% "llllbrrbrrlrllllbrrbrrlllllrrrrrbrrlrrlllllrrrrrbrrlllllllrrrbbrrllrlllllllrrrbbrrllllrbbrlrrbbbrrlllrrrlllrlrrbrbrlllrrlrrlllrlrrllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0026.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0027.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0013
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0014
+noncomputable def schedule : Program.Plan := packedJoin% "rbbbrbrbbrbrbbbrbrbbrrbbbbbbrbrrbbbbbrrrllblrrrbrrlrrrllbbrrbrrrrllblrrrbrrlrrrllbbrbrrrbbbbbrbrrbbblbrrrbbbbbbllllllllllllllrrbblbblllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0028.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0029.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0014
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0015
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrllllrrrllrrrrrrlrrllllrrrllrrrrrrlllllllrrrrrrrrrllllbbrbbrrllrrlllllllllllrrrrrrrrrllllbbrbbrrllrrllllllllllrrrrrrrrrllllllllrrrrrrrrllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0030.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0031.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0015
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0016
+noncomputable def schedule : Program.Plan := packedJoin% "rrrllllllllllrllrrrllllllllllrrrrrrllllllllllrllrrrrrrllllllllllrrrrrrrbbllbbllllrrrrrrrrllrrllllllllrrrrrrrbbllbbllllrrrrrrrrllrrllllllllrrllllllrrlllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0032.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0033.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0016
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0017
+noncomputable def schedule : Program.Plan := packedJoin% "rlrrbbbrlbrrlbbrlbrlrrbbbrlbrrlbbrllrrbbbbbbrlbrllbbbbbrrrllrrbbbbbrlbrrllbbllbrrrllrlrbrbbbbbllrrlblbblllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0034.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0035.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0017
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0018
+noncomputable def schedule : Program.Plan := packedJoin% "llbrrbrrlrllbrrbrrlllllllllrrrbrrllrlllllllllrrrbrrlllllllllrrlrrlrlllllllllrrlrrrlllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0036.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0037.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0018
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0019
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrbbbllllblbbbllllbbbbbbllllblbbbbbblllllblllbllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0038.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0039.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0019
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0020
+noncomputable def schedule : Program.Plan := packedJoin% "rrllbbrlllbbbbllrlbblllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0040.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0041.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0020
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0021
+noncomputable def schedule : Program.Plan := packedJoin% "bbbbbllbbbblblllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0042.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0043.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0021
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0022
+noncomputable def schedule : Program.Plan := packedJoin% "bbllbbllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0044.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge00Part0045.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0022
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0000
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrblblblblblblblblblblblblblblblblblblblblblblblblblblblblblblblblblblblblblblbrrlbrrlbbbllllbbbllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0000.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0000
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0001
+noncomputable def schedule : Program.Plan := packedJoin% "rrblrrlrlrlrrblrrlrlrrrrlblrlrrrrlblrrrrblblrlrrrrblblrrrrlblrlrrrrlblrrrrrrrllbblrrlrrrrrrrllbblrrrrrlbblrrlrrrlbbbrrrrrrrrrllbbllrrrrrrrlbblrrrrrrlbblrrlrbbbrrrlbllrrrllllllllllllllllllllllllllllllllllllllllllllllrrrrlbllrrrlllllllllllllllllbrlrbrlrlrbrlrbrlrrrlrllrrlrrbrbbrlrrrllrrrrlrllrrlrrbrbbrlrrrlrrbrlrlrbrbrlrlrrlrrbrbrlrlbblbllllblbrlblllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0002.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0003.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0001
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0002
+noncomputable def schedule : Program.Plan := packedJoin% "rllllrbrlbrlrlbrllllrbrlbrlbrrbrbbblllrbrblbblbrlbrlbbbrrbrbbblllrbrblbblbrllrrrrlrlrlrrrrlrlrrrrlrrlrlrrrrlrrrrllllrbbrlrlbrrllllrbbrlllrrrrlrlrllrrrrlrrrrlllrllllrbrlbbrlrllbrrrlllrllllrbrlbbrllllrrrlrrrrlrrlrrlllrrrlrrrrlrrrrbllbbbbblbrlbbbblbrlrlbbrrbllrlbblbrlbrbllbrllrllrlrrrlrrrlrrlrrblrrbrbrbrrblbbbbblbrlbrbbrlrlbbllbrllrrlllrllblllrrrllrlrrrrrlllrlrllllllrrrlrlrrbrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrbrlbrrrbbrlrlbrrrrlllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0004.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0005.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0002
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0003
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrllrllrbbbrrrrrrbbrrrllrrrrllrllrbbbrrrrrrbbrrrllllrlllrllrllllrlllrllllrllllrllrllllrllllrrrrrrrrrrrrrrrrrrllllrlllrllrrllllrlllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllrllllrlllllrlllrrrlllrllllrlllllrrrrrrrrrrrrrrrrrrrrrlbbrlrbbbrrrlbrrrbblllrrlrlllrlllrlllrlllllbrllblbllbllrrrrrrrrrrrlrblblrbbbrrbblllrrrrrrrrrlllrrllllrlllllrrrrrrrrrrlllrlrlllllrlllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllblbrllllbblllblbrllllblllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0006.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0007.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0003
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0004
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrbllrrlrrrbbrrrrrlrrrrrbllrrlrrrbbrrrrrrrrbllbllrrlrrrblbllrrrrrrrrrrrrrrrrrrrrrllblrrllbbbrrrllrrrrrbbbbbbblrrrrrrrrrrrrrrrrrrrrrllblrrllbbbrrrllrrrbbbbbblrrrrrrrrrrrrrllbllrrlrrrrlllllrrrrrrrrrrrrrrlrlblllllllllllllllllllbrrlllbllbllllbllrrllbblbrlblbrrrrbrrllrrbrrrrrllllllbrrllblllblrrllbbbbrrrrrrlrrllrrbrlllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrrrrrblllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0008.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0009.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0004
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0005
+noncomputable def schedule : Program.Plan := packedJoin% "bllbbllllllllllblllbllbbllllllllllbbbblllbbllllllllllblllbbbblllbbllllllllllbbbbbbbllbbllbbllllbbbbllbblllbbllllbbllllllllbbbbbbbllbbllbbllllbbbbllbblllbbllllbblllllllllblllllllllllbllllllllbrrrlbblllbllblllrlllrrrrrrbbblllblllllrrrrrrrrrrrrrblbblllbllllllblbblllblllllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrbrlrbrbrrlrlrlrlrllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0010.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0011.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0005
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0006
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrlllllllbbbrrrrrlbbrrrlllrrrlllllllbbbrrrrrlbbrrrlllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrllllllllllllllllllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllllllllllllllllllrrrrrrrrlllllllllllllllllrrrrrrrrrrlllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0012.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0013.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0006
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0007
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrlrrlllrbbrrrbbbrrrrllrrrlrrlllrbbrrrbbbrrrrllrrllllllrllrllblbllrrrrrrrrrrrrrrrllbrrllbbrrllbblrrlllrrrbbbbllbbllrrrrrrrrrrrrrrrllbrrllbbrrllbblrrlllrbbbbblbblrrrrrrrrrrrrllrrlllllrllrrlllllllrrrrrrrrrrrllrlrlrlllllllllllllllllllllrrllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0014.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0015.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0007
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0008
+noncomputable def schedule : Program.Plan := packedJoin% "lllllllllllllllllllllllllllllbrbbrrrbrrbbbbblllllllbrrllbrbbrrrbrrbbbbblllllllrrrrrrrrrrrrrrrrrrrrrrllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrrrrrllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0016.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0017.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0008
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0009
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrllrrllllllrrrrrllrrllrrllllllrrrrbbbblllbbllllllrrrrbllrbbbblllbbllllllrrrrlllllllrrlllllllrllrlllllllrrllblllblllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0018.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0019.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0009
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0010
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrbbllbbrrblrllbblbllbllblllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0020.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0021.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0010
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge03Part0000
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbrrrrrrrrrrrrrbbbbbbbbbbbbbbblrrllrrllrrllrrllrrllrrllrrllrrllrrllrrrllrrllrrrllrrrllrrrllrrllrrrllrrllrrrllrrrllrrllrrrllrrrllrrrllrrllrrrllrrrllrrllrrrllrrllrrrrllrrllrrllrrrllrrllrrrllrrllrrrllrrllbbllbblllllrrrlrllllllrrlrrllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0000.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge03Part0000
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge03Part0001
+noncomputable def schedule : Program.Plan := packedJoin% "lbbbblblbblblbblbbbblblbblbbbbbbrbbbbbblblbbbbbblbbbrbbbbbbbbrbbbbbblblbbbbbblbbbbbbbrbrbbrbbbbbbrbrbbbbbbbrbrbbrbbbbbbbrbrllbbbblbblblbbllbbbblbblbbbbbbbbrbrbbrbbbbbbbrbrlllbbblbbbblblbbblblbbblllbbblbbbblblbbblbbbbbbbbbbbbbrrbbrbbbrbbbbbbbbbbbbrrbbrllbbbbbbbbbblbbbbbbblblbbbblbbbbbbbbblbbbbbbblbbbrrbbbbbbbbbbbbbbrbrbbrrbbbbbbbbrbbrlbbbbbbbbblbbbbbbbbbbbbbblbbbrrlbbblbbbbbbbbbbbrbrrbblbrbrlbbblblbbbbbbbbbbbbrbrrbbbbrbbrbbbrbrbbbrbbbrbbbrbrrbbrbbbbbbbrbbbrrbbbbrbrrbbrbbbbbbbrbbbblbbbbbrbbbbbrbrbbbblbbrlrbbrbrrrbblrrlb"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0002.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0003.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge03Part0001
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge03Part0002
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrbbbbbbrrrrrrbrrrrrrbbbbbbrrrrblbblllbbbrbbbbbbbbrrrrbllrbrblbblllbbbrbbbbbbbbrrrrllllllllllllllllllllllrrrrrbbbbbbbbrrrbbrbbbbbbbbbbbbbbbbbbbbbbbbbbblllllllllllllrrrrrbbbbbbbbrrrbbrbbbbbbbbbbbbbbbbbbbbbbbbbbbllllllllllrrrrbbblbrrbrllllllllllllllllllllllllrrrrbbbbbblllllllllllllllllllllllllllllbrrlrbrrbbbblbrlbbbbrrbblrrlrlbbllllllllbllbrrbbrrbrrrrlllllllllrrrrrrrllbrbrlblblbbrrbbbbbbrbrblllllllllllrbrrbbrrbrrrrllllllllllllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrllllllllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrllllllllllllllllllrrrrrrrrlllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrbrbrbrrrrrrlrlrlrlrrlrlrlrllrrlrrlllrrrrrrr"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0004.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0005.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge03Part0002
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge03Part0003
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrllllrllllllrllrllllrllllllbllbllbllllllllblllllblllllbllbllbllllllllbllllllllllllllllllrbblblbbbbbrrrlllrllllrlllllllrlllrrrlllrllllrlllllllllllllllllllllllllllllllllllllllllllllrrblllbllllbrllllllrrlrllllllrlllllrllllllllllllllllllllllllllllllllllllllrlllllllllllllllllllllllllrlllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0006.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0007.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge03Part0003
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge03Part0004
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrbrrbbbbbbbbbbbbbrbbbrrbbbbbbbbbbbbblbblllbbbrbbbbbbbbbbbbbllrbbblbblllbbbrbbbbbbbbbbbbbllbbllllllbllbllblbllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllbbrrbbrrbbrbbbbbllbblllllblllblllllllbbrrbbrbbbbbbllblblbllllllllblllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0008.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0009.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge03Part0004
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge03Part0005
+noncomputable def schedule : Program.Plan := packedJoin% "bbllrlrbbllllllbllrllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge02Part0010.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge01Part0022.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge03Part0005
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge04Part0000
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrbbrbbrbbbrrrrrrrrbbrrrrbbrrrrbbrbbrbbbrrrrrrrrbbrrrrbbbbrbbbrbbrbbbbrbbbrbbbbrbbbbrbbrbbbbrbbbbrrrrrrrrrrrrrrrrrrrrrrrrrrrbbbbrbbbrbbrrbbbbrbbbrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrbbbrbbbbrbbbbbrbbbrrrbbbrbbbbrbbbbbrrrrrrrrrrrrrrrrrrrrrrbrbrbrbbrbrbbbrrrbbbrrbbbbbbbrrbrbbbrbbbrbbbrbbbbbbrbbbbbbbbbbrrrrrrrrrrbrbbrbbbbrbbbrbbbbbbbrrrrrrrrrrrbbbrrbbbbrbbbbbblllllllllllllllllllllllllrbbbblbblrbbrllllllllrrbbbrbrbbbbbbbbbllllllllllllllllbbllbbllbbllbbllbbllbbllbbllbbllbbllbbbllbbllbbbllbbbllbbbllbbllbbbllbbllbbbllbbbllbbllbbbllbbbllbbbllbbllbbbllbbbllbbllbbbllbbllbbbbllbbllbbllbbbllbbllbbbllbbllbbbllbblllllllllllllbbblbllllllbblbbll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge03Part0000.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge03Part0001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge04Part0000
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge04Part0001
+noncomputable def schedule : Program.Plan := packedJoin% "lbbllbbbbbblllllbbllbbllbbbbbbllllbbbbbbbbbbbbbbbbbbbllllbbbbblbbbbbbbbbbbbbbbbbbbllllbbbbbbbbbbbbbbbbbbbbbblllbbbbbbllblllbbllbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbblllbbbbbbllblllbbllbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbllbbbbbbblbblbbbbbbbbbbbbbbbbbbbbbbbbllbbbbbbbbbbbbbbbbbbbbbbbbrrrrbbbrbbrbrbbrrrrbbbrbbrbbbbbrbbbrbblbbblbbrbbrbbrbbbbbbbbrbbbrbblbbblbbrbbrlllllllllllllllllllllrbbbbrbrbrrbrbbbbbbbbbbbllllllllllllllllllllllllllllllllllllllllllllllllbbbrrrbrrrrbbbrbbbrbrrbbbbrrrbrrrrbbbrbbbrrrrbbbrbbbbrrrbbrrbbrrrrbbbrbbbbrrrbbrbbbrrbbbbbrbbrbbbbrbbrbrrblbbrbrrbrbbrbbbrrrbrbbbrbbbrbbrrrbbrrbrbbbbbbrbbrlllllllllllllllbrrrbrrbrrrbbbrrrbrrrblbrbrbrrrbrbrrrrrrbbbrbrrbrrbbbbrblrlblrlrlblrlblrllllllrllrllbllblrllllrlllllllrllrllbllblrlllllllrlblllrlrlllrbrllrl"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge03Part0002.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge03Part0003.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge04Part0001
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge04Part0002
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrbbbbrrrbrrbbbbbbbbrbbbbllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge03Part0004.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge03Part0005.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge04Part0002
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge05Part0000
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbrbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbblbbbbbbbbbbbbbllllllllbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbblbbbbblbbllbbbblbllblllllllllbbbbbbbbbbbbbbbbbbbbbbbbbbblllllllllllllllllllllllllbbbbblbblbbbbllllllllbbbbbbbbbbbbbbbbbllllllllllllllllbbllbbllbbllbbllbbllbbllbbllbbllbbllbbbllbbllbbbllbbbllbbbllbbllbbbllbbllbbbllbbbllbbllbbbllbbbllbbbllbbllbbbllbbbllblllbllllbbllbbbbllbbllblllbllllblllbllllblllbllllblllllllllllllllbllbllllllblllbll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge04Part0000.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge04Part0001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge05Part0000
+
+namespace EN.Certificate.ReplayResidualRows.Block100UpperMerge06Part0000
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbllbbbbbbbbbbbbbbllbblllbbllbbbbbbbbbbbblllllllllllllbbbbbbbllbbbbbbbbbbbbbbllbblllbbllbbbbbbbbbbbbllllllllllbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbblllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllbbblblbbbbbllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block100UpperMerge05Part0000.rows EN.Certificate.ReplayResidualRows.Block100UpperMerge04Part0002.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block100UpperMerge06Part0000
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0000
+noncomputable def schedule : Program.Plan := packedJoin% "rrblrrlrrlrrrrbblblrrlbbbrrrrrrbblbllrrrrrrlbblrrrrbbbllrrrrbllrrbbbbrrrrbblrrrrrrrrbbbbllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows000Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows001Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0000
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0001
+noncomputable def schedule : Program.Plan := packedJoin% "llrrlrllrrllrrllllrrlrrlrrrrlrrllrrrrlrrlrlllllllrrlrrlrrrrlrrrrllllllrrrrlrrlrrllllrrlrrlrrlrrrrllllrrlrrrllrrlrrlrrlrrlllllrrlrrlrrlllllllrrrrlrrrlllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows002Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows003Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0001
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0002
+noncomputable def schedule : Program.Plan := packedJoin% "lllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlblllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows004Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows005Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0002
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0003
+noncomputable def schedule : Program.Plan := packedJoin% "brlbrlbbbbrlbrlbbbrlrlbbbbrlrlbbbrlrlbbbbrlrlbbbrlrlbbbrlrlbbrbblblbbrlbbbbbrbblblbbrlbbbrblblbrlbbbbbbllbbbblrbbllbbrlbbbbrbllbbrlbbrbllbbblrlrllrllbbrlbbbrlbbrlbbbrlbbbbrlbbrlbbblbbblrrrrlllbblllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows006Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows007Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0003
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0004
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrbrrllrrrllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows008Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows009Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0004
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0005
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllbrrbrrlrrlllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows010Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows011Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0005
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0006
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrbrrrrlllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows012Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows013Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0006
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0007
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrllrrrrlllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows014Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows015Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0007
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0008
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrblrrllllllllllrrrrrrrllllllllrrblrrllllllllllllllllrrrrllllllllllllllllllllrrrlllllllllllllrrrllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows016Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows017Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0008
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0009
+noncomputable def schedule : Program.Plan := packedJoin% "llrrlrlrlrlrlrlrlrlrrlrlrlrlrlrlrlrlrllrrlrlrlrlbbrlbbbrblrllbrbrlrlrlbbrrllrlrlrlllrrlrlrllrrrlrlrlrllrrlrllrllrrrrlrlrllrrlrlrrlrlrlrllrrllrlrrlrbrrlrlrllrlllrrrrrllrrllrrlrlllrllrrrrllrllbrlrrlrllrllrrrrllrrllrrrllrlllrrrrllrllbrlrlllrrrrlllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows018Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows019Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0009
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0010
+noncomputable def schedule : Program.Plan := packedJoin% "llrrlrlrlrlrlrlrlrlrrlrlrlrlrlrlrlrlrllrrlrlrlrlbbrlbbbrblrllbrbrlrlrlbbrrllrlrlrlllrrlrlrllrrrlrlrlrllrrlrllrllrrrrlrlrllrrlrlrrlrlrlrllrrllrlrrlrbrrlrlrllrlllrrrrrllrrllrrlrlllrllrrrrllrllrrlrllrllrrrrllrrllrrrllrlllrrrrllrllrlllrrrrlllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows020Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows021Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0010
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0011
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllllllllllllllllllllllllllllllllllllllllllbbbblbllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows022Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows023Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0011
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0012
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrllllllllllllllllllllllllllllllllllllllllllllllllllrbbllrllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows024Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows025Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0012
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0013
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllllllllllllllllllllllllllllllllllllllbrlllrlllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows026Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows027Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0013
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0014
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllrbrrlrbrrrllrrlbbrrbrrlllllllllllllllllrrrrrrrrrrllllllllllllllllllllllllrrrrrrrrrrrrrrrlbrrlrrrrrrrrrrrrllllllllrbrbrlllllllllllllllllllllrrrrrllllrrrlllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows028Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows029Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0014
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0015
+noncomputable def schedule : Program.Plan := packedJoin% "llrbrlrlrlrlrllrbrlrlrlrlllrbrbrlrlllbrbrllllllrrrrbrrrbrlrrlbbbbblrrblllllrrrbrrbrlrrlbbbblrbllllrrrbrlrlllrrbrrrrrlllblrlrrrlblblrrrllbllrrrllblllllrrrrrlrrllllrrrrlrllrlrllrbllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows030Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows031Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0015
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0016
+noncomputable def schedule : Program.Plan := packedJoin% "rlbrlbrlbbrlbrlbrlbrlbrlbbrlrllrlbbrlbbbblrrlbbblblrlbblrbbrllrlbbrlbblrrlbbblbrbbllrlrlrlbbrlbrlrlbbrlbrlbrlbbbrlrlbbbrlrlbbrlrlbrllbblrlrllrrlrllrlrlblrlbrlllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows032Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows033Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0016
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0017
+noncomputable def schedule : Program.Plan := packedJoin% "rrlblrlrlrlrlrbllrllrlrrlblrlrlrlrbllrllrrrblrlllrlrrllrrrblblrrlrrrbblllrlllrrrbrrrrlllbllrrrllllrrrrbllllrlrlrrrbblllrlrrrrrlllbllrrbbllrlrrrllllrllllbrrrrrlbllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows034Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows035Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0017
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0018
+noncomputable def schedule : Program.Plan := packedJoin% "rlbbbrlbbrlbbbrlbrlbbbrlbrlbbbrlbblrbbbbblrbblbblrbbbrblbbrblbbrblrlrlbbbbrlblbbrlbbbblrbblbblrbbrblrrlrllrlrlrlbbrlrrlllbrlbbrlbbllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows036Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows037Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0018
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0019
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrllllllllllllllllrrrrrlrlllrrrrrlllbbrrbrrrllrrlllllllllrbrlrllllrrrrrrlllllrrrrrllrrbrllrrlrrrlllllllrrrrrrllllllrrrrllllllllrrrllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows038Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows039Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0019
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0020
+noncomputable def schedule : Program.Plan := packedJoin% "llrbrlrlrlrlrllrbrlrlrlrllllrbrbrbrbrlrrllllrbrbrbrbrlllbrbrlrllllrrrbrlrlllrrbbrllllbrrbrbrlrrrrrlllbllllrrlrlllbbrrrlllrblrlrrbrrllllrrrlrrrrlbllllrbllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows040Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows041Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0020
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0021
+noncomputable def schedule : Program.Plan := packedJoin% "lrlrlrlrlrlrlrlrlrlrlrlrlrlrrllbblbrbblblrrllbblbrbblllbrrrrlrlrlrlrlrlrrrlllllllllllllbbrrrrrrlrlrlrlrllrlrlllrrrlllllllllrrrrrrrrrlllllrrlrlrlrlrllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows042Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows043Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0021
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0022
+noncomputable def schedule : Program.Plan := packedJoin% "llllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrrrrrllrlllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows044Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows045Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0022
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0023
+noncomputable def schedule : Program.Plan := packedJoin% "lllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlrllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows046Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows047Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0023
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0024
+noncomputable def schedule : Program.Plan := packedJoin% "llllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows048Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows049Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0024
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0025
+noncomputable def schedule : Program.Plan := packedJoin% "rlbblrbbbllrrlrlrlrlrrlbblrbbllrrllrrlrlblbbrbrbblbbbbrrrrlllrllllrrrlrlblbrbrblbbbbrllbrlbbllrrlrlllrrrlrlrrlbblllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows050Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows051Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0025
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0026
+noncomputable def schedule : Program.Plan := packedJoin% "rrbllrlrlrlrllllrrbbrlrrrbllrlrlrllllrrbbrlllllrrrbbrrllllrrbrrrrrbbllllrrrrlllllllllrrrbrrllllrbrrrrbblllrrrrrllblllllllrrrlrrrrrlbllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows052Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows053Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0026
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0027
+noncomputable def schedule : Program.Plan := packedJoin% "lbrlrlrlrlrlrrrlblllrllbrlrlrlrlrrrlblllrllrrlrlrlrlrlllrrbbbblllbrrllrllrlrrrrlllrlrlrlrrllrrllrlllbrllrlllrlrrrlrlrrrllllllrrrlrllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows054Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows055Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0027
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0028
+noncomputable def schedule : Program.Plan := packedJoin% "llllllllllllllllllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllrrrrrrlllllllllrrrrrrrrrrrlrrrrrrrrrrrllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows056Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows057Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0028
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0029
+noncomputable def schedule : Program.Plan := packedJoin% "lbrlrlrlrlrlrlbrlrlrlrlrlllllllbbrrrrlrlrllrlllllllbrbbrrrlrlllbrrrlrlrllllrbrrrlrlllrbrbrlllllrlbrlllrllbrlllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows058Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows059Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0029
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0030
+noncomputable def schedule : Program.Plan := packedJoin% "rrbllrlrlrlrlrrbllrlrlrlrrrrrrrrbllllbllllrrllrrrrrbbbllbllrrrrbllllrlrrrlbllrlrlbbbbbrrrrlllrlllrlllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows060Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows061Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0030
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0031
+noncomputable def schedule : Program.Plan := packedJoin% "rrbllrlrlrlrlrrbllrlrlrlrrrrrbrllllrblllllrrllrrrrrbrllllrblllllrrrrbllllrlbbbbbrrrrblllllrrrrrlllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows062Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows063Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0031
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0032
+noncomputable def schedule : Program.Plan := packedJoin% "lrlrlrlrlrlrlrlrlrlrlrlrlrllrlbrrllrrllrrlrllrlbrrllrrllrrllllrrrrlrlrllrrrlrrllrlrlrllrlrllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows064Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows065Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0032
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0033
+noncomputable def schedule : Program.Plan := packedJoin% "rrbllrlrlrlrlrrbllrlrlrlrrrrrrblllbllllrrllrrrrrrblllbllllrrrrbllllrlbbbbbrllrllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows066Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows067Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0033
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0034
+noncomputable def schedule : Program.Plan := packedJoin% "rbbbrblllrbbbrrrrbrlbrbrllrrlrrlllbrrbrrrrlrrlllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows068Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows069Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0034
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0035
+noncomputable def schedule : Program.Plan := packedJoin% "bblbbbrrrbllblbbbblrbbbblrllrrrrblllbrbbrlrlbrrlllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows070Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows071Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0035
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0036
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrlllllrrrrrrlllllllllllllllrrrrrrllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows072Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows073Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0036
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0037
+noncomputable def schedule : Program.Plan := packedJoin% "lllrrrlrllrlrlllllllllrbrbrrrrlrbrbbrlllllrrrlrrrrrllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows074Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows075Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0037
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0038
+noncomputable def schedule : Program.Plan := packedJoin% "llbrrlrlrrlrllbbbrrllrrlrrlrrblbllllrlrllrllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows076Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows077Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0038
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0039
+noncomputable def schedule : Program.Plan := packedJoin% "llrlrrlrlrlrlrllbrrllllbrllrlrllllllrrrrrrlllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows078Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows079Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0039
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0040
+noncomputable def schedule : Program.Plan := packedJoin% "lbrlrlrlrrlrllllbrrrrlrlrlllrlrrlrllllrllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows080Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows081Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0040
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0041
+noncomputable def schedule : Program.Plan := packedJoin% "rrrlllrlrrlrlrrrrrblllllrlrrlllrrllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows082Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows083Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0041
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0042
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows084Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows085Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0042
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0043
+noncomputable def schedule : Program.Plan := packedJoin% "llllblrrrrllllblllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows086Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows087Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0043
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0044
+noncomputable def schedule : Program.Plan := packedJoin% "llllrrrlllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows088Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows089Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0044
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0045
+noncomputable def schedule : Program.Plan := packedJoin% "lblbll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource106UpperRows090Count001.rows EN.Certificate.ReplayResidualRows.BlockSource106UpperRows091Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0045
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0000
+noncomputable def schedule : Program.Plan := packedJoin% "bbrrbrlbbrrlbbrrlbbbbrrbrrbrrlrrbrrlbbrrlrrbrrbrbbbbbbbrrbrrbrrlrrbrrlrrlbbbbbbrrlrrbrrbrrlbbbbrrbrrbrrbrrlrrlbbbbrrbrrlrlbbrrbrrbrrbrrbbbbbrrbrrbrrlbblbbbbbrrrrbrrrbbblrrrrllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0000.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0000
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0001
+noncomputable def schedule : Program.Plan := packedJoin% "rrrlblrrlrlrlrlrrrlblrrlrlrlrrrrrlblblrlrrrrrlblblrrrrrlblblrlrrrrrlblblrrrrrllblrlrrrrrllblrrrrrrrrrrrllllbblrrlrrrrrrrrrrrllllbblrrrrrrrrrlllbblrrlrrrbbbbbbrrrrrrrrrrrlllbbllrrrrrrrrlbblrrrrrrrrllbblrbbrbbrrrrlllbllrrrrllblrrrllbllrrrrrllbllrrrrllblrrrblrrrllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllbbrrrlrrrlrrrlllllbbbrlllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0002.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0003.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0001
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0002
+noncomputable def schedule : Program.Plan := packedJoin% "llbrrlrlrlrlrllbrrlrlrlrllbrrrrlrllbrrrrllbrrrrlrllbrrrrlllbrrrlrlllbrrrllllllbrrrrrrlrllllllbrrrrrrlllllbrrrrrlrllllbbrrrrllllllrbrrrrrlllllrbrrlllrbrrrllbbrrllllbbrrrrllllrbrrlllbbrrrllllbrrrrlllrbrrlllllrrrllrbrllrrllrrllllllblrrlrrrrbrrllrrrblrlbrlllllllllbrbrrrrblrrrrlllllllrrbrrbrrllllllbrbrrblrrrrllllrbrrrllrlbbrrlbrlrlllllllllrlbbrlrrrrrlllllllrlrrrbblllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0004.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0005.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0002
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0003
+noncomputable def schedule : Program.Plan := packedJoin% "lbrlrlrlrlrlrlbrlrlrlrlrlbrrlrrlrlbrrlrrlbrrlrrlrlbrrlrrllbrrlrlrllbrrlrllllbrrrbrrrrlrrlrrllllbrrrbrrrrlrrlllbrrbrrrlrrlrrlllbrrbbrrrrlllbrrrbrrlrrlrrllrbrlrlrlllrrbrrrlrllbbrrlllbrrllrlllrbrlrllbrllrllbrrlrlrllrbrlrllrrbrlrllrrllrrllrblrbrlrlllrrrlrllrrlrblrlbrllrlrlrbblrlrllrlrrlllrlrlrrlbbrllrrllrlrbblrllrlrrllbrllrrlrlrlrlbblrrlblrllllbbrrrrllrrlbbrrrlllrrlllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0006.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0007.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0003
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0004
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrbrlrrrrlrrrrlrrrrrrrbrbrlrrrrlrrrrlrrrrlrrrrbrlrrrrlrrrrrbrbllrrrrrrrrrrrbbrbrbllrrrrrrrrlrblrrrrrrrrrrrrrbrbrlbrllrrrrrrrrrrrrrrrlbrlbrlrrrrrrrrrbrbrbrllrrrrrrrrbrbrbrlllllllllllllllllllllllllllllllllllllllllllllrrrrrrbbbbrbbbbrrbblrblbbllllllllllllrrrrrrrrrrrrlrbbrlrrrrrrlllrrrrbbbrbbbrrbblrbbbllllllllllllllllllrrrrrrrrrrrrlbbrlllllllllllllllllllllrrrrrrllllllllllllllllrrrrrrrbbrrlllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0008.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0009.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0004
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0005
+noncomputable def schedule : Program.Plan := packedJoin% "lllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrrrrllbbblblllllblbllrrllbbblbbrlbrrrlllllllllllllllllllrrlrllrlrllllllllrlrbbrrlllbrrrrrrrrrlllllllllllllllbrblblllllbblllrrrrrlllllllllllllllllllllllrrrrrrrrrrllllllllllllllllrrrrrrrlllrrrrrrlllllllllllllllllllrrrrrlbbblllllbllbllrrrlllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0010.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0011.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0005
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0006
+noncomputable def schedule : Program.Plan := packedJoin% "lbrlrlrlrlrlrllrblbrlrrllrlrlrlrlrllbrrrlrlbrlrlrlrlrlbbrllbbrlrblrbrbbllrllrlrblllbrrrrlrlrlrlllrlrlrbllbrrlrlllbrrrrrllllbrrrlllrlbllrrbrlrrllrrlblllllrrbrllrbrrlrrllrrbrrllllrbrrrbrblblbrrlrrlllrrblrlrrllrrllrrlbrblrlrrrllrlrrllrbrrlrlrrlrlrlbblrlrrlrllrrlrlrllrblblrrllrrlrlbblrrlrllrlrlblbbrlbrbbllbrbllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0012.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0013.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0006
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0007
+noncomputable def schedule : Program.Plan := packedJoin% "rrrlbrlrbrrlrbrbrrrlbrlrbrrlrbrrrrlbrlbrlrbrrrbrbblrrrrrrlrbrbblrlblbbrlrbbbrbrbbbblbblllllllllllllbrrrrlrbrblblblbrlllrbblbrbrbbbbllllllllllllllllllrrrrrlrlbbrlrbrrrrlbbrlllllllllllllllllllllllllbrlbrlrrrbrbrbrlrlrbrbrbrlrlrrbrrlbrlrlbrbrrrrrrlbbllrblbbblllblbbrrbrblllbrllllllllllllllllllllllrrblbblllllrrrlbrllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0014.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0015.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0007
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0008
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllbblllblblbbrrrblrblrllllllllllrrrrrrrrrrlllllllllllllllllrrrrrrrrrrrllllllllllllllllbbbbrrbrrrrrrrrrrlllllllllllllllllllllllllllrrrrrrrllrrrrrllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0016.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0017.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0008
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0009
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrllrlrlrlrllrlrlrrrlllllllrlrllrlrlrlrlbrrrrrlrrrrlbbbblbrblrlrlrbrrbrrbllrllbblbbrlbbblbllrrrrrllrlblrrblrlllrrrrrrrllllrlrlrllrllllrrrrrrrrrrrllrllrlrrrbrrllrlllllbbrlbblbllrrrrrrrlrlrllllrllrllrllrrrrrrrllllrlllllrrlllrlrlrrrrllrlrlllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0018.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0019.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0009
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0010
+noncomputable def schedule : Program.Plan := packedJoin% "rrbrllrrllrrllrrllrrllrrllrrbrllrrllrrllrrllrrllrrrrbrbllrrbllllrrllllrrlllrrrrbrbllrrbllllrrllllblbllblrrbbrrrrrrrblllrlrllllrrllrrlllrlrbbblrrrbblbrlllblblrrrrrbbbrrrrlrrllbrllllrrrrrlllllllllbrlllllrrrrllrbrllrrblrllrllllrrrrrrrrrrrrrlllllllllrllrrrrlrblrllrrbrllrrlllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0020.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0021.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0010
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0011
+noncomputable def schedule : Program.Plan := packedJoin% "lllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrrrrrrrllrllllrlrlrrrrrrrrrrrrlrrrrrrrrrrrrllllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlblrrllrrllrrrrrrbrllblllbllrrllrblrlbrlrlrrrlblbllllrrrrlblllrrrbblllrlbrbrlrrllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0022.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0023.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0011
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0012
+noncomputable def schedule : Program.Plan := packedJoin% "rrblrlrrlrlrlrlrrrrblrlrrlrrlrrlrrblrlrrlrlrlrrrrbbrlrlrrlrrlrrlrlrbrrrrbllllrlrlrlrlrlrlrbrrrlrrrrrrrblllrlllrrrlrrbrrrllblrllrrlllrlrrrrrlbllrllrrrrllbrllrrrrrrrrlblrllrrbllrllrrrllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0024.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0025.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0012
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0013
+noncomputable def schedule : Program.Plan := packedJoin% "rlbrbblbrlrlrlbrlbrlrbllrlbbbrlrlbrlbrbblbrlrlrlbrlrbllrlbbbrlrrrrbbrlrlrrlbblrlrlllrrrrblblblrllrlrlbbrrbblbllrlblrbrllllrrrrrrbllrlrrlbllrlllrrrrbbrlrlbrllrrllbrbbbllrrlrllrrrbrrlrlrllbllrrrrrlllllllllrrllrrbrrlrrllblllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0026.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0027.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0013
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0014
+noncomputable def schedule : Program.Plan := packedJoin% "llllllllllllllllllllllllllllllllllllllrrrbblrrlrrlrrlrrlrrrbblrrlrrlrrlrrrrrrrrrrrrrbllblblllblrrrllrrrrrrrbrbrbbblblbllllllllllllrrrrrrrbllblrrllllllllllrrrlbllrrrbrrlrbbbrbrbrlrrrrrrrrrlllllrbbbllllllllrrrrblblllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0028.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0029.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0014
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0015
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllbrrlrllbllbrrrbrllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0030.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0031.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0015
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0016
+noncomputable def schedule : Program.Plan := packedJoin% "rlbllrlbrrllrrllrrllrrllrrlbllrlbrrllrrllrrllrblbbbllrbbbrbrllbrbrrblrrblbbbllrbbbrbrllbrbrlrlrlrlbllllrrrbrlrlrllllllrrbbrrlllllrllrrlllllrllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0032.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0033.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0016
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0017
+noncomputable def schedule : Program.Plan := packedJoin% "bbbbbblbrbbbbbbbbbbbbbbbblllbrlbbrrlbbbbbbbrbbrbbbbllrrlblbbllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0034.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0035.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0017
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0018
+noncomputable def schedule : Program.Plan := packedJoin% "rrlblrrrrlrrlrlrrlrrrblblllrlrbbrrrbrbrrrlrrllrbrbrrlllllllllrrrlrrrrlrrlllllllllllllllllllrrrlrrrrlrrlllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0036.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0037.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0018
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0019
+noncomputable def schedule : Program.Plan := packedJoin% "lbrbblrrlrblrbrblrlrbllbblbrbbbrbrlrlrbblrlrbbbblrlllllrrrrrrrlllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0038.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0039.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0019
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0020
+noncomputable def schedule : Program.Plan := packedJoin% "lbrllrlrrrlbrlbbrlrlrrlbbbblllllrbrrrrblrrllrlllllrlrlrrllrlrlrrlllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0040.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0041.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0020
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0021
+noncomputable def schedule : Program.Plan := packedJoin% "rrllrrlrrlrrrrrrllrrlrrlrrrrllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0042.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0043.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0021
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0022
+noncomputable def schedule : Program.Plan := packedJoin% "lllrrlllllllrrllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0044.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge00Part0045.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0022
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0000
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlrlbllllrlrllllrlrllllrlrrrlrlrllrbllrlllllblllllrlrllllbblbblblrlrlrlrrlrlrlllrllbllllbllllllllrlrlrlrlrrlrlllllblblllllrlrlrrlrlllrllblbllllllllrlrlrlrlblllllllrlrllrbllblbbllblrlrrrrrlrrrrlrrrrlbbrrlbbrrrllbrrlrrrrlllrrrrllllllbbblllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0000.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0000
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0001
+noncomputable def schedule : Program.Plan := packedJoin% "bbrbblbrlbrlbrlbrlbbrbblbrlbrlbrlbbrrbblblbrlbbrrbblblbbrrbblblbrlbbrrbblblbbbrrblblbrlbbbrrblblbbbbbrrrbrrrrblllbblbrrlbbbbbrrrbrrrrblllbblbbbbrrbrrrbllbblbrrlbbbbrrbbbbbbbbbbrrrbrrbrrlblbbllblbrbrbrlbblbbrrrbrrrlblblbbbbbbbbbbrrbblbllbbbrbrlbblbbbrbbbllbbbrrbrblbllbbrbrlbblllllbrrrlllbrbbblbrrbllbrrbllbrbbrbrbrbbbrblrblllbbllbrrbllbbbbbbbbbrbrbrbbbrbrbblrbbllbbbllllbrbrbrrbbbrbllbbbbllbrbrbbbrbblrbbbbbllllbrbbrrbbblllrbrblbbbbbbblbbblbbrlbbrlrlrrllbbllbbllllrbbrlrrbbbllbblbbllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0002.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0003.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0001
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0002
+noncomputable def schedule : Program.Plan := packedJoin% "bbbbbblbbbblbbbblbbbbbbbbbbblbbbblbbbblbbbblbbbbbblbbbblbbbbbbbbllrrrrrrrrrrrrrrrrrrrrrrrbbbbbbbbbbbbbbbbbllrrbbbbbbbbbbblrrrbbbbbbbbbbbbbbbbblbbllrrbrbbrbrbbbbbbbbrbrbbrlrbblbblrrrrrrrrrbbbbbbbbbbbbbbbllbrbbbbbbbbbbbbbllllllllllllllllllllllllllllllllllllllllllbrbrbbbbbbbbbbbbbbbbbbbblbblbbllrrrrlllllrlbbrrlbbbbbbbbbbbbblbbbblrrrrrrrlbllbblllrrrrrrbbbbbbbbbbbbbbblbbbbllrrrllrblllllllllllllbbbbbbbbbbbblbbbllllllrrrllllllllllllllllbllbblllrrrrrllllllllrrlblrllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrbbbbbbbbbbblrrrrrrrrllllllrrrrr"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0004.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0005.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0002
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0003
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlblbllrlblblbllblrblblblrbbrrbrrbrrbbbbrrrblblrrrrlbrbbbbbbrrlblbllrlblblblbblllbrlblbblbbblrrrrrrrrrrrrrrrrrrrrrrrlbllblblrbrbblbllllblblblllblblblrbblbllbllllrrrllllrllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrllrbbrrrbbbrrrrrrrrrrrrrrrrrllbllbrbrbbblbbblrlbrbbrlllblrbbllllrlbrllbllbllllrrlllrlllllrrrlrlllrllrrlblblrrrrrrrrlbllbllllrlllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllblblblblbrrlbllllrllblllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0006.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0007.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0003
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0004
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrblrbllrrllrrrllrrllrrllrlrlllrrrbbbrrrllrrrrrblrbllrrllrrrbbrrrrllrrlrlllrrrbbbrrrlbrbrbbblbbbrbrbrrbbrbrrbrbbblblbrbbrlllrrlblrlbbrrrbrrblrbbbbbrrrrrrrrrrrrrrbllrbbllllrrrrrlllllllllllllllllllllllllllllbbrrrllllllllllllllllllllllllllllllllllllllllbbbbrrbbrrrllrlblbbrrbrbbrrrbrrllllllllllllbrrrllrlblbrbrllllllllbrrrrrllllllllrrrrrrrrrrlrlblrrrlrlrlblllrrrrlllllllllllllllbllrllllrbbrrllrlrrlllllrrlrlllllllllllllllllllllllllllrlrbrrrlrrlbllllrrrrrrrblrbllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0008.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0009.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0004
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0005
+noncomputable def schedule : Program.Plan := packedJoin% "rllbllbllllblllblllrllllblllrllbllbllllblllblllrlllllbllbbbllbbblllbllllllbbllllbllbbbllbbblllbllllllbblblllbllllrllblblbllllbllllllbllllllllblbbbblblbbbllbbllbllbbllllllrllblbllllblllllblllllllllllllbrlllbllllllrrrrrrrbbbbllblbbrblbrlllbblllblllllrrrrrrrrrrrrllllllllllllllrrrrrrrrrrrrrlbllllbllbbbbbrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlrlrbllrbrlrlrlrllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0010.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0011.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0005
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0006
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllbbllblllrrrbrlbrrbllrrbrlbrrrrlllllllllllllbbbbbbbbbbbbbrrrrrrrrrrrrllllrllrlbrrrlbbbbbllblbbllbrrrbbrllllllllllllllllllllllllllrrrrrrrrrrrrrrrllllrblrbblbbbllbblrblrbbrllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0012.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0013.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0006
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0007
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrllllllllllllrlrlrlrlrrrrrlrrlllrrrrrlllllllllllllrrrrrrrrrrlllllrlblrlbrlblbrllrlblbblbrlblrlbrlblbrllrlblblrlbbrlbbbblllllrbrbblrlblbbrlbblbbblblrlbblbbbbblblbbllllllllllllrlrlbrrblblrlrlbbrlbrrbbrlllllllllbrlbbrlbrllblblbblbrlrllblbllrllbbllbllrlbbllbbllbbllllllblllbllbllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0014.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0015.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0007
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0008
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrlllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrblbbbbbbbbbbbrbllbbbbllllllllllllllllllllllrlbbblbbbbbllllllllllrrrrrrrrrrrrrrrrrllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0016.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0017.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0008
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0009
+noncomputable def schedule : Program.Plan := packedJoin% "rbrlbrrbblllrbblrbbbblrrrlblbbblrbbbbrbbbbblbbbbblllrrbllblbbbbbblllllrrrrrrbbbblllbllllblllllllllllllllllrrrrrrbbbblllbllllbllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0018.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0019.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0009
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0010
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrllllbbrllllllrlllrlrlllrllllrllrllrllllllrllllllrlllllllrllllllllllllllrlllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0020.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0021.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0010
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0000
+noncomputable def schedule : Program.Plan := packedJoin% "rblbbbbrlbbrbbrbbrbbrblbbbbrlbbrbbrbbrblblbbbbbbrbbrblblbbbbbbrblblbbbbbbrbbrblblbbbbbbrrblblbbbbbrbbrrblblbbbbbrrrrblbbbbbbblbbbbbbbbrbbbrrrrblbbbbbbblbbbbbbbbrrrblbbbbblbbbbbbbrbbbrrrbbbbbbbbbrrrlbbbbbblbrbbbbbbbbbbbbbbbbbbbbbrrlbbbbbbbbbbbbrrlbblbbrrrbblbbbbbbbrrrbblbbbbbrrblbbbbbbrrbblbrbbbbbbrrbblbbbbbbbbblrbbbbbbblbrlbblblrblbrlbblrblbrlbblrblbrbblbrlbrlbrbblbbrblbblbblbblrblbrlbblbbrlbrblbrlrblrblrblbbrlbrlbrlbbblbblbblbbrlbblbblrblrblrblbrlbblbrlbblbblbblbblrblrblbbrlbrlbbblbblbbrlbblbblblbrlrblbrlbblbblblbrlbrlbbblbblbrblbrblrbrrlbbbbllbblllbbbblbbbblbbbbllblbblbbbblllbbbblrrrllllbbbblbbblllllbbblll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0000.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0000
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0001
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllllllllllllllbbbbbrbbbbbrrrrrrrrrrlllllrrrlllllllbbbbbrrrrrrrllllllllllrrrbbbrlrrrbrbrbrbbrrrrbbbrrrbrrbrrrrrbrbrrrrbrbrrrrrbbrrbbrbrbrbbbbblbbllbbbbllllbbbbrrbbbbbbbbblbrbbrrrrrrrrrrrrrrrrrrrrrrrllllllllllllllllllllllrbbbllbblrbllbrbbbbbbbbbbbbblllbblrrbbbbrbrrrrrbbbblllllllllllllllllrbllblbbblbbbbbbbllllllllllrbrrrrrbrrrlrrllllllbbrbrrbrbrlllllllllllrrrrrrrrrrlllllrrrbbbbbrrbrrrrrrrrrrrrrrrrrrllllllllllllllllllllllllllllbrbrbrbbbbrbbbbbbrbrrbbrlllllllllllllllllllbrbrrrrrrrbbbblllllllllrrrbrbbbbbllllllllllllllllllllllllbrbbbbbbbrllllllllllbrlblbbblblbbbbbbbllllllbrbrrrrlllllllllllllllrrrrrrrlllllllllrrrbbbbbllllllllrllblbrlbrlrrrbblrrrrllrrrrllrrrrrrrrrbrblrbllbbllrrrrllrblrbbrrlrrrrrrrrrrrrbbbbllbbllllrrrrrrrrrrrrrllblbbbllrrrrrrrrbbbbbblblbllllllllllllrrrrrlrblbrlrbrlrlllllllrrrrrlblll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0002.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0003.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0001
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0002
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrbrbrlrrrbrrrbrrrrrlrrrbrrrrrrrbrbrlrrrbrrrbrrrrrlrrrrrrrrrbrrbbblrrbbblbrlrrrbbrrrrrrrrrbrrbbblrrbbblbrlrrrbrbblrrrblllllllllllllllllllllllllllllllllllllllllllllbbbbblbbllbbbbrbbbbbbrlbbllrbblbbbbbbbbbbbbbbbbbbbbbbblbbblbbbbbbbbllllllllllllllbbbbbbbbbblbbbbbblllllllllrrrrrrrrbrllbbllllllllllllllllllllllllllllllllllllllllllllllllllbbbrrbbrrrbllbrrllllllllllllllllllllllllllllllllllllrrrrrrrlbbbbrbbblbbbbblbbbblbbbrbllbbbbbbblllllllllllrrrrrrbbllllbbllllblllblblrbrrbrrrblrrrrllllllllllllllbrblrllbllllllllllrlrbbrlbllllblrrrrblrrrbrrbrrrrrrrrrllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllbrblbllllrrrrblrllllllllllbbbbrrrrrrrrrrrrrrrrllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrbrrrbrrrlrlrlrllrllrlrrlrlrlrlrlrlrlrlrrrrrrrrrrrrrrr"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0004.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0005.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0002
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0003
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrllrllrlllrlllrllllrlllrlllrlrlllrlllllllrlllrlbrblrbllrbllrlbbbrrrbllrrlrlllrlbbbblbrlbllblblllbllbllblllllbbllblblblbllrrrrrrrrrrrllllrlrlllrllllllrlllllllllllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllbbllbllllllbllllblllllbllllllllllllllllllllbbllblbllbllrrrrrrrrrrrrrrrrrrrrrrrrrllllrlrlllrllllblllbllbllllblllllbllllllblllllllllllllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrrrrrrrrrllrllllllllllllrrrrrrrrrrrrrrrrrrrrrrrlllblllblllbllllblllllbllllllllllllllllllllllllllllllllllllllllllllrrrrrrrrrllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0006.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0007.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0003
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0004
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrbblbbblllllllllllllllllllllllllblblbblbbblbbrblbbrrblbbrrrllllllllllllllllllllllllllblbbbllblbbbblbllbbbbllllllllllllllllllllllllllllllllbllllllllllrrrrrrrrrrrrrrrrrrrrrblbbblllbbbbblblblllllllllllllbllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0008.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0009.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0004
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0005
+noncomputable def schedule : Program.Plan := packedJoin% "lbllbblrrlblbblblbllbblrrlblbblblllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge02Part0010.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge01Part0022.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0005
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge04Part0000
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlbbllbllblllbllbllbllbbllblbbbbrrbbbrrlblrrlbblbllblbllbllbbbbbbbbbblbblbllblbllbllbblbllblblrrrrrrrrrrllbblblllbllbllbrrbbbbbbbbbrrrrrrrrrrrrrrrrrlbbrrlrrbbbbbblbbbllbblbblbrrrbbbrlbrbrrlrrbbbbbbbbbbbbbbbbbbrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlbbrrbbbbblbbllbbbblbrrbbbrbbbrbblbbbbbblllbbbllbbbllbblllbbllrrrrrrrrrrrrrrrrrrbbllblbllbllrrrrrrrrllbblllbblllbllllbllblllllbbbllllblllllbbblllblrrrrrrrrrrrrrrrrrrrrrrrrllbblllbllllbbbllbllbllrbbbbblbbbblllllllblllllrlllrrlllrrllrlllrrlllrrlllrrlllrrlllrrlllrrllbrlllbbrllbrllrlrlllbbrlllbbrllbrllrlrllrlrllbrllrlrllrlrlbbblbbblrbblllrrlllrrlllrrllllrrlllrrlllrrllllrrlllrrlllrrllllrrlllrrlllrrlllrrlllrrlllrrlllrrlllrrrlllrrlllrrlllrrrlllrrlllrrllrlrllrlrllrllrllrlrllrllrllrlrllrllrllrlrllrlrllrlllrrlllrrlllrrlllrrlllrrllrlblrllrlrlbblrrlblrlbblrrlbblrrllllllllblblllbblllllllllllllblblllllllllllrrlllllllllllrrlrlllllllllllrrlrlllllllrrll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0000.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge04Part0000
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge04Part0001
+noncomputable def schedule : Program.Plan := packedJoin% "lblblllblblbbllbbllblblllbbllblblblllblblbbllbbllblblllbbllbbbbllbblbbbblbbbbbblbbblbbbllbbbbllbblbbbblbbbbbblbllllllllllllbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbblbbbbbblbbbbblbbbbbbbbbbbbbbbbbbbblbbbbbbbbblbbbbbbbbbbbbbbbbbbbbbbllllllllllllllllllllllllllbblblbllblbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbrbbrrrbrrbbrrrbrrbrrbbbrbbrrrbrrbbrrrbrrlllllllllllllllllllllbbbbbbbbbbbrrrrbbrrrrrbbrrrrrrbbrrrbbbbbbbbbbbbrrrbbrrrrrrbbbrlrrrbrbrbbblbblbbbbbblblbbbbbbblbbbblbbbbbbbbllllllllllrrrbbbrlrrrbrbbbbbllbbbbbbbbbbbbbblbbbbbbbbbbrbbbrbbbbbbbbbbbbrrbbrrrrrbbrbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbllbbbbbbbbbrbblblrbllrlrrrrbbrrrrbbbbrbbrrrrbrrrbrrbbbbbrbrbrlllllllllllllbbbbbbbbbbbbbbbllllllbbbbbbrbbrrrrrrrbbbrrrrbbrbrbbbbrbrbrrbrbbbrbrbrbrlblbbllbbrlllllrrrbrbbbbbllbrrrbbrrrrrrlblrrrrlrrrbrrrbbrrrrrrrrrrbbbbbrllrlrrlrrbrlblllrrllllrrllllrblbrlrlllblrlllbllllrrlllblllblrllllllllblrlrlllllllblllllllllllrlbrlrllllllblllllllblrllllbllrrblllllllrllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0002.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0003.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge04Part0001
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge04Part0002
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrbbbbbbbblbbbbbbbbbbbbbbbbblbbbblbbbllbbbbbbbbbbbbbbbbblbblllllllllllllllllllllllllllllllllllllllblblbblbblllllblbblbblbblbbllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllbbbbbbllllbbblbbbblbblllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0004.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge03Part0005.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge04Part0002
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge05Part0000
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrbbbbbbbrbbrrbbbrbbrbbrrbbbbbbbrbbrrbbbrbbrrbbbbbbbbbbbrbbbbbblblllllllllllllllllllbbrbblbrlbblllbbbbbbbbbbbbbbbbbbbbbbblllbbbbbbrbrbblbbbbbbbbbbbbllllllllllbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbrbbbbbbbbbblbbbbbbbbbbllbbbbllllbbbbbbbbbbbbbbbbllllrrrrrrrrbbbbbbbbbbbbrrrbbrrrrrrbbbbbbbbbllllllllllllllllllllllbbbbblbbbbbbbrbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbblllllllllllllllllbbbbbbbbblbbbbbbblllllllllllllllllllllbbblblbbbbbbbbbbblblbblllllllllllllllbbbbbbbbbblllllllllllllllllllllllllrrrbbbbbbbbbbbbrbblblbbbbbrbbrlbbblbblllbllrrrrrrbbbbbbbbbbbbbbbbblllllllllllllllllllllllllllllllllllbbbbbbbbrbbbbbbbbbbbbbbbbbbllllllllllllllllllbbbbbbbbbbbbbbblllllllllbbbbbbbbbblllllllllllllllllllllllllllbbbbbblbbbbbbllllllllllllllllllllllbbbbbbbblbbbbbbbbblllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrbbbbbbblllllllllbbbbbbbblllllllllllllllllllllllbbbbbblbbbblllllllllllllblllbblllbbllblllbblllbblllbblllbblllbblllbbllbblllbbbllbbllblblllbbblllbbbllbbllblbllblbllbbllblbllblblbbblbbblbbblllbblllbblllbbllllbblllbblllbbllllbblllbblllbbllllbblllbblllbblllbblllbblllbblllbblllbbblllbblllbblllbbblllbblllbbllblbllblbllbllbllbllllbllbllblbllblllllbllllbllllllllllllllllllllllllllllllllllbllllblllbbllllblllbbllllbblllllllllllllllllllllllllllllllllllllllllllllllblllllllllllbllblllllllllllbllbllllllllbll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge04Part0000.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge04Part0001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge05Part0000
+
+namespace EN.Certificate.ReplayResidualRows.Block106UpperMerge06Part0000
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrblbbbbblbbblbbbbbbbbblbbblbbbbblbbbbblbbblbbbbrbbbbrrblbbblrrrlbblbbbbbbbbbbblbbbbblbblbbbbbbbblbbbbbbbbbbbbbbbbblbbllllllllllllllllllllllllllllllllllllllllllllllllllllllllllbblbblbbllbbbbbbblbbbblbbllbbbbbbbbbblbbbblllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllblblbbbbbbllbbllllllllllllllllllllllllllllllllllllllllllllllllllllllblbbblbblbbbrblbblrrbbbrrrllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllbbblblbbbbbbbbbbblbbllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllblblblllbblbblbllbbllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllbbblblbbbbblllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.Block106UpperMerge05Part0000.rows EN.Certificate.ReplayResidualRows.Block106UpperMerge04Part0002.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block106UpperMerge06Part0000
+
+namespace EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0000
+noncomputable def schedule : Program.Plan := packedJoin% "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbblbbbbblllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource108UpperRows000Count001.rows EN.Certificate.ReplayResidualRows.BlockSource108UpperRows001Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0000
+
+namespace EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0001
+noncomputable def schedule : Program.Plan := packedJoin% "rbllrllrlrbllrllrrrbblllrrllrrrlblblrlrrbblllrrblrrlrrlblrlrrrblllrrblrrlrlllbrbrlrrbllrlrrrrbbblllllrrrrllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource108UpperRows002Count001.rows EN.Certificate.ReplayResidualRows.BlockSource108UpperRows003Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0001
+
+namespace EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0002
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllbrrrbrrrbrrlrrrllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource108UpperRows004Count001.rows EN.Certificate.ReplayResidualRows.BlockSource108UpperRows005Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0002
+
+namespace EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0003
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllbrrrbrrrrrlrrrllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource108UpperRows006Count001.rows EN.Certificate.ReplayResidualRows.BlockSource108UpperRows007Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0003
+
+namespace EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0004
+noncomputable def schedule : Program.Plan := packedJoin% "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllllllllllllllllllllllllllllllllllbrrllrrrrrllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource108UpperRows008Count001.rows EN.Certificate.ReplayResidualRows.BlockSource108UpperRows009Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0004
+
+namespace EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0005
+noncomputable def schedule : Program.Plan := packedJoin% "llllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource108UpperRows010Count001.rows EN.Certificate.ReplayResidualRows.BlockSource108UpperRows011Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0005
+
+namespace EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0006
+noncomputable def schedule : Program.Plan := packedJoin% "llllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource108UpperRows012Count001.rows EN.Certificate.ReplayResidualRows.BlockSource108UpperRows013Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0006
+
+namespace EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0007
+noncomputable def schedule : Program.Plan := packedJoin% "lllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlblllbllblllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource108UpperRows014Count001.rows EN.Certificate.ReplayResidualRows.BlockSource108UpperRows015Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0007
+
+namespace EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0008
+noncomputable def schedule : Program.Plan := packedJoin% "llllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrllllblllrllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource108UpperRows016Count001.rows EN.Certificate.ReplayResidualRows.BlockSource108UpperRows017Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0008
+
+namespace EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0009
+noncomputable def schedule : Program.Plan := packedJoin% "llllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrlllblrrblrrlllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource108UpperRows018Count001.rows EN.Certificate.ReplayResidualRows.BlockSource108UpperRows019Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0009
+
+namespace EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0010
+noncomputable def schedule : Program.Plan := packedJoin% "rblrlrlrlrlrlrlrlrbblrlrlrlrlrlrlrlrlrlrblrlrlrlrllbbrlbbbllrrlbbbrllrlrbblllrbrrlrrlrlrlrbrbllrlrlrlrlrlrlrlrrrbrllbllrlrlrlrlrlrbblrlrlrlrlrblrrblbblrlllrlrrbrrllblrllrrllrrlllrrrrlllrlrlrrlbllrllrlrrrlllrlrlrlrlrlrrbrlrlblrllrlrlrrrlllrlrlrbbllrbllrllrlrllrrblrllrrllrrllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource108UpperRows020Count001.rows EN.Certificate.ReplayResidualRows.BlockSource108UpperRows021Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0010
+
+namespace EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0013
+noncomputable def schedule : Program.Plan := packedJoin% "rlbrlbbrlbrlbrlbrlbrlbbrlbrlbrlbblblrlbblrbbrlbbbbbrlblrlbblrbbrlbbblblrllrbbrlbbbbbrlblrllrbbrlbbrlrlbbrlbbrlrlbbrlbrblbbbrrllbbrlbrlbrlbbbbrlrlbbbbrlrlbbbrlrlbbrllbblrlrllrlrrlrllrlrlrlrblrlrlrrlrrllrlrlrlblrrlllrbrrlllrbllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll"
+theorem rowsMatch : Program.run schedule EN.Certificate.ReplayResidualRows.BlockSource108UpperRows026Count001.rows EN.Certificate.ReplayResidualRows.BlockSource108UpperRows027Count001.rows = rows := by
+  checked_rfl
+end EN.Certificate.ReplayResidualRows.Block108UpperMerge00Part0013

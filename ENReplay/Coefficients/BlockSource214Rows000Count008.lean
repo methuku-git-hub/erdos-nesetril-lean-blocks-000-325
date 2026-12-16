@@ -1,22 +1,34 @@
 module
 meta import ENReplay.KernelRfl
-public import ENReplay.RunCollect
 meta import ENReplay.ReplayLiteral
 public import EN.Certificate.ReplayStagedMerge
 public import EN.Certificate.ReplayVerifiedBlock.Block214
+public import EN.Certificate.ReplayVerifiedBlock.Block216
+public import EN.Certificate.ReplayVerifiedBlock.Block220
+public import EN.Certificate.ReplayVerifiedBlock.Block229
+public import EN.Certificate.ReplayVerifiedBlock.Block230
+public import EN.Certificate.ReplayVerifiedBlock.Block239
+public import EN.Certificate.ReplayVerifiedBlock.Block241
+public import EN.Certificate.ReplayVerifiedBlock.Block249
+public import EN.Certificate.ReplayVerifiedBlock.Block253
+public import EN.Certificate.ReplayVerifiedBlock.Block261
+public import EN.Certificate.ReplayVerifiedBlock.Block263
+public import EN.Certificate.ReplayVerifiedBlock.Block270
+public import ENReplay.Numeric.Blocks000_325.Inputs0Part004
+public import ENReplay.Numeric.Blocks000_325.Inputs0Part005
+public import ENReplay.RunCollect
 
 @[expose] public section
 
+/- ENReplay.Coefficients.BlockSource214Rows000Count008 -/
+section
 section
 namespace EN.Certificate.ReplayResidualRows.BlockSource214Rows000Count008
 
 set_option maxRecDepth 150000
 set_option maxHeartbeats 80000000
 
-
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block214.termSlice 0 8 (by decide)
-
-noncomputable def rows : ReplayTerms := packedPatterns% "10704867847985 -52 22518546229624840;-3098764300143 -52 22518545961189384;310453960181 -52 22518545826971712;-6616171317 -42 22518545826971656;5221647452523 -52 22518545824874504;7222366994957 -52 22518545822777352;10766616941637 -50 22518545820680200;10704867847985 -52 22518544082141192;-3098764300143 -52 22518543813705736;310453960181 -52 22518543679488064;-6616171317 -42 22518543679488008;5221647452523 -52 22518543677390856;7222366994957 -52 22518543675293704;10766616941637 -50 22518543673196552;587135634203 -49 22518477443039296;4185894069449 -51 22518477443039233;-487971500793 -48 22518477440942592;1945617843055 -51 22518477440942081;637745076503 -48 22518477306724864;-779496598095 -48 22518477306724353;-2158321223257 -52 22518477174604288;2119084195385 -50 22518477174603840;513332802669 -51 22518477174603784;-3310414882373 -51 22518477174603777;727603415995 -50 22518477172507136;-860198761689 -49 22518477172506688;-266532680985 -49 22518477172506632;-21908802051 -50 22518477172506625;-6644539199553 -52 22518477168312832;-9216368004401 -51 22518477168312384;566871700691 -51 22518477168312328;3412996197215 -51 22518477168312321;2339879396183 -52 22518477040386560;912888081749 -50 22518477040386049;-699093101835 -51 22518477038289408;-5481568258807 -50 22518477038288897;-1878067099301 -51 22518477034095104;5035155531693 -50 22518477034094593;-331399001995 -47 22518473215180808;587135634203 -49 22518472946749440;-860198761689 -49 22518472946745856;223966392457 -50 22518472946745408;-615965009487 -50 22518472946745352;3119763345509 -51 22518472946745345;2119084195385 -50 22518472944648704;1760639381865 -49 22518472944648200;513332802669 -51 22518472944648193;-487971500793 -48 22518472938360832;1945617843055 -51 22518472938356737;-2158321223257 -52 22518472879636992;5098100240909 -51 22518472879636544;1919445572149 -49 22518472879636488;-3310414882373 -51 22518472879636481;-9216368004401 -51 22518472877543424;727603415995 -50 22518472877539840;-5898726916175 -51 22518472877539392;-727364669825 -51 22518472877539336;523054096589 -51 22518472877539329;-6644539199553 -52 22518472873345536;-3658594456347 -50 22518472873345032;3412996197215 -51 22518472873345025;637745076503 -48 22518472871251968;-779496598095 -48 22518472871247873;2339879396183 -52 22518472745419264;912888081749 -50 22518472745418753;-699093101835 -51 22518472737034240;-5481568258807 -50 22518472737030145;-1878067099301 -51 22518472734937088;5035155531693 -50 22518472734932993;-279431884911 -51 22518470725861888;-2137279732917 -49 22518470725861384;-5898726916175 -51 22518470725861377;1919445572149 -49 22518470723768320;1760639381865 -49 22518470723764288;5098100240909 -51 22518470723764225;-331399001995 -47 22518470721667080;1311357669415 -49 22518400066523136;8941878309411 -51 22518400066519041;-540838298089 -49 22518399928111104;-7017276092081 -51 22518399928107009;1873483187163 -50 22518399923916800;4447099451607 -51 22518399923912705;-4586926519965 -51 22518399730978816;-10191900662943 -51 22518399730974721;-3997426946815 -50 22518399722590208;-1723248350837 -51 22518399722586113;297623168879 -46 22518399718395904;12765573529401 -52 22518399718391809;1311357669415 -49 22518131559763968;8941878309411 -51 22518131559759873;-540838298089 -49 22518131490557952;-7017276092081 -51 22518131490553857;1873483187163 -50 22518131488460800;4447099451607 -51 22518131488456705;-4586926519965 -51 22518131358437376;-10191900662943 -51 22518131358433281;-3997426946815 -50 22518131354243072;-1723248350837 -51 22518131354238977;297623168879 -46 22518131352145920;12765573529401 -52 22518131352141825"
 
 theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
   checked_eq
@@ -36,10 +48,7 @@ namespace EN.Certificate.ReplayResidualRows.BlockSource214Rows008Count002
 set_option maxRecDepth 150000
 set_option maxHeartbeats 80000000
 
-
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block214.termSlice 8 2 (by decide)
-
-noncomputable def rows : ReplayTerms := packedPatterns% "-3098764300143 -52 22518545961189384;12670118565471 -52 22518545959092232;310453960181 -52 22518545826971712;8070323317933 -51 22518545824874560;5221647452523 -52 22518545824874504;7222366994957 -52 22518545822777352;10819771404639 -52 22518545820680256;-3098764300143 -52 22518543813705736;12670118565471 -52 22518543811608584;310453960181 -52 22518543679488064;8070323317933 -51 22518543677390912;5221647452523 -52 22518543677390856;7222366994957 -52 22518543675293704;10819771404639 -52 22518543673196608;-2158321223257 -52 22518477174604288;513332802669 -51 22518477174603784;-3310414882373 -51 22518477174603777;727603415995 -50 22518477172507136;-266532680985 -49 22518477172506632;-21908802051 -50 22518477172506625;-6644539199553 -52 22518477168312832;566871700691 -51 22518477168312328;3412996197215 -51 22518477168312321;2339879396183 -52 22518477040386560;-699093101835 -51 22518477038289408;-1878067099301 -51 22518477034095104;-266532680985 -49 22518472946745345;513332802669 -51 22518472944648193;-2158321223257 -52 22518472879636992;-3310414882373 -51 22518472879636481;727603415995 -50 22518472877539840;523054096589 -51 22518472877539329;-6644539199553 -52 22518472873345536;3412996197215 -51 22518472873345025;2339879396183 -52 22518472745419264;-699093101835 -51 22518472737034240;-1878067099301 -51 22518472734937088"
 
 theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
   checked_eq
@@ -51,4 +60,718 @@ theorem keysMatch : ReplaySameKeys source rows :=
   RunCollect.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource214Rows008Count002
+end
+end
+
+/- ENReplay.Coefficients.BlockSource216Rows000Count008 -/
+section
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource216Rows000Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block216.termSlice 0 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource216Rows000Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource216Rows008Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block216.termSlice 8 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource216Rows008Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource216Rows016Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block216.termSlice 16 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource216Rows016Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource216Rows024Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block216.termSlice 24 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource216Rows024Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource216Rows032Count001
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block216.termSlice 32 1 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource216Rows032Count001
+end
+end
+
+/- ENReplay.Coefficients.BlockSource220Rows000Count008 -/
+section
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource220Rows000Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block220.termSlice 0 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource220Rows000Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource220Rows008Count002
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block220.termSlice 8 2 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource220Rows008Count002
+end
+end
+
+/- ENReplay.Coefficients.BlockSource229Rows000Count008 -/
+section
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource229Rows000Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block229.termSlice 0 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource229Rows000Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource229Rows008Count002
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block229.termSlice 8 2 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource229Rows008Count002
+end
+end
+
+/- ENReplay.Coefficients.BlockSource230Rows000Count008 -/
+section
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource230Rows000Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block230.termSlice 0 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource230Rows000Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource230Rows008Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block230.termSlice 8 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource230Rows008Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource230Rows016Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block230.termSlice 16 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource230Rows016Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource230Rows024Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block230.termSlice 24 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource230Rows024Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource230Rows032Count001
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block230.termSlice 32 1 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource230Rows032Count001
+end
+end
+
+/- ENReplay.Coefficients.BlockSource239Rows000Count008 -/
+section
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource239Rows000Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block239.termSlice 0 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource239Rows000Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource239Rows008Count002
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block239.termSlice 8 2 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource239Rows008Count002
+end
+end
+
+/- ENReplay.Coefficients.BlockSource241Rows000Count008 -/
+section
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource241Rows000Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block241.termSlice 0 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource241Rows000Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource241Rows008Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block241.termSlice 8 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource241Rows008Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource241Rows016Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block241.termSlice 16 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource241Rows016Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource241Rows024Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block241.termSlice 24 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource241Rows024Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource241Rows032Count001
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block241.termSlice 32 1 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource241Rows032Count001
+end
+end
+
+/- ENReplay.Coefficients.BlockSource249Rows000Count008 -/
+section
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource249Rows000Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block249.termSlice 0 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource249Rows000Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource249Rows008Count005
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block249.termSlice 8 5 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource249Rows008Count005
+end
+end
+
+/- ENReplay.Coefficients.BlockSource253Rows000Count008 -/
+section
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource253Rows000Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block253.termSlice 0 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource253Rows000Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource253Rows008Count002
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block253.termSlice 8 2 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource253Rows008Count002
+end
+end
+
+/- ENReplay.Coefficients.BlockSource261Rows000Count008 -/
+section
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource261Rows000Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block261.termSlice 0 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource261Rows000Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource261Rows008Count002
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block261.termSlice 8 2 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource261Rows008Count002
+end
+end
+
+/- ENReplay.Coefficients.BlockSource263Rows000Count008 -/
+section
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource263Rows000Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block263.termSlice 0 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource263Rows000Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource263Rows008Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block263.termSlice 8 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource263Rows008Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource263Rows016Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block263.termSlice 16 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource263Rows016Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource263Rows024Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block263.termSlice 24 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource263Rows024Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource263Rows032Count001
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block263.termSlice 32 1 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource263Rows032Count001
+end
+end
+
+/- ENReplay.Coefficients.BlockSource270Rows000Count008 -/
+section
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource270Rows000Count008
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block270.termSlice 0 8 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource270Rows000Count008
+end
+
+section
+namespace EN.Certificate.ReplayResidualRows.BlockSource270Rows008Count002
+
+set_option maxRecDepth 150000
+set_option maxHeartbeats 80000000
+
+noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block270.termSlice 8 2 (by decide)
+
+theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+  checked_eq
+
+theorem checked : ReplayCoefficientsEq source rows :=
+  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+
+theorem keysMatch : ReplaySameKeys source rows :=
+  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+
+end EN.Certificate.ReplayResidualRows.BlockSource270Rows008Count002
+end
 end
