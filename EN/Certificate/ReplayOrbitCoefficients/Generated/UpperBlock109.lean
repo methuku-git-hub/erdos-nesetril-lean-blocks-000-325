@@ -105,11 +105,22 @@ theorem rowVerified_all : ∀ a, rowVerified a = true := by
   have h : (List.finRange 18).all rowVerified = true := by checked_rfl
   exact fun a => List.all_eq_true.mp h a (by simp)
 
+/-- Read the action on a column from the verified table of images. -/
+def packedColumn (i j : Fin 112) : ℕ :=
+  (runPacked 112 7 packedImages (firstRoute i).2 (j.val, j.val)).2
+
+theorem packedColumn_eq (i j : Fin 112) :
+    packedColumn i j = (run actions (firstRoute i).2 (j, j)).2.val := by
+  have h := (runPacked_eq packedImages imageTable packedImages_eq (firstRoute i).2 j j).trans
+    (runNat_eq actions imageTable imageTable_eq (firstRoute i).2 (j, j))
+  exact congrArg Prod.snd h
+
 def readUpper (i j : Fin 112) : ℕ :=
-  PackedOrbits.field (orbitCodes (firstRoute i).1.val) (run actions (firstRoute i).2 (j, j)).2.val
+  PackedOrbits.field (orbitCodes (firstRoute i).1.val) (packedColumn i j)
 
 theorem readUpper_eq (i j : Fin 112) :
     readUpper i j = (upperRoute i j).representative := by
+  rw [readUpper, packedColumn_eq]
   exact PackedOrbits.read_eq (rowVerified_all (firstRoute i).1) _ (run actions (firstRoute i).2 (j, j)).2.isLt
 
 def orbit (i j : Fin 112) : ℕ :=
