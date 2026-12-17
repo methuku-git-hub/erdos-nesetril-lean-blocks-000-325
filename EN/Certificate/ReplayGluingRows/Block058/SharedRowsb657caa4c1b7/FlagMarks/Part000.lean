@@ -263,3 +263,60 @@ def mark33 : CheckedGluingMark root block.flags[(blockIndex 33).val] where
 
 end EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part001
 end
+
+section
+
+namespace EN.Certificate.ReplayGluingRows.Block058
+
+set_option maxRecDepth 100000
+set_option maxHeartbeats 80000000
+
+/-- The entry at each index is checked against the corresponding decoded flag. -/
+def sharedMarkData : Array GluingMarkData := #[
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark0.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark1.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark2.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark3.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark4.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark5.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark6.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark7.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark8.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark9.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark10.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark11.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark12.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark13.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark14.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark15.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark16.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark17.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark18.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark19.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark20.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark21.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark22.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part000.mark23.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part001.mark24.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part001.mark25.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part001.mark26.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part001.mark27.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part001.mark28.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part001.mark29.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part001.mark30.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part001.mark31.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part001.mark32.data,
+    EN.Certificate.ReplayGluingRows.Block058.SharedRowsb657caa4c1b7.FlagMarks.Part001.mark33.data]
+
+def sharedMarkAt (i : Fin block.flags.size) : GluingMarkData :=
+  sharedMarkData[i.val]?.getD ⟨0, 0, (0, 0)⟩
+
+theorem sharedMarkAt_eq : ∀ i : Fin block.flags.size,
+    (preparedFlag root block.flags[i.val] (flagsPresent i)).gluingMarkData = sharedMarkAt i := by
+  decide +kernel
+
+def sharedMark (i : Fin block.flags.size) : CheckedGluingMark root (block.flags[i.val]'(i.isLt)) :=
+  ⟨flagsPresent i, sharedMarkAt i, sharedMarkAt_eq i, block.flags[i.val].shape, rfl⟩
+
+end EN.Certificate.ReplayGluingRows.Block058
+end

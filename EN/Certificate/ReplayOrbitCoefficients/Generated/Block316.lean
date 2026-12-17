@@ -481,14 +481,50 @@ theorem packedRoute_eq (i j : Fin 265) :
   rw [packedRoute, packedColumn_eq]
   exact PackedOrbits.read_eq (orbitRowsOK (firstRoute i).1) _ (run actions (firstRoute i).2 (j, j)).2.isLt
 
+/- Several rows use the same word of the action generators. Store its
+   image on each column once. The two checks below verify the row data
+   and all columns of each distinct word against the original action. -/
+def rowClass (i : Fin 265) : ℕ := packedImage 9 0x6d369b0d86b351a4d2683419cce6633194c8643198cc46230980be5e2f170ba5b2d968b2582c158ae6231184c05f2f178ba5c2d96cb4592c160ae562a954a85329148a251281409e4e271349a4c2592c9449239208c462291088432090880401f8f87a3c1d0ec70391b8d86a331a0c4643f1f0f4783a1d8e470371b0d46634190c4602f170b05a2b158a85228128904e261188846222612c964a249208e46231148844219088240200fc7c3d1e0ec74381c8dc6c351a0cc62321f8f87a3c1d8e872381b8d86a34198c86230178b85a2c158ac54291409c4c251208c44231108442200f8783c1d0e870381b0d06832190c05c2c150a84c2812088401e0e07838160a0683030170b0542a14098482210078381e0e06830160a048200e06028180a04018100602008040000 i.val
+
+def wordIndex (i : Fin 265) : Fin 4 :=
+  ⟨packedImage 2 0x2102121084d575757560080808080848212eaaebaaefffffffeaaaaaaaaabaaaafa100104011555555500000000004000141021108457555f55502000a00002814084 i.val % 4, Nat.mod_lt _ (by decide)⟩
+
+def actionWord (i : Fin 4) : List (Fin 2) :=
+  (if i.val < 2 then (if i.val < 1 then [] else [1]) else (if i.val < 3 then [0] else [1, 0]))
+
+def wordImages (i : Fin 4) : ℕ :=
+  (if i.val < 2 then (if i.val < 1 then 0x10883c1a0b0481c0a03007fbf9fafc7dbe9f2f87bbd9eaf479bc9e2f077bb9daec75ba9d2e873b99cae471b89c2e06fb79badc6db69b2d86bb59aad469b49a2d067b399acc65b2992c863b198ac461b0982c05faf97abc5dae972b85bad96ab459ac962b057ab95aac55aa952a853a994aa451a8942a04fa793a9c4da6932984ba592a9449a49229047a391a8c45a29128843a190a8441a0902803f9f8fa7c3d9e8f2783b9d8ea74399c8e270379b8da6c359a8d26833998ca6431988c2602f978ba5c2d968b2582b958aa5429948a250279389a4c259289248239188a442190882401f8f87a3c1d8e872381b8d86a34198c86230178b85a2c158a85228138984a241188842200f8783a1c0d86832180b8582a14098482210078381a0c058281208038180a04018080200 else 0x10883c160d0481c0a02ff803f9fafb7e3e9f2f87b3ddc8e371385c0df6f371badb6d365b0d76b351aaf57a3cde4f1783bddaee763add4e97439dcae669b49a2d067b3998cd65b2992c863b158cc46130d82c05faf978bd5dae574b85bad968b55228d44a15027d3a9e4e26d34994c2592eb3592c560af572b15aab552a550a752a992a9449a49228f482391a8c45a29128842a110e8641a0504803f9f8fa7b3e1e8f0793b9d8ea733a18cc4613017cbc5c2e96cb4592c15caa56391c4e06f371b4d66c351a4d06733190ca5429948a2502713c9a4c2592892482391086462290484401f8f87a3b1e0e474381b8d86835108803e1e0e86c381a0c8602e160a8502210098486632188c05e2d170b0562a148a04e26118884a24078381a0c058281206028200e04018080001) else (if i.val < 3 then 0x1078441a0b0481c0605007fbf5fcfc7dbe9f0f97bbd9e8f579bc9e2ef783b9daeb763a9d2e774399cae372389c2e06f37dbadc6d36db2d86b35daad46934da2d06733d9acc6532d92c7643198a8341205007f3e9f8f87b3d1e4f0773a9d8e873391c4e06f369b8d86b351a4d06633994c86331184c05e2f974b85b2d164ae582b154a85329140a24f27134984b2411c94492311488436230d84c1602f97ebd5e2ed74b95c2d96eb55a2cd64b1582b95ead562ad54a953aa14ca55228d44a14fa813c9d4e26d34984ca5d2c954a24d22924823d1c8d46225108b4521d0c854210882401f8f47c3c1d8e872381b0dc6a34198c8622f180b85a2c158a84e26148a04a241188842200f8743c1c0d86832180a8502e16098482210078381a0a048301608038180a040100c0200 else 0x107844160d0481c0604ff803f5fcfb7e3e9f0f97b3ddc6e471385c0de6fb71bada6db65b0d66bb51aaf47abcde4f177bc1daee75bb1d4e973ba1cae66934da2d06733d98cd6532d92c7643158c8340a09007f3e9f8f67c3d1e0f2773a9d8e67431988c2602f17cb85d2d968b2572c154ac72389c0de6d371acd86a349a0cc6732194a85329140a24e27934984b2411c94492210c8c456230986c1602f97ebc5eaed72ba5c2d96eb45aa9146a250a7d409d4f271369a4c2652c9759ac962b0572bd58ad55aa952a7542954c954a24d229247a411c8d46225108b4521508874310484401f8f47c3b1e0e474381b0dc6835108803e1d0f06c381a0c8602a140b8582210098486632188bc602d170b0562a138985228118884a24078381a0a048301606028200e040100c0001))
+
+theorem rowInfo : ∀ i : Fin 265, rowClass i = (firstRoute i).1.val ∧
+    actionWord (wordIndex i) = (firstRoute i).2 := by
+  decide +kernel
+
+theorem imageInfo : ∀ l : Fin 4, ∀ j : Fin 265,
+    packedImage 9 (wordImages l) j.val =
+      (runPacked 265 9 packedImages (actionWord l) (j.val, j.val)).2 := by
+  decide +kernel
+
+def wordAt (i j : Fin 265) : ℕ := packedImage 9 (wordImages (wordIndex i)) j.val
+
+theorem wordAt_eq (i j : Fin 265) : wordAt i j = packedColumn i j := by
+  rw [wordAt, imageInfo, (rowInfo i).2]
+  rfl
+
+def cachedRoute (i j : Fin 265) : ℕ :=
+  PackedOrbits.field (orbitCodes (rowClass i)) (wordAt i j)
+
+theorem cachedRoute_eq (i j : Fin 265) : cachedRoute i j = packedRoute i j := by
+  rw [cachedRoute, (rowInfo i).1, wordAt_eq]
+  rfl
+
 def orbit (i j : Fin 265) : ℕ :=
-  if i ≤ j then packedRoute i j else packedRoute j i
+  if i ≤ j then cachedRoute i j else cachedRoute j i
 
 theorem keys_eq (i j : Fin 265) :
     reflectUpperKeys ReplayVerifiedBlock.Block316.keys i j = orbitKeys (orbit i j) := by
   rw [orbitKeys_eq]
   change (if i ≤ j then ReplayVerifiedBlock.Block316.keys i j else ReplayVerifiedBlock.Block316.keys j i) = _
-  by_cases h : i ≤ j <;> simp only [orbit, h, ↓reduceIte, packedRoute_eq] <;> rfl
+  by_cases h : i ≤ j <;> simp only [orbit, h, ↓reduceIte, cachedRoute_eq, packedRoute_eq] <;> rfl
 
 def routedSlice (start count : ℕ) (h : start + count ≤ 265) : List (ℕ × ℚ) :=
   orbitTermsSlice ReplaySquareRows.Block316.matrixQ orbit start count h

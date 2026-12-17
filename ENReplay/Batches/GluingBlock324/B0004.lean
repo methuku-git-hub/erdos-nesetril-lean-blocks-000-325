@@ -1,4 +1,6 @@
 module
+public import ENReplay.FastGluing
+meta import ENReplay.KernelRfl
 meta import ENReplay.RowLiteral
 public import EN.Certificate.ReplayGluingRows.Block309.Flags
 public import EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Targets
@@ -53,695 +55,110 @@ noncomputable def Row024From000Witnesses : Array (List (VerifiedReplayKey × Che
 noncomputable def Row024From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row024From000Claim (j : Fin 95) : Prop :=
-    treeMaskGluingCellOK block root (blockIndex 24) (Row024From000Column j)
-      (flagsPresent _) (flagsPresent _)
-      (Row024From000Witnesses[j.val]?.getD []) (Row024From000[j.val]?.getD ([], [])).1 = true
-
-theorem Row024From000Slice0Cell0 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice0Cell1 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template114
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice0Cell2 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice0Cell3 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template114
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice0Cell4 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template114
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice0Cell5 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template115
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice0Cell6 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template115
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice0Cell7 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template115
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice0Cell8 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark32 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template115
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice0Cell9 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark33 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template115
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice0Cell10 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark34 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template116
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice0Cell11 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark35 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template116
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice0Cell12 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark36 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template116
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice0Cell13 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark37 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template116
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice0Cell14 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark38 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template116
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice0Cell15 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark39 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice0 : ∀ j : Fin (indexSliceWidth 71 (0 : Fin ((71 + 15) / 16))),
-    Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (0 : Fin ((71 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row024From000Slice0Cell0
-  · exact Row024From000Slice0Cell1
-  · exact Row024From000Slice0Cell2
-  · exact Row024From000Slice0Cell3
-  · exact Row024From000Slice0Cell4
-  · exact Row024From000Slice0Cell5
-  · exact Row024From000Slice0Cell6
-  · exact Row024From000Slice0Cell7
-  · exact Row024From000Slice0Cell8
-  · exact Row024From000Slice0Cell9
-  · exact Row024From000Slice0Cell10
-  · exact Row024From000Slice0Cell11
-  · exact Row024From000Slice0Cell12
-  · exact Row024From000Slice0Cell13
-  · exact Row024From000Slice0Cell14
-  · exact Row024From000Slice0Cell15
-
-theorem Row024From000Slice1Cell0 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark40 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice1Cell1 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark41 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice1Cell2 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark42 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice1Cell3 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark43 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice1Cell4 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark44 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice1Cell5 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark45 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template118
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice1Cell6 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark46 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template119
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice1Cell7 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark47 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template118
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice1Cell8 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark48 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template119
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice1Cell9 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark49 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template118
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice1Cell10 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark50 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template119
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice1Cell11 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark51 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template119
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice1Cell12 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark52 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template120
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice1Cell13 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark53 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template120
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice1Cell14 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark54 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template120
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice1Cell15 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark55 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template120
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice1 : ∀ j : Fin (indexSliceWidth 71 (1 : Fin ((71 + 15) / 16))),
-    Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (1 : Fin ((71 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row024From000Slice1Cell0
-  · exact Row024From000Slice1Cell1
-  · exact Row024From000Slice1Cell2
-  · exact Row024From000Slice1Cell3
-  · exact Row024From000Slice1Cell4
-  · exact Row024From000Slice1Cell5
-  · exact Row024From000Slice1Cell6
-  · exact Row024From000Slice1Cell7
-  · exact Row024From000Slice1Cell8
-  · exact Row024From000Slice1Cell9
-  · exact Row024From000Slice1Cell10
-  · exact Row024From000Slice1Cell11
-  · exact Row024From000Slice1Cell12
-  · exact Row024From000Slice1Cell13
-  · exact Row024From000Slice1Cell14
-  · exact Row024From000Slice1Cell15
-
-theorem Row024From000Slice2Cell0 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark56 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template120
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice2Cell1 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark57 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template121
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice2Cell2 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark58 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template121
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice2Cell3 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark59 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template121
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice2Cell4 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark60 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template121
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice2Cell5 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark61 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template121
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice2Cell6 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark62 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice2Cell7 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark63 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice2Cell8 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark64 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice2Cell9 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark65 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice2Cell10 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark66 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice2Cell11 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark67 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice2Cell12 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark68 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template123
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice2Cell13 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark69 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template123
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice2Cell14 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark70 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template123
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice2Cell15 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark71 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template123
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice2 : ∀ j : Fin (indexSliceWidth 71 (2 : Fin ((71 + 15) / 16))),
-    Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (2 : Fin ((71 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row024From000Slice2Cell0
-  · exact Row024From000Slice2Cell1
-  · exact Row024From000Slice2Cell2
-  · exact Row024From000Slice2Cell3
-  · exact Row024From000Slice2Cell4
-  · exact Row024From000Slice2Cell5
-  · exact Row024From000Slice2Cell6
-  · exact Row024From000Slice2Cell7
-  · exact Row024From000Slice2Cell8
-  · exact Row024From000Slice2Cell9
-  · exact Row024From000Slice2Cell10
-  · exact Row024From000Slice2Cell11
-  · exact Row024From000Slice2Cell12
-  · exact Row024From000Slice2Cell13
-  · exact Row024From000Slice2Cell14
-  · exact Row024From000Slice2Cell15
-
-theorem Row024From000Slice3Cell0 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark72 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template123
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice3Cell1 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark73 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice3Cell2 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark74 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice3Cell3 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark75 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice3Cell4 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark76 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice3Cell5 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark77 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice3Cell6 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark78 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice3Cell7 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark79 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice3Cell8 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark80 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice3Cell9 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark81 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice3Cell10 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark82 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice3Cell11 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark83 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice3Cell12 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark84 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice3Cell13 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark85 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice3Cell14 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark86 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice3Cell15 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark87 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice3 : ∀ j : Fin (indexSliceWidth 71 (3 : Fin ((71 + 15) / 16))),
-    Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (3 : Fin ((71 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row024From000Slice3Cell0
-  · exact Row024From000Slice3Cell1
-  · exact Row024From000Slice3Cell2
-  · exact Row024From000Slice3Cell3
-  · exact Row024From000Slice3Cell4
-  · exact Row024From000Slice3Cell5
-  · exact Row024From000Slice3Cell6
-  · exact Row024From000Slice3Cell7
-  · exact Row024From000Slice3Cell8
-  · exact Row024From000Slice3Cell9
-  · exact Row024From000Slice3Cell10
-  · exact Row024From000Slice3Cell11
-  · exact Row024From000Slice3Cell12
-  · exact Row024From000Slice3Cell13
-  · exact Row024From000Slice3Cell14
-  · exact Row024From000Slice3Cell15
-
-theorem Row024From000Slice4Cell0 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark88 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice4Cell1 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark89 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice4Cell2 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark90 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice4Cell3 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark91 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice4Cell4 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark92 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template127
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice4Cell5 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark93 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template127
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice4Cell6 : Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 24) (Row024From000Column (indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark24 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark94 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template127
-      (Row024From000Witnesses[(indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row024From000[(indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row024From000Slice4 : ∀ j : Fin (indexSliceWidth 71 (4 : Fin ((71 + 15) / 16))),
-    Row024From000Claim (indexAfter (n := 95) 24 (indexFromSlice (4 : Fin ((71 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row024From000Slice4Cell0
-  · exact Row024From000Slice4Cell1
-  · exact Row024From000Slice4Cell2
-  · exact Row024From000Slice4Cell3
-  · exact Row024From000Slice4Cell4
-  · exact Row024From000Slice4Cell5
-  · exact Row024From000Slice4Cell6
-
-theorem Row024From000Tail : ∀ j : Fin 71, Row024From000Claim (indexAfter (n := 95) 24 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row024From000Slice0
-  · exact Row024From000Slice1
-  · exact Row024From000Slice2
-  · exact Row024From000Slice3
-  · exact Row024From000Slice4
-
-theorem Row024From000Check : ∀ j : Fin 95, 24 ≤ j.val + 0 → Row024From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 24) Row024From000Tail j hupper
-
+noncomputable def Row024From000Shapes : Array (CheckedGluingTemplate root) := #[
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template114,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template114,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template114,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template115,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template115,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template115,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template115,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template115,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template116,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template116,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template116,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template116,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template116,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template118,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template119,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template118,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template119,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template118,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template119,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template119,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template120,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template120,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template120,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template120,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template120,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template121,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template121,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template121,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template121,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template121,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template123,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template123,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template123,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template123,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template123,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template127,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template127,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template127]
 
 theorem Row024From000OK (j : Fin 95) (hupper : 24 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 24).val] = some F ∧
       decodeFlag root block.flags[(Row024From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row024From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row024From000Check j hupper)
+  FastGluing.row block root sharedMark (blockIndex 24) Row024From000Column rootTree
+    24 0 Row024From000Shapes Row024From000Witnesses Row024From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 
 set_option maxRecDepth 50000
@@ -754,686 +171,110 @@ noncomputable def Row025From000Witnesses : Array (List (VerifiedReplayKey × Che
 noncomputable def Row025From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row025From000Claim (j : Fin 95) : Prop :=
-    treeMaskGluingCellOK block root (blockIndex 25) (Row025From000Column j)
-      (flagsPresent _) (flagsPresent _)
-      (Row025From000Witnesses[j.val]?.getD []) (Row025From000[j.val]?.getD ([], [])).1 = true
-
-theorem Row025From000Slice0Cell0 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice0Cell1 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template129
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice0Cell2 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice0Cell3 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice0Cell4 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice0Cell5 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice0Cell6 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice0Cell7 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark32 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice0Cell8 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark33 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice0Cell9 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark34 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice0Cell10 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark35 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice0Cell11 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark36 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice0Cell12 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark37 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice0Cell13 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark38 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice0Cell14 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark39 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice0Cell15 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark40 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice0 : ∀ j : Fin (indexSliceWidth 70 (0 : Fin ((70 + 15) / 16))),
-    Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (0 : Fin ((70 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row025From000Slice0Cell0
-  · exact Row025From000Slice0Cell1
-  · exact Row025From000Slice0Cell2
-  · exact Row025From000Slice0Cell3
-  · exact Row025From000Slice0Cell4
-  · exact Row025From000Slice0Cell5
-  · exact Row025From000Slice0Cell6
-  · exact Row025From000Slice0Cell7
-  · exact Row025From000Slice0Cell8
-  · exact Row025From000Slice0Cell9
-  · exact Row025From000Slice0Cell10
-  · exact Row025From000Slice0Cell11
-  · exact Row025From000Slice0Cell12
-  · exact Row025From000Slice0Cell13
-  · exact Row025From000Slice0Cell14
-  · exact Row025From000Slice0Cell15
-
-theorem Row025From000Slice1Cell0 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark41 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice1Cell1 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark42 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice1Cell2 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark43 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice1Cell3 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark44 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice1Cell4 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark45 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template133
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice1Cell5 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark46 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice1Cell6 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark47 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template133
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice1Cell7 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark48 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice1Cell8 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark49 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template133
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice1Cell9 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark50 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice1Cell10 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark51 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice1Cell11 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark52 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice1Cell12 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark53 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice1Cell13 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark54 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice1Cell14 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark55 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice1Cell15 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark56 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice1 : ∀ j : Fin (indexSliceWidth 70 (1 : Fin ((70 + 15) / 16))),
-    Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (1 : Fin ((70 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row025From000Slice1Cell0
-  · exact Row025From000Slice1Cell1
-  · exact Row025From000Slice1Cell2
-  · exact Row025From000Slice1Cell3
-  · exact Row025From000Slice1Cell4
-  · exact Row025From000Slice1Cell5
-  · exact Row025From000Slice1Cell6
-  · exact Row025From000Slice1Cell7
-  · exact Row025From000Slice1Cell8
-  · exact Row025From000Slice1Cell9
-  · exact Row025From000Slice1Cell10
-  · exact Row025From000Slice1Cell11
-  · exact Row025From000Slice1Cell12
-  · exact Row025From000Slice1Cell13
-  · exact Row025From000Slice1Cell14
-  · exact Row025From000Slice1Cell15
-
-theorem Row025From000Slice2Cell0 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark57 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice2Cell1 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark58 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice2Cell2 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark59 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice2Cell3 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark60 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice2Cell4 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark61 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice2Cell5 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark62 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice2Cell6 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark63 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice2Cell7 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark64 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice2Cell8 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark65 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice2Cell9 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark66 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice2Cell10 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark67 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice2Cell11 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark68 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice2Cell12 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark69 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice2Cell13 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark70 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice2Cell14 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark71 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice2Cell15 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark72 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice2 : ∀ j : Fin (indexSliceWidth 70 (2 : Fin ((70 + 15) / 16))),
-    Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (2 : Fin ((70 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row025From000Slice2Cell0
-  · exact Row025From000Slice2Cell1
-  · exact Row025From000Slice2Cell2
-  · exact Row025From000Slice2Cell3
-  · exact Row025From000Slice2Cell4
-  · exact Row025From000Slice2Cell5
-  · exact Row025From000Slice2Cell6
-  · exact Row025From000Slice2Cell7
-  · exact Row025From000Slice2Cell8
-  · exact Row025From000Slice2Cell9
-  · exact Row025From000Slice2Cell10
-  · exact Row025From000Slice2Cell11
-  · exact Row025From000Slice2Cell12
-  · exact Row025From000Slice2Cell13
-  · exact Row025From000Slice2Cell14
-  · exact Row025From000Slice2Cell15
-
-theorem Row025From000Slice3Cell0 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark73 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice3Cell1 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark74 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice3Cell2 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark75 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice3Cell3 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark76 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice3Cell4 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark77 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice3Cell5 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark78 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice3Cell6 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark79 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice3Cell7 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark80 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice3Cell8 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark81 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice3Cell9 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark82 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice3Cell10 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark83 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice3Cell11 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark84 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice3Cell12 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark85 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice3Cell13 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark86 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice3Cell14 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark87 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice3Cell15 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark88 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice3 : ∀ j : Fin (indexSliceWidth 70 (3 : Fin ((70 + 15) / 16))),
-    Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (3 : Fin ((70 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row025From000Slice3Cell0
-  · exact Row025From000Slice3Cell1
-  · exact Row025From000Slice3Cell2
-  · exact Row025From000Slice3Cell3
-  · exact Row025From000Slice3Cell4
-  · exact Row025From000Slice3Cell5
-  · exact Row025From000Slice3Cell6
-  · exact Row025From000Slice3Cell7
-  · exact Row025From000Slice3Cell8
-  · exact Row025From000Slice3Cell9
-  · exact Row025From000Slice3Cell10
-  · exact Row025From000Slice3Cell11
-  · exact Row025From000Slice3Cell12
-  · exact Row025From000Slice3Cell13
-  · exact Row025From000Slice3Cell14
-  · exact Row025From000Slice3Cell15
-
-theorem Row025From000Slice4Cell0 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark89 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice4Cell1 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark90 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice4Cell2 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark91 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice4Cell3 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark92 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template142
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice4Cell4 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark93 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template142
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice4Cell5 : Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 25) (Row025From000Column (indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark25 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark94 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template142
-      (Row025From000Witnesses[(indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row025From000[(indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row025From000Slice4 : ∀ j : Fin (indexSliceWidth 70 (4 : Fin ((70 + 15) / 16))),
-    Row025From000Claim (indexAfter (n := 95) 25 (indexFromSlice (4 : Fin ((70 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row025From000Slice4Cell0
-  · exact Row025From000Slice4Cell1
-  · exact Row025From000Slice4Cell2
-  · exact Row025From000Slice4Cell3
-  · exact Row025From000Slice4Cell4
-  · exact Row025From000Slice4Cell5
-
-theorem Row025From000Tail : ∀ j : Fin 70, Row025From000Claim (indexAfter (n := 95) 25 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row025From000Slice0
-  · exact Row025From000Slice1
-  · exact Row025From000Slice2
-  · exact Row025From000Slice3
-  · exact Row025From000Slice4
-
-theorem Row025From000Check : ∀ j : Fin 95, 25 ≤ j.val + 0 → Row025From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 25) Row025From000Tail j hupper
-
+noncomputable def Row025From000Shapes : Array (CheckedGluingTemplate root) := #[
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template129,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template133,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template133,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template133,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template142,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template142,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template142]
 
 theorem Row025From000OK (j : Fin 95) (hupper : 25 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 25).val] = some F ∧
       decodeFlag root block.flags[(Row025From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row025From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row025From000Check j hupper)
+  FastGluing.row block root sharedMark (blockIndex 25) Row025From000Column rootTree
+    25 0 Row025From000Shapes Row025From000Witnesses Row025From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 end EN.Certificate.ReplayGluingRows.Block324.Rows024From000
 end
@@ -1454,677 +295,110 @@ noncomputable def Row026From000Witnesses : Array (List (VerifiedReplayKey × Che
 noncomputable def Row026From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row026From000Claim (j : Fin 95) : Prop :=
-    treeMaskGluingCellOK block root (blockIndex 26) (Row026From000Column j)
-      (flagsPresent _) (flagsPresent _)
-      (Row026From000Witnesses[j.val]?.getD []) (Row026From000[j.val]?.getD ([], [])).1 = true
-
-theorem Row026From000Slice0Cell0 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice0Cell1 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template114
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice0Cell2 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template114
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice0Cell3 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template115
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice0Cell4 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template115
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice0Cell5 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template115
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice0Cell6 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark32 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template115
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice0Cell7 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark33 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template115
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice0Cell8 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark34 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template116
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice0Cell9 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark35 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template116
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice0Cell10 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark36 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template116
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice0Cell11 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark37 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template116
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice0Cell12 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark38 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template116
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice0Cell13 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark39 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice0Cell14 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark40 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice0Cell15 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark41 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice0 : ∀ j : Fin (indexSliceWidth 69 (0 : Fin ((69 + 15) / 16))),
-    Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (0 : Fin ((69 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row026From000Slice0Cell0
-  · exact Row026From000Slice0Cell1
-  · exact Row026From000Slice0Cell2
-  · exact Row026From000Slice0Cell3
-  · exact Row026From000Slice0Cell4
-  · exact Row026From000Slice0Cell5
-  · exact Row026From000Slice0Cell6
-  · exact Row026From000Slice0Cell7
-  · exact Row026From000Slice0Cell8
-  · exact Row026From000Slice0Cell9
-  · exact Row026From000Slice0Cell10
-  · exact Row026From000Slice0Cell11
-  · exact Row026From000Slice0Cell12
-  · exact Row026From000Slice0Cell13
-  · exact Row026From000Slice0Cell14
-  · exact Row026From000Slice0Cell15
-
-theorem Row026From000Slice1Cell0 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark42 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice1Cell1 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark43 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice1Cell2 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark44 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice1Cell3 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark45 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template118
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice1Cell4 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark46 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template119
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice1Cell5 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark47 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template118
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice1Cell6 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark48 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template119
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice1Cell7 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark49 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template118
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice1Cell8 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark50 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template119
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice1Cell9 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark51 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template119
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice1Cell10 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark52 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template120
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice1Cell11 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark53 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template120
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice1Cell12 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark54 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template120
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice1Cell13 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark55 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template120
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice1Cell14 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark56 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template120
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice1Cell15 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark57 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template121
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice1 : ∀ j : Fin (indexSliceWidth 69 (1 : Fin ((69 + 15) / 16))),
-    Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (1 : Fin ((69 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row026From000Slice1Cell0
-  · exact Row026From000Slice1Cell1
-  · exact Row026From000Slice1Cell2
-  · exact Row026From000Slice1Cell3
-  · exact Row026From000Slice1Cell4
-  · exact Row026From000Slice1Cell5
-  · exact Row026From000Slice1Cell6
-  · exact Row026From000Slice1Cell7
-  · exact Row026From000Slice1Cell8
-  · exact Row026From000Slice1Cell9
-  · exact Row026From000Slice1Cell10
-  · exact Row026From000Slice1Cell11
-  · exact Row026From000Slice1Cell12
-  · exact Row026From000Slice1Cell13
-  · exact Row026From000Slice1Cell14
-  · exact Row026From000Slice1Cell15
-
-theorem Row026From000Slice2Cell0 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark58 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template121
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice2Cell1 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark59 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template121
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice2Cell2 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark60 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template121
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice2Cell3 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark61 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template121
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice2Cell4 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark62 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice2Cell5 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark63 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice2Cell6 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark64 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice2Cell7 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark65 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice2Cell8 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark66 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice2Cell9 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark67 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice2Cell10 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark68 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template123
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice2Cell11 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark69 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template123
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice2Cell12 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark70 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template123
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice2Cell13 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark71 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template123
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice2Cell14 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark72 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template123
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice2Cell15 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark73 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice2 : ∀ j : Fin (indexSliceWidth 69 (2 : Fin ((69 + 15) / 16))),
-    Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (2 : Fin ((69 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row026From000Slice2Cell0
-  · exact Row026From000Slice2Cell1
-  · exact Row026From000Slice2Cell2
-  · exact Row026From000Slice2Cell3
-  · exact Row026From000Slice2Cell4
-  · exact Row026From000Slice2Cell5
-  · exact Row026From000Slice2Cell6
-  · exact Row026From000Slice2Cell7
-  · exact Row026From000Slice2Cell8
-  · exact Row026From000Slice2Cell9
-  · exact Row026From000Slice2Cell10
-  · exact Row026From000Slice2Cell11
-  · exact Row026From000Slice2Cell12
-  · exact Row026From000Slice2Cell13
-  · exact Row026From000Slice2Cell14
-  · exact Row026From000Slice2Cell15
-
-theorem Row026From000Slice3Cell0 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark74 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice3Cell1 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark75 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice3Cell2 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark76 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice3Cell3 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark77 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice3Cell4 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark78 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice3Cell5 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark79 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice3Cell6 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark80 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice3Cell7 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark81 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice3Cell8 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark82 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice3Cell9 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark83 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice3Cell10 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark84 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice3Cell11 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark85 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice3Cell12 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark86 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice3Cell13 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark87 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice3Cell14 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark88 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice3Cell15 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark89 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice3 : ∀ j : Fin (indexSliceWidth 69 (3 : Fin ((69 + 15) / 16))),
-    Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (3 : Fin ((69 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row026From000Slice3Cell0
-  · exact Row026From000Slice3Cell1
-  · exact Row026From000Slice3Cell2
-  · exact Row026From000Slice3Cell3
-  · exact Row026From000Slice3Cell4
-  · exact Row026From000Slice3Cell5
-  · exact Row026From000Slice3Cell6
-  · exact Row026From000Slice3Cell7
-  · exact Row026From000Slice3Cell8
-  · exact Row026From000Slice3Cell9
-  · exact Row026From000Slice3Cell10
-  · exact Row026From000Slice3Cell11
-  · exact Row026From000Slice3Cell12
-  · exact Row026From000Slice3Cell13
-  · exact Row026From000Slice3Cell14
-  · exact Row026From000Slice3Cell15
-
-theorem Row026From000Slice4Cell0 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark90 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice4Cell1 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark91 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice4Cell2 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark92 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template127
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice4Cell3 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark93 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template127
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice4Cell4 : Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 26) (Row026From000Column (indexAfter (n := 95) 26 (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark26 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark94 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template127
-      (Row026From000Witnesses[(indexAfter (n := 95) 26 (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row026From000[(indexAfter (n := 95) 26 (indexFromSlice (4 : Fin ((69 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row026From000Slice4 : ∀ j : Fin (indexSliceWidth 69 (4 : Fin ((69 + 15) / 16))),
-    Row026From000Claim (indexAfter (n := 95) 26 (indexFromSlice (4 : Fin ((69 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row026From000Slice4Cell0
-  · exact Row026From000Slice4Cell1
-  · exact Row026From000Slice4Cell2
-  · exact Row026From000Slice4Cell3
-  · exact Row026From000Slice4Cell4
-
-theorem Row026From000Tail : ∀ j : Fin 69, Row026From000Claim (indexAfter (n := 95) 26 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row026From000Slice0
-  · exact Row026From000Slice1
-  · exact Row026From000Slice2
-  · exact Row026From000Slice3
-  · exact Row026From000Slice4
-
-theorem Row026From000Check : ∀ j : Fin 95, 26 ≤ j.val + 0 → Row026From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 26) Row026From000Tail j hupper
-
+noncomputable def Row026From000Shapes : Array (CheckedGluingTemplate root) := #[
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template113,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template114,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template114,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template115,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template115,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template115,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template115,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template115,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template116,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template116,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template116,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template116,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template116,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template117,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template118,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template119,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template118,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template119,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template118,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template119,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template119,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template120,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template120,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template120,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template120,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template120,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template121,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template121,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template121,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template121,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template121,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template122,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template123,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template123,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template123,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template123,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template123,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template124,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template125,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template126,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template127,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template127,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0003.template127]
 
 theorem Row026From000OK (j : Fin 95) (hupper : 26 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 26).val] = some F ∧
       decodeFlag root block.flags[(Row026From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row026From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row026From000Check j hupper)
+  FastGluing.row block root sharedMark (blockIndex 26) Row026From000Column rootTree
+    26 0 Row026From000Shapes Row026From000Witnesses Row026From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 
 set_option maxRecDepth 50000
@@ -2137,668 +411,110 @@ noncomputable def Row027From000Witnesses : Array (List (VerifiedReplayKey × Che
 noncomputable def Row027From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row027From000Claim (j : Fin 95) : Prop :=
-    treeMaskGluingCellOK block root (blockIndex 27) (Row027From000Column j)
-      (flagsPresent _) (flagsPresent _)
-      (Row027From000Witnesses[j.val]?.getD []) (Row027From000[j.val]?.getD ([], [])).1 = true
-
-theorem Row027From000Slice0Cell0 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice0Cell1 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice0Cell2 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice0Cell3 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice0Cell4 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice0Cell5 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark32 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice0Cell6 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark33 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice0Cell7 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark34 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice0Cell8 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark35 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice0Cell9 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark36 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice0Cell10 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark37 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice0Cell11 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark38 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice0Cell12 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark39 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice0Cell13 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark40 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice0Cell14 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark41 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice0Cell15 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark42 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice0 : ∀ j : Fin (indexSliceWidth 68 (0 : Fin ((68 + 15) / 16))),
-    Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (0 : Fin ((68 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row027From000Slice0Cell0
-  · exact Row027From000Slice0Cell1
-  · exact Row027From000Slice0Cell2
-  · exact Row027From000Slice0Cell3
-  · exact Row027From000Slice0Cell4
-  · exact Row027From000Slice0Cell5
-  · exact Row027From000Slice0Cell6
-  · exact Row027From000Slice0Cell7
-  · exact Row027From000Slice0Cell8
-  · exact Row027From000Slice0Cell9
-  · exact Row027From000Slice0Cell10
-  · exact Row027From000Slice0Cell11
-  · exact Row027From000Slice0Cell12
-  · exact Row027From000Slice0Cell13
-  · exact Row027From000Slice0Cell14
-  · exact Row027From000Slice0Cell15
-
-theorem Row027From000Slice1Cell0 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark43 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice1Cell1 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark44 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice1Cell2 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark45 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template133
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice1Cell3 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark46 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice1Cell4 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark47 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template133
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice1Cell5 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark48 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice1Cell6 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark49 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template133
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice1Cell7 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark50 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice1Cell8 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark51 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice1Cell9 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark52 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice1Cell10 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark53 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice1Cell11 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark54 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice1Cell12 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark55 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice1Cell13 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark56 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice1Cell14 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark57 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice1Cell15 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark58 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice1 : ∀ j : Fin (indexSliceWidth 68 (1 : Fin ((68 + 15) / 16))),
-    Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (1 : Fin ((68 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row027From000Slice1Cell0
-  · exact Row027From000Slice1Cell1
-  · exact Row027From000Slice1Cell2
-  · exact Row027From000Slice1Cell3
-  · exact Row027From000Slice1Cell4
-  · exact Row027From000Slice1Cell5
-  · exact Row027From000Slice1Cell6
-  · exact Row027From000Slice1Cell7
-  · exact Row027From000Slice1Cell8
-  · exact Row027From000Slice1Cell9
-  · exact Row027From000Slice1Cell10
-  · exact Row027From000Slice1Cell11
-  · exact Row027From000Slice1Cell12
-  · exact Row027From000Slice1Cell13
-  · exact Row027From000Slice1Cell14
-  · exact Row027From000Slice1Cell15
-
-theorem Row027From000Slice2Cell0 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark59 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice2Cell1 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark60 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice2Cell2 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark61 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice2Cell3 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark62 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice2Cell4 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark63 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice2Cell5 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark64 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice2Cell6 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark65 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice2Cell7 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark66 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice2Cell8 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark67 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice2Cell9 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark68 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice2Cell10 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark69 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice2Cell11 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark70 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice2Cell12 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark71 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice2Cell13 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark72 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice2Cell14 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark73 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice2Cell15 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark74 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice2 : ∀ j : Fin (indexSliceWidth 68 (2 : Fin ((68 + 15) / 16))),
-    Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (2 : Fin ((68 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row027From000Slice2Cell0
-  · exact Row027From000Slice2Cell1
-  · exact Row027From000Slice2Cell2
-  · exact Row027From000Slice2Cell3
-  · exact Row027From000Slice2Cell4
-  · exact Row027From000Slice2Cell5
-  · exact Row027From000Slice2Cell6
-  · exact Row027From000Slice2Cell7
-  · exact Row027From000Slice2Cell8
-  · exact Row027From000Slice2Cell9
-  · exact Row027From000Slice2Cell10
-  · exact Row027From000Slice2Cell11
-  · exact Row027From000Slice2Cell12
-  · exact Row027From000Slice2Cell13
-  · exact Row027From000Slice2Cell14
-  · exact Row027From000Slice2Cell15
-
-theorem Row027From000Slice3Cell0 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark75 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice3Cell1 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark76 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice3Cell2 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark77 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice3Cell3 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark78 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice3Cell4 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark79 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice3Cell5 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark80 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice3Cell6 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark81 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice3Cell7 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark82 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice3Cell8 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark83 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice3Cell9 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark84 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice3Cell10 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark85 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice3Cell11 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark86 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice3Cell12 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark87 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice3Cell13 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark88 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice3Cell14 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark89 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice3Cell15 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark90 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice3 : ∀ j : Fin (indexSliceWidth 68 (3 : Fin ((68 + 15) / 16))),
-    Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (3 : Fin ((68 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row027From000Slice3Cell0
-  · exact Row027From000Slice3Cell1
-  · exact Row027From000Slice3Cell2
-  · exact Row027From000Slice3Cell3
-  · exact Row027From000Slice3Cell4
-  · exact Row027From000Slice3Cell5
-  · exact Row027From000Slice3Cell6
-  · exact Row027From000Slice3Cell7
-  · exact Row027From000Slice3Cell8
-  · exact Row027From000Slice3Cell9
-  · exact Row027From000Slice3Cell10
-  · exact Row027From000Slice3Cell11
-  · exact Row027From000Slice3Cell12
-  · exact Row027From000Slice3Cell13
-  · exact Row027From000Slice3Cell14
-  · exact Row027From000Slice3Cell15
-
-theorem Row027From000Slice4Cell0 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (4 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (4 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark91 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (4 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (4 : Fin ((68 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice4Cell1 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (4 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (4 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark92 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template142
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (4 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (4 : Fin ((68 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice4Cell2 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (4 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (4 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark93 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template142
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (4 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (4 : Fin ((68 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice4Cell3 : Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (4 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 27) (Row027From000Column (indexAfter (n := 95) 27 (indexFromSlice (4 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark27 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark94 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template142
-      (Row027From000Witnesses[(indexAfter (n := 95) 27 (indexFromSlice (4 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row027From000[(indexAfter (n := 95) 27 (indexFromSlice (4 : Fin ((68 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row027From000Slice4 : ∀ j : Fin (indexSliceWidth 68 (4 : Fin ((68 + 15) / 16))),
-    Row027From000Claim (indexAfter (n := 95) 27 (indexFromSlice (4 : Fin ((68 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row027From000Slice4Cell0
-  · exact Row027From000Slice4Cell1
-  · exact Row027From000Slice4Cell2
-  · exact Row027From000Slice4Cell3
-
-theorem Row027From000Tail : ∀ j : Fin 68, Row027From000Claim (indexAfter (n := 95) 27 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row027From000Slice0
-  · exact Row027From000Slice1
-  · exact Row027From000Slice2
-  · exact Row027From000Slice3
-  · exact Row027From000Slice4
-
-theorem Row027From000Check : ∀ j : Fin 95, 27 ≤ j.val + 0 → Row027From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 27) Row027From000Tail j hupper
-
+noncomputable def Row027From000Shapes : Array (CheckedGluingTemplate root) := #[
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template133,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template133,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template133,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template142,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template142,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template142]
 
 theorem Row027From000OK (j : Fin 95) (hupper : 27 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 27).val] = some F ∧
       decodeFlag root block.flags[(Row027From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row027From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row027From000Check j hupper)
+  FastGluing.row block root sharedMark (blockIndex 27) Row027From000Column rootTree
+    27 0 Row027From000Shapes Row027From000Witnesses Row027From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 end EN.Certificate.ReplayGluingRows.Block324.Rows024From000
 end
@@ -2819,659 +535,110 @@ noncomputable def Row028From000Witnesses : Array (List (VerifiedReplayKey × Che
 noncomputable def Row028From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row028From000Claim (j : Fin 95) : Prop :=
-    treeMaskGluingCellOK block root (blockIndex 28) (Row028From000Column j)
-      (flagsPresent _) (flagsPresent _)
-      (Row028From000Witnesses[j.val]?.getD []) (Row028From000[j.val]?.getD ([], [])).1 = true
-
-theorem Row028From000Slice0Cell0 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice0Cell1 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice0Cell2 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice0Cell3 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice0Cell4 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark32 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice0Cell5 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark33 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice0Cell6 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark34 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice0Cell7 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark35 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice0Cell8 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark36 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice0Cell9 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark37 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice0Cell10 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark38 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice0Cell11 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark39 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice0Cell12 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark40 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice0Cell13 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark41 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice0Cell14 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark42 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice0Cell15 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark43 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice0 : ∀ j : Fin (indexSliceWidth 67 (0 : Fin ((67 + 15) / 16))),
-    Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (0 : Fin ((67 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row028From000Slice0Cell0
-  · exact Row028From000Slice0Cell1
-  · exact Row028From000Slice0Cell2
-  · exact Row028From000Slice0Cell3
-  · exact Row028From000Slice0Cell4
-  · exact Row028From000Slice0Cell5
-  · exact Row028From000Slice0Cell6
-  · exact Row028From000Slice0Cell7
-  · exact Row028From000Slice0Cell8
-  · exact Row028From000Slice0Cell9
-  · exact Row028From000Slice0Cell10
-  · exact Row028From000Slice0Cell11
-  · exact Row028From000Slice0Cell12
-  · exact Row028From000Slice0Cell13
-  · exact Row028From000Slice0Cell14
-  · exact Row028From000Slice0Cell15
-
-theorem Row028From000Slice1Cell0 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark44 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice1Cell1 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark45 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template133
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice1Cell2 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark46 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice1Cell3 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark47 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template133
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice1Cell4 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark48 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice1Cell5 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark49 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template133
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice1Cell6 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark50 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice1Cell7 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark51 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice1Cell8 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark52 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice1Cell9 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark53 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice1Cell10 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark54 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice1Cell11 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark55 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice1Cell12 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark56 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice1Cell13 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark57 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice1Cell14 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark58 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice1Cell15 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark59 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice1 : ∀ j : Fin (indexSliceWidth 67 (1 : Fin ((67 + 15) / 16))),
-    Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (1 : Fin ((67 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row028From000Slice1Cell0
-  · exact Row028From000Slice1Cell1
-  · exact Row028From000Slice1Cell2
-  · exact Row028From000Slice1Cell3
-  · exact Row028From000Slice1Cell4
-  · exact Row028From000Slice1Cell5
-  · exact Row028From000Slice1Cell6
-  · exact Row028From000Slice1Cell7
-  · exact Row028From000Slice1Cell8
-  · exact Row028From000Slice1Cell9
-  · exact Row028From000Slice1Cell10
-  · exact Row028From000Slice1Cell11
-  · exact Row028From000Slice1Cell12
-  · exact Row028From000Slice1Cell13
-  · exact Row028From000Slice1Cell14
-  · exact Row028From000Slice1Cell15
-
-theorem Row028From000Slice2Cell0 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark60 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice2Cell1 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark61 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice2Cell2 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark62 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice2Cell3 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark63 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice2Cell4 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark64 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice2Cell5 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark65 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice2Cell6 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark66 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice2Cell7 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark67 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice2Cell8 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark68 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice2Cell9 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark69 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice2Cell10 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark70 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice2Cell11 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark71 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice2Cell12 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark72 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice2Cell13 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark73 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice2Cell14 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark74 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice2Cell15 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark75 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice2 : ∀ j : Fin (indexSliceWidth 67 (2 : Fin ((67 + 15) / 16))),
-    Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (2 : Fin ((67 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row028From000Slice2Cell0
-  · exact Row028From000Slice2Cell1
-  · exact Row028From000Slice2Cell2
-  · exact Row028From000Slice2Cell3
-  · exact Row028From000Slice2Cell4
-  · exact Row028From000Slice2Cell5
-  · exact Row028From000Slice2Cell6
-  · exact Row028From000Slice2Cell7
-  · exact Row028From000Slice2Cell8
-  · exact Row028From000Slice2Cell9
-  · exact Row028From000Slice2Cell10
-  · exact Row028From000Slice2Cell11
-  · exact Row028From000Slice2Cell12
-  · exact Row028From000Slice2Cell13
-  · exact Row028From000Slice2Cell14
-  · exact Row028From000Slice2Cell15
-
-theorem Row028From000Slice3Cell0 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark76 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice3Cell1 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark77 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice3Cell2 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark78 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice3Cell3 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark79 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice3Cell4 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark80 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice3Cell5 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark81 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice3Cell6 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark82 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice3Cell7 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark83 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice3Cell8 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark84 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice3Cell9 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark85 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice3Cell10 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark86 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice3Cell11 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark87 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice3Cell12 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark88 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice3Cell13 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark89 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice3Cell14 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark90 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice3Cell15 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark91 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice3 : ∀ j : Fin (indexSliceWidth 67 (3 : Fin ((67 + 15) / 16))),
-    Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (3 : Fin ((67 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row028From000Slice3Cell0
-  · exact Row028From000Slice3Cell1
-  · exact Row028From000Slice3Cell2
-  · exact Row028From000Slice3Cell3
-  · exact Row028From000Slice3Cell4
-  · exact Row028From000Slice3Cell5
-  · exact Row028From000Slice3Cell6
-  · exact Row028From000Slice3Cell7
-  · exact Row028From000Slice3Cell8
-  · exact Row028From000Slice3Cell9
-  · exact Row028From000Slice3Cell10
-  · exact Row028From000Slice3Cell11
-  · exact Row028From000Slice3Cell12
-  · exact Row028From000Slice3Cell13
-  · exact Row028From000Slice3Cell14
-  · exact Row028From000Slice3Cell15
-
-theorem Row028From000Slice4Cell0 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (4 : Fin ((67 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (4 : Fin ((67 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark92 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template142
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (4 : Fin ((67 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (4 : Fin ((67 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice4Cell1 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (4 : Fin ((67 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (4 : Fin ((67 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark93 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template142
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (4 : Fin ((67 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (4 : Fin ((67 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice4Cell2 : Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (4 : Fin ((67 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 28) (Row028From000Column (indexAfter (n := 95) 28 (indexFromSlice (4 : Fin ((67 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark28 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark94 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template142
-      (Row028From000Witnesses[(indexAfter (n := 95) 28 (indexFromSlice (4 : Fin ((67 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row028From000[(indexAfter (n := 95) 28 (indexFromSlice (4 : Fin ((67 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row028From000Slice4 : ∀ j : Fin (indexSliceWidth 67 (4 : Fin ((67 + 15) / 16))),
-    Row028From000Claim (indexAfter (n := 95) 28 (indexFromSlice (4 : Fin ((67 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row028From000Slice4Cell0
-  · exact Row028From000Slice4Cell1
-  · exact Row028From000Slice4Cell2
-
-theorem Row028From000Tail : ∀ j : Fin 67, Row028From000Claim (indexAfter (n := 95) 28 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row028From000Slice0
-  · exact Row028From000Slice1
-  · exact Row028From000Slice2
-  · exact Row028From000Slice3
-  · exact Row028From000Slice4
-
-theorem Row028From000Check : ∀ j : Fin 95, 28 ≤ j.val + 0 → Row028From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 28) Row028From000Tail j hupper
-
+noncomputable def Row028From000Shapes : Array (CheckedGluingTemplate root) := #[
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template128,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template130,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template131,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template132,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template133,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template133,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template133,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template134,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template135,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template136,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template137,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template138,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template139,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template140,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template141,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template142,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template142,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template142]
 
 theorem Row028From000OK (j : Fin 95) (hupper : 28 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 28).val] = some F ∧
       decodeFlag root block.flags[(Row028From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row028From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row028From000Check j hupper)
+  FastGluing.row block root sharedMark (blockIndex 28) Row028From000Column rootTree
+    28 0 Row028From000Shapes Row028From000Witnesses Row028From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 
 set_option maxRecDepth 50000
@@ -3484,650 +651,110 @@ noncomputable def Row029From000Witnesses : Array (List (VerifiedReplayKey × Che
 noncomputable def Row029From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row029From000Claim (j : Fin 95) : Prop :=
-    treeMaskGluingCellOK block root (blockIndex 29) (Row029From000Column j)
-      (flagsPresent _) (flagsPresent _)
-      (Row029From000Witnesses[j.val]?.getD []) (Row029From000[j.val]?.getD ([], [])).1 = true
-
-theorem Row029From000Slice0Cell0 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice0Cell1 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice0Cell2 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice0Cell3 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark32 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice0Cell4 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark33 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice0Cell5 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark34 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice0Cell6 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark35 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice0Cell7 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark36 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice0Cell8 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark37 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice0Cell9 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark38 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice0Cell10 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark39 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice0Cell11 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark40 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice0Cell12 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark41 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice0Cell13 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark42 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice0Cell14 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark43 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice0Cell15 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark44 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice0 : ∀ j : Fin (indexSliceWidth 66 (0 : Fin ((66 + 15) / 16))),
-    Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (0 : Fin ((66 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row029From000Slice0Cell0
-  · exact Row029From000Slice0Cell1
-  · exact Row029From000Slice0Cell2
-  · exact Row029From000Slice0Cell3
-  · exact Row029From000Slice0Cell4
-  · exact Row029From000Slice0Cell5
-  · exact Row029From000Slice0Cell6
-  · exact Row029From000Slice0Cell7
-  · exact Row029From000Slice0Cell8
-  · exact Row029From000Slice0Cell9
-  · exact Row029From000Slice0Cell10
-  · exact Row029From000Slice0Cell11
-  · exact Row029From000Slice0Cell12
-  · exact Row029From000Slice0Cell13
-  · exact Row029From000Slice0Cell14
-  · exact Row029From000Slice0Cell15
-
-theorem Row029From000Slice1Cell0 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark45 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template146
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice1Cell1 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark46 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice1Cell2 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark47 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template146
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice1Cell3 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark48 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice1Cell4 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark49 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template146
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice1Cell5 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark50 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice1Cell6 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark51 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice1Cell7 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark52 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice1Cell8 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark53 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice1Cell9 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark54 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice1Cell10 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark55 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice1Cell11 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark56 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice1Cell12 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark57 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice1Cell13 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark58 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice1Cell14 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark59 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice1Cell15 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark60 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice1 : ∀ j : Fin (indexSliceWidth 66 (1 : Fin ((66 + 15) / 16))),
-    Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (1 : Fin ((66 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row029From000Slice1Cell0
-  · exact Row029From000Slice1Cell1
-  · exact Row029From000Slice1Cell2
-  · exact Row029From000Slice1Cell3
-  · exact Row029From000Slice1Cell4
-  · exact Row029From000Slice1Cell5
-  · exact Row029From000Slice1Cell6
-  · exact Row029From000Slice1Cell7
-  · exact Row029From000Slice1Cell8
-  · exact Row029From000Slice1Cell9
-  · exact Row029From000Slice1Cell10
-  · exact Row029From000Slice1Cell11
-  · exact Row029From000Slice1Cell12
-  · exact Row029From000Slice1Cell13
-  · exact Row029From000Slice1Cell14
-  · exact Row029From000Slice1Cell15
-
-theorem Row029From000Slice2Cell0 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark61 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice2Cell1 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark62 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice2Cell2 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark63 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice2Cell3 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark64 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice2Cell4 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark65 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice2Cell5 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark66 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice2Cell6 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark67 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice2Cell7 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark68 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice2Cell8 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark69 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice2Cell9 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark70 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice2Cell10 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark71 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice2Cell11 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark72 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice2Cell12 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark73 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice2Cell13 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark74 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice2Cell14 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark75 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice2Cell15 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark76 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice2 : ∀ j : Fin (indexSliceWidth 66 (2 : Fin ((66 + 15) / 16))),
-    Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (2 : Fin ((66 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row029From000Slice2Cell0
-  · exact Row029From000Slice2Cell1
-  · exact Row029From000Slice2Cell2
-  · exact Row029From000Slice2Cell3
-  · exact Row029From000Slice2Cell4
-  · exact Row029From000Slice2Cell5
-  · exact Row029From000Slice2Cell6
-  · exact Row029From000Slice2Cell7
-  · exact Row029From000Slice2Cell8
-  · exact Row029From000Slice2Cell9
-  · exact Row029From000Slice2Cell10
-  · exact Row029From000Slice2Cell11
-  · exact Row029From000Slice2Cell12
-  · exact Row029From000Slice2Cell13
-  · exact Row029From000Slice2Cell14
-  · exact Row029From000Slice2Cell15
-
-theorem Row029From000Slice3Cell0 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark77 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice3Cell1 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark78 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice3Cell2 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark79 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice3Cell3 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark80 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice3Cell4 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark81 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice3Cell5 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark82 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice3Cell6 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark83 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice3Cell7 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark84 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice3Cell8 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark85 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice3Cell9 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark86 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice3Cell10 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark87 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice3Cell11 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark88 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice3Cell12 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark89 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice3Cell13 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark90 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice3Cell14 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark91 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice3Cell15 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark92 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template155
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice3 : ∀ j : Fin (indexSliceWidth 66 (3 : Fin ((66 + 15) / 16))),
-    Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (3 : Fin ((66 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row029From000Slice3Cell0
-  · exact Row029From000Slice3Cell1
-  · exact Row029From000Slice3Cell2
-  · exact Row029From000Slice3Cell3
-  · exact Row029From000Slice3Cell4
-  · exact Row029From000Slice3Cell5
-  · exact Row029From000Slice3Cell6
-  · exact Row029From000Slice3Cell7
-  · exact Row029From000Slice3Cell8
-  · exact Row029From000Slice3Cell9
-  · exact Row029From000Slice3Cell10
-  · exact Row029From000Slice3Cell11
-  · exact Row029From000Slice3Cell12
-  · exact Row029From000Slice3Cell13
-  · exact Row029From000Slice3Cell14
-  · exact Row029From000Slice3Cell15
-
-theorem Row029From000Slice4Cell0 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (4 : Fin ((66 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (4 : Fin ((66 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark93 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template155
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (4 : Fin ((66 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (4 : Fin ((66 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice4Cell1 : Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (4 : Fin ((66 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 29) (Row029From000Column (indexAfter (n := 95) 29 (indexFromSlice (4 : Fin ((66 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark29 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark94 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template155
-      (Row029From000Witnesses[(indexAfter (n := 95) 29 (indexFromSlice (4 : Fin ((66 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row029From000[(indexAfter (n := 95) 29 (indexFromSlice (4 : Fin ((66 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row029From000Slice4 : ∀ j : Fin (indexSliceWidth 66 (4 : Fin ((66 + 15) / 16))),
-    Row029From000Claim (indexAfter (n := 95) 29 (indexFromSlice (4 : Fin ((66 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row029From000Slice4Cell0
-  · exact Row029From000Slice4Cell1
-
-theorem Row029From000Tail : ∀ j : Fin 66, Row029From000Claim (indexAfter (n := 95) 29 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row029From000Slice0
-  · exact Row029From000Slice1
-  · exact Row029From000Slice2
-  · exact Row029From000Slice3
-  · exact Row029From000Slice4
-
-theorem Row029From000Check : ∀ j : Fin 95, 29 ≤ j.val + 0 → Row029From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 29) Row029From000Tail j hupper
-
+noncomputable def Row029From000Shapes : Array (CheckedGluingTemplate root) := #[
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template146,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template146,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template146,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template155,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template155,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template155]
 
 theorem Row029From000OK (j : Fin 95) (hupper : 29 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 29).val] = some F ∧
       decodeFlag root block.flags[(Row029From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row029From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row029From000Check j hupper)
+  FastGluing.row block root sharedMark (blockIndex 29) Row029From000Column rootTree
+    29 0 Row029From000Shapes Row029From000Witnesses Row029From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 end EN.Certificate.ReplayGluingRows.Block324.Rows024From000
 end
@@ -4148,641 +775,110 @@ noncomputable def Row030From000Witnesses : Array (List (VerifiedReplayKey × Che
 noncomputable def Row030From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row030From000Claim (j : Fin 95) : Prop :=
-    treeMaskGluingCellOK block root (blockIndex 30) (Row030From000Column j)
-      (flagsPresent _) (flagsPresent _)
-      (Row030From000Witnesses[j.val]?.getD []) (Row030From000[j.val]?.getD ([], [])).1 = true
-
-theorem Row030From000Slice0Cell0 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice0Cell1 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice0Cell2 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark32 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice0Cell3 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark33 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice0Cell4 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark34 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice0Cell5 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark35 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice0Cell6 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark36 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice0Cell7 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark37 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice0Cell8 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark38 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice0Cell9 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark39 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice0Cell10 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark40 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice0Cell11 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark41 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice0Cell12 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark42 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice0Cell13 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark43 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice0Cell14 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark44 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice0Cell15 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark45 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template146
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice0 : ∀ j : Fin (indexSliceWidth 65 (0 : Fin ((65 + 15) / 16))),
-    Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (0 : Fin ((65 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row030From000Slice0Cell0
-  · exact Row030From000Slice0Cell1
-  · exact Row030From000Slice0Cell2
-  · exact Row030From000Slice0Cell3
-  · exact Row030From000Slice0Cell4
-  · exact Row030From000Slice0Cell5
-  · exact Row030From000Slice0Cell6
-  · exact Row030From000Slice0Cell7
-  · exact Row030From000Slice0Cell8
-  · exact Row030From000Slice0Cell9
-  · exact Row030From000Slice0Cell10
-  · exact Row030From000Slice0Cell11
-  · exact Row030From000Slice0Cell12
-  · exact Row030From000Slice0Cell13
-  · exact Row030From000Slice0Cell14
-  · exact Row030From000Slice0Cell15
-
-theorem Row030From000Slice1Cell0 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark46 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice1Cell1 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark47 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template146
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice1Cell2 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark48 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice1Cell3 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark49 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template146
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice1Cell4 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark50 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice1Cell5 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark51 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice1Cell6 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark52 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice1Cell7 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark53 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice1Cell8 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark54 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice1Cell9 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark55 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice1Cell10 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark56 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice1Cell11 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark57 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice1Cell12 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark58 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice1Cell13 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark59 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice1Cell14 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark60 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice1Cell15 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark61 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice1 : ∀ j : Fin (indexSliceWidth 65 (1 : Fin ((65 + 15) / 16))),
-    Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (1 : Fin ((65 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row030From000Slice1Cell0
-  · exact Row030From000Slice1Cell1
-  · exact Row030From000Slice1Cell2
-  · exact Row030From000Slice1Cell3
-  · exact Row030From000Slice1Cell4
-  · exact Row030From000Slice1Cell5
-  · exact Row030From000Slice1Cell6
-  · exact Row030From000Slice1Cell7
-  · exact Row030From000Slice1Cell8
-  · exact Row030From000Slice1Cell9
-  · exact Row030From000Slice1Cell10
-  · exact Row030From000Slice1Cell11
-  · exact Row030From000Slice1Cell12
-  · exact Row030From000Slice1Cell13
-  · exact Row030From000Slice1Cell14
-  · exact Row030From000Slice1Cell15
-
-theorem Row030From000Slice2Cell0 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark62 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice2Cell1 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark63 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice2Cell2 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark64 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice2Cell3 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark65 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice2Cell4 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark66 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice2Cell5 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark67 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice2Cell6 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark68 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice2Cell7 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark69 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice2Cell8 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark70 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice2Cell9 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark71 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice2Cell10 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark72 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice2Cell11 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark73 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice2Cell12 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark74 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice2Cell13 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark75 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice2Cell14 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark76 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice2Cell15 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark77 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice2 : ∀ j : Fin (indexSliceWidth 65 (2 : Fin ((65 + 15) / 16))),
-    Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (2 : Fin ((65 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row030From000Slice2Cell0
-  · exact Row030From000Slice2Cell1
-  · exact Row030From000Slice2Cell2
-  · exact Row030From000Slice2Cell3
-  · exact Row030From000Slice2Cell4
-  · exact Row030From000Slice2Cell5
-  · exact Row030From000Slice2Cell6
-  · exact Row030From000Slice2Cell7
-  · exact Row030From000Slice2Cell8
-  · exact Row030From000Slice2Cell9
-  · exact Row030From000Slice2Cell10
-  · exact Row030From000Slice2Cell11
-  · exact Row030From000Slice2Cell12
-  · exact Row030From000Slice2Cell13
-  · exact Row030From000Slice2Cell14
-  · exact Row030From000Slice2Cell15
-
-theorem Row030From000Slice3Cell0 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark78 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice3Cell1 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark79 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice3Cell2 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark80 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice3Cell3 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark81 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice3Cell4 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark82 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice3Cell5 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark83 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice3Cell6 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark84 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice3Cell7 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark85 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice3Cell8 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark86 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice3Cell9 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark87 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice3Cell10 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark88 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice3Cell11 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark89 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice3Cell12 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark90 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice3Cell13 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark91 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice3Cell14 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark92 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template155
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice3Cell15 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark93 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template155
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice3 : ∀ j : Fin (indexSliceWidth 65 (3 : Fin ((65 + 15) / 16))),
-    Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (3 : Fin ((65 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row030From000Slice3Cell0
-  · exact Row030From000Slice3Cell1
-  · exact Row030From000Slice3Cell2
-  · exact Row030From000Slice3Cell3
-  · exact Row030From000Slice3Cell4
-  · exact Row030From000Slice3Cell5
-  · exact Row030From000Slice3Cell6
-  · exact Row030From000Slice3Cell7
-  · exact Row030From000Slice3Cell8
-  · exact Row030From000Slice3Cell9
-  · exact Row030From000Slice3Cell10
-  · exact Row030From000Slice3Cell11
-  · exact Row030From000Slice3Cell12
-  · exact Row030From000Slice3Cell13
-  · exact Row030From000Slice3Cell14
-  · exact Row030From000Slice3Cell15
-
-theorem Row030From000Slice4Cell0 : Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (4 : Fin ((65 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 30) (Row030From000Column (indexAfter (n := 95) 30 (indexFromSlice (4 : Fin ((65 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark30 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark94 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template155
-      (Row030From000Witnesses[(indexAfter (n := 95) 30 (indexFromSlice (4 : Fin ((65 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row030From000[(indexAfter (n := 95) 30 (indexFromSlice (4 : Fin ((65 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row030From000Slice4 : ∀ j : Fin (indexSliceWidth 65 (4 : Fin ((65 + 15) / 16))),
-    Row030From000Claim (indexAfter (n := 95) 30 (indexFromSlice (4 : Fin ((65 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row030From000Slice4Cell0
-
-theorem Row030From000Tail : ∀ j : Fin 65, Row030From000Claim (indexAfter (n := 95) 30 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row030From000Slice0
-  · exact Row030From000Slice1
-  · exact Row030From000Slice2
-  · exact Row030From000Slice3
-  · exact Row030From000Slice4
-
-theorem Row030From000Check : ∀ j : Fin 95, 30 ≤ j.val + 0 → Row030From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 30) Row030From000Tail j hupper
-
+noncomputable def Row030From000Shapes : Array (CheckedGluingTemplate root) := #[
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template146,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template146,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template146,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template155,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template155,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template155]
 
 theorem Row030From000OK (j : Fin 95) (hupper : 30 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 30).val] = some F ∧
       decodeFlag root block.flags[(Row030From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row030From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row030From000Check j hupper)
+  FastGluing.row block root sharedMark (blockIndex 30) Row030From000Column rootTree
+    30 0 Row030From000Shapes Row030From000Witnesses Row030From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 
 set_option maxRecDepth 50000
@@ -4795,626 +891,110 @@ noncomputable def Row031From000Witnesses : Array (List (VerifiedReplayKey × Che
 noncomputable def Row031From000Column (j : Fin 95) : Fin block.flags.size :=
   ⟨j.val + 0, (Nat.add_lt_add_right j.isLt 0).trans_le (by decide)⟩
 
-abbrev Row031From000Claim (j : Fin 95) : Prop :=
-    treeMaskGluingCellOK block root (blockIndex 31) (Row031From000Column j)
-      (flagsPresent _) (flagsPresent _)
-      (Row031From000Witnesses[j.val]?.getD []) (Row031From000[j.val]?.getD ([], [])).1 = true
-
-theorem Row031From000Slice0Cell0 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice0Cell1 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark32 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice0Cell2 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark33 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice0Cell3 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark34 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice0Cell4 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark35 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice0Cell5 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark36 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice0Cell6 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark37 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice0Cell7 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark38 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice0Cell8 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark39 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice0Cell9 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark40 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice0Cell10 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark41 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice0Cell11 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark42 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice0Cell12 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark43 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice0Cell13 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark44 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice0Cell14 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark45 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template146
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice0Cell15 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark46 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice0 : ∀ j : Fin (indexSliceWidth 64 (0 : Fin ((64 + 15) / 16))),
-    Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (0 : Fin ((64 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row031From000Slice0Cell0
-  · exact Row031From000Slice0Cell1
-  · exact Row031From000Slice0Cell2
-  · exact Row031From000Slice0Cell3
-  · exact Row031From000Slice0Cell4
-  · exact Row031From000Slice0Cell5
-  · exact Row031From000Slice0Cell6
-  · exact Row031From000Slice0Cell7
-  · exact Row031From000Slice0Cell8
-  · exact Row031From000Slice0Cell9
-  · exact Row031From000Slice0Cell10
-  · exact Row031From000Slice0Cell11
-  · exact Row031From000Slice0Cell12
-  · exact Row031From000Slice0Cell13
-  · exact Row031From000Slice0Cell14
-  · exact Row031From000Slice0Cell15
-
-theorem Row031From000Slice1Cell0 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark47 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template146
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice1Cell1 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark48 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice1Cell2 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark49 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template146
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice1Cell3 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark50 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice1Cell4 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark51 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice1Cell5 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark52 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice1Cell6 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark53 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice1Cell7 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark54 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice1Cell8 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark55 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice1Cell9 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark56 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice1Cell10 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark57 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice1Cell11 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark58 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice1Cell12 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark59 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice1Cell13 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark60 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice1Cell14 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark61 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice1Cell15 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark62 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice1 : ∀ j : Fin (indexSliceWidth 64 (1 : Fin ((64 + 15) / 16))),
-    Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (1 : Fin ((64 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row031From000Slice1Cell0
-  · exact Row031From000Slice1Cell1
-  · exact Row031From000Slice1Cell2
-  · exact Row031From000Slice1Cell3
-  · exact Row031From000Slice1Cell4
-  · exact Row031From000Slice1Cell5
-  · exact Row031From000Slice1Cell6
-  · exact Row031From000Slice1Cell7
-  · exact Row031From000Slice1Cell8
-  · exact Row031From000Slice1Cell9
-  · exact Row031From000Slice1Cell10
-  · exact Row031From000Slice1Cell11
-  · exact Row031From000Slice1Cell12
-  · exact Row031From000Slice1Cell13
-  · exact Row031From000Slice1Cell14
-  · exact Row031From000Slice1Cell15
-
-theorem Row031From000Slice2Cell0 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark63 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice2Cell1 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark64 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice2Cell2 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark65 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice2Cell3 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark66 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice2Cell4 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark67 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice2Cell5 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark68 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice2Cell6 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark69 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice2Cell7 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark70 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice2Cell8 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part002.mark71 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice2Cell9 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark72 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice2Cell10 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark73 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice2Cell11 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark74 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice2Cell12 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark75 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice2Cell13 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark76 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice2Cell14 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark77 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice2Cell15 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark78 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice2 : ∀ j : Fin (indexSliceWidth 64 (2 : Fin ((64 + 15) / 16))),
-    Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (2 : Fin ((64 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row031From000Slice2Cell0
-  · exact Row031From000Slice2Cell1
-  · exact Row031From000Slice2Cell2
-  · exact Row031From000Slice2Cell3
-  · exact Row031From000Slice2Cell4
-  · exact Row031From000Slice2Cell5
-  · exact Row031From000Slice2Cell6
-  · exact Row031From000Slice2Cell7
-  · exact Row031From000Slice2Cell8
-  · exact Row031From000Slice2Cell9
-  · exact Row031From000Slice2Cell10
-  · exact Row031From000Slice2Cell11
-  · exact Row031From000Slice2Cell12
-  · exact Row031From000Slice2Cell13
-  · exact Row031From000Slice2Cell14
-  · exact Row031From000Slice2Cell15
-
-theorem Row031From000Slice3Cell0 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨0, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨0, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark79 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨0, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice3Cell1 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨1, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨1, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark80 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨1, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice3Cell2 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨2, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨2, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark81 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨2, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice3Cell3 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨3, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨3, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark82 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨3, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice3Cell4 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨4, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨4, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark83 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨4, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice3Cell5 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨5, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨5, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark84 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨5, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice3Cell6 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨6, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨6, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark85 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨6, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice3Cell7 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨7, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨7, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark86 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨7, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice3Cell8 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨8, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨8, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark87 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨8, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice3Cell9 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨9, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨9, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark88 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨9, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice3Cell10 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨10, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨10, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark89 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨10, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice3Cell11 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨11, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨11, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark90 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨11, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice3Cell12 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨12, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨12, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark91 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨12, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice3Cell13 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨13, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨13, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark92 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template155
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨13, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice3Cell14 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨14, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨14, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark93 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template155
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨14, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice3Cell15 : Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨15, by decide⟩)) := by
-  have h : checkedMarkGluingCellOK block root (blockIndex 31) (Row031From000Column (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨15, by decide⟩)))
-      EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part001.mark31 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.FlagMarks.Part003.mark94 EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template155
-      (Row031From000Witnesses[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD [])
-      (Row031From000[(indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) ⟨15, by decide⟩)).val]?.getD ([], [])).1 = true := by
-    decide +kernel
-  exact treeMaskGluingCellOK_of_checkedMarks _ _ _ _ _ _ _ _ _ h
-
-theorem Row031From000Slice3 : ∀ j : Fin (indexSliceWidth 64 (3 : Fin ((64 + 15) / 16))),
-    Row031From000Claim (indexAfter (n := 95) 31 (indexFromSlice (3 : Fin ((64 + 15) / 16)) j)) := by
-  intro j
-  fin_cases j
-  · exact Row031From000Slice3Cell0
-  · exact Row031From000Slice3Cell1
-  · exact Row031From000Slice3Cell2
-  · exact Row031From000Slice3Cell3
-  · exact Row031From000Slice3Cell4
-  · exact Row031From000Slice3Cell5
-  · exact Row031From000Slice3Cell6
-  · exact Row031From000Slice3Cell7
-  · exact Row031From000Slice3Cell8
-  · exact Row031From000Slice3Cell9
-  · exact Row031From000Slice3Cell10
-  · exact Row031From000Slice3Cell11
-  · exact Row031From000Slice3Cell12
-  · exact Row031From000Slice3Cell13
-  · exact Row031From000Slice3Cell14
-  · exact Row031From000Slice3Cell15
-
-theorem Row031From000Tail : ∀ j : Fin 64, Row031From000Claim (indexAfter (n := 95) 31 j) := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact Row031From000Slice0
-  · exact Row031From000Slice1
-  · exact Row031From000Slice2
-  · exact Row031From000Slice3
-
-theorem Row031From000Check : ∀ j : Fin 95, 31 ≤ j.val + 0 → Row031From000Claim j := by
-  intro j hupper
-  exact forallFin_of_offset (start := 31) Row031From000Tail j hupper
-
+noncomputable def Row031From000Shapes : Array (CheckedGluingTemplate root) := #[
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template143,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template144,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template145,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template146,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template146,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template146,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template147,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template148,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template149,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template150,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template151,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template152,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template153,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template154,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template155,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template155,
+    EN.Certificate.ReplayGluingRows.Block324.SharedRowsc2abe0806c6e.Templates.Part0004.template155]
 
 theorem Row031From000OK (j : Fin 95) (hupper : 31 ≤ j.val + 0) :
     ∃ F G, decodeFlag root block.flags[(blockIndex 31).val] = some F ∧
       decodeFlag root block.flags[(Row031From000Column j).val] = some G ∧
       RootedFlag.replayGluing F G = some (Row031From000[j.val]?.getD ([], [])).1 :=
-  treeMaskGluingCellOK_sound block root rootTree _ _ _ _ _ _ (Row031From000Check j hupper)
+  FastGluing.row block root sharedMark (blockIndex 31) Row031From000Column rootTree
+    31 0 Row031From000Shapes Row031From000Witnesses Row031From000
+    (by checked_rfl) (by checked_rfl) j hupper
 
 end EN.Certificate.ReplayGluingRows.Block324.Rows024From000
 end
