@@ -1,4 +1,5 @@
 module
+public import ENReplay.Points
 public import ENReplay.Batches.ProofsBlock100.B0000
 public import EN.Certificate.ReplayGluingRows.Block089.Flags
 public import EN.Certificate.ReplayFlagActions
@@ -404,6 +405,20 @@ def page0992 : RepresentativePage block root flagsPresent where
 def representativePages : Array (RepresentativePage block root flagsPresent) :=
   #[page0000, page0032, page0064, page0096, page0128, page0160, page0192, page0224, page0256, page0288, page0320, page0352, page0384, page0416, page0448, page0480, page0512, page0544, page0576, page0608, page0640, page0672, page0704, page0736, page0768, page0800, page0832, page0864, page0896, page0928, page0960, page0992]
 
+def pairWord (p : ℕ) : ℕ :=
+  0x168591645916458160581685516455160551585515455168521645216052158521545214c52148521684f1644f1604f1584f1544f14c4f1484f1404f13c4f1003f0ec3a16c2b1682b1642b1602b15c2b1582b1542b1502b14c2b1482b1442b1402b13c2b1382b1342b1302b12c2b1282b1242b1202b11c2b1182b1142b1102b10c2b1082b1042b1002b0fc2b0f82b0f42b0f02b0ec2b0e82b0e42b0e02b0dc2b0d82b0d42b0d02b0cc2b0c82b0c42b0c02b0bc2b0b82b0b42b0b02b0ac2b16c2a1642a1602a15c2a1542a1502a1482a1442a13c2a10c2a1082a1042a1002a0fc2a0f82a0f42a0f02a0ec2a0e82a0e42a0e02a0dc2a0d82a0d02a0cc2a0c82a0c42a0b82a0b42a0ac2a0a82a16c29164291602915c291542915029148291442913c2910c291082910429100290fc290f8290f4290f0290ec290e8290e4290e0290dc290d8290d0290cc290c8290c4290b8290b4290ac290a8290a42916c2716827164271602715c2715827154271502714c2714827144271402713c2713827134271302712c2712827124271202711c2711827114271102710c271082710427100270fc270f8270f4270f0270ec270e8270e4270e0270dc270d8270d4270d0270cc270c8270c4270c0270bc270b8270b4270b0270ac270a8270a4270a02709c2716c2516825164251602515c2515825154251502514c2514825144251402513c2513825134251302512c2512825124251202511c2511825114251102510c251082510425100250fc250f8250f4250f0250ec250e8250e4250e0250dc250d8250d4250d0250cc250c8250c4250c0250bc250b8250b4250b0250ac250a8250a4250a02509c25098250942516c24164241602415c241542415024148241442413c2410c241082410424100240fc240f8240f4240f0240ec240e8240e4240e0240dc240d8240d0240cc240c8240c4240b8240b4240ac240a8240a42409c24094240902416c2216822164221602215c2215822154221502214c2214822144221402213c2213822134221302212c2212822124221202211c2211822114221102210c221082210422100220fc220f8220f4220f0220ec220e8220e4220e0220dc220d8220d4220d0220cc220c8220c4220c0220bc220b8220b4220b0220ac220a8220a4220a02209c2209822094220902208c22088220781d06417060170641606016168151641516015158151541514c15148151401513c151341513015128151241511c1511415110150b0150ac150a8150a4150a01509c1509815094150901508c1508815084150801507c1507815074150701506c1506815064150601505c150581505415168141641416014158141541414c14148141401413c141341413014128141241411c1411414110140b0140ac140a8140a4140a01409c1409814094140901408c1408814084140801407c1407814074140701406c1406814064140601405c1405814054140501416c1216812164121601215c1215812154121501214c1214812144121401213c1213812134121301212c1212812124121201211c1211812114121101210c121081210412100120fc120f8120f4120f0120ec120e8120e4120e0120dc120d8120d4120d0120cc120c8120c4120c0120bc120b8120b4120b0120ac120a8120a4120a01209c1209812094120901208c1208812084120801207c1207812074120701206c1206812064120601205c1205812054120501204c1204812168111641116011158111541114c11148111401113c111341113011128111241111c1111411110110b0110ac110a8110a4110a01109c1109811094110901108c1108811084110801107c1107811074110701106c1106811064110601105c110581105411050110481104411168101641016010158101541014c10148101401013c101341013010128101241011c1011410110100b0100ac100a8100a4100a01009c1009810094100901008c1008810084100801007c1007810074100701006c1006810064100601005c1005810054100501004810044100401016c0d1680d1640d1600d15c0d1580d1540d1500d14c0d1480d1440d1400d13c0d1380d1340d1300d12c0d1280d1240d1200d11c0d1180d1140d1100d10c0d1080d1040d1000d0fc0d0f80d0f40d0f00d0ec0d0e80d0e40d0e00d0dc0d0d80d0d40d0d00d0cc0d0c80d0c40d0c00d0bc0d0b80d0b40d0b00d0ac0d0a80d0a40d0a00d09c0d0980d0940d0900d08c0d0880d0840d0800d07c0d0780d0740d0700d06c0d0680d0640d0600d05c0d0580d0540d0500d04c0d0480d0440d0400d03c0d0380d0340d16c0c1680c1640c1600c15c0c1580c1540c1500c14c0c1480c1440c1400c13c0c1380c1340c1300c12c0c1280c1240c1200c11c0c1180c1140c1100c10c0c1080c1040c1000c0fc0c0f80c0f40c0f00c0ec0c0e80c0e40c0e00c0dc0c0d80c0d40c0d00c0cc0c0c80c0c40c0c00c0bc0c0b80c0b40c0b00c0ac0c0a80c0a40c0a00c09c0c0980c0940c0900c08c0c0880c0840c0800c07c0c0780c0740c0700c06c0c0680c0640c0600c05c0c0580c0540c0500c04c0c0480c0440c0400c03c0c0380c0340c0300c1680b1640b1600b1580b1540b14c0b1480b1400b13c0b1340b1300b1280b1240b11c0b1140b1100b0b00b0ac0b0a80b0a40b0a00b09c0b0980b0940b0900b08c0b0880b0840b0800b07c0b0780b0740b0700b06c0b0680b0640b0600b05c0b0580b0540b0500b0480b0440b0400b0340b0300b02c0b1680a1640a1600a1580a1540a14c0a1480a1400a13c0a1340a1300a1280a1240a11c0a1140a1100a0b00a0ac0a0a80a0a40a0a00a09c0a0980a0940a0900a08c0a0880a0840a0800a07c0a0780a0740a0700a06c0a0680a0640a0600a05c0a0580a0540a0500a0480a0440a0400a0340a0300a02c0a0280a1640916009154091480913c090ac090a8090a40909c090940909009088090540905009048090440904009034090300902c090280902409168041640416004158041540414c04148041400413c041340413004128041240411c0411404110040b0040ac040a8040a4040a00409c0409804094040900408c0408804084040800407c0407804074040700406c0406804064040600405c04058040540405004048040440404004034040300402c040280402404018040140401004168031640316003158031540314c03148031400313c031340313003128031240311c0311403110030b0030ac030a8030a4030a00309c0309803094030900308c0308803084030800307c0307803074030700306c0306803064030600305c03058030540305003048030440304003034030300302c03028030240301803014030100300c03168001640016000158001540014c00148001400013c001340013000128001240011c0011400110000b0000ac000a8000a4000a00009c0009800094000900008c0008800084000800007c0007800074000700006c0006800064000600005c00058000540005000048000440004000034000300002c00028000240001800014000100000c000040000000
+
+def pointAt (i : ℕ) : ℕ × ℕ :=
+  let pair := pairWord (i / 1024) >>> (20 * (i % 1024))
+  (pair % 1024, (pair >>> 10) % 1024)
+
+set_option maxRecDepth 150000 in
+set_option maxHeartbeats 100000000 in
+theorem pointTable : EN.Certificate.VerifiedFlagAction.Points.pages 1023 pointAt = representativePages.map (fun page => page.coordinates) := by
+  checked_rfl
+
+
+
 theorem fallbackCoordinates_eq : fallbackCoordinates = fallbackRepresentative.coordinates := rfl
 
 def packedImages : Fin 2 → ℕ := ![51165760029221109694784261751032058749789042113068639959253862409869896947333115298854951059061466952957444236403510697110530007289505364292792405243461870645151247624410496996213189389106282753, 51736030299888810169375344218348220395451137648572825476060971095545929602512967180524963384777029002419212754370404951838354209724255395361524463996438484558211005507494092178940886547494355200]
@@ -429,7 +444,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow000 : Array (Route 2) := doubleRoutes% "0:;1:;1:1;2:;3:;4:;5:;4:1;5:1;6:;7:;8:;9:;10:;9:1;10:1;11:;12:;13:;13:1;14:;15:;16:;17:;18:;19:;20:;21:;22:;23:;24:;25:;26:;27:;28:;29:;30:;31:;32:;33:;34:;35:;36:;37:;38:;16:1;17:1;20:1;21:1;18:1;19:1;22:1;23:1;25:1;24:1;26:1;27:1;28:1;30:1;29:1;31:1;32:1;33:1;35:1;34:1;36:1;37:1;38:1;39:;40:;40:1;41:;41:1;42:;43:;43:1;44:;45:;45:1;46:;47:;47:1;48:;49:;49:1;50:;51:;51:1;52:;53:;54:;54:1"
+noncomputable def RouteRow000 : Array (Route 2) := doubleRoutes% "0:;1:;1:1;2:;3:;4:;5:;4:1;5:1;6:;7:;8:;9:;10:;9:1;10:1;11:;12:;13:;13:1;14:;15:;16:;17:;18:;19:;20:;21:;22:;23:;24:;25:;26:;27:;28:;29:;30:;31:;32:;33:;34:;35:;36:;37:;38:;16:1;17:1;20:1;21:1;18:1;19:1;22:1;23:1;25:1;24:1;26:1;27:1;28:1;30:1;29:1;31:1;32:1;33:1;35:1;34:1;36:1;37:1;38:1;39:;40:;40:1;41:;41:1;42:;43:;43:1;44:;45:;45:1;46:;47:;47:1;48:;49:;49:1;50:;51:;51:1;52:;53:;54:;54:1"
 
 abbrev RouteRow000Check (j : Fin 92) : Prop :=
   let route := (RouteRow000[j.val]?).getD default
@@ -439,7 +454,9 @@ abbrev RouteRow000Check (j : Fin 92) : Prop :=
 theorem RouteRow000OK : ∀ j : Fin 92, RouteRow000Check j :=
   Scan000_325.checkRow (w := 92) RouteRow000 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (0, 0 + j)) (by decide +kernel) (by decide +kernel)
+    (0, 0 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow000Valid (j : Fin 92) (h : 0 ≤ j.val) :
@@ -455,7 +472,7 @@ theorem RouteRow000Valid (j : Fin 92) (h : 0 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 0, j) hk
 
-def RouteRow001 : Array (Route 2) := doubleRoutes% "0:00;1:00;4:10;5:10;2:00;3:00;4:00;5:00;6:00;18:10;19:10;16:10;17:10;20:10;21:10;22:10;24:10;23:10;25:10;26:10;27:10;9:10;10:10;7:00;8:00;9:00;10:00;11:00;13:10;12:00;13:00;14:00;15:00;29:10;28:10;30:10;32:10;31:10;34:10;33:10;35:10;36:10;38:10;37:10;20:00;21:00;16:00;17:00;18:00;19:00;22:00;25:00;23:00;24:00;26:00;27:00;40:10;39:00;40:00;41:10;41:00;43:10;42:00;43:00;44:00;45:10;45:00;30:00;28:00;29:00;31:00;32:00;35:00;33:00;34:00;36:00;37:00;38:00;47:10;46:00;47:00;49:10;48:00;49:00;51:10;50:00;51:00;52:00;54:10;53:00;54:00"
+noncomputable def RouteRow001 : Array (Route 2) := doubleRoutes% "0:00;1:00;4:10;5:10;2:00;3:00;4:00;5:00;6:00;18:10;19:10;16:10;17:10;20:10;21:10;22:10;24:10;23:10;25:10;26:10;27:10;9:10;10:10;7:00;8:00;9:00;10:00;11:00;13:10;12:00;13:00;14:00;15:00;29:10;28:10;30:10;32:10;31:10;34:10;33:10;35:10;36:10;38:10;37:10;20:00;21:00;16:00;17:00;18:00;19:00;22:00;25:00;23:00;24:00;26:00;27:00;40:10;39:00;40:00;41:10;41:00;43:10;42:00;43:00;44:00;45:10;45:00;30:00;28:00;29:00;31:00;32:00;35:00;33:00;34:00;36:00;37:00;38:00;47:10;46:00;47:00;49:10;48:00;49:00;51:10;50:00;51:00;52:00;54:10;53:00;54:00"
 
 abbrev RouteRow001Check (j : Fin 91) : Prop :=
   let route := (RouteRow001[j.val]?).getD default
@@ -465,7 +482,9 @@ abbrev RouteRow001Check (j : Fin 91) : Prop :=
 theorem RouteRow001OK : ∀ j : Fin 91, RouteRow001Check j :=
   Scan000_325.checkRow (w := 91) RouteRow001 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (1, 1 + j)) (by decide +kernel) (by decide +kernel)
+    (1, 1 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow001Valid (j : Fin 92) (h : 1 ≤ j.val) :
@@ -481,7 +500,7 @@ theorem RouteRow001Valid (j : Fin 92) (h : 1 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 1, j) hk
 
-def RouteRow002 : Array (Route 2) := doubleRoutes% "0:0;4:0;5:0;4:01;5:01;2:0;3:0;6:0;18:0;19:0;20:0;21:0;16:0;17:0;22:0;24:0;25:0;23:0;26:0;27:0;20:01;21:01;18:01;19:01;16:01;17:01;22:01;25:01;24:01;23:01;26:01;27:01;40:0;40:01;39:0;41:0;41:01;43:0;43:01;42:0;44:0;45:0;45:01;9:0;10:0;9:01;10:01;7:0;8:0;11:0;13:0;13:01;12:0;14:0;15:0;29:0;30:0;28:0;32:0;31:0;34:0;35:0;33:0;36:0;38:0;37:0;30:01;29:01;28:01;32:01;31:01;35:01;34:01;33:01;36:01;38:01;37:01;47:0;47:01;46:0;49:0;49:01;48:0;51:0;51:01;50:0;52:0;54:0;54:01;53:0"
+noncomputable def RouteRow002 : Array (Route 2) := doubleRoutes% "0:0;4:0;5:0;4:01;5:01;2:0;3:0;6:0;18:0;19:0;20:0;21:0;16:0;17:0;22:0;24:0;25:0;23:0;26:0;27:0;20:01;21:01;18:01;19:01;16:01;17:01;22:01;25:01;24:01;23:01;26:01;27:01;40:0;40:01;39:0;41:0;41:01;43:0;43:01;42:0;44:0;45:0;45:01;9:0;10:0;9:01;10:01;7:0;8:0;11:0;13:0;13:01;12:0;14:0;15:0;29:0;30:0;28:0;32:0;31:0;34:0;35:0;33:0;36:0;38:0;37:0;30:01;29:01;28:01;32:01;31:01;35:01;34:01;33:01;36:01;38:01;37:01;47:0;47:01;46:0;49:0;49:01;48:0;51:0;51:01;50:0;52:0;54:0;54:01;53:0"
 
 abbrev RouteRow002Check (j : Fin 90) : Prop :=
   let route := (RouteRow002[j.val]?).getD default
@@ -491,7 +510,9 @@ abbrev RouteRow002Check (j : Fin 90) : Prop :=
 theorem RouteRow002OK : ∀ j : Fin 90, RouteRow002Check j :=
   Scan000_325.checkRow (w := 90) RouteRow002 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (2, 2 + j)) (by decide +kernel) (by decide +kernel)
+    (2, 2 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow002Valid (j : Fin 92) (h : 2 ≤ j.val) :
@@ -507,7 +528,7 @@ theorem RouteRow002Valid (j : Fin 92) (h : 2 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 2, j) hk
 
-def RouteRow003 : Array (Route 2) := doubleRoutes% "55:;56:;57:;58:;57:1;58:1;59:;60:;61:;62:;63:;62:1;63:1;64:;65:;66:;66:1;67:;68:;69:;70:;71:;72:;73:;74:;75:;76:;77:;78:;79:;80:;81:;82:;83:;84:;85:;86:;87:;88:;89:;90:;91:;69:1;70:1;73:1;74:1;71:1;72:1;75:1;76:1;78:1;77:1;79:1;80:1;81:1;83:1;82:1;84:1;85:1;86:1;88:1;87:1;89:1;90:1;91:1;92:;93:;93:1;94:;94:1;95:;96:;96:1;97:;98:;98:1;99:;100:;100:1;101:;102:;102:1;103:;104:;104:1;105:;106:;107:;107:1"
+noncomputable def RouteRow003 : Array (Route 2) := doubleRoutes% "55:;56:;57:;58:;57:1;58:1;59:;60:;61:;62:;63:;62:1;63:1;64:;65:;66:;66:1;67:;68:;69:;70:;71:;72:;73:;74:;75:;76:;77:;78:;79:;80:;81:;82:;83:;84:;85:;86:;87:;88:;89:;90:;91:;69:1;70:1;73:1;74:1;71:1;72:1;75:1;76:1;78:1;77:1;79:1;80:1;81:1;83:1;82:1;84:1;85:1;86:1;88:1;87:1;89:1;90:1;91:1;92:;93:;93:1;94:;94:1;95:;96:;96:1;97:;98:;98:1;99:;100:;100:1;101:;102:;102:1;103:;104:;104:1;105:;106:;107:;107:1"
 
 abbrev RouteRow003Check (j : Fin 89) : Prop :=
   let route := (RouteRow003[j.val]?).getD default
@@ -517,7 +538,9 @@ abbrev RouteRow003Check (j : Fin 89) : Prop :=
 theorem RouteRow003OK : ∀ j : Fin 89, RouteRow003Check j :=
   Scan000_325.checkRow (w := 89) RouteRow003 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (3, 3 + j)) (by decide +kernel) (by decide +kernel)
+    (3, 3 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow003Valid (j : Fin 92) (h : 3 ≤ j.val) :
@@ -547,7 +570,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow004 : Array (Route 2) := doubleRoutes% "108:;109:;110:;109:1;110:1;111:;112:;113:;114:;115:;114:1;115:1;116:;117:;118:;118:1;119:;120:;121:;122:;123:;124:;125:;126:;127:;128:;129:;130:;131:;132:;133:;134:;135:;136:;137:;138:;139:;140:;141:;142:;143:;121:1;122:1;125:1;126:1;123:1;124:1;127:1;128:1;130:1;129:1;131:1;132:1;133:1;135:1;134:1;136:1;137:1;138:1;140:1;139:1;141:1;142:1;143:1;144:;145:;145:1;146:;146:1;147:;148:;148:1;149:;150:;150:1;151:;152:;152:1;153:;154:;154:1;155:;156:;156:1;157:;158:;159:;159:1"
+noncomputable def RouteRow004 : Array (Route 2) := doubleRoutes% "108:;109:;110:;109:1;110:1;111:;112:;113:;114:;115:;114:1;115:1;116:;117:;118:;118:1;119:;120:;121:;122:;123:;124:;125:;126:;127:;128:;129:;130:;131:;132:;133:;134:;135:;136:;137:;138:;139:;140:;141:;142:;143:;121:1;122:1;125:1;126:1;123:1;124:1;127:1;128:1;130:1;129:1;131:1;132:1;133:1;135:1;134:1;136:1;137:1;138:1;140:1;139:1;141:1;142:1;143:1;144:;145:;145:1;146:;146:1;147:;148:;148:1;149:;150:;150:1;151:;152:;152:1;153:;154:;154:1;155:;156:;156:1;157:;158:;159:;159:1"
 
 abbrev RouteRow004Check (j : Fin 88) : Prop :=
   let route := (RouteRow004[j.val]?).getD default
@@ -557,7 +580,9 @@ abbrev RouteRow004Check (j : Fin 88) : Prop :=
 theorem RouteRow004OK : ∀ j : Fin 88, RouteRow004Check j :=
   Scan000_325.checkRow (w := 88) RouteRow004 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (4, 4 + j)) (by decide +kernel) (by decide +kernel)
+    (4, 4 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow004Valid (j : Fin 92) (h : 4 ≤ j.val) :
@@ -573,7 +598,7 @@ theorem RouteRow004Valid (j : Fin 92) (h : 4 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 4, j) hk
 
-def RouteRow005 : Array (Route 2) := doubleRoutes% "55:00;56:00;57:00;58:00;59:00;71:10;72:10;69:10;70:10;73:10;74:10;75:10;77:10;76:10;78:10;79:10;80:10;62:10;63:10;60:00;61:00;62:00;63:00;64:00;66:10;65:00;66:00;67:00;68:00;82:10;81:10;83:10;85:10;84:10;87:10;86:10;88:10;89:10;91:10;90:10;73:00;74:00;69:00;70:00;71:00;72:00;75:00;78:00;76:00;77:00;79:00;80:00;93:10;92:00;93:00;94:10;94:00;96:10;95:00;96:00;97:00;98:10;98:00;83:00;81:00;82:00;84:00;85:00;88:00;86:00;87:00;89:00;90:00;91:00;100:10;99:00;100:00;102:10;101:00;102:00;104:10;103:00;104:00;105:00;107:10;106:00;107:00"
+noncomputable def RouteRow005 : Array (Route 2) := doubleRoutes% "55:00;56:00;57:00;58:00;59:00;71:10;72:10;69:10;70:10;73:10;74:10;75:10;77:10;76:10;78:10;79:10;80:10;62:10;63:10;60:00;61:00;62:00;63:00;64:00;66:10;65:00;66:00;67:00;68:00;82:10;81:10;83:10;85:10;84:10;87:10;86:10;88:10;89:10;91:10;90:10;73:00;74:00;69:00;70:00;71:00;72:00;75:00;78:00;76:00;77:00;79:00;80:00;93:10;92:00;93:00;94:10;94:00;96:10;95:00;96:00;97:00;98:10;98:00;83:00;81:00;82:00;84:00;85:00;88:00;86:00;87:00;89:00;90:00;91:00;100:10;99:00;100:00;102:10;101:00;102:00;104:10;103:00;104:00;105:00;107:10;106:00;107:00"
 
 abbrev RouteRow005Check (j : Fin 87) : Prop :=
   let route := (RouteRow005[j.val]?).getD default
@@ -583,7 +608,9 @@ abbrev RouteRow005Check (j : Fin 87) : Prop :=
 theorem RouteRow005OK : ∀ j : Fin 87, RouteRow005Check j :=
   Scan000_325.checkRow (w := 87) RouteRow005 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (5, 5 + j)) (by decide +kernel) (by decide +kernel)
+    (5, 5 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow005Valid (j : Fin 92) (h : 5 ≤ j.val) :
@@ -599,7 +626,7 @@ theorem RouteRow005Valid (j : Fin 92) (h : 5 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 5, j) hk
 
-def RouteRow006 : Array (Route 2) := doubleRoutes% "108:00;109:00;110:00;111:00;123:10;124:10;121:10;122:10;125:10;126:10;127:10;129:10;128:10;130:10;131:10;132:10;114:10;115:10;112:00;113:00;114:00;115:00;116:00;118:10;117:00;118:00;119:00;120:00;134:10;133:10;135:10;137:10;136:10;139:10;138:10;140:10;141:10;143:10;142:10;125:00;126:00;121:00;122:00;123:00;124:00;127:00;130:00;128:00;129:00;131:00;132:00;145:10;144:00;145:00;146:10;146:00;148:10;147:00;148:00;149:00;150:10;150:00;135:00;133:00;134:00;136:00;137:00;140:00;138:00;139:00;141:00;142:00;143:00;152:10;151:00;152:00;154:10;153:00;154:00;156:10;155:00;156:00;157:00;159:10;158:00;159:00"
+noncomputable def RouteRow006 : Array (Route 2) := doubleRoutes% "108:00;109:00;110:00;111:00;123:10;124:10;121:10;122:10;125:10;126:10;127:10;129:10;128:10;130:10;131:10;132:10;114:10;115:10;112:00;113:00;114:00;115:00;116:00;118:10;117:00;118:00;119:00;120:00;134:10;133:10;135:10;137:10;136:10;139:10;138:10;140:10;141:10;143:10;142:10;125:00;126:00;121:00;122:00;123:00;124:00;127:00;130:00;128:00;129:00;131:00;132:00;145:10;144:00;145:00;146:10;146:00;148:10;147:00;148:00;149:00;150:10;150:00;135:00;133:00;134:00;136:00;137:00;140:00;138:00;139:00;141:00;142:00;143:00;152:10;151:00;152:00;154:10;153:00;154:00;156:10;155:00;156:00;157:00;159:10;158:00;159:00"
 
 abbrev RouteRow006Check (j : Fin 86) : Prop :=
   let route := (RouteRow006[j.val]?).getD default
@@ -609,7 +636,9 @@ abbrev RouteRow006Check (j : Fin 86) : Prop :=
 theorem RouteRow006OK : ∀ j : Fin 86, RouteRow006Check j :=
   Scan000_325.checkRow (w := 86) RouteRow006 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (6, 6 + j)) (by decide +kernel) (by decide +kernel)
+    (6, 6 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow006Valid (j : Fin 92) (h : 6 ≤ j.val) :
@@ -625,7 +654,7 @@ theorem RouteRow006Valid (j : Fin 92) (h : 6 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 6, j) hk
 
-def RouteRow007 : Array (Route 2) := doubleRoutes% "55:0;56:0;59:0;71:0;72:0;73:0;74:0;69:0;70:0;75:0;77:0;78:0;76:0;79:0;80:0;73:01;74:01;71:01;72:01;69:01;70:01;75:01;78:01;77:01;76:01;79:01;80:01;93:0;93:01;92:0;94:0;94:01;96:0;96:01;95:0;97:0;98:0;98:01;62:0;63:0;62:01;63:01;60:0;61:0;64:0;66:0;66:01;65:0;67:0;68:0;82:0;83:0;81:0;85:0;84:0;87:0;88:0;86:0;89:0;91:0;90:0;83:01;82:01;81:01;85:01;84:01;88:01;87:01;86:01;89:01;91:01;90:01;100:0;100:01;99:0;102:0;102:01;101:0;104:0;104:01;103:0;105:0;107:0;107:01;106:0"
+noncomputable def RouteRow007 : Array (Route 2) := doubleRoutes% "55:0;56:0;59:0;71:0;72:0;73:0;74:0;69:0;70:0;75:0;77:0;78:0;76:0;79:0;80:0;73:01;74:01;71:01;72:01;69:01;70:01;75:01;78:01;77:01;76:01;79:01;80:01;93:0;93:01;92:0;94:0;94:01;96:0;96:01;95:0;97:0;98:0;98:01;62:0;63:0;62:01;63:01;60:0;61:0;64:0;66:0;66:01;65:0;67:0;68:0;82:0;83:0;81:0;85:0;84:0;87:0;88:0;86:0;89:0;91:0;90:0;83:01;82:01;81:01;85:01;84:01;88:01;87:01;86:01;89:01;91:01;90:01;100:0;100:01;99:0;102:0;102:01;101:0;104:0;104:01;103:0;105:0;107:0;107:01;106:0"
 
 abbrev RouteRow007Check (j : Fin 85) : Prop :=
   let route := (RouteRow007[j.val]?).getD default
@@ -635,7 +664,9 @@ abbrev RouteRow007Check (j : Fin 85) : Prop :=
 theorem RouteRow007OK : ∀ j : Fin 85, RouteRow007Check j :=
   Scan000_325.checkRow (w := 85) RouteRow007 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (7, 7 + j)) (by decide +kernel) (by decide +kernel)
+    (7, 7 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow007Valid (j : Fin 92) (h : 7 ≤ j.val) :
@@ -665,7 +696,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow008 : Array (Route 2) := doubleRoutes% "108:0;111:0;123:0;124:0;125:0;126:0;121:0;122:0;127:0;129:0;130:0;128:0;131:0;132:0;125:01;126:01;123:01;124:01;121:01;122:01;127:01;130:01;129:01;128:01;131:01;132:01;145:0;145:01;144:0;146:0;146:01;148:0;148:01;147:0;149:0;150:0;150:01;114:0;115:0;114:01;115:01;112:0;113:0;116:0;118:0;118:01;117:0;119:0;120:0;134:0;135:0;133:0;137:0;136:0;139:0;140:0;138:0;141:0;143:0;142:0;135:01;134:01;133:01;137:01;136:01;140:01;139:01;138:01;141:01;143:01;142:01;152:0;152:01;151:0;154:0;154:01;153:0;156:0;156:01;155:0;157:0;159:0;159:01;158:0"
+noncomputable def RouteRow008 : Array (Route 2) := doubleRoutes% "108:0;111:0;123:0;124:0;125:0;126:0;121:0;122:0;127:0;129:0;130:0;128:0;131:0;132:0;125:01;126:01;123:01;124:01;121:01;122:01;127:01;130:01;129:01;128:01;131:01;132:01;145:0;145:01;144:0;146:0;146:01;148:0;148:01;147:0;149:0;150:0;150:01;114:0;115:0;114:01;115:01;112:0;113:0;116:0;118:0;118:01;117:0;119:0;120:0;134:0;135:0;133:0;137:0;136:0;139:0;140:0;138:0;141:0;143:0;142:0;135:01;134:01;133:01;137:01;136:01;140:01;139:01;138:01;141:01;143:01;142:01;152:0;152:01;151:0;154:0;154:01;153:0;156:0;156:01;155:0;157:0;159:0;159:01;158:0"
 
 abbrev RouteRow008Check (j : Fin 84) : Prop :=
   let route := (RouteRow008[j.val]?).getD default
@@ -675,7 +706,9 @@ abbrev RouteRow008Check (j : Fin 84) : Prop :=
 theorem RouteRow008OK : ∀ j : Fin 84, RouteRow008Check j :=
   Scan000_325.checkRow (w := 84) RouteRow008 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (8, 8 + j)) (by decide +kernel) (by decide +kernel)
+    (8, 8 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow008Valid (j : Fin 92) (h : 8 ≤ j.val) :
@@ -691,7 +724,7 @@ theorem RouteRow008Valid (j : Fin 92) (h : 8 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 8, j) hk
 
-def RouteRow009 : Array (Route 2) := doubleRoutes% "160:;161:;162:;163:;164:;163:1;164:1;165:;166:;167:;167:1;168:;169:;163:10;164:10;161:00;162:00;163:00;164:00;165:00;167:10;166:00;167:00;168:00;169:00;170:;170:10;171:;172:;172:10;173:;173:10;174:;175:;176:;176:10;163:0;164:0;163:01;164:01;161:0;162:0;165:0;167:0;167:01;166:0;168:0;169:0;170:1;171:0;170:0;172:1;172:0;173:1;174:0;173:0;175:0;176:1;176:0;171:00;170:00;170:01;172:00;172:01;174:00;173:00;173:01;175:00;176:00;176:01;177:;177:00;177:0;178:;178:00;178:0;179:;179:00;179:0;180:;181:;181:00;181:0"
+noncomputable def RouteRow009 : Array (Route 2) := doubleRoutes% "160:;161:;162:;163:;164:;163:1;164:1;165:;166:;167:;167:1;168:;169:;163:10;164:10;161:00;162:00;163:00;164:00;165:00;167:10;166:00;167:00;168:00;169:00;170:;170:10;171:;172:;172:10;173:;173:10;174:;175:;176:;176:10;163:0;164:0;163:01;164:01;161:0;162:0;165:0;167:0;167:01;166:0;168:0;169:0;170:1;171:0;170:0;172:1;172:0;173:1;174:0;173:0;175:0;176:1;176:0;171:00;170:00;170:01;172:00;172:01;174:00;173:00;173:01;175:00;176:00;176:01;177:;177:00;177:0;178:;178:00;178:0;179:;179:00;179:0;180:;181:;181:00;181:0"
 
 abbrev RouteRow009Check (j : Fin 83) : Prop :=
   let route := (RouteRow009[j.val]?).getD default
@@ -701,7 +734,9 @@ abbrev RouteRow009Check (j : Fin 83) : Prop :=
 theorem RouteRow009OK : ∀ j : Fin 83, RouteRow009Check j :=
   Scan000_325.checkRow (w := 83) RouteRow009 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (9, 9 + j)) (by decide +kernel) (by decide +kernel)
+    (9, 9 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow009Valid (j : Fin 92) (h : 9 ≤ j.val) :
@@ -717,7 +752,7 @@ theorem RouteRow009Valid (j : Fin 92) (h : 9 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 9, j) hk
 
-def RouteRow010 : Array (Route 2) := doubleRoutes% "182:;183:;184:;185:;184:1;185:1;186:;187:;188:;188:1;189:;190:;191:;192:;193:;194:;195:;196:;197:;198:;199:;200:;201:;202:;203:;204:;205:;206:;207:;208:;209:;210:;211:;212:;213:;191:1;192:1;195:1;196:1;193:1;194:1;197:1;198:1;200:1;199:1;201:1;202:1;203:1;205:1;204:1;206:1;207:1;208:1;210:1;209:1;211:1;212:1;213:1;214:;215:;215:1;216:;216:1;217:;218:;218:1;219:;220:;220:1;221:;222:;222:1;223:;224:;224:1;225:;226:;226:1;227:;228:;229:;229:1"
+noncomputable def RouteRow010 : Array (Route 2) := doubleRoutes% "182:;183:;184:;185:;184:1;185:1;186:;187:;188:;188:1;189:;190:;191:;192:;193:;194:;195:;196:;197:;198:;199:;200:;201:;202:;203:;204:;205:;206:;207:;208:;209:;210:;211:;212:;213:;191:1;192:1;195:1;196:1;193:1;194:1;197:1;198:1;200:1;199:1;201:1;202:1;203:1;205:1;204:1;206:1;207:1;208:1;210:1;209:1;211:1;212:1;213:1;214:;215:;215:1;216:;216:1;217:;218:;218:1;219:;220:;220:1;221:;222:;222:1;223:;224:;224:1;225:;226:;226:1;227:;228:;229:;229:1"
 
 abbrev RouteRow010Check (j : Fin 82) : Prop :=
   let route := (RouteRow010[j.val]?).getD default
@@ -727,7 +762,9 @@ abbrev RouteRow010Check (j : Fin 82) : Prop :=
 theorem RouteRow010OK : ∀ j : Fin 82, RouteRow010Check j :=
   Scan000_325.checkRow (w := 82) RouteRow010 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (10, 10 + j)) (by decide +kernel) (by decide +kernel)
+    (10, 10 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow010Valid (j : Fin 92) (h : 10 ≤ j.val) :
@@ -743,7 +780,7 @@ theorem RouteRow010Valid (j : Fin 92) (h : 10 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 10, j) hk
 
-def RouteRow011 : Array (Route 2) := doubleRoutes% "230:;231:;232:;231:1;232:1;233:;234:;235:;235:1;236:;237:;238:;239:;240:;241:;242:;243:;244:;245:;246:;247:;248:;249:;250:;251:;252:;253:;254:;255:;256:;257:;258:;259:;260:;238:1;239:1;242:1;243:1;240:1;241:1;244:1;245:1;247:1;246:1;248:1;249:1;250:1;252:1;251:1;253:1;254:1;255:1;257:1;256:1;258:1;259:1;260:1;261:;262:;262:1;263:;263:1;264:;265:;265:1;266:;267:;267:1;268:;269:;269:1;270:;271:;271:1;272:;273:;273:1;274:;275:;276:;276:1"
+noncomputable def RouteRow011 : Array (Route 2) := doubleRoutes% "230:;231:;232:;231:1;232:1;233:;234:;235:;235:1;236:;237:;238:;239:;240:;241:;242:;243:;244:;245:;246:;247:;248:;249:;250:;251:;252:;253:;254:;255:;256:;257:;258:;259:;260:;238:1;239:1;242:1;243:1;240:1;241:1;244:1;245:1;247:1;246:1;248:1;249:1;250:1;252:1;251:1;253:1;254:1;255:1;257:1;256:1;258:1;259:1;260:1;261:;262:;262:1;263:;263:1;264:;265:;265:1;266:;267:;267:1;268:;269:;269:1;270:;271:;271:1;272:;273:;273:1;274:;275:;276:;276:1"
 
 abbrev RouteRow011Check (j : Fin 81) : Prop :=
   let route := (RouteRow011[j.val]?).getD default
@@ -753,7 +790,9 @@ abbrev RouteRow011Check (j : Fin 81) : Prop :=
 theorem RouteRow011OK : ∀ j : Fin 81, RouteRow011Check j :=
   Scan000_325.checkRow (w := 81) RouteRow011 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (11, 11 + j)) (by decide +kernel) (by decide +kernel)
+    (11, 11 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow011Valid (j : Fin 92) (h : 11 ≤ j.val) :
@@ -783,7 +822,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow012 : Array (Route 2) := doubleRoutes% "277:;278:;279:;280:;281:;282:;283:;284:;285:;286:;287:;288:;289:;290:;291:;292:;293:;294:;295:;296:;297:;298:;299:;300:;301:;302:;303:;304:;305:;306:;307:;308:;309:;310:;311:;312:;313:;314:;315:;316:;317:;318:;319:;320:;321:;322:;323:;324:;325:;326:;327:;328:;329:;330:;331:;332:;333:;334:;335:;336:;337:;338:;339:;340:;341:;342:;343:;344:;345:;346:;347:;348:;349:;350:;351:;352:;353:;354:;355:;356:"
+noncomputable def RouteRow012 : Array (Route 2) := doubleRoutes% "277:;278:;279:;280:;281:;282:;283:;284:;285:;286:;287:;288:;289:;290:;291:;292:;293:;294:;295:;296:;297:;298:;299:;300:;301:;302:;303:;304:;305:;306:;307:;308:;309:;310:;311:;312:;313:;314:;315:;316:;317:;318:;319:;320:;321:;322:;323:;324:;325:;326:;327:;328:;329:;330:;331:;332:;333:;334:;335:;336:;337:;338:;339:;340:;341:;342:;343:;344:;345:;346:;347:;348:;349:;350:;351:;352:;353:;354:;355:;356:"
 
 abbrev RouteRow012Check (j : Fin 80) : Prop :=
   let route := (RouteRow012[j.val]?).getD default
@@ -793,7 +832,9 @@ abbrev RouteRow012Check (j : Fin 80) : Prop :=
 theorem RouteRow012OK : ∀ j : Fin 80, RouteRow012Check j :=
   Scan000_325.checkRow (w := 80) RouteRow012 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (12, 12 + j)) (by decide +kernel) (by decide +kernel)
+    (12, 12 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow012Valid (j : Fin 92) (h : 12 ≤ j.val) :
@@ -809,7 +850,7 @@ theorem RouteRow012Valid (j : Fin 92) (h : 12 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 12, j) hk
 
-def RouteRow013 : Array (Route 2) := doubleRoutes% "357:;358:;359:;360:;361:;362:;363:;364:;365:;366:;367:;368:;369:;370:;371:;372:;373:;374:;375:;376:;377:;378:;379:;380:;381:;382:;383:;384:;385:;386:;387:;388:;389:;390:;391:;392:;393:;394:;395:;396:;397:;398:;399:;400:;401:;402:;403:;404:;405:;406:;407:;408:;409:;410:;411:;412:;413:;414:;415:;416:;417:;418:;419:;420:;421:;422:;423:;424:;425:;426:;427:;428:;429:;430:;431:;432:;433:;434:;435:"
+noncomputable def RouteRow013 : Array (Route 2) := doubleRoutes% "357:;358:;359:;360:;361:;362:;363:;364:;365:;366:;367:;368:;369:;370:;371:;372:;373:;374:;375:;376:;377:;378:;379:;380:;381:;382:;383:;384:;385:;386:;387:;388:;389:;390:;391:;392:;393:;394:;395:;396:;397:;398:;399:;400:;401:;402:;403:;404:;405:;406:;407:;408:;409:;410:;411:;412:;413:;414:;415:;416:;417:;418:;419:;420:;421:;422:;423:;424:;425:;426:;427:;428:;429:;430:;431:;432:;433:;434:;435:"
 
 abbrev RouteRow013Check (j : Fin 79) : Prop :=
   let route := (RouteRow013[j.val]?).getD default
@@ -819,7 +860,9 @@ abbrev RouteRow013Check (j : Fin 79) : Prop :=
 theorem RouteRow013OK : ∀ j : Fin 79, RouteRow013Check j :=
   Scan000_325.checkRow (w := 79) RouteRow013 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (13, 13 + j)) (by decide +kernel) (by decide +kernel)
+    (13, 13 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow013Valid (j : Fin 92) (h : 13 ≤ j.val) :
@@ -835,7 +878,7 @@ theorem RouteRow013Valid (j : Fin 92) (h : 13 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 13, j) hk
 
-def RouteRow014 : Array (Route 2) := doubleRoutes% "277:1;278:1;281:1;282:1;284:1;283:1;285:1;286:1;310:1;311:1;314:1;315:1;312:1;313:1;316:1;317:1;319:1;318:1;320:1;321:1;322:1;324:1;323:1;325:1;326:1;327:1;329:1;328:1;330:1;331:1;332:1;287:1;288:1;291:1;292:1;289:1;290:1;293:1;294:1;296:1;295:1;297:1;298:1;299:1;301:1;300:1;302:1;303:1;304:1;306:1;305:1;307:1;308:1;309:1;333:1;335:1;334:1;337:1;336:1;338:1;340:1;339:1;341:1;343:1;342:1;344:1;346:1;345:1;347:1;349:1;348:1;350:1;352:1;351:1;353:1;354:1;356:1;355:1"
+noncomputable def RouteRow014 : Array (Route 2) := doubleRoutes% "277:1;278:1;281:1;282:1;284:1;283:1;285:1;286:1;310:1;311:1;314:1;315:1;312:1;313:1;316:1;317:1;319:1;318:1;320:1;321:1;322:1;324:1;323:1;325:1;326:1;327:1;329:1;328:1;330:1;331:1;332:1;287:1;288:1;291:1;292:1;289:1;290:1;293:1;294:1;296:1;295:1;297:1;298:1;299:1;301:1;300:1;302:1;303:1;304:1;306:1;305:1;307:1;308:1;309:1;333:1;335:1;334:1;337:1;336:1;338:1;340:1;339:1;341:1;343:1;342:1;344:1;346:1;345:1;347:1;349:1;348:1;350:1;352:1;351:1;353:1;354:1;356:1;355:1"
 
 abbrev RouteRow014Check (j : Fin 78) : Prop :=
   let route := (RouteRow014[j.val]?).getD default
@@ -845,7 +888,9 @@ abbrev RouteRow014Check (j : Fin 78) : Prop :=
 theorem RouteRow014OK : ∀ j : Fin 78, RouteRow014Check j :=
   Scan000_325.checkRow (w := 78) RouteRow014 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (14, 14 + j)) (by decide +kernel) (by decide +kernel)
+    (14, 14 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow014Valid (j : Fin 92) (h : 14 ≤ j.val) :
@@ -861,7 +906,7 @@ theorem RouteRow014Valid (j : Fin 92) (h : 14 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 14, j) hk
 
-def RouteRow015 : Array (Route 2) := doubleRoutes% "357:1;360:1;361:1;363:1;362:1;364:1;365:1;389:1;390:1;393:1;394:1;391:1;392:1;395:1;396:1;398:1;397:1;399:1;400:1;401:1;403:1;402:1;404:1;405:1;406:1;408:1;407:1;409:1;410:1;411:1;366:1;367:1;370:1;371:1;368:1;369:1;372:1;373:1;375:1;374:1;376:1;377:1;378:1;380:1;379:1;381:1;382:1;383:1;385:1;384:1;386:1;387:1;388:1;412:1;414:1;413:1;416:1;415:1;417:1;419:1;418:1;420:1;422:1;421:1;423:1;425:1;424:1;426:1;428:1;427:1;429:1;431:1;430:1;432:1;433:1;435:1;434:1"
+noncomputable def RouteRow015 : Array (Route 2) := doubleRoutes% "357:1;360:1;361:1;363:1;362:1;364:1;365:1;389:1;390:1;393:1;394:1;391:1;392:1;395:1;396:1;398:1;397:1;399:1;400:1;401:1;403:1;402:1;404:1;405:1;406:1;408:1;407:1;409:1;410:1;411:1;366:1;367:1;370:1;371:1;368:1;369:1;372:1;373:1;375:1;374:1;376:1;377:1;378:1;380:1;379:1;381:1;382:1;383:1;385:1;384:1;386:1;387:1;388:1;412:1;414:1;413:1;416:1;415:1;417:1;419:1;418:1;420:1;422:1;421:1;423:1;425:1;424:1;426:1;428:1;427:1;429:1;431:1;430:1;432:1;433:1;435:1;434:1"
 
 abbrev RouteRow015Check (j : Fin 77) : Prop :=
   let route := (RouteRow015[j.val]?).getD default
@@ -871,7 +916,9 @@ abbrev RouteRow015Check (j : Fin 77) : Prop :=
 theorem RouteRow015OK : ∀ j : Fin 77, RouteRow015Check j :=
   Scan000_325.checkRow (w := 77) RouteRow015 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (15, 15 + j)) (by decide +kernel) (by decide +kernel)
+    (15, 15 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow015Valid (j : Fin 92) (h : 15 ≤ j.val) :
@@ -901,7 +948,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow016 : Array (Route 2) := doubleRoutes% "436:;437:;438:;438:1;439:;440:;441:;442:;443:;444:;445:;446:;447:;448:;449:;450:;451:;452:;453:;454:;455:;456:;457:;458:;459:;460:;461:;462:;463:;441:1;442:1;445:1;446:1;443:1;444:1;447:1;448:1;450:1;449:1;451:1;452:1;453:1;455:1;454:1;456:1;457:1;458:1;460:1;459:1;461:1;462:1;463:1;464:;465:;465:1;466:;466:1;467:;468:;468:1;469:;470:;470:1;471:;472:;472:1;473:;474:;474:1;475:;476:;476:1;477:;478:;479:;479:1"
+noncomputable def RouteRow016 : Array (Route 2) := doubleRoutes% "436:;437:;438:;438:1;439:;440:;441:;442:;443:;444:;445:;446:;447:;448:;449:;450:;451:;452:;453:;454:;455:;456:;457:;458:;459:;460:;461:;462:;463:;441:1;442:1;445:1;446:1;443:1;444:1;447:1;448:1;450:1;449:1;451:1;452:1;453:1;455:1;454:1;456:1;457:1;458:1;460:1;459:1;461:1;462:1;463:1;464:;465:;465:1;466:;466:1;467:;468:;468:1;469:;470:;470:1;471:;472:;472:1;473:;474:;474:1;475:;476:;476:1;477:;478:;479:;479:1"
 
 abbrev RouteRow016Check (j : Fin 76) : Prop :=
   let route := (RouteRow016[j.val]?).getD default
@@ -911,7 +958,9 @@ abbrev RouteRow016Check (j : Fin 76) : Prop :=
 theorem RouteRow016OK : ∀ j : Fin 76, RouteRow016Check j :=
   Scan000_325.checkRow (w := 76) RouteRow016 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (16, 16 + j)) (by decide +kernel) (by decide +kernel)
+    (16, 16 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow016Valid (j : Fin 92) (h : 16 ≤ j.val) :
@@ -927,7 +976,7 @@ theorem RouteRow016Valid (j : Fin 92) (h : 16 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 16, j) hk
 
-def RouteRow017 : Array (Route 2) := doubleRoutes% "480:;481:;481:1;482:;483:;484:;485:;486:;487:;488:;489:;490:;491:;492:;493:;494:;495:;496:;497:;498:;499:;500:;501:;502:;503:;504:;505:;506:;484:1;485:1;488:1;489:1;486:1;487:1;490:1;491:1;493:1;492:1;494:1;495:1;496:1;498:1;497:1;499:1;500:1;501:1;503:1;502:1;504:1;505:1;506:1;507:;508:;508:1;509:;509:1;510:;511:;511:1;512:;513:;513:1;514:;515:;515:1;516:;517:;517:1;518:;519:;519:1;520:;521:;522:;522:1"
+noncomputable def RouteRow017 : Array (Route 2) := doubleRoutes% "480:;481:;481:1;482:;483:;484:;485:;486:;487:;488:;489:;490:;491:;492:;493:;494:;495:;496:;497:;498:;499:;500:;501:;502:;503:;504:;505:;506:;484:1;485:1;488:1;489:1;486:1;487:1;490:1;491:1;493:1;492:1;494:1;495:1;496:1;498:1;497:1;499:1;500:1;501:1;503:1;502:1;504:1;505:1;506:1;507:;508:;508:1;509:;509:1;510:;511:;511:1;512:;513:;513:1;514:;515:;515:1;516:;517:;517:1;518:;519:;519:1;520:;521:;522:;522:1"
 
 abbrev RouteRow017Check (j : Fin 75) : Prop :=
   let route := (RouteRow017[j.val]?).getD default
@@ -937,7 +986,9 @@ abbrev RouteRow017Check (j : Fin 75) : Prop :=
 theorem RouteRow017OK : ∀ j : Fin 75, RouteRow017Check j :=
   Scan000_325.checkRow (w := 75) RouteRow017 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (17, 17 + j)) (by decide +kernel) (by decide +kernel)
+    (17, 17 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow017Valid (j : Fin 92) (h : 17 ≤ j.val) :
@@ -953,7 +1004,7 @@ theorem RouteRow017Valid (j : Fin 92) (h : 17 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 17, j) hk
 
-def RouteRow018 : Array (Route 2) := doubleRoutes% "523:;524:;525:;526:;527:;528:;529:;530:;531:;532:;533:;534:;535:;536:;537:;538:;539:;540:;541:;542:;543:;544:;545:;546:;547:;548:;549:;550:;551:;552:;553:;554:;555:;556:;557:;558:;559:;560:;561:;562:;563:;564:;565:;566:;567:;568:;569:;570:;571:;572:;573:;574:;575:;576:;577:;578:;579:;580:;581:;582:;583:;584:;585:;586:;587:;588:;589:;590:;591:;592:;593:;594:;595:;596:"
+noncomputable def RouteRow018 : Array (Route 2) := doubleRoutes% "523:;524:;525:;526:;527:;528:;529:;530:;531:;532:;533:;534:;535:;536:;537:;538:;539:;540:;541:;542:;543:;544:;545:;546:;547:;548:;549:;550:;551:;552:;553:;554:;555:;556:;557:;558:;559:;560:;561:;562:;563:;564:;565:;566:;567:;568:;569:;570:;571:;572:;573:;574:;575:;576:;577:;578:;579:;580:;581:;582:;583:;584:;585:;586:;587:;588:;589:;590:;591:;592:;593:;594:;595:;596:"
 
 abbrev RouteRow018Check (j : Fin 74) : Prop :=
   let route := (RouteRow018[j.val]?).getD default
@@ -963,7 +1014,9 @@ abbrev RouteRow018Check (j : Fin 74) : Prop :=
 theorem RouteRow018OK : ∀ j : Fin 74, RouteRow018Check j :=
   Scan000_325.checkRow (w := 74) RouteRow018 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (18, 18 + j)) (by decide +kernel) (by decide +kernel)
+    (18, 18 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow018Valid (j : Fin 92) (h : 18 ≤ j.val) :
@@ -979,7 +1032,7 @@ theorem RouteRow018Valid (j : Fin 92) (h : 18 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 18, j) hk
 
-def RouteRow019 : Array (Route 2) := doubleRoutes% "523:1;525:1;526:1;550:1;551:1;554:1;555:1;552:1;553:1;556:1;557:1;559:1;558:1;560:1;561:1;562:1;564:1;563:1;565:1;566:1;567:1;569:1;568:1;570:1;571:1;572:1;527:1;528:1;531:1;532:1;529:1;530:1;533:1;534:1;536:1;535:1;537:1;538:1;539:1;541:1;540:1;542:1;543:1;544:1;546:1;545:1;547:1;548:1;549:1;573:1;575:1;574:1;577:1;576:1;578:1;580:1;579:1;581:1;583:1;582:1;584:1;586:1;585:1;587:1;589:1;588:1;590:1;592:1;591:1;593:1;594:1;596:1;595:1"
+noncomputable def RouteRow019 : Array (Route 2) := doubleRoutes% "523:1;525:1;526:1;550:1;551:1;554:1;555:1;552:1;553:1;556:1;557:1;559:1;558:1;560:1;561:1;562:1;564:1;563:1;565:1;566:1;567:1;569:1;568:1;570:1;571:1;572:1;527:1;528:1;531:1;532:1;529:1;530:1;533:1;534:1;536:1;535:1;537:1;538:1;539:1;541:1;540:1;542:1;543:1;544:1;546:1;545:1;547:1;548:1;549:1;573:1;575:1;574:1;577:1;576:1;578:1;580:1;579:1;581:1;583:1;582:1;584:1;586:1;585:1;587:1;589:1;588:1;590:1;592:1;591:1;593:1;594:1;596:1;595:1"
 
 abbrev RouteRow019Check (j : Fin 73) : Prop :=
   let route := (RouteRow019[j.val]?).getD default
@@ -989,7 +1042,9 @@ abbrev RouteRow019Check (j : Fin 73) : Prop :=
 theorem RouteRow019OK : ∀ j : Fin 73, RouteRow019Check j :=
   Scan000_325.checkRow (w := 73) RouteRow019 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (19, 19 + j)) (by decide +kernel) (by decide +kernel)
+    (19, 19 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow019Valid (j : Fin 92) (h : 19 ≤ j.val) :
@@ -1019,7 +1074,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow020 : Array (Route 2) := doubleRoutes% "597:;598:;599:;600:;601:;602:;603:;604:;605:;606:;607:;608:;609:;610:;611:;612:;613:;614:;615:;616:;617:;618:;619:;620:;621:;599:1;600:1;603:1;604:1;601:1;602:1;605:1;606:1;608:1;607:1;609:1;610:1;611:1;613:1;612:1;614:1;615:1;616:1;618:1;617:1;619:1;620:1;621:1;622:;623:;623:1;624:;624:1;625:;626:;626:1;627:;628:;628:1;629:;630:;630:1;631:;632:;632:1;633:;634:;634:1;635:;636:;637:;637:1"
+noncomputable def RouteRow020 : Array (Route 2) := doubleRoutes% "597:;598:;599:;600:;601:;602:;603:;604:;605:;606:;607:;608:;609:;610:;611:;612:;613:;614:;615:;616:;617:;618:;619:;620:;621:;599:1;600:1;603:1;604:1;601:1;602:1;605:1;606:1;608:1;607:1;609:1;610:1;611:1;613:1;612:1;614:1;615:1;616:1;618:1;617:1;619:1;620:1;621:1;622:;623:;623:1;624:;624:1;625:;626:;626:1;627:;628:;628:1;629:;630:;630:1;631:;632:;632:1;633:;634:;634:1;635:;636:;637:;637:1"
 
 abbrev RouteRow020Check (j : Fin 72) : Prop :=
   let route := (RouteRow020[j.val]?).getD default
@@ -1029,7 +1084,9 @@ abbrev RouteRow020Check (j : Fin 72) : Prop :=
 theorem RouteRow020OK : ∀ j : Fin 72, RouteRow020Check j :=
   Scan000_325.checkRow (w := 72) RouteRow020 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (20, 20 + j)) (by decide +kernel) (by decide +kernel)
+    (20, 20 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow020Valid (j : Fin 92) (h : 20 ≤ j.val) :
@@ -1045,7 +1102,7 @@ theorem RouteRow020Valid (j : Fin 92) (h : 20 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 20, j) hk
 
-def RouteRow021 : Array (Route 2) := doubleRoutes% "638:;639:;640:;641:;642:;643:;644:;645:;646:;647:;648:;649:;650:;651:;652:;653:;654:;655:;656:;657:;658:;659:;660:;661:;639:1;640:1;643:1;644:1;641:1;642:1;645:1;646:1;648:1;647:1;649:1;650:1;651:1;653:1;652:1;654:1;655:1;656:1;658:1;657:1;659:1;660:1;661:1;662:;663:;663:1;664:;664:1;665:;666:;666:1;667:;668:;668:1;669:;670:;670:1;671:;672:;672:1;673:;674:;674:1;675:;676:;677:;677:1"
+noncomputable def RouteRow021 : Array (Route 2) := doubleRoutes% "638:;639:;640:;641:;642:;643:;644:;645:;646:;647:;648:;649:;650:;651:;652:;653:;654:;655:;656:;657:;658:;659:;660:;661:;639:1;640:1;643:1;644:1;641:1;642:1;645:1;646:1;648:1;647:1;649:1;650:1;651:1;653:1;652:1;654:1;655:1;656:1;658:1;657:1;659:1;660:1;661:1;662:;663:;663:1;664:;664:1;665:;666:;666:1;667:;668:;668:1;669:;670:;670:1;671:;672:;672:1;673:;674:;674:1;675:;676:;677:;677:1"
 
 abbrev RouteRow021Check (j : Fin 71) : Prop :=
   let route := (RouteRow021[j.val]?).getD default
@@ -1055,7 +1112,9 @@ abbrev RouteRow021Check (j : Fin 71) : Prop :=
 theorem RouteRow021OK : ∀ j : Fin 71, RouteRow021Check j :=
   Scan000_325.checkRow (w := 71) RouteRow021 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (21, 21 + j)) (by decide +kernel) (by decide +kernel)
+    (21, 21 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow021Valid (j : Fin 92) (h : 21 ≤ j.val) :
@@ -1071,7 +1130,7 @@ theorem RouteRow021Valid (j : Fin 92) (h : 21 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 21, j) hk
 
-def RouteRow022 : Array (Route 2) := doubleRoutes% "277:10;278:10;678:;679:;279:10;280:10;281:10;283:10;282:10;284:10;285:10;286:10;300:10;299:10;301:10;303:10;302:10;305:10;304:10;306:10;307:10;309:10;308:10;312:10;313:10;310:10;311:10;314:10;315:10;316:10;318:10;317:10;319:10;320:10;321:10;334:10;333:10;335:10;336:10;337:10;339:10;338:10;340:10;341:10;342:10;343:10;323:10;322:10;324:10;325:10;326:10;328:10;327:10;329:10;330:10;331:10;332:10;345:10;344:10;346:10;348:10;347:10;349:10;351:10;350:10;352:10;353:10;355:10;354:10;356:10"
+noncomputable def RouteRow022 : Array (Route 2) := doubleRoutes% "277:10;278:10;678:;679:;279:10;280:10;281:10;283:10;282:10;284:10;285:10;286:10;300:10;299:10;301:10;303:10;302:10;305:10;304:10;306:10;307:10;309:10;308:10;312:10;313:10;310:10;311:10;314:10;315:10;316:10;318:10;317:10;319:10;320:10;321:10;334:10;333:10;335:10;336:10;337:10;339:10;338:10;340:10;341:10;342:10;343:10;323:10;322:10;324:10;325:10;326:10;328:10;327:10;329:10;330:10;331:10;332:10;345:10;344:10;346:10;348:10;347:10;349:10;351:10;350:10;352:10;353:10;355:10;354:10;356:10"
 
 abbrev RouteRow022Check (j : Fin 70) : Prop :=
   let route := (RouteRow022[j.val]?).getD default
@@ -1081,7 +1140,9 @@ abbrev RouteRow022Check (j : Fin 70) : Prop :=
 theorem RouteRow022OK : ∀ j : Fin 70, RouteRow022Check j :=
   Scan000_325.checkRow (w := 70) RouteRow022 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (22, 22 + j)) (by decide +kernel) (by decide +kernel)
+    (22, 22 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow022Valid (j : Fin 92) (h : 22 ≤ j.val) :
@@ -1097,7 +1158,7 @@ theorem RouteRow022Valid (j : Fin 92) (h : 22 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 22, j) hk
 
-def RouteRow023 : Array (Route 2) := doubleRoutes% "357:10;680:;681:;358:10;359:10;360:10;362:10;361:10;363:10;364:10;365:10;379:10;378:10;380:10;382:10;381:10;384:10;383:10;385:10;386:10;388:10;387:10;391:10;392:10;389:10;390:10;393:10;394:10;395:10;397:10;396:10;398:10;399:10;400:10;413:10;412:10;414:10;415:10;416:10;418:10;417:10;419:10;420:10;421:10;422:10;402:10;401:10;403:10;404:10;405:10;407:10;406:10;408:10;409:10;410:10;411:10;424:10;423:10;425:10;427:10;426:10;428:10;430:10;429:10;431:10;432:10;434:10;433:10;435:10"
+noncomputable def RouteRow023 : Array (Route 2) := doubleRoutes% "357:10;680:;681:;358:10;359:10;360:10;362:10;361:10;363:10;364:10;365:10;379:10;378:10;380:10;382:10;381:10;384:10;383:10;385:10;386:10;388:10;387:10;391:10;392:10;389:10;390:10;393:10;394:10;395:10;397:10;396:10;398:10;399:10;400:10;413:10;412:10;414:10;415:10;416:10;418:10;417:10;419:10;420:10;421:10;422:10;402:10;401:10;403:10;404:10;405:10;407:10;406:10;408:10;409:10;410:10;411:10;424:10;423:10;425:10;427:10;426:10;428:10;430:10;429:10;431:10;432:10;434:10;433:10;435:10"
 
 abbrev RouteRow023Check (j : Fin 69) : Prop :=
   let route := (RouteRow023[j.val]?).getD default
@@ -1107,7 +1168,9 @@ abbrev RouteRow023Check (j : Fin 69) : Prop :=
 theorem RouteRow023OK : ∀ j : Fin 69, RouteRow023Check j :=
   Scan000_325.checkRow (w := 69) RouteRow023 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (23, 23 + j)) (by decide +kernel) (by decide +kernel)
+    (23, 23 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow023Valid (j : Fin 92) (h : 23 ≤ j.val) :
@@ -1139,7 +1202,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow024 : Array (Route 2) := doubleRoutes% "182:00;183:00;184:00;185:00;186:00;188:10;187:00;188:00;189:00;190:00;204:10;203:10;205:10;207:10;206:10;209:10;208:10;210:10;211:10;213:10;212:10;195:00;196:00;191:00;192:00;193:00;194:00;197:00;200:00;198:00;199:00;201:00;202:00;215:10;214:00;215:00;216:10;216:00;218:10;217:00;218:00;219:00;220:10;220:00;205:00;203:00;204:00;206:00;207:00;210:00;208:00;209:00;211:00;212:00;213:00;222:10;221:00;222:00;224:10;223:00;224:00;226:10;225:00;226:00;227:00;229:10;228:00;229:00"
+noncomputable def RouteRow024 : Array (Route 2) := doubleRoutes% "182:00;183:00;184:00;185:00;186:00;188:10;187:00;188:00;189:00;190:00;204:10;203:10;205:10;207:10;206:10;209:10;208:10;210:10;211:10;213:10;212:10;195:00;196:00;191:00;192:00;193:00;194:00;197:00;200:00;198:00;199:00;201:00;202:00;215:10;214:00;215:00;216:10;216:00;218:10;217:00;218:00;219:00;220:10;220:00;205:00;203:00;204:00;206:00;207:00;210:00;208:00;209:00;211:00;212:00;213:00;222:10;221:00;222:00;224:10;223:00;224:00;226:10;225:00;226:00;227:00;229:10;228:00;229:00"
 
 abbrev RouteRow024Check (j : Fin 68) : Prop :=
   let route := (RouteRow024[j.val]?).getD default
@@ -1149,7 +1212,9 @@ abbrev RouteRow024Check (j : Fin 68) : Prop :=
 theorem RouteRow024OK : ∀ j : Fin 68, RouteRow024Check j :=
   Scan000_325.checkRow (w := 68) RouteRow024 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (24, 24 + j)) (by decide +kernel) (by decide +kernel)
+    (24, 24 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow024Valid (j : Fin 92) (h : 24 ≤ j.val) :
@@ -1165,7 +1230,7 @@ theorem RouteRow024Valid (j : Fin 92) (h : 24 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 24, j) hk
 
-def RouteRow025 : Array (Route 2) := doubleRoutes% "230:00;231:00;232:00;233:00;235:10;234:00;235:00;236:00;237:00;251:10;250:10;252:10;254:10;253:10;256:10;255:10;257:10;258:10;260:10;259:10;242:00;243:00;238:00;239:00;240:00;241:00;244:00;247:00;245:00;246:00;248:00;249:00;262:10;261:00;262:00;263:10;263:00;265:10;264:00;265:00;266:00;267:10;267:00;252:00;250:00;251:00;253:00;254:00;257:00;255:00;256:00;258:00;259:00;260:00;269:10;268:00;269:00;271:10;270:00;271:00;273:10;272:00;273:00;274:00;276:10;275:00;276:00"
+noncomputable def RouteRow025 : Array (Route 2) := doubleRoutes% "230:00;231:00;232:00;233:00;235:10;234:00;235:00;236:00;237:00;251:10;250:10;252:10;254:10;253:10;256:10;255:10;257:10;258:10;260:10;259:10;242:00;243:00;238:00;239:00;240:00;241:00;244:00;247:00;245:00;246:00;248:00;249:00;262:10;261:00;262:00;263:10;263:00;265:10;264:00;265:00;266:00;267:10;267:00;252:00;250:00;251:00;253:00;254:00;257:00;255:00;256:00;258:00;259:00;260:00;269:10;268:00;269:00;271:10;270:00;271:00;273:10;272:00;273:00;274:00;276:10;275:00;276:00"
 
 abbrev RouteRow025Check (j : Fin 67) : Prop :=
   let route := (RouteRow025[j.val]?).getD default
@@ -1175,7 +1240,9 @@ abbrev RouteRow025Check (j : Fin 67) : Prop :=
 theorem RouteRow025OK : ∀ j : Fin 67, RouteRow025Check j :=
   Scan000_325.checkRow (w := 67) RouteRow025 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (25, 25 + j)) (by decide +kernel) (by decide +kernel)
+    (25, 25 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow025Valid (j : Fin 92) (h : 25 ≤ j.val) :
@@ -1191,7 +1258,7 @@ theorem RouteRow025Valid (j : Fin 92) (h : 25 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 25, j) hk
 
-def RouteRow026 : Array (Route 2) := doubleRoutes% "277:00;278:00;281:00;284:00;282:00;283:00;285:00;286:00;324:00;322:00;323:00;326:00;325:00;329:00;327:00;328:00;330:00;332:00;331:00;291:00;292:00;287:00;288:00;289:00;290:00;293:00;296:00;294:00;295:00;297:00;298:00;335:00;333:00;334:00;337:00;336:00;340:00;338:00;339:00;341:00;343:00;342:00;301:00;299:00;300:00;302:00;303:00;306:00;304:00;305:00;307:00;308:00;309:00;346:00;344:00;345:00;349:00;347:00;348:00;352:00;350:00;351:00;353:00;356:00;354:00;355:00"
+noncomputable def RouteRow026 : Array (Route 2) := doubleRoutes% "277:00;278:00;281:00;284:00;282:00;283:00;285:00;286:00;324:00;322:00;323:00;326:00;325:00;329:00;327:00;328:00;330:00;332:00;331:00;291:00;292:00;287:00;288:00;289:00;290:00;293:00;296:00;294:00;295:00;297:00;298:00;335:00;333:00;334:00;337:00;336:00;340:00;338:00;339:00;341:00;343:00;342:00;301:00;299:00;300:00;302:00;303:00;306:00;304:00;305:00;307:00;308:00;309:00;346:00;344:00;345:00;349:00;347:00;348:00;352:00;350:00;351:00;353:00;356:00;354:00;355:00"
 
 abbrev RouteRow026Check (j : Fin 66) : Prop :=
   let route := (RouteRow026[j.val]?).getD default
@@ -1201,7 +1268,9 @@ abbrev RouteRow026Check (j : Fin 66) : Prop :=
 theorem RouteRow026OK : ∀ j : Fin 66, RouteRow026Check j :=
   Scan000_325.checkRow (w := 66) RouteRow026 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (26, 26 + j)) (by decide +kernel) (by decide +kernel)
+    (26, 26 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow026Valid (j : Fin 92) (h : 26 ≤ j.val) :
@@ -1217,7 +1286,7 @@ theorem RouteRow026Valid (j : Fin 92) (h : 26 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 26, j) hk
 
-def RouteRow027 : Array (Route 2) := doubleRoutes% "357:00;360:00;363:00;361:00;362:00;364:00;365:00;403:00;401:00;402:00;405:00;404:00;408:00;406:00;407:00;409:00;411:00;410:00;370:00;371:00;366:00;367:00;368:00;369:00;372:00;375:00;373:00;374:00;376:00;377:00;414:00;412:00;413:00;416:00;415:00;419:00;417:00;418:00;420:00;422:00;421:00;380:00;378:00;379:00;381:00;382:00;385:00;383:00;384:00;386:00;387:00;388:00;425:00;423:00;424:00;428:00;426:00;427:00;431:00;429:00;430:00;432:00;435:00;433:00;434:00"
+noncomputable def RouteRow027 : Array (Route 2) := doubleRoutes% "357:00;360:00;363:00;361:00;362:00;364:00;365:00;403:00;401:00;402:00;405:00;404:00;408:00;406:00;407:00;409:00;411:00;410:00;370:00;371:00;366:00;367:00;368:00;369:00;372:00;375:00;373:00;374:00;376:00;377:00;414:00;412:00;413:00;416:00;415:00;419:00;417:00;418:00;420:00;422:00;421:00;380:00;378:00;379:00;381:00;382:00;385:00;383:00;384:00;386:00;387:00;388:00;425:00;423:00;424:00;428:00;426:00;427:00;431:00;429:00;430:00;432:00;435:00;433:00;434:00"
 
 abbrev RouteRow027Check (j : Fin 65) : Prop :=
   let route := (RouteRow027[j.val]?).getD default
@@ -1227,7 +1296,9 @@ abbrev RouteRow027Check (j : Fin 65) : Prop :=
 theorem RouteRow027OK : ∀ j : Fin 65, RouteRow027Check j :=
   Scan000_325.checkRow (w := 65) RouteRow027 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (27, 27 + j)) (by decide +kernel) (by decide +kernel)
+    (27, 27 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow027Valid (j : Fin 92) (h : 27 ≤ j.val) :
@@ -1257,7 +1328,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow028 : Array (Route 2) := doubleRoutes% "436:00;438:10;437:00;438:00;439:00;440:00;454:10;453:10;455:10;457:10;456:10;459:10;458:10;460:10;461:10;463:10;462:10;445:00;446:00;441:00;442:00;443:00;444:00;447:00;450:00;448:00;449:00;451:00;452:00;465:10;464:00;465:00;466:10;466:00;468:10;467:00;468:00;469:00;470:10;470:00;455:00;453:00;454:00;456:00;457:00;460:00;458:00;459:00;461:00;462:00;463:00;472:10;471:00;472:00;474:10;473:00;474:00;476:10;475:00;476:00;477:00;479:10;478:00;479:00"
+noncomputable def RouteRow028 : Array (Route 2) := doubleRoutes% "436:00;438:10;437:00;438:00;439:00;440:00;454:10;453:10;455:10;457:10;456:10;459:10;458:10;460:10;461:10;463:10;462:10;445:00;446:00;441:00;442:00;443:00;444:00;447:00;450:00;448:00;449:00;451:00;452:00;465:10;464:00;465:00;466:10;466:00;468:10;467:00;468:00;469:00;470:10;470:00;455:00;453:00;454:00;456:00;457:00;460:00;458:00;459:00;461:00;462:00;463:00;472:10;471:00;472:00;474:10;473:00;474:00;476:10;475:00;476:00;477:00;479:10;478:00;479:00"
 
 abbrev RouteRow028Check (j : Fin 64) : Prop :=
   let route := (RouteRow028[j.val]?).getD default
@@ -1267,7 +1338,9 @@ abbrev RouteRow028Check (j : Fin 64) : Prop :=
 theorem RouteRow028OK : ∀ j : Fin 64, RouteRow028Check j :=
   Scan000_325.checkRow (w := 64) RouteRow028 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (28, 28 + j)) (by decide +kernel) (by decide +kernel)
+    (28, 28 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow028Valid (j : Fin 92) (h : 28 ≤ j.val) :
@@ -1283,7 +1356,7 @@ theorem RouteRow028Valid (j : Fin 92) (h : 28 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 28, j) hk
 
-def RouteRow029 : Array (Route 2) := doubleRoutes% "523:10;682:;524:10;525:10;526:10;540:10;539:10;541:10;543:10;542:10;545:10;544:10;546:10;547:10;549:10;548:10;552:10;553:10;550:10;551:10;554:10;555:10;556:10;558:10;557:10;559:10;560:10;561:10;574:10;573:10;575:10;576:10;577:10;579:10;578:10;580:10;581:10;582:10;583:10;563:10;562:10;564:10;565:10;566:10;568:10;567:10;569:10;570:10;571:10;572:10;585:10;584:10;586:10;588:10;587:10;589:10;591:10;590:10;592:10;593:10;595:10;594:10;596:10"
+noncomputable def RouteRow029 : Array (Route 2) := doubleRoutes% "523:10;682:;524:10;525:10;526:10;540:10;539:10;541:10;543:10;542:10;545:10;544:10;546:10;547:10;549:10;548:10;552:10;553:10;550:10;551:10;554:10;555:10;556:10;558:10;557:10;559:10;560:10;561:10;574:10;573:10;575:10;576:10;577:10;579:10;578:10;580:10;581:10;582:10;583:10;563:10;562:10;564:10;565:10;566:10;568:10;567:10;569:10;570:10;571:10;572:10;585:10;584:10;586:10;588:10;587:10;589:10;591:10;590:10;592:10;593:10;595:10;594:10;596:10"
 
 abbrev RouteRow029Check (j : Fin 63) : Prop :=
   let route := (RouteRow029[j.val]?).getD default
@@ -1293,7 +1366,9 @@ abbrev RouteRow029Check (j : Fin 63) : Prop :=
 theorem RouteRow029OK : ∀ j : Fin 63, RouteRow029Check j :=
   Scan000_325.checkRow (w := 63) RouteRow029 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (29, 29 + j)) (by decide +kernel) (by decide +kernel)
+    (29, 29 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow029Valid (j : Fin 92) (h : 29 ≤ j.val) :
@@ -1309,7 +1384,7 @@ theorem RouteRow029Valid (j : Fin 92) (h : 29 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 29, j) hk
 
-def RouteRow030 : Array (Route 2) := doubleRoutes% "480:00;481:00;482:00;483:00;497:10;496:10;498:10;500:10;499:10;502:10;501:10;503:10;504:10;506:10;505:10;488:00;489:00;484:00;485:00;486:00;487:00;490:00;493:00;491:00;492:00;494:00;495:00;508:10;507:00;508:00;509:10;509:00;511:10;510:00;511:00;512:00;513:10;513:00;498:00;496:00;497:00;499:00;500:00;503:00;501:00;502:00;504:00;505:00;506:00;515:10;514:00;515:00;517:10;516:00;517:00;519:10;518:00;519:00;520:00;522:10;521:00;522:00"
+noncomputable def RouteRow030 : Array (Route 2) := doubleRoutes% "480:00;481:00;482:00;483:00;497:10;496:10;498:10;500:10;499:10;502:10;501:10;503:10;504:10;506:10;505:10;488:00;489:00;484:00;485:00;486:00;487:00;490:00;493:00;491:00;492:00;494:00;495:00;508:10;507:00;508:00;509:10;509:00;511:10;510:00;511:00;512:00;513:10;513:00;498:00;496:00;497:00;499:00;500:00;503:00;501:00;502:00;504:00;505:00;506:00;515:10;514:00;515:00;517:10;516:00;517:00;519:10;518:00;519:00;520:00;522:10;521:00;522:00"
 
 abbrev RouteRow030Check (j : Fin 62) : Prop :=
   let route := (RouteRow030[j.val]?).getD default
@@ -1319,7 +1394,9 @@ abbrev RouteRow030Check (j : Fin 62) : Prop :=
 theorem RouteRow030OK : ∀ j : Fin 62, RouteRow030Check j :=
   Scan000_325.checkRow (w := 62) RouteRow030 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (30, 30 + j)) (by decide +kernel) (by decide +kernel)
+    (30, 30 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow030Valid (j : Fin 92) (h : 30 ≤ j.val) :
@@ -1335,7 +1412,7 @@ theorem RouteRow030Valid (j : Fin 92) (h : 30 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 30, j) hk
 
-def RouteRow031 : Array (Route 2) := doubleRoutes% "523:00;525:00;526:00;564:00;562:00;563:00;566:00;565:00;569:00;567:00;568:00;570:00;572:00;571:00;531:00;532:00;527:00;528:00;529:00;530:00;533:00;536:00;534:00;535:00;537:00;538:00;575:00;573:00;574:00;577:00;576:00;580:00;578:00;579:00;581:00;583:00;582:00;541:00;539:00;540:00;542:00;543:00;546:00;544:00;545:00;547:00;548:00;549:00;586:00;584:00;585:00;589:00;587:00;588:00;592:00;590:00;591:00;593:00;596:00;594:00;595:00"
+noncomputable def RouteRow031 : Array (Route 2) := doubleRoutes% "523:00;525:00;526:00;564:00;562:00;563:00;566:00;565:00;569:00;567:00;568:00;570:00;572:00;571:00;531:00;532:00;527:00;528:00;529:00;530:00;533:00;536:00;534:00;535:00;537:00;538:00;575:00;573:00;574:00;577:00;576:00;580:00;578:00;579:00;581:00;583:00;582:00;541:00;539:00;540:00;542:00;543:00;546:00;544:00;545:00;547:00;548:00;549:00;586:00;584:00;585:00;589:00;587:00;588:00;592:00;590:00;591:00;593:00;596:00;594:00;595:00"
 
 abbrev RouteRow031Check (j : Fin 61) : Prop :=
   let route := (RouteRow031[j.val]?).getD default
@@ -1345,7 +1422,9 @@ abbrev RouteRow031Check (j : Fin 61) : Prop :=
 theorem RouteRow031OK : ∀ j : Fin 61, RouteRow031Check j :=
   Scan000_325.checkRow (w := 61) RouteRow031 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (31, 31 + j)) (by decide +kernel) (by decide +kernel)
+    (31, 31 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow031Valid (j : Fin 92) (h : 31 ≤ j.val) :
@@ -1375,7 +1454,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow032 : Array (Route 2) := doubleRoutes% "597:00;598:00;612:10;611:10;613:10;615:10;614:10;617:10;616:10;618:10;619:10;621:10;620:10;603:00;604:00;599:00;600:00;601:00;602:00;605:00;608:00;606:00;607:00;609:00;610:00;623:10;622:00;623:00;624:10;624:00;626:10;625:00;626:00;627:00;628:10;628:00;613:00;611:00;612:00;614:00;615:00;618:00;616:00;617:00;619:00;620:00;621:00;630:10;629:00;630:00;632:10;631:00;632:00;634:10;633:00;634:00;635:00;637:10;636:00;637:00"
+noncomputable def RouteRow032 : Array (Route 2) := doubleRoutes% "597:00;598:00;612:10;611:10;613:10;615:10;614:10;617:10;616:10;618:10;619:10;621:10;620:10;603:00;604:00;599:00;600:00;601:00;602:00;605:00;608:00;606:00;607:00;609:00;610:00;623:10;622:00;623:00;624:10;624:00;626:10;625:00;626:00;627:00;628:10;628:00;613:00;611:00;612:00;614:00;615:00;618:00;616:00;617:00;619:00;620:00;621:00;630:10;629:00;630:00;632:10;631:00;632:00;634:10;633:00;634:00;635:00;637:10;636:00;637:00"
 
 abbrev RouteRow032Check (j : Fin 60) : Prop :=
   let route := (RouteRow032[j.val]?).getD default
@@ -1385,7 +1464,9 @@ abbrev RouteRow032Check (j : Fin 60) : Prop :=
 theorem RouteRow032OK : ∀ j : Fin 60, RouteRow032Check j :=
   Scan000_325.checkRow (w := 60) RouteRow032 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (32, 32 + j)) (by decide +kernel) (by decide +kernel)
+    (32, 32 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow032Valid (j : Fin 92) (h : 32 ≤ j.val) :
@@ -1401,7 +1482,7 @@ theorem RouteRow032Valid (j : Fin 92) (h : 32 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 32, j) hk
 
-def RouteRow033 : Array (Route 2) := doubleRoutes% "638:00;652:10;651:10;653:10;655:10;654:10;657:10;656:10;658:10;659:10;661:10;660:10;643:00;644:00;639:00;640:00;641:00;642:00;645:00;648:00;646:00;647:00;649:00;650:00;663:10;662:00;663:00;664:10;664:00;666:10;665:00;666:00;667:00;668:10;668:00;653:00;651:00;652:00;654:00;655:00;658:00;656:00;657:00;659:00;660:00;661:00;670:10;669:00;670:00;672:10;671:00;672:00;674:10;673:00;674:00;675:00;677:10;676:00;677:00"
+noncomputable def RouteRow033 : Array (Route 2) := doubleRoutes% "638:00;652:10;651:10;653:10;655:10;654:10;657:10;656:10;658:10;659:10;661:10;660:10;643:00;644:00;639:00;640:00;641:00;642:00;645:00;648:00;646:00;647:00;649:00;650:00;663:10;662:00;663:00;664:10;664:00;666:10;665:00;666:00;667:00;668:10;668:00;653:00;651:00;652:00;654:00;655:00;658:00;656:00;657:00;659:00;660:00;661:00;670:10;669:00;670:00;672:10;671:00;672:00;674:10;673:00;674:00;675:00;677:10;676:00;677:00"
 
 abbrev RouteRow033Check (j : Fin 59) : Prop :=
   let route := (RouteRow033[j.val]?).getD default
@@ -1411,7 +1492,9 @@ abbrev RouteRow033Check (j : Fin 59) : Prop :=
 theorem RouteRow033OK : ∀ j : Fin 59, RouteRow033Check j :=
   Scan000_325.checkRow (w := 59) RouteRow033 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (33, 33 + j)) (by decide +kernel) (by decide +kernel)
+    (33, 33 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow033Valid (j : Fin 92) (h : 33 ≤ j.val) :
@@ -1427,7 +1510,7 @@ theorem RouteRow033Valid (j : Fin 92) (h : 33 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 33, j) hk
 
-def RouteRow034 : Array (Route 2) := doubleRoutes% "683:;684:;685:;686:;687:;688:;689:;690:;691:;692:;693:;694:;695:;696:;697:;698:;699:;700:;701:;702:;703:;704:;705:;706:;707:;708:;709:;710:;711:;712:;713:;714:;715:;716:;717:;718:;719:;720:;721:;722:;723:;724:;725:;726:;727:;728:;729:;730:;731:;732:;733:;734:;735:;736:;737:;738:;739:;740:"
+noncomputable def RouteRow034 : Array (Route 2) := doubleRoutes% "683:;684:;685:;686:;687:;688:;689:;690:;691:;692:;693:;694:;695:;696:;697:;698:;699:;700:;701:;702:;703:;704:;705:;706:;707:;708:;709:;710:;711:;712:;713:;714:;715:;716:;717:;718:;719:;720:;721:;722:;723:;724:;725:;726:;727:;728:;729:;730:;731:;732:;733:;734:;735:;736:;737:;738:;739:;740:"
 
 abbrev RouteRow034Check (j : Fin 58) : Prop :=
   let route := (RouteRow034[j.val]?).getD default
@@ -1437,7 +1520,9 @@ abbrev RouteRow034Check (j : Fin 58) : Prop :=
 theorem RouteRow034OK : ∀ j : Fin 58, RouteRow034Check j :=
   Scan000_325.checkRow (w := 58) RouteRow034 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (34, 34 + j)) (by decide +kernel) (by decide +kernel)
+    (34, 34 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow034Valid (j : Fin 92) (h : 34 ≤ j.val) :
@@ -1453,7 +1538,7 @@ theorem RouteRow034Valid (j : Fin 92) (h : 34 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 34, j) hk
 
-def RouteRow035 : Array (Route 2) := doubleRoutes% "683:10;685:10;687:10;686:10;689:10;688:10;690:10;691:10;693:10;692:10;696:10;697:10;694:10;695:10;698:10;699:10;700:10;702:10;701:10;703:10;704:10;705:10;718:10;717:10;719:10;720:10;721:10;723:10;722:10;724:10;725:10;726:10;727:10;707:10;706:10;708:10;709:10;710:10;712:10;711:10;713:10;714:10;715:10;716:10;729:10;728:10;730:10;732:10;731:10;733:10;735:10;734:10;736:10;737:10;739:10;738:10;740:10"
+noncomputable def RouteRow035 : Array (Route 2) := doubleRoutes% "683:10;685:10;687:10;686:10;689:10;688:10;690:10;691:10;693:10;692:10;696:10;697:10;694:10;695:10;698:10;699:10;700:10;702:10;701:10;703:10;704:10;705:10;718:10;717:10;719:10;720:10;721:10;723:10;722:10;724:10;725:10;726:10;727:10;707:10;706:10;708:10;709:10;710:10;712:10;711:10;713:10;714:10;715:10;716:10;729:10;728:10;730:10;732:10;731:10;733:10;735:10;734:10;736:10;737:10;739:10;738:10;740:10"
 
 abbrev RouteRow035Check (j : Fin 57) : Prop :=
   let route := (RouteRow035[j.val]?).getD default
@@ -1463,7 +1548,9 @@ abbrev RouteRow035Check (j : Fin 57) : Prop :=
 theorem RouteRow035OK : ∀ j : Fin 57, RouteRow035Check j :=
   Scan000_325.checkRow (w := 57) RouteRow035 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (35, 35 + j)) (by decide +kernel) (by decide +kernel)
+    (35, 35 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow035Valid (j : Fin 92) (h : 35 ≤ j.val) :
@@ -1493,7 +1580,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow036 : Array (Route 2) := doubleRoutes% "741:;742:;742:10;743:;743:10;744:;745:;746:;746:10;747:;748:;747:10;748:10;749:;750:;751:;752:;752:10;753:;754:;755:;756:;757:;758:;759:;760:;761:;762:;763:;764:;765:;766:;757:10;756:10;758:10;759:10;760:10;762:10;761:10;763:10;764:10;765:10;766:10;767:;767:10;768:;769:;769:10;770:;771:;771:10;772:;773:;774:;774:10;775:"
+noncomputable def RouteRow036 : Array (Route 2) := doubleRoutes% "741:;742:;742:10;743:;743:10;744:;745:;746:;746:10;747:;748:;747:10;748:10;749:;750:;751:;752:;752:10;753:;754:;755:;756:;757:;758:;759:;760:;761:;762:;763:;764:;765:;766:;757:10;756:10;758:10;759:10;760:10;762:10;761:10;763:10;764:10;765:10;766:10;767:;767:10;768:;769:;769:10;770:;771:;771:10;772:;773:;774:;774:10;775:"
 
 abbrev RouteRow036Check (j : Fin 56) : Prop :=
   let route := (RouteRow036[j.val]?).getD default
@@ -1503,7 +1590,9 @@ abbrev RouteRow036Check (j : Fin 56) : Prop :=
 theorem RouteRow036OK : ∀ j : Fin 56, RouteRow036Check j :=
   Scan000_325.checkRow (w := 56) RouteRow036 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (36, 36 + j)) (by decide +kernel) (by decide +kernel)
+    (36, 36 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow036Valid (j : Fin 92) (h : 36 ≤ j.val) :
@@ -1519,7 +1608,7 @@ theorem RouteRow036Valid (j : Fin 92) (h : 36 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 36, j) hk
 
-def RouteRow037 : Array (Route 2) := doubleRoutes% "776:;777:;778:;779:;780:;781:;782:;783:;784:;785:;786:;787:;788:;789:;790:;791:;792:;793:;794:;795:;796:;797:;798:;799:;800:;801:;802:;803:;804:;805:;806:;807:;808:;809:;810:;811:;812:;813:;814:;815:;816:;817:;818:;819:;820:;821:;822:;823:;824:;825:;826:;827:;828:;829:;830:"
+noncomputable def RouteRow037 : Array (Route 2) := doubleRoutes% "776:;777:;778:;779:;780:;781:;782:;783:;784:;785:;786:;787:;788:;789:;790:;791:;792:;793:;794:;795:;796:;797:;798:;799:;800:;801:;802:;803:;804:;805:;806:;807:;808:;809:;810:;811:;812:;813:;814:;815:;816:;817:;818:;819:;820:;821:;822:;823:;824:;825:;826:;827:;828:;829:;830:"
 
 abbrev RouteRow037Check (j : Fin 55) : Prop :=
   let route := (RouteRow037[j.val]?).getD default
@@ -1529,7 +1618,9 @@ abbrev RouteRow037Check (j : Fin 55) : Prop :=
 theorem RouteRow037OK : ∀ j : Fin 55, RouteRow037Check j :=
   Scan000_325.checkRow (w := 55) RouteRow037 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (37, 37 + j)) (by decide +kernel) (by decide +kernel)
+    (37, 37 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow037Valid (j : Fin 92) (h : 37 ≤ j.val) :
@@ -1545,7 +1636,7 @@ theorem RouteRow037Valid (j : Fin 92) (h : 37 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 37, j) hk
 
-def RouteRow038 : Array (Route 2) := doubleRoutes% "776:10;779:10;778:10;780:10;781:10;783:10;782:10;786:10;787:10;784:10;785:10;788:10;789:10;790:10;792:10;791:10;793:10;794:10;795:10;808:10;807:10;809:10;810:10;811:10;813:10;812:10;814:10;815:10;816:10;817:10;797:10;796:10;798:10;799:10;800:10;802:10;801:10;803:10;804:10;805:10;806:10;819:10;818:10;820:10;822:10;821:10;823:10;825:10;824:10;826:10;827:10;829:10;828:10;830:10"
+noncomputable def RouteRow038 : Array (Route 2) := doubleRoutes% "776:10;779:10;778:10;780:10;781:10;783:10;782:10;786:10;787:10;784:10;785:10;788:10;789:10;790:10;792:10;791:10;793:10;794:10;795:10;808:10;807:10;809:10;810:10;811:10;813:10;812:10;814:10;815:10;816:10;817:10;797:10;796:10;798:10;799:10;800:10;802:10;801:10;803:10;804:10;805:10;806:10;819:10;818:10;820:10;822:10;821:10;823:10;825:10;824:10;826:10;827:10;829:10;828:10;830:10"
 
 abbrev RouteRow038Check (j : Fin 54) : Prop :=
   let route := (RouteRow038[j.val]?).getD default
@@ -1555,7 +1646,9 @@ abbrev RouteRow038Check (j : Fin 54) : Prop :=
 theorem RouteRow038OK : ∀ j : Fin 54, RouteRow038Check j :=
   Scan000_325.checkRow (w := 54) RouteRow038 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (38, 38 + j)) (by decide +kernel) (by decide +kernel)
+    (38, 38 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow038Valid (j : Fin 92) (h : 38 ≤ j.val) :
@@ -1571,7 +1664,7 @@ theorem RouteRow038Valid (j : Fin 92) (h : 38 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 38, j) hk
 
-def RouteRow039 : Array (Route 2) := doubleRoutes% "831:;832:;833:;834:;835:;836:;837:;838:;839:;840:;841:;842:;843:;844:;845:;846:;847:;848:;849:;850:;851:;852:;853:;854:;855:;856:;857:;858:;859:;860:;861:;862:;863:;864:;865:;866:;867:;868:;869:;870:;871:;872:;873:;874:;875:;876:;877:;878:;879:;880:;881:;882:;883:"
+noncomputable def RouteRow039 : Array (Route 2) := doubleRoutes% "831:;832:;833:;834:;835:;836:;837:;838:;839:;840:;841:;842:;843:;844:;845:;846:;847:;848:;849:;850:;851:;852:;853:;854:;855:;856:;857:;858:;859:;860:;861:;862:;863:;864:;865:;866:;867:;868:;869:;870:;871:;872:;873:;874:;875:;876:;877:;878:;879:;880:;881:;882:;883:"
 
 abbrev RouteRow039Check (j : Fin 53) : Prop :=
   let route := (RouteRow039[j.val]?).getD default
@@ -1581,7 +1674,9 @@ abbrev RouteRow039Check (j : Fin 53) : Prop :=
 theorem RouteRow039OK : ∀ j : Fin 53, RouteRow039Check j :=
   Scan000_325.checkRow (w := 53) RouteRow039 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (39, 39 + j)) (by decide +kernel) (by decide +kernel)
+    (39, 39 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow039Valid (j : Fin 92) (h : 39 ≤ j.val) :
@@ -1611,7 +1706,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow040 : Array (Route 2) := doubleRoutes% "831:10;833:10;834:10;836:10;835:10;839:10;840:10;837:10;838:10;841:10;842:10;843:10;845:10;844:10;846:10;847:10;848:10;861:10;860:10;862:10;863:10;864:10;866:10;865:10;867:10;868:10;869:10;870:10;850:10;849:10;851:10;852:10;853:10;855:10;854:10;856:10;857:10;858:10;859:10;872:10;871:10;873:10;875:10;874:10;876:10;878:10;877:10;879:10;880:10;882:10;881:10;883:10"
+noncomputable def RouteRow040 : Array (Route 2) := doubleRoutes% "831:10;833:10;834:10;836:10;835:10;839:10;840:10;837:10;838:10;841:10;842:10;843:10;845:10;844:10;846:10;847:10;848:10;861:10;860:10;862:10;863:10;864:10;866:10;865:10;867:10;868:10;869:10;870:10;850:10;849:10;851:10;852:10;853:10;855:10;854:10;856:10;857:10;858:10;859:10;872:10;871:10;873:10;875:10;874:10;876:10;878:10;877:10;879:10;880:10;882:10;881:10;883:10"
 
 abbrev RouteRow040Check (j : Fin 52) : Prop :=
   let route := (RouteRow040[j.val]?).getD default
@@ -1621,7 +1716,9 @@ abbrev RouteRow040Check (j : Fin 52) : Prop :=
 theorem RouteRow040OK : ∀ j : Fin 52, RouteRow040Check j :=
   Scan000_325.checkRow (w := 52) RouteRow040 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (40, 40 + j)) (by decide +kernel) (by decide +kernel)
+    (40, 40 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow040Valid (j : Fin 92) (h : 40 ≤ j.val) :
@@ -1637,7 +1734,7 @@ theorem RouteRow040Valid (j : Fin 92) (h : 40 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 40, j) hk
 
-def RouteRow041 : Array (Route 2) := doubleRoutes% "884:;885:;886:;886:10;887:;888:;887:10;888:10;889:;890:;891:;892:;892:10;893:;894:;895:;896:;897:;898:;899:;900:;901:;902:;903:;904:;905:;906:;897:10;896:10;898:10;899:10;900:10;902:10;901:10;903:10;904:10;905:10;906:10;907:;907:10;908:;909:;909:10;910:;911:;911:10;912:;913:;914:;914:10;915:"
+noncomputable def RouteRow041 : Array (Route 2) := doubleRoutes% "884:;885:;886:;886:10;887:;888:;887:10;888:10;889:;890:;891:;892:;892:10;893:;894:;895:;896:;897:;898:;899:;900:;901:;902:;903:;904:;905:;906:;897:10;896:10;898:10;899:10;900:10;902:10;901:10;903:10;904:10;905:10;906:10;907:;907:10;908:;909:;909:10;910:;911:;911:10;912:;913:;914:;914:10;915:"
 
 abbrev RouteRow041Check (j : Fin 51) : Prop :=
   let route := (RouteRow041[j.val]?).getD default
@@ -1647,7 +1744,9 @@ abbrev RouteRow041Check (j : Fin 51) : Prop :=
 theorem RouteRow041OK : ∀ j : Fin 51, RouteRow041Check j :=
   Scan000_325.checkRow (w := 51) RouteRow041 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (41, 41 + j)) (by decide +kernel) (by decide +kernel)
+    (41, 41 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow041Valid (j : Fin 92) (h : 41 ≤ j.val) :
@@ -1663,7 +1762,7 @@ theorem RouteRow041Valid (j : Fin 92) (h : 41 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 41, j) hk
 
-def RouteRow042 : Array (Route 2) := doubleRoutes% "916:;917:;917:10;918:;919:;918:10;919:10;920:;921:;922:;923:;923:10;924:;925:;926:;927:;928:;929:;930:;931:;932:;933:;934:;935:;936:;937:;928:10;927:10;929:10;930:10;931:10;933:10;932:10;934:10;935:10;936:10;937:10;938:;938:10;939:;940:;940:10;941:;942:;942:10;943:;944:;945:;945:10;946:"
+noncomputable def RouteRow042 : Array (Route 2) := doubleRoutes% "916:;917:;917:10;918:;919:;918:10;919:10;920:;921:;922:;923:;923:10;924:;925:;926:;927:;928:;929:;930:;931:;932:;933:;934:;935:;936:;937:;928:10;927:10;929:10;930:10;931:10;933:10;932:10;934:10;935:10;936:10;937:10;938:;938:10;939:;940:;940:10;941:;942:;942:10;943:;944:;945:;945:10;946:"
 
 abbrev RouteRow042Check (j : Fin 50) : Prop :=
   let route := (RouteRow042[j.val]?).getD default
@@ -1673,7 +1772,9 @@ abbrev RouteRow042Check (j : Fin 50) : Prop :=
 theorem RouteRow042OK : ∀ j : Fin 50, RouteRow042Check j :=
   Scan000_325.checkRow (w := 50) RouteRow042 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (42, 42 + j)) (by decide +kernel) (by decide +kernel)
+    (42, 42 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow042Valid (j : Fin 92) (h : 42 ≤ j.val) :
@@ -1689,7 +1790,7 @@ theorem RouteRow042Valid (j : Fin 92) (h : 42 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 42, j) hk
 
-def RouteRow043 : Array (Route 2) := doubleRoutes% "947:;948:;949:;950:;951:;952:;953:;954:;955:;956:;957:;958:;959:;960:;961:;962:;963:;964:;965:;966:;967:;968:;969:;970:;971:;972:;973:;974:;975:;976:;977:;978:;979:;980:;981:;982:;983:;984:;985:;986:;987:;988:;989:;990:;991:;992:;993:;994:;995:"
+noncomputable def RouteRow043 : Array (Route 2) := doubleRoutes% "947:;948:;949:;950:;951:;952:;953:;954:;955:;956:;957:;958:;959:;960:;961:;962:;963:;964:;965:;966:;967:;968:;969:;970:;971:;972:;973:;974:;975:;976:;977:;978:;979:;980:;981:;982:;983:;984:;985:;986:;987:;988:;989:;990:;991:;992:;993:;994:;995:"
 
 abbrev RouteRow043Check (j : Fin 49) : Prop :=
   let route := (RouteRow043[j.val]?).getD default
@@ -1699,7 +1800,9 @@ abbrev RouteRow043Check (j : Fin 49) : Prop :=
 theorem RouteRow043OK : ∀ j : Fin 49, RouteRow043Check j :=
   Scan000_325.checkRow (w := 49) RouteRow043 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (43, 43 + j)) (by decide +kernel) (by decide +kernel)
+    (43, 43 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow043Valid (j : Fin 92) (h : 43 ≤ j.val) :
@@ -1729,7 +1832,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow044 : Array (Route 2) := doubleRoutes% "947:10;951:10;952:10;949:10;950:10;953:10;954:10;955:10;957:10;956:10;958:10;959:10;960:10;973:10;972:10;974:10;975:10;976:10;978:10;977:10;979:10;980:10;981:10;982:10;962:10;961:10;963:10;964:10;965:10;967:10;966:10;968:10;969:10;970:10;971:10;984:10;983:10;985:10;987:10;986:10;988:10;990:10;989:10;991:10;992:10;994:10;993:10;995:10"
+noncomputable def RouteRow044 : Array (Route 2) := doubleRoutes% "947:10;951:10;952:10;949:10;950:10;953:10;954:10;955:10;957:10;956:10;958:10;959:10;960:10;973:10;972:10;974:10;975:10;976:10;978:10;977:10;979:10;980:10;981:10;982:10;962:10;961:10;963:10;964:10;965:10;967:10;966:10;968:10;969:10;970:10;971:10;984:10;983:10;985:10;987:10;986:10;988:10;990:10;989:10;991:10;992:10;994:10;993:10;995:10"
 
 abbrev RouteRow044Check (j : Fin 48) : Prop :=
   let route := (RouteRow044[j.val]?).getD default
@@ -1739,7 +1842,9 @@ abbrev RouteRow044Check (j : Fin 48) : Prop :=
 theorem RouteRow044OK : ∀ j : Fin 48, RouteRow044Check j :=
   Scan000_325.checkRow (w := 48) RouteRow044 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (44, 44 + j)) (by decide +kernel) (by decide +kernel)
+    (44, 44 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow044Valid (j : Fin 92) (h : 44 ≤ j.val) :
@@ -1755,7 +1860,7 @@ theorem RouteRow044Valid (j : Fin 92) (h : 44 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 44, j) hk
 
-def RouteRow045 : Array (Route 2) := doubleRoutes% "277:0;278:0;279:0;280:0;678:1;679:1;281:0;283:0;284:0;282:0;285:0;286:0;300:0;301:0;299:0;303:0;302:0;305:0;306:0;304:0;307:0;309:0;308:0;323:0;324:0;322:0;326:0;325:0;328:0;329:0;327:0;330:0;332:0;331:0;345:0;346:0;344:0;348:0;349:0;347:0;351:0;352:0;350:0;353:0;355:0;356:0;354:0"
+noncomputable def RouteRow045 : Array (Route 2) := doubleRoutes% "277:0;278:0;279:0;280:0;678:1;679:1;281:0;283:0;284:0;282:0;285:0;286:0;300:0;301:0;299:0;303:0;302:0;305:0;306:0;304:0;307:0;309:0;308:0;323:0;324:0;322:0;326:0;325:0;328:0;329:0;327:0;330:0;332:0;331:0;345:0;346:0;344:0;348:0;349:0;347:0;351:0;352:0;350:0;353:0;355:0;356:0;354:0"
 
 abbrev RouteRow045Check (j : Fin 47) : Prop :=
   let route := (RouteRow045[j.val]?).getD default
@@ -1765,7 +1870,9 @@ abbrev RouteRow045Check (j : Fin 47) : Prop :=
 theorem RouteRow045OK : ∀ j : Fin 47, RouteRow045Check j :=
   Scan000_325.checkRow (w := 47) RouteRow045 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (45, 45 + j)) (by decide +kernel) (by decide +kernel)
+    (45, 45 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow045Valid (j : Fin 92) (h : 45 ≤ j.val) :
@@ -1781,7 +1888,7 @@ theorem RouteRow045Valid (j : Fin 92) (h : 45 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 45, j) hk
 
-def RouteRow046 : Array (Route 2) := doubleRoutes% "357:0;358:0;359:0;680:1;681:1;360:0;362:0;363:0;361:0;364:0;365:0;379:0;380:0;378:0;382:0;381:0;384:0;385:0;383:0;386:0;388:0;387:0;402:0;403:0;401:0;405:0;404:0;407:0;408:0;406:0;409:0;411:0;410:0;424:0;425:0;423:0;427:0;428:0;426:0;430:0;431:0;429:0;432:0;434:0;435:0;433:0"
+noncomputable def RouteRow046 : Array (Route 2) := doubleRoutes% "357:0;358:0;359:0;680:1;681:1;360:0;362:0;363:0;361:0;364:0;365:0;379:0;380:0;378:0;382:0;381:0;384:0;385:0;383:0;386:0;388:0;387:0;402:0;403:0;401:0;405:0;404:0;407:0;408:0;406:0;409:0;411:0;410:0;424:0;425:0;423:0;427:0;428:0;426:0;430:0;431:0;429:0;432:0;434:0;435:0;433:0"
 
 abbrev RouteRow046Check (j : Fin 46) : Prop :=
   let route := (RouteRow046[j.val]?).getD default
@@ -1791,7 +1898,9 @@ abbrev RouteRow046Check (j : Fin 46) : Prop :=
 theorem RouteRow046OK : ∀ j : Fin 46, RouteRow046Check j :=
   Scan000_325.checkRow (w := 46) RouteRow046 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (46, 46 + j)) (by decide +kernel) (by decide +kernel)
+    (46, 46 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow046Valid (j : Fin 92) (h : 46 ≤ j.val) :
@@ -1807,7 +1916,7 @@ theorem RouteRow046Valid (j : Fin 92) (h : 46 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 46, j) hk
 
-def RouteRow047 : Array (Route 2) := doubleRoutes% "277:01;278:01;678:00;679:00;281:01;284:01;283:01;282:01;285:01;286:01;324:01;323:01;322:01;326:01;325:01;329:01;328:01;327:01;330:01;332:01;331:01;301:01;300:01;299:01;303:01;302:01;306:01;305:01;304:01;307:01;309:01;308:01;346:01;345:01;344:01;349:01;348:01;347:01;352:01;351:01;350:01;353:01;356:01;355:01;354:01"
+noncomputable def RouteRow047 : Array (Route 2) := doubleRoutes% "277:01;278:01;678:00;679:00;281:01;284:01;283:01;282:01;285:01;286:01;324:01;323:01;322:01;326:01;325:01;329:01;328:01;327:01;330:01;332:01;331:01;301:01;300:01;299:01;303:01;302:01;306:01;305:01;304:01;307:01;309:01;308:01;346:01;345:01;344:01;349:01;348:01;347:01;352:01;351:01;350:01;353:01;356:01;355:01;354:01"
 
 abbrev RouteRow047Check (j : Fin 45) : Prop :=
   let route := (RouteRow047[j.val]?).getD default
@@ -1817,7 +1926,9 @@ abbrev RouteRow047Check (j : Fin 45) : Prop :=
 theorem RouteRow047OK : ∀ j : Fin 45, RouteRow047Check j :=
   Scan000_325.checkRow (w := 45) RouteRow047 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (47, 47 + j)) (by decide +kernel) (by decide +kernel)
+    (47, 47 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow047Valid (j : Fin 92) (h : 47 ≤ j.val) :
@@ -1849,7 +1960,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow048 : Array (Route 2) := doubleRoutes% "357:01;680:00;681:00;360:01;363:01;362:01;361:01;364:01;365:01;403:01;402:01;401:01;405:01;404:01;408:01;407:01;406:01;409:01;411:01;410:01;380:01;379:01;378:01;382:01;381:01;385:01;384:01;383:01;386:01;388:01;387:01;425:01;424:01;423:01;428:01;427:01;426:01;431:01;430:01;429:01;432:01;435:01;434:01;433:01"
+noncomputable def RouteRow048 : Array (Route 2) := doubleRoutes% "357:01;680:00;681:00;360:01;363:01;362:01;361:01;364:01;365:01;403:01;402:01;401:01;405:01;404:01;408:01;407:01;406:01;409:01;411:01;410:01;380:01;379:01;378:01;382:01;381:01;385:01;384:01;383:01;386:01;388:01;387:01;425:01;424:01;423:01;428:01;427:01;426:01;431:01;430:01;429:01;432:01;435:01;434:01;433:01"
 
 abbrev RouteRow048Check (j : Fin 44) : Prop :=
   let route := (RouteRow048[j.val]?).getD default
@@ -1859,7 +1970,9 @@ abbrev RouteRow048Check (j : Fin 44) : Prop :=
 theorem RouteRow048OK : ∀ j : Fin 44, RouteRow048Check j :=
   Scan000_325.checkRow (w := 44) RouteRow048 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (48, 48 + j)) (by decide +kernel) (by decide +kernel)
+    (48, 48 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow048Valid (j : Fin 92) (h : 48 ≤ j.val) :
@@ -1875,7 +1988,7 @@ theorem RouteRow048Valid (j : Fin 92) (h : 48 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 48, j) hk
 
-def RouteRow049 : Array (Route 2) := doubleRoutes% "182:0;183:0;186:0;188:0;188:01;187:0;189:0;190:0;204:0;205:0;203:0;207:0;206:0;209:0;210:0;208:0;211:0;213:0;212:0;205:01;204:01;203:01;207:01;206:01;210:01;209:01;208:01;211:01;213:01;212:01;222:0;222:01;221:0;224:0;224:01;223:0;226:0;226:01;225:0;227:0;229:0;229:01;228:0"
+noncomputable def RouteRow049 : Array (Route 2) := doubleRoutes% "182:0;183:0;186:0;188:0;188:01;187:0;189:0;190:0;204:0;205:0;203:0;207:0;206:0;209:0;210:0;208:0;211:0;213:0;212:0;205:01;204:01;203:01;207:01;206:01;210:01;209:01;208:01;211:01;213:01;212:01;222:0;222:01;221:0;224:0;224:01;223:0;226:0;226:01;225:0;227:0;229:0;229:01;228:0"
 
 abbrev RouteRow049Check (j : Fin 43) : Prop :=
   let route := (RouteRow049[j.val]?).getD default
@@ -1885,7 +1998,9 @@ abbrev RouteRow049Check (j : Fin 43) : Prop :=
 theorem RouteRow049OK : ∀ j : Fin 43, RouteRow049Check j :=
   Scan000_325.checkRow (w := 43) RouteRow049 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (49, 49 + j)) (by decide +kernel) (by decide +kernel)
+    (49, 49 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow049Valid (j : Fin 92) (h : 49 ≤ j.val) :
@@ -1901,7 +2016,7 @@ theorem RouteRow049Valid (j : Fin 92) (h : 49 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 49, j) hk
 
-def RouteRow050 : Array (Route 2) := doubleRoutes% "230:0;233:0;235:0;235:01;234:0;236:0;237:0;251:0;252:0;250:0;254:0;253:0;256:0;257:0;255:0;258:0;260:0;259:0;252:01;251:01;250:01;254:01;253:01;257:01;256:01;255:01;258:01;260:01;259:01;269:0;269:01;268:0;271:0;271:01;270:0;273:0;273:01;272:0;274:0;276:0;276:01;275:0"
+noncomputable def RouteRow050 : Array (Route 2) := doubleRoutes% "230:0;233:0;235:0;235:01;234:0;236:0;237:0;251:0;252:0;250:0;254:0;253:0;256:0;257:0;255:0;258:0;260:0;259:0;252:01;251:01;250:01;254:01;253:01;257:01;256:01;255:01;258:01;260:01;259:01;269:0;269:01;268:0;271:0;271:01;270:0;273:0;273:01;272:0;274:0;276:0;276:01;275:0"
 
 abbrev RouteRow050Check (j : Fin 42) : Prop :=
   let route := (RouteRow050[j.val]?).getD default
@@ -1911,7 +2026,9 @@ abbrev RouteRow050Check (j : Fin 42) : Prop :=
 theorem RouteRow050OK : ∀ j : Fin 42, RouteRow050Check j :=
   Scan000_325.checkRow (w := 42) RouteRow050 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (50, 50 + j)) (by decide +kernel) (by decide +kernel)
+    (50, 50 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow050Valid (j : Fin 92) (h : 50 ≤ j.val) :
@@ -1927,7 +2044,7 @@ theorem RouteRow050Valid (j : Fin 92) (h : 50 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 50, j) hk
 
-def RouteRow051 : Array (Route 2) := doubleRoutes% "436:0;438:0;438:01;437:0;439:0;440:0;454:0;455:0;453:0;457:0;456:0;459:0;460:0;458:0;461:0;463:0;462:0;455:01;454:01;453:01;457:01;456:01;460:01;459:01;458:01;461:01;463:01;462:01;472:0;472:01;471:0;474:0;474:01;473:0;476:0;476:01;475:0;477:0;479:0;479:01;478:0"
+noncomputable def RouteRow051 : Array (Route 2) := doubleRoutes% "436:0;438:0;438:01;437:0;439:0;440:0;454:0;455:0;453:0;457:0;456:0;459:0;460:0;458:0;461:0;463:0;462:0;455:01;454:01;453:01;457:01;456:01;460:01;459:01;458:01;461:01;463:01;462:01;472:0;472:01;471:0;474:0;474:01;473:0;476:0;476:01;475:0;477:0;479:0;479:01;478:0"
 
 abbrev RouteRow051Check (j : Fin 41) : Prop :=
   let route := (RouteRow051[j.val]?).getD default
@@ -1937,7 +2054,9 @@ abbrev RouteRow051Check (j : Fin 41) : Prop :=
 theorem RouteRow051OK : ∀ j : Fin 41, RouteRow051Check j :=
   Scan000_325.checkRow (w := 41) RouteRow051 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (51, 51 + j)) (by decide +kernel) (by decide +kernel)
+    (51, 51 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow051Valid (j : Fin 92) (h : 51 ≤ j.val) :
@@ -1967,7 +2086,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow052 : Array (Route 2) := doubleRoutes% "523:0;524:0;682:1;525:0;526:0;540:0;541:0;539:0;543:0;542:0;545:0;546:0;544:0;547:0;549:0;548:0;563:0;564:0;562:0;566:0;565:0;568:0;569:0;567:0;570:0;572:0;571:0;585:0;586:0;584:0;588:0;589:0;587:0;591:0;592:0;590:0;593:0;595:0;596:0;594:0"
+noncomputable def RouteRow052 : Array (Route 2) := doubleRoutes% "523:0;524:0;682:1;525:0;526:0;540:0;541:0;539:0;543:0;542:0;545:0;546:0;544:0;547:0;549:0;548:0;563:0;564:0;562:0;566:0;565:0;568:0;569:0;567:0;570:0;572:0;571:0;585:0;586:0;584:0;588:0;589:0;587:0;591:0;592:0;590:0;593:0;595:0;596:0;594:0"
 
 abbrev RouteRow052Check (j : Fin 40) : Prop :=
   let route := (RouteRow052[j.val]?).getD default
@@ -1977,7 +2096,9 @@ abbrev RouteRow052Check (j : Fin 40) : Prop :=
 theorem RouteRow052OK : ∀ j : Fin 40, RouteRow052Check j :=
   Scan000_325.checkRow (w := 40) RouteRow052 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (52, 52 + j)) (by decide +kernel) (by decide +kernel)
+    (52, 52 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow052Valid (j : Fin 92) (h : 52 ≤ j.val) :
@@ -1993,7 +2114,7 @@ theorem RouteRow052Valid (j : Fin 92) (h : 52 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 52, j) hk
 
-def RouteRow053 : Array (Route 2) := doubleRoutes% "523:01;682:00;525:01;526:01;564:01;563:01;562:01;566:01;565:01;569:01;568:01;567:01;570:01;572:01;571:01;541:01;540:01;539:01;543:01;542:01;546:01;545:01;544:01;547:01;549:01;548:01;586:01;585:01;584:01;589:01;588:01;587:01;592:01;591:01;590:01;593:01;596:01;595:01;594:01"
+noncomputable def RouteRow053 : Array (Route 2) := doubleRoutes% "523:01;682:00;525:01;526:01;564:01;563:01;562:01;566:01;565:01;569:01;568:01;567:01;570:01;572:01;571:01;541:01;540:01;539:01;543:01;542:01;546:01;545:01;544:01;547:01;549:01;548:01;586:01;585:01;584:01;589:01;588:01;587:01;592:01;591:01;590:01;593:01;596:01;595:01;594:01"
 
 abbrev RouteRow053Check (j : Fin 39) : Prop :=
   let route := (RouteRow053[j.val]?).getD default
@@ -2003,7 +2124,9 @@ abbrev RouteRow053Check (j : Fin 39) : Prop :=
 theorem RouteRow053OK : ∀ j : Fin 39, RouteRow053Check j :=
   Scan000_325.checkRow (w := 39) RouteRow053 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (53, 53 + j)) (by decide +kernel) (by decide +kernel)
+    (53, 53 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow053Valid (j : Fin 92) (h : 53 ≤ j.val) :
@@ -2019,7 +2142,7 @@ theorem RouteRow053Valid (j : Fin 92) (h : 53 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 53, j) hk
 
-def RouteRow054 : Array (Route 2) := doubleRoutes% "480:0;482:0;483:0;497:0;498:0;496:0;500:0;499:0;502:0;503:0;501:0;504:0;506:0;505:0;498:01;497:01;496:01;500:01;499:01;503:01;502:01;501:01;504:01;506:01;505:01;515:0;515:01;514:0;517:0;517:01;516:0;519:0;519:01;518:0;520:0;522:0;522:01;521:0"
+noncomputable def RouteRow054 : Array (Route 2) := doubleRoutes% "480:0;482:0;483:0;497:0;498:0;496:0;500:0;499:0;502:0;503:0;501:0;504:0;506:0;505:0;498:01;497:01;496:01;500:01;499:01;503:01;502:01;501:01;504:01;506:01;505:01;515:0;515:01;514:0;517:0;517:01;516:0;519:0;519:01;518:0;520:0;522:0;522:01;521:0"
 
 abbrev RouteRow054Check (j : Fin 38) : Prop :=
   let route := (RouteRow054[j.val]?).getD default
@@ -2029,7 +2152,9 @@ abbrev RouteRow054Check (j : Fin 38) : Prop :=
 theorem RouteRow054OK : ∀ j : Fin 38, RouteRow054Check j :=
   Scan000_325.checkRow (w := 38) RouteRow054 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (54, 54 + j)) (by decide +kernel) (by decide +kernel)
+    (54, 54 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow054Valid (j : Fin 92) (h : 54 ≤ j.val) :
@@ -2045,7 +2170,7 @@ theorem RouteRow054Valid (j : Fin 92) (h : 54 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 54, j) hk
 
-def RouteRow055 : Array (Route 2) := doubleRoutes% "597:0;598:0;612:0;613:0;611:0;615:0;614:0;617:0;618:0;616:0;619:0;621:0;620:0;613:01;612:01;611:01;615:01;614:01;618:01;617:01;616:01;619:01;621:01;620:01;630:0;630:01;629:0;632:0;632:01;631:0;634:0;634:01;633:0;635:0;637:0;637:01;636:0"
+noncomputable def RouteRow055 : Array (Route 2) := doubleRoutes% "597:0;598:0;612:0;613:0;611:0;615:0;614:0;617:0;618:0;616:0;619:0;621:0;620:0;613:01;612:01;611:01;615:01;614:01;618:01;617:01;616:01;619:01;621:01;620:01;630:0;630:01;629:0;632:0;632:01;631:0;634:0;634:01;633:0;635:0;637:0;637:01;636:0"
 
 abbrev RouteRow055Check (j : Fin 37) : Prop :=
   let route := (RouteRow055[j.val]?).getD default
@@ -2055,7 +2180,9 @@ abbrev RouteRow055Check (j : Fin 37) : Prop :=
 theorem RouteRow055OK : ∀ j : Fin 37, RouteRow055Check j :=
   Scan000_325.checkRow (w := 37) RouteRow055 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (55, 55 + j)) (by decide +kernel) (by decide +kernel)
+    (55, 55 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow055Valid (j : Fin 92) (h : 55 ≤ j.val) :
@@ -2085,7 +2212,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow056 : Array (Route 2) := doubleRoutes% "638:0;652:0;653:0;651:0;655:0;654:0;657:0;658:0;656:0;659:0;661:0;660:0;653:01;652:01;651:01;655:01;654:01;658:01;657:01;656:01;659:01;661:01;660:01;670:0;670:01;669:0;672:0;672:01;671:0;674:0;674:01;673:0;675:0;677:0;677:01;676:0"
+noncomputable def RouteRow056 : Array (Route 2) := doubleRoutes% "638:0;652:0;653:0;651:0;655:0;654:0;657:0;658:0;656:0;659:0;661:0;660:0;653:01;652:01;651:01;655:01;654:01;658:01;657:01;656:01;659:01;661:01;660:01;670:0;670:01;669:0;672:0;672:01;671:0;674:0;674:01;673:0;675:0;677:0;677:01;676:0"
 
 abbrev RouteRow056Check (j : Fin 36) : Prop :=
   let route := (RouteRow056[j.val]?).getD default
@@ -2095,7 +2222,9 @@ abbrev RouteRow056Check (j : Fin 36) : Prop :=
 theorem RouteRow056OK : ∀ j : Fin 36, RouteRow056Check j :=
   Scan000_325.checkRow (w := 36) RouteRow056 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (56, 56 + j)) (by decide +kernel) (by decide +kernel)
+    (56, 56 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow056Valid (j : Fin 92) (h : 56 ≤ j.val) :
@@ -2111,7 +2240,7 @@ theorem RouteRow056Valid (j : Fin 92) (h : 56 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 56, j) hk
 
-def RouteRow057 : Array (Route 2) := doubleRoutes% "683:1;685:1;684:1;686:1;687:1;688:1;690:1;689:1;691:1;692:1;693:1;717:1;719:1;718:1;721:1;720:1;722:1;724:1;723:1;725:1;727:1;726:1;728:1;730:1;729:1;731:1;733:1;732:1;734:1;736:1;735:1;737:1;738:1;740:1;739:1"
+noncomputable def RouteRow057 : Array (Route 2) := doubleRoutes% "683:1;685:1;684:1;686:1;687:1;688:1;690:1;689:1;691:1;692:1;693:1;717:1;719:1;718:1;721:1;720:1;722:1;724:1;723:1;725:1;727:1;726:1;728:1;730:1;729:1;731:1;733:1;732:1;734:1;736:1;735:1;737:1;738:1;740:1;739:1"
 
 abbrev RouteRow057Check (j : Fin 35) : Prop :=
   let route := (RouteRow057[j.val]?).getD default
@@ -2121,7 +2250,9 @@ abbrev RouteRow057Check (j : Fin 35) : Prop :=
 theorem RouteRow057OK : ∀ j : Fin 35, RouteRow057Check j :=
   Scan000_325.checkRow (w := 35) RouteRow057 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (57, 57 + j)) (by decide +kernel) (by decide +kernel)
+    (57, 57 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow057Valid (j : Fin 92) (h : 57 ≤ j.val) :
@@ -2137,7 +2268,7 @@ theorem RouteRow057Valid (j : Fin 92) (h : 57 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 57, j) hk
 
-def RouteRow058 : Array (Route 2) := doubleRoutes% "741:0;996:;742:1;742:0;743:1;744:0;743:0;745:0;746:1;746:0;757:0;758:0;756:0;760:0;759:0;762:0;763:0;761:0;764:0;766:0;765:0;767:1;768:0;767:0;769:1;770:0;769:0;771:1;772:0;771:0;773:0;774:1;775:0;774:0"
+noncomputable def RouteRow058 : Array (Route 2) := doubleRoutes% "741:0;996:;742:1;742:0;743:1;744:0;743:0;745:0;746:1;746:0;757:0;758:0;756:0;760:0;759:0;762:0;763:0;761:0;764:0;766:0;765:0;767:1;768:0;767:0;769:1;770:0;769:0;771:1;772:0;771:0;773:0;774:1;775:0;774:0"
 
 abbrev RouteRow058Check (j : Fin 34) : Prop :=
   let route := (RouteRow058[j.val]?).getD default
@@ -2147,7 +2278,9 @@ abbrev RouteRow058Check (j : Fin 34) : Prop :=
 theorem RouteRow058OK : ∀ j : Fin 34, RouteRow058Check j :=
   Scan000_325.checkRow (w := 34) RouteRow058 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (58, 58 + j)) (by decide +kernel) (by decide +kernel)
+    (58, 58 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow058Valid (j : Fin 92) (h : 58 ≤ j.val) :
@@ -2163,7 +2296,7 @@ theorem RouteRow058Valid (j : Fin 92) (h : 58 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 58, j) hk
 
-def RouteRow059 : Array (Route 2) := doubleRoutes% "683:0;687:0;686:0;689:0;690:0;688:0;691:0;693:0;692:0;707:0;708:0;706:0;710:0;709:0;712:0;713:0;711:0;714:0;716:0;715:0;729:0;730:0;728:0;732:0;733:0;731:0;735:0;736:0;734:0;737:0;739:0;740:0;738:0"
+noncomputable def RouteRow059 : Array (Route 2) := doubleRoutes% "683:0;687:0;686:0;689:0;690:0;688:0;691:0;693:0;692:0;707:0;708:0;706:0;710:0;709:0;712:0;713:0;711:0;714:0;716:0;715:0;729:0;730:0;728:0;732:0;733:0;731:0;735:0;736:0;734:0;737:0;739:0;740:0;738:0"
 
 abbrev RouteRow059Check (j : Fin 33) : Prop :=
   let route := (RouteRow059[j.val]?).getD default
@@ -2173,7 +2306,9 @@ abbrev RouteRow059Check (j : Fin 33) : Prop :=
 theorem RouteRow059OK : ∀ j : Fin 33, RouteRow059Check j :=
   Scan000_325.checkRow (w := 33) RouteRow059 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (59, 59 + j)) (by decide +kernel) (by decide +kernel)
+    (59, 59 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow059Valid (j : Fin 92) (h : 59 ≤ j.val) :
@@ -2203,7 +2338,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow060 : Array (Route 2) := doubleRoutes% "776:1;777:1;778:1;780:1;779:1;781:1;782:1;783:1;807:1;809:1;808:1;811:1;810:1;812:1;814:1;813:1;815:1;817:1;816:1;818:1;820:1;819:1;821:1;823:1;822:1;824:1;826:1;825:1;827:1;828:1;830:1;829:1"
+noncomputable def RouteRow060 : Array (Route 2) := doubleRoutes% "776:1;777:1;778:1;780:1;779:1;781:1;782:1;783:1;807:1;809:1;808:1;811:1;810:1;812:1;814:1;813:1;815:1;817:1;816:1;818:1;820:1;819:1;821:1;823:1;822:1;824:1;826:1;825:1;827:1;828:1;830:1;829:1"
 
 abbrev RouteRow060Check (j : Fin 32) : Prop :=
   let route := (RouteRow060[j.val]?).getD default
@@ -2213,7 +2348,9 @@ abbrev RouteRow060Check (j : Fin 32) : Prop :=
 theorem RouteRow060OK : ∀ j : Fin 32, RouteRow060Check j :=
   Scan000_325.checkRow (w := 32) RouteRow060 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (60, 60 + j)) (by decide +kernel) (by decide +kernel)
+    (60, 60 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow060Valid (j : Fin 92) (h : 60 ≤ j.val) :
@@ -2229,7 +2366,7 @@ theorem RouteRow060Valid (j : Fin 92) (h : 60 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 60, j) hk
 
-def RouteRow061 : Array (Route 2) := doubleRoutes% "776:0;779:0;780:0;778:0;781:0;783:0;782:0;797:0;798:0;796:0;800:0;799:0;802:0;803:0;801:0;804:0;806:0;805:0;819:0;820:0;818:0;822:0;823:0;821:0;825:0;826:0;824:0;827:0;829:0;830:0;828:0"
+noncomputable def RouteRow061 : Array (Route 2) := doubleRoutes% "776:0;779:0;780:0;778:0;781:0;783:0;782:0;797:0;798:0;796:0;800:0;799:0;802:0;803:0;801:0;804:0;806:0;805:0;819:0;820:0;818:0;822:0;823:0;821:0;825:0;826:0;824:0;827:0;829:0;830:0;828:0"
 
 abbrev RouteRow061Check (j : Fin 31) : Prop :=
   let route := (RouteRow061[j.val]?).getD default
@@ -2239,7 +2376,9 @@ abbrev RouteRow061Check (j : Fin 31) : Prop :=
 theorem RouteRow061OK : ∀ j : Fin 31, RouteRow061Check j :=
   Scan000_325.checkRow (w := 31) RouteRow061 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (61, 61 + j)) (by decide +kernel) (by decide +kernel)
+    (61, 61 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow061Valid (j : Fin 92) (h : 61 ≤ j.val) :
@@ -2255,7 +2394,7 @@ theorem RouteRow061Valid (j : Fin 92) (h : 61 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 61, j) hk
 
-def RouteRow062 : Array (Route 2) := doubleRoutes% "831:1;833:1;832:1;834:1;835:1;836:1;860:1;862:1;861:1;864:1;863:1;865:1;867:1;866:1;868:1;870:1;869:1;871:1;873:1;872:1;874:1;876:1;875:1;877:1;879:1;878:1;880:1;881:1;883:1;882:1"
+noncomputable def RouteRow062 : Array (Route 2) := doubleRoutes% "831:1;833:1;832:1;834:1;835:1;836:1;860:1;862:1;861:1;864:1;863:1;865:1;867:1;866:1;868:1;870:1;869:1;871:1;873:1;872:1;874:1;876:1;875:1;877:1;879:1;878:1;880:1;881:1;883:1;882:1"
 
 abbrev RouteRow062Check (j : Fin 30) : Prop :=
   let route := (RouteRow062[j.val]?).getD default
@@ -2265,7 +2404,9 @@ abbrev RouteRow062Check (j : Fin 30) : Prop :=
 theorem RouteRow062OK : ∀ j : Fin 30, RouteRow062Check j :=
   Scan000_325.checkRow (w := 30) RouteRow062 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (62, 62 + j)) (by decide +kernel) (by decide +kernel)
+    (62, 62 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow062Valid (j : Fin 92) (h : 62 ≤ j.val) :
@@ -2281,7 +2422,7 @@ theorem RouteRow062Valid (j : Fin 92) (h : 62 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 62, j) hk
 
-def RouteRow063 : Array (Route 2) := doubleRoutes% "884:0;997:;885:0;886:1;886:0;897:0;898:0;896:0;900:0;899:0;902:0;903:0;901:0;904:0;906:0;905:0;907:1;908:0;907:0;909:1;910:0;909:0;911:1;912:0;911:0;913:0;914:1;915:0;914:0"
+noncomputable def RouteRow063 : Array (Route 2) := doubleRoutes% "884:0;997:;885:0;886:1;886:0;897:0;898:0;896:0;900:0;899:0;902:0;903:0;901:0;904:0;906:0;905:0;907:1;908:0;907:0;909:1;910:0;909:0;911:1;912:0;911:0;913:0;914:1;915:0;914:0"
 
 abbrev RouteRow063Check (j : Fin 29) : Prop :=
   let route := (RouteRow063[j.val]?).getD default
@@ -2291,7 +2432,9 @@ abbrev RouteRow063Check (j : Fin 29) : Prop :=
 theorem RouteRow063OK : ∀ j : Fin 29, RouteRow063Check j :=
   Scan000_325.checkRow (w := 29) RouteRow063 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (63, 63 + j)) (by decide +kernel) (by decide +kernel)
+    (63, 63 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow063Valid (j : Fin 92) (h : 63 ≤ j.val) :
@@ -2321,7 +2464,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow064 : Array (Route 2) := doubleRoutes% "831:0;834:0;836:0;835:0;850:0;851:0;849:0;853:0;852:0;855:0;856:0;854:0;857:0;859:0;858:0;872:0;873:0;871:0;875:0;876:0;874:0;878:0;879:0;877:0;880:0;882:0;883:0;881:0"
+noncomputable def RouteRow064 : Array (Route 2) := doubleRoutes% "831:0;834:0;836:0;835:0;850:0;851:0;849:0;853:0;852:0;855:0;856:0;854:0;857:0;859:0;858:0;872:0;873:0;871:0;875:0;876:0;874:0;878:0;879:0;877:0;880:0;882:0;883:0;881:0"
 
 abbrev RouteRow064Check (j : Fin 28) : Prop :=
   let route := (RouteRow064[j.val]?).getD default
@@ -2331,7 +2474,9 @@ abbrev RouteRow064Check (j : Fin 28) : Prop :=
 theorem RouteRow064OK : ∀ j : Fin 28, RouteRow064Check j :=
   Scan000_325.checkRow (w := 28) RouteRow064 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (64, 64 + j)) (by decide +kernel) (by decide +kernel)
+    (64, 64 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow064Valid (j : Fin 92) (h : 64 ≤ j.val) :
@@ -2347,7 +2492,7 @@ theorem RouteRow064Valid (j : Fin 92) (h : 64 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 64, j) hk
 
-def RouteRow065 : Array (Route 2) := doubleRoutes% "916:0;917:1;917:0;928:0;929:0;927:0;931:0;930:0;933:0;934:0;932:0;935:0;937:0;936:0;938:1;939:0;938:0;940:1;941:0;940:0;942:1;943:0;942:0;944:0;945:1;946:0;945:0"
+noncomputable def RouteRow065 : Array (Route 2) := doubleRoutes% "916:0;917:1;917:0;928:0;929:0;927:0;931:0;930:0;933:0;934:0;932:0;935:0;937:0;936:0;938:1;939:0;938:0;940:1;941:0;940:0;942:1;943:0;942:0;944:0;945:1;946:0;945:0"
 
 abbrev RouteRow065Check (j : Fin 27) : Prop :=
   let route := (RouteRow065[j.val]?).getD default
@@ -2357,7 +2502,9 @@ abbrev RouteRow065Check (j : Fin 27) : Prop :=
 theorem RouteRow065OK : ∀ j : Fin 27, RouteRow065Check j :=
   Scan000_325.checkRow (w := 27) RouteRow065 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (65, 65 + j)) (by decide +kernel) (by decide +kernel)
+    (65, 65 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow065Valid (j : Fin 92) (h : 65 ≤ j.val) :
@@ -2373,7 +2520,7 @@ theorem RouteRow065Valid (j : Fin 92) (h : 65 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 65, j) hk
 
-def RouteRow066 : Array (Route 2) := doubleRoutes% "947:1;948:1;972:1;974:1;973:1;976:1;975:1;977:1;979:1;978:1;980:1;982:1;981:1;983:1;985:1;984:1;986:1;988:1;987:1;989:1;991:1;990:1;992:1;993:1;995:1;994:1"
+noncomputable def RouteRow066 : Array (Route 2) := doubleRoutes% "947:1;948:1;972:1;974:1;973:1;976:1;975:1;977:1;979:1;978:1;980:1;982:1;981:1;983:1;985:1;984:1;986:1;988:1;987:1;989:1;991:1;990:1;992:1;993:1;995:1;994:1"
 
 abbrev RouteRow066Check (j : Fin 26) : Prop :=
   let route := (RouteRow066[j.val]?).getD default
@@ -2383,7 +2530,9 @@ abbrev RouteRow066Check (j : Fin 26) : Prop :=
 theorem RouteRow066OK : ∀ j : Fin 26, RouteRow066Check j :=
   Scan000_325.checkRow (w := 26) RouteRow066 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (66, 66 + j)) (by decide +kernel) (by decide +kernel)
+    (66, 66 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow066Valid (j : Fin 92) (h : 66 ≤ j.val) :
@@ -2399,7 +2548,7 @@ theorem RouteRow066Valid (j : Fin 92) (h : 66 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 66, j) hk
 
-def RouteRow067 : Array (Route 2) := doubleRoutes% "947:0;962:0;963:0;961:0;965:0;964:0;967:0;968:0;966:0;969:0;971:0;970:0;984:0;985:0;983:0;987:0;988:0;986:0;990:0;991:0;989:0;992:0;994:0;995:0;993:0"
+noncomputable def RouteRow067 : Array (Route 2) := doubleRoutes% "947:0;962:0;963:0;961:0;965:0;964:0;967:0;968:0;966:0;969:0;971:0;970:0;984:0;985:0;983:0;987:0;988:0;986:0;990:0;991:0;989:0;992:0;994:0;995:0;993:0"
 
 abbrev RouteRow067Check (j : Fin 25) : Prop :=
   let route := (RouteRow067[j.val]?).getD default
@@ -2409,7 +2558,9 @@ abbrev RouteRow067Check (j : Fin 25) : Prop :=
 theorem RouteRow067OK : ∀ j : Fin 25, RouteRow067Check j :=
   Scan000_325.checkRow (w := 25) RouteRow067 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (67, 67 + j)) (by decide +kernel) (by decide +kernel)
+    (67, 67 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow067Valid (j : Fin 92) (h : 67 ≤ j.val) :
@@ -2439,7 +2590,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow068 : Array (Route 2) := doubleRoutes% "741:00;996:0;996:10;742:00;742:01;744:00;743:00;743:01;745:00;746:00;746:01;768:00;767:00;767:01;770:00;769:00;769:01;772:00;771:00;771:01;773:00;775:00;774:00;774:01"
+noncomputable def RouteRow068 : Array (Route 2) := doubleRoutes% "741:00;996:0;996:10;742:00;742:01;744:00;743:00;743:01;745:00;746:00;746:01;768:00;767:00;767:01;770:00;769:00;769:01;772:00;771:00;771:01;773:00;775:00;774:00;774:01"
 
 abbrev RouteRow068Check (j : Fin 24) : Prop :=
   let route := (RouteRow068[j.val]?).getD default
@@ -2449,7 +2600,9 @@ abbrev RouteRow068Check (j : Fin 24) : Prop :=
 theorem RouteRow068OK : ∀ j : Fin 24, RouteRow068Check j :=
   Scan000_325.checkRow (w := 24) RouteRow068 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (68, 68 + j)) (by decide +kernel) (by decide +kernel)
+    (68, 68 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow068Valid (j : Fin 92) (h : 68 ≤ j.val) :
@@ -2465,7 +2618,7 @@ theorem RouteRow068Valid (j : Fin 92) (h : 68 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 68, j) hk
 
-def RouteRow069 : Array (Route 2) := doubleRoutes% "683:00;684:00;686:00;687:00;690:00;688:00;689:00;691:00;692:00;693:00;730:00;728:00;729:00;733:00;731:00;732:00;736:00;734:00;735:00;737:00;740:00;738:00;739:00"
+noncomputable def RouteRow069 : Array (Route 2) := doubleRoutes% "683:00;684:00;686:00;687:00;690:00;688:00;689:00;691:00;692:00;693:00;730:00;728:00;729:00;733:00;731:00;732:00;736:00;734:00;735:00;737:00;740:00;738:00;739:00"
 
 abbrev RouteRow069Check (j : Fin 23) : Prop :=
   let route := (RouteRow069[j.val]?).getD default
@@ -2475,7 +2628,9 @@ abbrev RouteRow069Check (j : Fin 23) : Prop :=
 theorem RouteRow069OK : ∀ j : Fin 23, RouteRow069Check j :=
   Scan000_325.checkRow (w := 23) RouteRow069 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (69, 69 + j)) (by decide +kernel) (by decide +kernel)
+    (69, 69 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow069Valid (j : Fin 92) (h : 69 ≤ j.val) :
@@ -2491,7 +2646,7 @@ theorem RouteRow069Valid (j : Fin 92) (h : 69 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 69, j) hk
 
-def RouteRow070 : Array (Route 2) := doubleRoutes% "683:01;687:01;686:01;690:01;689:01;688:01;691:01;693:01;692:01;730:01;729:01;728:01;733:01;732:01;731:01;736:01;735:01;734:01;737:01;740:01;739:01;738:01"
+noncomputable def RouteRow070 : Array (Route 2) := doubleRoutes% "683:01;687:01;686:01;690:01;689:01;688:01;691:01;693:01;692:01;730:01;729:01;728:01;733:01;732:01;731:01;736:01;735:01;734:01;737:01;740:01;739:01;738:01"
 
 abbrev RouteRow070Check (j : Fin 22) : Prop :=
   let route := (RouteRow070[j.val]?).getD default
@@ -2501,7 +2656,9 @@ abbrev RouteRow070Check (j : Fin 22) : Prop :=
 theorem RouteRow070OK : ∀ j : Fin 22, RouteRow070Check j :=
   Scan000_325.checkRow (w := 22) RouteRow070 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (70, 70 + j)) (by decide +kernel) (by decide +kernel)
+    (70, 70 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow070Valid (j : Fin 92) (h : 70 ≤ j.val) :
@@ -2517,7 +2674,7 @@ theorem RouteRow070Valid (j : Fin 92) (h : 70 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 70, j) hk
 
-def RouteRow071 : Array (Route 2) := doubleRoutes% "776:00;777:00;780:00;778:00;779:00;781:00;782:00;783:00;820:00;818:00;819:00;823:00;821:00;822:00;826:00;824:00;825:00;827:00;830:00;828:00;829:00"
+noncomputable def RouteRow071 : Array (Route 2) := doubleRoutes% "776:00;777:00;780:00;778:00;779:00;781:00;782:00;783:00;820:00;818:00;819:00;823:00;821:00;822:00;826:00;824:00;825:00;827:00;830:00;828:00;829:00"
 
 abbrev RouteRow071Check (j : Fin 21) : Prop :=
   let route := (RouteRow071[j.val]?).getD default
@@ -2527,7 +2684,9 @@ abbrev RouteRow071Check (j : Fin 21) : Prop :=
 theorem RouteRow071OK : ∀ j : Fin 21, RouteRow071Check j :=
   Scan000_325.checkRow (w := 21) RouteRow071 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (71, 71 + j)) (by decide +kernel) (by decide +kernel)
+    (71, 71 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow071Valid (j : Fin 92) (h : 71 ≤ j.val) :
@@ -2559,7 +2718,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow072 : Array (Route 2) := doubleRoutes% "776:01;780:01;779:01;778:01;781:01;783:01;782:01;820:01;819:01;818:01;823:01;822:01;821:01;826:01;825:01;824:01;827:01;830:01;829:01;828:01"
+noncomputable def RouteRow072 : Array (Route 2) := doubleRoutes% "776:01;780:01;779:01;778:01;781:01;783:01;782:01;820:01;819:01;818:01;823:01;822:01;821:01;826:01;825:01;824:01;827:01;830:01;829:01;828:01"
 
 abbrev RouteRow072Check (j : Fin 20) : Prop :=
   let route := (RouteRow072[j.val]?).getD default
@@ -2569,7 +2728,9 @@ abbrev RouteRow072Check (j : Fin 20) : Prop :=
 theorem RouteRow072OK : ∀ j : Fin 20, RouteRow072Check j :=
   Scan000_325.checkRow (w := 20) RouteRow072 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (72, 72 + j)) (by decide +kernel) (by decide +kernel)
+    (72, 72 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow072Valid (j : Fin 92) (h : 72 ≤ j.val) :
@@ -2585,7 +2746,7 @@ theorem RouteRow072Valid (j : Fin 92) (h : 72 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 72, j) hk
 
-def RouteRow073 : Array (Route 2) := doubleRoutes% "884:00;997:0;997:10;885:00;886:00;886:01;908:00;907:00;907:01;910:00;909:00;909:01;912:00;911:00;911:01;913:00;915:00;914:00;914:01"
+noncomputable def RouteRow073 : Array (Route 2) := doubleRoutes% "884:00;997:0;997:10;885:00;886:00;886:01;908:00;907:00;907:01;910:00;909:00;909:01;912:00;911:00;911:01;913:00;915:00;914:00;914:01"
 
 abbrev RouteRow073Check (j : Fin 19) : Prop :=
   let route := (RouteRow073[j.val]?).getD default
@@ -2595,7 +2756,9 @@ abbrev RouteRow073Check (j : Fin 19) : Prop :=
 theorem RouteRow073OK : ∀ j : Fin 19, RouteRow073Check j :=
   Scan000_325.checkRow (w := 19) RouteRow073 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (73, 73 + j)) (by decide +kernel) (by decide +kernel)
+    (73, 73 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow073Valid (j : Fin 92) (h : 73 ≤ j.val) :
@@ -2611,7 +2774,7 @@ theorem RouteRow073Valid (j : Fin 92) (h : 73 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 73, j) hk
 
-def RouteRow074 : Array (Route 2) := doubleRoutes% "831:00;832:00;834:00;835:00;836:00;873:00;871:00;872:00;876:00;874:00;875:00;879:00;877:00;878:00;880:00;883:00;881:00;882:00"
+noncomputable def RouteRow074 : Array (Route 2) := doubleRoutes% "831:00;832:00;834:00;835:00;836:00;873:00;871:00;872:00;876:00;874:00;875:00;879:00;877:00;878:00;880:00;883:00;881:00;882:00"
 
 abbrev RouteRow074Check (j : Fin 18) : Prop :=
   let route := (RouteRow074[j.val]?).getD default
@@ -2621,7 +2784,9 @@ abbrev RouteRow074Check (j : Fin 18) : Prop :=
 theorem RouteRow074OK : ∀ j : Fin 18, RouteRow074Check j :=
   Scan000_325.checkRow (w := 18) RouteRow074 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (74, 74 + j)) (by decide +kernel) (by decide +kernel)
+    (74, 74 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow074Valid (j : Fin 92) (h : 74 ≤ j.val) :
@@ -2637,7 +2802,7 @@ theorem RouteRow074Valid (j : Fin 92) (h : 74 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 74, j) hk
 
-def RouteRow075 : Array (Route 2) := doubleRoutes% "831:01;834:01;836:01;835:01;873:01;872:01;871:01;876:01;875:01;874:01;879:01;878:01;877:01;880:01;883:01;882:01;881:01"
+noncomputable def RouteRow075 : Array (Route 2) := doubleRoutes% "831:01;834:01;836:01;835:01;873:01;872:01;871:01;876:01;875:01;874:01;879:01;878:01;877:01;880:01;883:01;882:01;881:01"
 
 abbrev RouteRow075Check (j : Fin 17) : Prop :=
   let route := (RouteRow075[j.val]?).getD default
@@ -2647,7 +2812,9 @@ abbrev RouteRow075Check (j : Fin 17) : Prop :=
 theorem RouteRow075OK : ∀ j : Fin 17, RouteRow075Check j :=
   Scan000_325.checkRow (w := 17) RouteRow075 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (75, 75 + j)) (by decide +kernel) (by decide +kernel)
+    (75, 75 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow075Valid (j : Fin 92) (h : 75 ≤ j.val) :
@@ -2677,7 +2844,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow076 : Array (Route 2) := doubleRoutes% "916:00;917:00;917:01;939:00;938:00;938:01;941:00;940:00;940:01;943:00;942:00;942:01;944:00;946:00;945:00;945:01"
+noncomputable def RouteRow076 : Array (Route 2) := doubleRoutes% "916:00;917:00;917:01;939:00;938:00;938:01;941:00;940:00;940:01;943:00;942:00;942:01;944:00;946:00;945:00;945:01"
 
 abbrev RouteRow076Check (j : Fin 16) : Prop :=
   let route := (RouteRow076[j.val]?).getD default
@@ -2687,7 +2854,9 @@ abbrev RouteRow076Check (j : Fin 16) : Prop :=
 theorem RouteRow076OK : ∀ j : Fin 16, RouteRow076Check j :=
   Scan000_325.checkRow (w := 16) RouteRow076 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (76, 76 + j)) (by decide +kernel) (by decide +kernel)
+    (76, 76 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow076Valid (j : Fin 92) (h : 76 ≤ j.val) :
@@ -2703,7 +2872,7 @@ theorem RouteRow076Valid (j : Fin 92) (h : 76 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 76, j) hk
 
-def RouteRow077 : Array (Route 2) := doubleRoutes% "947:00;948:00;985:00;983:00;984:00;988:00;986:00;987:00;991:00;989:00;990:00;992:00;995:00;993:00;994:00"
+noncomputable def RouteRow077 : Array (Route 2) := doubleRoutes% "947:00;948:00;985:00;983:00;984:00;988:00;986:00;987:00;991:00;989:00;990:00;992:00;995:00;993:00;994:00"
 
 abbrev RouteRow077Check (j : Fin 15) : Prop :=
   let route := (RouteRow077[j.val]?).getD default
@@ -2713,7 +2882,9 @@ abbrev RouteRow077Check (j : Fin 15) : Prop :=
 theorem RouteRow077OK : ∀ j : Fin 15, RouteRow077Check j :=
   Scan000_325.checkRow (w := 15) RouteRow077 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (77, 77 + j)) (by decide +kernel) (by decide +kernel)
+    (77, 77 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow077Valid (j : Fin 92) (h : 77 ≤ j.val) :
@@ -2729,7 +2900,7 @@ theorem RouteRow077Valid (j : Fin 92) (h : 77 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 77, j) hk
 
-def RouteRow078 : Array (Route 2) := doubleRoutes% "947:01;985:01;984:01;983:01;988:01;987:01;986:01;991:01;990:01;989:01;992:01;995:01;994:01;993:01"
+noncomputable def RouteRow078 : Array (Route 2) := doubleRoutes% "947:01;985:01;984:01;983:01;988:01;987:01;986:01;991:01;990:01;989:01;992:01;995:01;994:01;993:01"
 
 abbrev RouteRow078Check (j : Fin 14) : Prop :=
   let route := (RouteRow078[j.val]?).getD default
@@ -2739,7 +2910,9 @@ abbrev RouteRow078Check (j : Fin 14) : Prop :=
 theorem RouteRow078OK : ∀ j : Fin 14, RouteRow078Check j :=
   Scan000_325.checkRow (w := 14) RouteRow078 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (78, 78 + j)) (by decide +kernel) (by decide +kernel)
+    (78, 78 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow078Valid (j : Fin 92) (h : 78 ≤ j.val) :
@@ -2755,7 +2928,7 @@ theorem RouteRow078Valid (j : Fin 92) (h : 78 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 78, j) hk
 
-def RouteRow079 : Array (Route 2) := doubleRoutes% "998:;999:;999:1;1000:;1001:;1001:1;1002:;1003:;1003:1;1004:;1005:;1006:;1006:1"
+noncomputable def RouteRow079 : Array (Route 2) := doubleRoutes% "998:;999:;999:1;1000:;1001:;1001:1;1002:;1003:;1003:1;1004:;1005:;1006:;1006:1"
 
 abbrev RouteRow079Check (j : Fin 13) : Prop :=
   let route := (RouteRow079[j.val]?).getD default
@@ -2765,7 +2938,9 @@ abbrev RouteRow079Check (j : Fin 13) : Prop :=
 theorem RouteRow079OK : ∀ j : Fin 13, RouteRow079Check j :=
   Scan000_325.checkRow (w := 13) RouteRow079 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (79, 79 + j)) (by decide +kernel) (by decide +kernel)
+    (79, 79 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow079Valid (j : Fin 92) (h : 79 ≤ j.val) :
@@ -2795,7 +2970,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow080 : Array (Route 2) := doubleRoutes% "998:00;999:00;1001:10;1000:00;1001:00;1003:10;1002:00;1003:00;1004:00;1006:10;1005:00;1006:00"
+noncomputable def RouteRow080 : Array (Route 2) := doubleRoutes% "998:00;999:00;1001:10;1000:00;1001:00;1003:10;1002:00;1003:00;1004:00;1006:10;1005:00;1006:00"
 
 abbrev RouteRow080Check (j : Fin 12) : Prop :=
   let route := (RouteRow080[j.val]?).getD default
@@ -2805,7 +2980,9 @@ abbrev RouteRow080Check (j : Fin 12) : Prop :=
 theorem RouteRow080OK : ∀ j : Fin 12, RouteRow080Check j :=
   Scan000_325.checkRow (w := 12) RouteRow080 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (80, 80 + j)) (by decide +kernel) (by decide +kernel)
+    (80, 80 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow080Valid (j : Fin 92) (h : 80 ≤ j.val) :
@@ -2821,7 +2998,7 @@ theorem RouteRow080Valid (j : Fin 92) (h : 80 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 80, j) hk
 
-def RouteRow081 : Array (Route 2) := doubleRoutes% "998:0;1001:0;1001:01;1000:0;1003:0;1003:01;1002:0;1004:0;1006:0;1006:01;1005:0"
+noncomputable def RouteRow081 : Array (Route 2) := doubleRoutes% "998:0;1001:0;1001:01;1000:0;1003:0;1003:01;1002:0;1004:0;1006:0;1006:01;1005:0"
 
 abbrev RouteRow081Check (j : Fin 11) : Prop :=
   let route := (RouteRow081[j.val]?).getD default
@@ -2831,7 +3008,9 @@ abbrev RouteRow081Check (j : Fin 11) : Prop :=
 theorem RouteRow081OK : ∀ j : Fin 11, RouteRow081Check j :=
   Scan000_325.checkRow (w := 11) RouteRow081 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (81, 81 + j)) (by decide +kernel) (by decide +kernel)
+    (81, 81 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow081Valid (j : Fin 92) (h : 81 ≤ j.val) :
@@ -2847,7 +3026,7 @@ theorem RouteRow081Valid (j : Fin 92) (h : 81 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 81, j) hk
 
-def RouteRow082 : Array (Route 2) := doubleRoutes% "1007:;1008:;1008:1;1009:;1010:;1010:1;1011:;1012:;1013:;1013:1"
+noncomputable def RouteRow082 : Array (Route 2) := doubleRoutes% "1007:;1008:;1008:1;1009:;1010:;1010:1;1011:;1012:;1013:;1013:1"
 
 abbrev RouteRow082Check (j : Fin 10) : Prop :=
   let route := (RouteRow082[j.val]?).getD default
@@ -2857,7 +3036,9 @@ abbrev RouteRow082Check (j : Fin 10) : Prop :=
 theorem RouteRow082OK : ∀ j : Fin 10, RouteRow082Check j :=
   Scan000_325.checkRow (w := 10) RouteRow082 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (82, 82 + j)) (by decide +kernel) (by decide +kernel)
+    (82, 82 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow082Valid (j : Fin 92) (h : 82 ≤ j.val) :
@@ -2873,7 +3054,7 @@ theorem RouteRow082Valid (j : Fin 92) (h : 82 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 82, j) hk
 
-def RouteRow083 : Array (Route 2) := doubleRoutes% "1007:00;1008:00;1010:10;1009:00;1010:00;1011:00;1013:10;1012:00;1013:00"
+noncomputable def RouteRow083 : Array (Route 2) := doubleRoutes% "1007:00;1008:00;1010:10;1009:00;1010:00;1011:00;1013:10;1012:00;1013:00"
 
 abbrev RouteRow083Check (j : Fin 9) : Prop :=
   let route := (RouteRow083[j.val]?).getD default
@@ -2883,7 +3064,9 @@ abbrev RouteRow083Check (j : Fin 9) : Prop :=
 theorem RouteRow083OK : ∀ j : Fin 9, RouteRow083Check j :=
   Scan000_325.checkRow (w := 9) RouteRow083 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (83, 83 + j)) (by decide +kernel) (by decide +kernel)
+    (83, 83 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow083Valid (j : Fin 92) (h : 83 ≤ j.val) :
@@ -2913,7 +3096,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow084 : Array (Route 2) := doubleRoutes% "1007:0;1010:0;1010:01;1009:0;1011:0;1013:0;1013:01;1012:0"
+noncomputable def RouteRow084 : Array (Route 2) := doubleRoutes% "1007:0;1010:0;1010:01;1009:0;1011:0;1013:0;1013:01;1012:0"
 
 abbrev RouteRow084Check (j : Fin 8) : Prop :=
   let route := (RouteRow084[j.val]?).getD default
@@ -2923,7 +3106,9 @@ abbrev RouteRow084Check (j : Fin 8) : Prop :=
 theorem RouteRow084OK : ∀ j : Fin 8, RouteRow084Check j :=
   Scan000_325.checkRow (w := 8) RouteRow084 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (84, 84 + j)) (by decide +kernel) (by decide +kernel)
+    (84, 84 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow084Valid (j : Fin 92) (h : 84 ≤ j.val) :
@@ -2939,7 +3124,7 @@ theorem RouteRow084Valid (j : Fin 92) (h : 84 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 84, j) hk
 
-def RouteRow085 : Array (Route 2) := doubleRoutes% "1014:;1015:;1015:1;1016:;1017:;1018:;1018:1"
+noncomputable def RouteRow085 : Array (Route 2) := doubleRoutes% "1014:;1015:;1015:1;1016:;1017:;1018:;1018:1"
 
 abbrev RouteRow085Check (j : Fin 7) : Prop :=
   let route := (RouteRow085[j.val]?).getD default
@@ -2949,7 +3134,9 @@ abbrev RouteRow085Check (j : Fin 7) : Prop :=
 theorem RouteRow085OK : ∀ j : Fin 7, RouteRow085Check j :=
   Scan000_325.checkRow (w := 7) RouteRow085 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (85, 85 + j)) (by decide +kernel) (by decide +kernel)
+    (85, 85 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow085Valid (j : Fin 92) (h : 85 ≤ j.val) :
@@ -2965,7 +3152,7 @@ theorem RouteRow085Valid (j : Fin 92) (h : 85 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 85, j) hk
 
-def RouteRow086 : Array (Route 2) := doubleRoutes% "1014:00;1015:00;1016:00;1018:10;1017:00;1018:00"
+noncomputable def RouteRow086 : Array (Route 2) := doubleRoutes% "1014:00;1015:00;1016:00;1018:10;1017:00;1018:00"
 
 abbrev RouteRow086Check (j : Fin 6) : Prop :=
   let route := (RouteRow086[j.val]?).getD default
@@ -2975,7 +3162,9 @@ abbrev RouteRow086Check (j : Fin 6) : Prop :=
 theorem RouteRow086OK : ∀ j : Fin 6, RouteRow086Check j :=
   Scan000_325.checkRow (w := 6) RouteRow086 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (86, 86 + j)) (by decide +kernel) (by decide +kernel)
+    (86, 86 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow086Valid (j : Fin 92) (h : 86 ≤ j.val) :
@@ -2991,7 +3180,7 @@ theorem RouteRow086Valid (j : Fin 92) (h : 86 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 86, j) hk
 
-def RouteRow087 : Array (Route 2) := doubleRoutes% "1014:0;1016:0;1018:0;1018:01;1017:0"
+noncomputable def RouteRow087 : Array (Route 2) := doubleRoutes% "1014:0;1016:0;1018:0;1018:01;1017:0"
 
 abbrev RouteRow087Check (j : Fin 5) : Prop :=
   let route := (RouteRow087[j.val]?).getD default
@@ -3001,7 +3190,9 @@ abbrev RouteRow087Check (j : Fin 5) : Prop :=
 theorem RouteRow087OK : ∀ j : Fin 5, RouteRow087Check j :=
   Scan000_325.checkRow (w := 5) RouteRow087 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (87, 87 + j)) (by decide +kernel) (by decide +kernel)
+    (87, 87 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow087Valid (j : Fin 92) (h : 87 ≤ j.val) :
@@ -3031,7 +3222,7 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block100 VerifiedFlagAction
 
-def RouteRow088 : Array (Route 2) := doubleRoutes% "1019:;1020:;1020:00;1020:0"
+noncomputable def RouteRow088 : Array (Route 2) := doubleRoutes% "1019:;1020:;1020:00;1020:0"
 
 abbrev RouteRow088Check (j : Fin 4) : Prop :=
   let route := (RouteRow088[j.val]?).getD default
@@ -3041,7 +3232,9 @@ abbrev RouteRow088Check (j : Fin 4) : Prop :=
 theorem RouteRow088OK : ∀ j : Fin 4, RouteRow088Check j :=
   Scan000_325.checkRow (w := 4) RouteRow088 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (88, 88 + j)) (by decide +kernel) (by decide +kernel)
+    (88, 88 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow088Valid (j : Fin 92) (h : 88 ≤ j.val) :
@@ -3057,7 +3250,7 @@ theorem RouteRow088Valid (j : Fin 92) (h : 88 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 88, j) hk
 
-def RouteRow089 : Array (Route 2) := doubleRoutes% "1021:;1022:;1022:1"
+noncomputable def RouteRow089 : Array (Route 2) := doubleRoutes% "1021:;1022:;1022:1"
 
 abbrev RouteRow089Check (j : Fin 3) : Prop :=
   let route := (RouteRow089[j.val]?).getD default
@@ -3067,7 +3260,9 @@ abbrev RouteRow089Check (j : Fin 3) : Prop :=
 theorem RouteRow089OK : ∀ j : Fin 3, RouteRow089Check j :=
   Scan000_325.checkRow (w := 3) RouteRow089 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (89, 89 + j)) (by decide +kernel) (by decide +kernel)
+    (89, 89 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow089Valid (j : Fin 92) (h : 89 ≤ j.val) :
@@ -3083,7 +3278,7 @@ theorem RouteRow089Valid (j : Fin 92) (h : 89 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 89, j) hk
 
-def RouteRow090 : Array (Route 2) := doubleRoutes% "1021:00;1022:00"
+noncomputable def RouteRow090 : Array (Route 2) := doubleRoutes% "1021:00;1022:00"
 
 abbrev RouteRow090Check (j : Fin 2) : Prop :=
   let route := (RouteRow090[j.val]?).getD default
@@ -3093,7 +3288,9 @@ abbrev RouteRow090Check (j : Fin 2) : Prop :=
 theorem RouteRow090OK : ∀ j : Fin 2, RouteRow090Check j :=
   Scan000_325.checkRow (w := 2) RouteRow090 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (90, 90 + j)) (by decide +kernel) (by decide +kernel)
+    (90, 90 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow090Valid (j : Fin 92) (h : 90 ≤ j.val) :
@@ -3109,7 +3306,7 @@ theorem RouteRow090Valid (j : Fin 92) (h : 90 ≤ j.val) :
   exact packedRoute_sound actions imageTable imageTable_eq 7 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 90, j) hk
 
-def RouteRow091 : Array (Route 2) := doubleRoutes% "1021:0"
+noncomputable def RouteRow091 : Array (Route 2) := doubleRoutes% "1021:0"
 
 abbrev RouteRow091Check (j : Fin 1) : Prop :=
   let route := (RouteRow091[j.val]?).getD default
@@ -3119,7 +3316,9 @@ abbrev RouteRow091Check (j : Fin 1) : Prop :=
 theorem RouteRow091OK : ∀ j : Fin 1, RouteRow091Check j :=
   Scan000_325.checkRow (w := 1) RouteRow091 (fun j route =>
     packedRouteOK 92 7 32 packedImages representativePages fallbackCoordinates route
-    (91, 91 + j)) (by decide +kernel) (by decide +kernel)
+    (91, 91 + j)) (by decide +kernel) (by
+      simp only [EN.Certificate.VerifiedFlagAction.Points.packed_eq pointTable]
+      decide +kernel)
 
 
 theorem RouteRow091Valid (j : Fin 92) (h : 91 ≤ j.val) :
