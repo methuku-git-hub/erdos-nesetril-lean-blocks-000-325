@@ -58,14 +58,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block001.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource001
 end
@@ -81,14 +81,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block096.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource096
 end
@@ -104,14 +104,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block097.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource097
 end
@@ -127,14 +127,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block101.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource101
 end
@@ -150,14 +150,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block103.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource103
 end
@@ -173,14 +173,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block137.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource137
 end
@@ -196,14 +196,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block138.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource138
 end
@@ -219,14 +219,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block153.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource153
 end
@@ -245,14 +245,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block154.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource154
 end
@@ -270,14 +270,14 @@ noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Blo
 
 noncomputable def rows : ReplayTerms := packedPatterns% "-9024331182849 -51 18014465156972546;9588057597305 -52 18014465154875408;9560149152713 -52 18014465154875394;-9024331182849 -51 18014463009488898;9588057597305 -52 18014463005295616;9560149152713 -52 18014463005294720"
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource160
 end
@@ -295,14 +295,14 @@ noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Blo
 
 noncomputable def rows : ReplayTerms := packedPatterns% "-2197430991727 -50 18014465156972545;608125312977 -49 18014465154875400;5025704681613 -52 18014465154875393;-2197430991727 -50 18014463009488897;608125312977 -49 18014463005295104;5025704681613 -52 18014463005294656"
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource163
 end
@@ -318,14 +318,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block180.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource180
 end
@@ -341,14 +341,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block181.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource181
 end
@@ -364,14 +364,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block189.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource189
 end
@@ -387,14 +387,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block190.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource190
 end
@@ -412,14 +412,14 @@ noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Blo
 
 noncomputable def rows : ReplayTerms := packedPatterns% "-2301060798763 -51 18014465156972553;2863774964861 -51 18014465154875401;-2301060798763 -51 18014463009488905;2863774964861 -51 18014463005295168"
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource196
 end
@@ -440,14 +440,14 @@ noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Blo
 
 noncomputable def rows : ReplayTerms := packedPatterns% "-520298922171 -51 18014465156972545;530638935249 -51 18014465154875400;1078982909297 -52 18014465154875393;-520298922171 -51 18014463009488897;530638935249 -51 18014463005295104;1078982909297 -52 18014463005294656"
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource212
 end
@@ -463,14 +463,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block213.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource213
 end
@@ -488,14 +488,14 @@ noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Blo
 
 noncomputable def rows : ReplayTerms := packedPatterns% "-1951945671939 -50 18014465156972553;8938926297257 -52 18014465154875401;-1951945671939 -50 18014463009488905;8938926297257 -52 18014463005295168"
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource218
 end
@@ -513,14 +513,14 @@ noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Blo
 
 noncomputable def rows : ReplayTerms := packedPatterns% "-1683554544899 -51 18014465156972545;2204167233693 -52 18014465154875400;2262966906205 -52 18014465154875393;-1683554544899 -51 18014463009488897;2204167233693 -52 18014463005295104;2262966906205 -52 18014463005294656"
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource224
 end
@@ -536,14 +536,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block228.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource228
 end
@@ -561,14 +561,14 @@ noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Blo
 
 noncomputable def rows : ReplayTerms := packedPatterns% "-2357324935797 -51 18014465156972546;2910483735625 -52 18014465154875408;1451853376781 -51 18014465154875394;-2357324935797 -51 18014463009488898;2910483735625 -52 18014463005295616;1451853376781 -51 18014463005294720"
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource235
 end
@@ -586,14 +586,14 @@ noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Blo
 
 noncomputable def rows : ReplayTerms := packedPatterns% "-130991078163 -47 18014465156972545;1302395167673 -51 18014465154875400;335907004121 -49 18014465154875393;-130991078163 -47 18014463009488897;1302395167673 -51 18014463005295104;335907004121 -49 18014463005294656"
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource237
 end
@@ -611,14 +611,14 @@ noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Blo
 
 noncomputable def rows : ReplayTerms := packedPatterns% "-458534323893 -50 18014465156972553;1468384699159 -51 18014465154875401;-458534323893 -50 18014463009488905;1468384699159 -51 18014463005295168"
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource252
 end
@@ -637,14 +637,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block295.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource295
 end
@@ -660,14 +660,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block296.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource296
 end
@@ -683,14 +683,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block301.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource301
 end
@@ -706,14 +706,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block302.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource302
 end
@@ -729,14 +729,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block304.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource304
 end
@@ -752,14 +752,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block307.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource307
 end
@@ -775,14 +775,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block317.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource317
 end
@@ -798,14 +798,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block318.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource318
 end
@@ -822,14 +822,14 @@ set_option maxHeartbeats 80000000
 
 noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Block321.terms
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource321
 end

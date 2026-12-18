@@ -1,4 +1,5 @@
 module
+public import ENReplay.Program
 meta import ENReplay.KernelRfl
 public import ENReplay.RunCollect
 meta import ENReplay.ReplayLiteral
@@ -18,14 +19,14 @@ noncomputable def source : ReplayTerms := EN.Certificate.ReplayVerifiedBlock.Blo
 
 noncomputable def rows : ReplayTerms := packedPatterns% "-977602555341 -50 22518270944870408;-258763801137 -50 22518270944870401;1241502438701 -51 22518270942773312;514146301241 -49 22518270942773249;-977602555341 -50 22518268797386760;-258763801137 -50 22518268797386753;1241502438701 -51 22518268795289664;514146301241 -49 22518268795289601"
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p) source = rows := by
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before source = rows := by
   checked_eq
 
 theorem checked : ReplayCoefficientsEq source rows :=
-  RunCollect.replayCoefficientsEq_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replayCoefficientsEq_collect _ source rows rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows :=
-  RunCollect.replaySameKeys_collect _ source rows rowsMatch
+  RunCollect.DirectFold.replaySameKeys_collect _ source rows rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource246
 end
